@@ -1,0 +1,4849 @@
+{
+  "all_visuals_require_rebuild_or_owner_approved_supply": true,
+  "concepts": [
+    {
+      "concept_id": "44c3bcb8-9676-5d99-a640-25137ab21ec6",
+      "empty_reference_nodes": [
+        {
+          "node_id": "6bf6fc88-6c1e-59f6-a26a-8ceb3a67d007",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "3d6d12a0-acdd-549b-98d7-db6a8f3dadb2",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "f719ecc3593080f6a46dcf77d76f1aed1124ae5f9a3d86ec1cacd57c5b10d5a3"
+        }
+      ],
+      "handle": "age-20-c1373",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "f5eb67e8-c676-55e1-87a6-af888b8c859a",
+        "0c289547-c6dd-5374-8e28-3e5fed6e6c12"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "287b5822-3cce-57fb-b3b0-688683c6e847",
+      "empty_reference_nodes": [
+        {
+          "node_id": "f9e866ce-6146-5e42-8878-8667b14f7534",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "e0028780-3831-567b-9387-97b2a4a58120",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "3892434f970a23274e36235f89f38214b25c034412f0330178c39873df48ff6b"
+        }
+      ],
+      "handle": "age-47-c1400",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "b127250b-b529-5107-8281-80306cbc0058",
+        "5ac40028-1afb-5a70-9312-7b374b4c75a6"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "312142c4-6162-5528-be1c-1ea0d3d6cb42",
+      "empty_reference_nodes": [
+        {
+          "node_id": "0676f6ae-511a-5208-b2e7-b89563ab8172",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "5edf4a82-bcbc-57e2-a627-c51ab0727c93",
+          "positional_tokens": [],
+          "prompt_sha256": "86ccdc357475c53a021e52bbfe244c94f04faaa3ef30ce78f4b62de6f3fbb711"
+        }
+      ],
+      "handle": "albert-schreye-age-50",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "e2b3ac39-a93a-5bbc-9420-92d92096070a",
+        "1669ffc0-e0c8-5fe5-9fcc-b6ddc5adabcf"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "8ed60c92-44cd-5082-99bd-cbb6b773fb72",
+      "empty_reference_nodes": [
+        {
+          "node_id": "80316727-1848-52a4-b074-694fa77679fe",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        },
+        {
+          "node_id": "9bf89acc-31b3-5c71-830a-886b88d96bc2",
+          "previously_had_image": true,
+          "role_text": "Facial identity only; no scene geometry or royal headwear ownership.",
+          "title": "source-albrecht-face"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "595d2879-28e1-58f6-8bdf-658bfa54cf0d",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "9f859860b120ba213906994a89ebdb505f311afa57c57acf35d9472357edf424"
+        }
+      ],
+      "handle": "albrecht-age-50-bareheaded",
+      "kind": "Character",
+      "regeneration": {
+        "bootstrap_prompt_ids": [
+          "692ba597-77e5-53cf-bed2-981d1ea3d2d9",
+          "b280d83c-cbd4-5711-84f6-ca284dc412b2"
+        ],
+        "instructions": "Generate/review one original prose-defined cast sheet from the listed source prompts, derive a clean face crop, then attach that crop as image 1 to the preserved wardrobe generator. This rebuild can be done without transferring the old face, but creates a fresh take of the casting. Keep Albrecht/Margaret bareheaded. For Oluf derive an upper-body variant so shoes cannot migrate onto the bed.",
+        "route": "bootstrap_cast_then_wardrobe",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU05",
+        "AU08"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "wardrobe",
+        "excluded_clean_inputs": [
+          {
+            "bytes": 6325317,
+            "handle": "source-albrecht-face",
+            "role": "Facial identity only; no scene geometry or royal headwear ownership.",
+            "sha256": "e9d09307c99dde9b447c56d3ad8f4ebfc82cf1c874d2bd9e5a24ea5d444dcc0b"
+          }
+        ],
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 6057540,
+            "sha256": "11933339873358fbd60af9e6d7632e47f7d3c0721dc186ea1c604d2a333e5582"
+          },
+          "retained_source_face": {
+            "bytes": 6325317,
+            "sha256": "e9d09307c99dde9b447c56d3ad8f4ebfc82cf1c874d2bd9e5a24ea5d444dcc0b"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "692ba597-77e5-53cf-bed2-981d1ea3d2d9",
+        "b280d83c-cbd4-5711-84f6-ca284dc412b2"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "1b1844cf-c60c-5e50-8814-6383b41336fd",
+      "empty_reference_nodes": [
+        {
+          "node_id": "dd46068a-9f04-51b9-a62c-03a517ec028c",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "871a664f-b9c2-58e4-b029-8abeb08040bc",
+          "positional_tokens": [],
+          "prompt_sha256": "e5749db3b57901bddca45a80dc32242659e68dd7d9ddc52b2cdf2c1bd31ab6d9"
+        }
+      ],
+      "handle": "albrecht-iv-age-13",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "457e798a-9514-5320-b763-78395f38dc3e",
+        "88d88572-9725-50ec-b216-d9bb9f03ffb5"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "cb1aac9b-f300-56d4-86ae-2cdf038582d1",
+      "empty_reference_nodes": [
+        {
+          "node_id": "909a2ebf-3006-5444-8f07-4a3f3def4c25",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "14b0b94d-ff43-56f3-9764-789e7b1a5ab9",
+          "positional_tokens": [],
+          "prompt_sha256": "19946ec251d7edaf2ed66cb46629f27ce2d3326c1dad9951c020bd81fdf08ca3"
+        }
+      ],
+      "handle": "almar-age-35",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "b173e556-fab1-5ad8-8bf0-3c4890d525f2",
+        "3cacd671-9a5e-525a-92f5-5c37960d784b"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "66639033-2be1-5a8e-ad05-eda9798a15fd",
+      "empty_reference_nodes": [
+        {
+          "node_id": "de2c99d6-9072-50b4-a3f5-c123640ad0f3",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "8819e823-f266-58c7-9b83-a0852e58785a",
+          "positional_tokens": [],
+          "prompt_sha256": "d16dc9566f38cfc7d3f09d3f7e111aeb8adbc3feeb9121b25f6a04ca91843994"
+        }
+      ],
+      "handle": "anna-age-34",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU12",
+        "TALLY",
+        "AU13"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 5716512,
+            "sha256": "10bf052cb9db0c5d4d2f40e3710230c3229e083470b0ae89d2658aecec61ce15"
+          },
+          "retained_source_face": {
+            "bytes": 6111522,
+            "sha256": "a1ff5623d2064cb69da8019c8c1b7dbc97d719baa7a3e59a9f9cbcc79b6e06e0"
+          },
+          "selected_variant": {
+            "bytes": 5716512,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "10bf052cb9db0c5d4d2f40e3710230c3229e083470b0ae89d2658aecec61ce15"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "6b619bf9-ced6-5f26-a331-9d97c230b7d7",
+        "9681bab9-3388-5b9d-8998-4bb5f8862ccb"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "57a4eefa-ec3e-5634-8054-3865ea84e1ff",
+      "empty_reference_nodes": [
+        {
+          "node_id": "723e7247-7cdf-555a-b81c-26fa4dd24fd2",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "8a7675ee-b182-5c48-97c9-1c6eea36d65c",
+          "positional_tokens": [],
+          "prompt_sha256": "b2880b84bee11077783543377a364146634e6ac339b87376598230cfe75899a6"
+        }
+      ],
+      "handle": "bo-age-54",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "be5bde6b-17ea-57ae-9bd1-d90b40dfc136",
+        "38bd125d-ea82-5b4b-bfa7-ad56a524d696"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "f1e1f53b-4100-57f3-9359-b0ca3b43de41",
+      "empty_reference_nodes": [
+        {
+          "node_id": "9e0956a8-d661-5edb-a170-022aee601146",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "8727ac1b-042a-5d42-a6b1-ac4429cd3cd4",
+          "positional_tokens": [],
+          "prompt_sha256": "e2fe68fc60cad4b79057da8856cbdffd959acee45c633f2f25dd9818b55c4910"
+        }
+      ],
+      "handle": "bos-executor-age-55",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "c6a5f770-49a9-5fc9-818e-824e366eb550",
+        "51ba5f6f-7504-5aaa-8265-12b92272bd43"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "e6cc8447-6ce1-5d0c-a019-942b29299dd5",
+      "empty_reference_nodes": [
+        {
+          "node_id": "b1e4b52f-3f2b-5764-b530-69acd2f6d47f",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "bffcbfe2-97b5-5b72-8993-1a45c424e43c",
+          "positional_tokens": [],
+          "prompt_sha256": "0180fb745e330b13426d96921aab84a47b463b6710b931c3bbc7d2ee743a236d"
+        }
+      ],
+      "handle": "duchess-sofia-age-35",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "4810ff49-5cb9-51ad-84f1-00212f2cb1c3",
+        "e9d4598c-de51-5c8c-a00c-7ea72db3e938"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "e6c1e9be-e640-530f-a363-3ffa2b94701d",
+      "empty_reference_nodes": [
+        {
+          "node_id": "a5f2fcf2-1880-52c6-8485-3a79a5e96abe",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "4456c5dd-fde7-599d-8b28-7d71c37be852",
+          "positional_tokens": [],
+          "prompt_sha256": "65f05655d5445af92a31075bceb05ec15b1742e0529934e8fa9853f083cc00e1"
+        }
+      ],
+      "handle": "erik-mecklenburg-age-30",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU08"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 5922427,
+            "sha256": "d92faed68f68d6c81e4df1e06e713fec352757dff8b273480ebfc1b9ce8209d4"
+          },
+          "retained_source_face": {
+            "bytes": 6395638,
+            "sha256": "beed7dc13b02a78415fd19451f8780320cb5c212ec17b4295c0e56e7e546d819"
+          },
+          "selected_variant": {
+            "bytes": 5922427,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "d92faed68f68d6c81e4df1e06e713fec352757dff8b273480ebfc1b9ce8209d4"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "2206c9f4-68ba-5001-a815-ca2c6a5a72aa",
+        "9d346a5f-5c01-566e-a987-0661d3559e12"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "58c8756e-b574-5a0c-8c8c-89c7572529b2",
+      "empty_reference_nodes": [
+        {
+          "node_id": "0228ea56-8892-54b9-9e24-f3cfbd7fbf20",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "ad9fea81-2e71-5118-8715-f14ac2eaa06f",
+          "positional_tokens": [],
+          "prompt_sha256": "3f479511385377cae0c589ec1de7d416019c167a1b220e21555beba6d4279158"
+        }
+      ],
+      "handle": "erik-pomerania-age-15",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "671efa66-6a58-5d3f-9f40-1f90b5381084",
+        "6d57f81b-bb04-56fe-8f12-52cf9169b078"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "95548075-9ad5-5853-b8c6-9f1c261c8b39",
+      "empty_reference_nodes": [
+        {
+          "node_id": "a0ade1bd-1a4e-5c51-8d9e-305642ff1625",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "875a5e89-d964-5dee-96df-e9755846aa69",
+          "positional_tokens": [],
+          "prompt_sha256": "9ed1cf84cd341f3c6eeea9ad54d2fa7d688b9611debcd2b6ae085cc08566480f"
+        }
+      ],
+      "handle": "former-merchant-clerk-age-28",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "816526f8-dd29-5154-a489-9c7c6db1b436",
+        "1603bcc3-2f54-5675-a3b3-564c91d6eaa8"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "7e806fb7-b4bf-5af5-96f8-8184eb8b49cf",
+      "empty_reference_nodes": [
+        {
+          "node_id": "cb6895b0-bfb6-5aca-a219-883d51ba067a",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "994fd166-2df1-52cf-b6f9-eb52fb73dd8d",
+          "positional_tokens": [],
+          "prompt_sha256": "98cbc499b4caa4bfc94bd763767fc4ce4737a473f0eba103097a52f2cb0acfeb"
+        }
+      ],
+      "handle": "godeke-michels-age-45",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "174a5b80-6d44-56b0-aaa3-59d5d904dbf1",
+        "db54d8de-f4e3-590e-8a19-f1615caaef37"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "4070266e-0173-54d0-8649-51ea3751b442",
+      "empty_reference_nodes": [
+        {
+          "node_id": "c1e85c59-e3d2-5943-b05e-c86324842c24",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "b517ebc4-8fcb-5fc3-9551-9caf0bbae1ed",
+          "positional_tokens": [],
+          "prompt_sha256": "6aded2b5ca0a2b66bde3a25b0d6df77d7263bad79a5565912ac4c64be4d0678f"
+        }
+      ],
+      "handle": "hanne-age-32",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "1749bbb4-4faa-55e9-a250-d1bf1ee03433",
+        "b1e2aae1-e2d3-5cd3-a04c-b437c94ec5d1"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "bf7154fa-180f-57de-95ab-2725c717af5b",
+      "empty_reference_nodes": [
+        {
+          "node_id": "69883cc9-baef-5b58-bf63-f7dc99ceeec2",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "0b5d17db-21e2-5daa-9c72-eb0a377f8002",
+          "positional_tokens": [],
+          "prompt_sha256": "8b2012078a4f8c2f777ef0220d88ba363deaf8e88c6e2bb3f2eb6b2daccdc051"
+        }
+      ],
+      "handle": "henning-podebusk-age-60",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "7a058036-df17-5fab-afe2-6a2ee9f3c59b",
+        "1d0e1a7a-18ad-58e5-a4f3-453445c9fb66"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "54735f65-4b0d-5f53-b174-e236c8f5fe6a",
+      "empty_reference_nodes": [
+        {
+          "node_id": "163395e7-e3e8-58e5-874a-a0b855015102",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "d448afb9-e554-5191-ab1c-a484e69a6d7e",
+          "positional_tokens": [],
+          "prompt_sha256": "79378de7f3a290407f3e670208a83bda740c0fcfa7e7e6b2638f2c73189f5b37"
+        }
+      ],
+      "handle": "henning-rintelen-age-50",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "74c2a4d2-e58d-555e-b2e2-8cb9764152db",
+        "ad5d5c03-cbd4-5d81-b841-6c509cf4bd5e"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "0d306363-d4fb-56db-8c8f-e5a4624c8f83",
+      "empty_reference_nodes": [
+        {
+          "node_id": "5094c4e2-bd72-5a76-9cd5-24f2b790a472",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "98cbc2ab-86f4-5f62-973a-3a5f59e299b9",
+          "positional_tokens": [],
+          "prompt_sha256": "736c2a67e0e11b4e5d311c031e90ed3b39cce651203b42d629b01532c9cd4b8e"
+        }
+      ],
+      "handle": "henrik-westhof-age-60",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "585bb2e2-19b1-5607-87b6-db48a33b65ce",
+        "707b4011-5724-5fb6-a66d-f7f5bc293c30"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "cb572cd8-3e81-52a9-a0a4-f1db10e7bc97",
+      "empty_reference_nodes": [
+        {
+          "node_id": "36185e9c-0107-5901-a3cc-d87237f85c5b",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "449b4a21-8f81-58f5-a023-e71a11d0df12",
+          "positional_tokens": [],
+          "prompt_sha256": "cc5c974d74537e75d4b7dbd054bd8718a333dec610253e056732b7ca2c981a2e"
+        }
+      ],
+      "handle": "herman-van-der-halle-age-55",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "316092f6-7e01-5cb1-9de9-a0d8ce15e771",
+        "2c41414e-8bba-55d7-900f-35963c170c3c"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "715e38a0-2c12-59d9-8b0f-266a190e2820",
+      "empty_reference_nodes": [
+        {
+          "node_id": "6d4c5f6a-6198-5dfe-9b2f-e0176329a399",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "8fff1492-0202-50ff-bc47-f014b69af46b",
+          "positional_tokens": [],
+          "prompt_sha256": "54ddff1f556316bbd358015562056c97de34e4616223f623a1f5441816dfb308"
+        }
+      ],
+      "handle": "ingeborg-age-23",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "a45f4528-c312-5f4f-824a-716c8c70869c",
+        "4bb051db-63c9-5873-98fc-16f7855045fe"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "e3a4b5e4-c532-59e4-8e95-b52451980631",
+      "empty_reference_nodes": [
+        {
+          "node_id": "986d6667-4749-503d-9fc6-a5e7f378848b",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "eb23f2fa-94af-51b7-9934-05abf87a2b77",
+          "positional_tokens": [],
+          "prompt_sha256": "7758c7d5170e9e34aa04d13168ebf76cdf0cc27a3bf40a7415e543bd999be179"
+        }
+      ],
+      "handle": "johan-elder-age-65",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU10",
+        "AGREEMENT",
+        "AU11"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 5967415,
+            "sha256": "0984cb725524ecbc17838b0405f704dc1d09956026eadf0d7a4730874d260828"
+          },
+          "retained_source_face": {
+            "bytes": 6667292,
+            "sha256": "e9630a0d32894d354b689a58529edc80ef29238751dc3f6f41364dab1e5b2654"
+          },
+          "selected_variant": {
+            "bytes": 5967415,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "0984cb725524ecbc17838b0405f704dc1d09956026eadf0d7a4730874d260828"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "f1538045-b236-5b5b-910e-fa1f9d74d7c4",
+        "25ce0539-8564-590b-8f49-7b4307ecb5a0"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "e5ef5467-5fbd-53e2-b246-75ceae790ffd",
+      "empty_reference_nodes": [
+        {
+          "node_id": "8cc46f85-6e29-5104-9445-14996ecba90d",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "a74d3773-9980-5a4c-acb2-1c0080d8508e",
+          "positional_tokens": [],
+          "prompt_sha256": "239e49fcd7815062e1f18397f0bcc25c47159753165c3f8774cbb4764def1152"
+        }
+      ],
+      "handle": "johan-ii-age-28",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "003f4068-9c2e-5907-a11b-54662f5dcfde",
+        "debe98c8-dc88-5695-b66b-fbe609ea4a1f"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "b08b5f11-e89a-512d-a17f-a148bb30e87a",
+      "empty_reference_nodes": [
+        {
+          "node_id": "0bb571e6-b200-560b-b5d9-5365815ae1bf",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "97564923-e874-57e5-ac41-d2601805a9c0",
+          "positional_tokens": [],
+          "prompt_sha256": "416eac954f893a2d0f5769a5a3dc760f014138c7f05cad1428ccfba8367632cb"
+        }
+      ],
+      "handle": "johan-iv-age-25",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "eb9f5315-8bac-546d-b942-eb49103b7717",
+        "35b94928-fc7d-55de-86f7-e7d3146322a5"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "5f5906af-bb61-56bf-90d5-5aa8da4649b1",
+      "empty_reference_nodes": [
+        {
+          "node_id": "1606e026-e303-57ce-8140-cc524ffe5747",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "44668a73-82ca-5644-845d-76d7b5166a47",
+          "positional_tokens": [],
+          "prompt_sha256": "7b5b5c568ae84e93e4e3d0f2d1cb15774a30a400432fa82e6757188ce5433709"
+        }
+      ],
+      "handle": "johan-nyebur-age-55",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "11f7218b-1e1f-503d-a6e9-6fc774c7d79e",
+        "b2612831-89f6-55b0-a6c9-83467d6aab1c"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "6c0fe368-df9a-5942-90f8-0fe3d7fe8195",
+      "empty_reference_nodes": [
+        {
+          "node_id": "252bee46-c149-5553-87ca-92a960645e2d",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "84874ea4-b482-5c15-9b31-519143d05c46",
+          "positional_tokens": [
+            "Image 1",
+            "image 1"
+          ],
+          "prompt_sha256": "05d63ea0bb2b5178c46cd0927cd2bb24babb082e7644f6c145e3c7449cd1f2d7"
+        }
+      ],
+      "handle": "klaus-age-14",
+      "kind": "Character",
+      "regeneration": {
+        "depends_on": [
+          "external:klaus-original-identity"
+        ],
+        "instructions": "Both preserved age generators require image 1 of the same original Klaus. No verified standalone bootstrap for that identity is included. Supply a clean approved identity after owner-approved transfer, or obtain explicit approval to cast a new identity and then use it consistently for both ages. Never submit this positional prompt without its image.",
+        "route": "blocked_clean_identity",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU01",
+        "AU02"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 6098680,
+            "sha256": "be672dc394b4b2721288e30dcbd0f7efe4b137c2bf923f9fe3f3150dfe0190bc"
+          },
+          "retained_source_face": {
+            "bytes": 6052754,
+            "sha256": "41a1a02f55591cecd512e9bc0991405ff42c42a5b039686126c0f45be5c7b826"
+          },
+          "selected_variant": {
+            "bytes": 6098680,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "be672dc394b4b2721288e30dcbd0f7efe4b137c2bf923f9fe3f3150dfe0190bc"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": false,
+          "metadata_needs_references": true,
+          "required_input": "Actual existing Klaus identity image 1; young Klaus originally depends on adult Klaus age 29. Retained selected age-specific crop resolves this dependency without new casting."
+        }
+      },
+      "source_prompt_ids": [
+        "737a51b3-f388-5737-88e8-9a397bbf1f53",
+        "75ff1e73-22f8-55ba-97f2-d2aec5ac87ff"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+      "empty_reference_nodes": [
+        {
+          "node_id": "b956bc35-e9e8-5dee-8c6d-59566bcd5a2d",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "9ed47003-bca4-5835-8f7d-749d9f3e9353",
+          "positional_tokens": [
+            "Image 1",
+            "image 1"
+          ],
+          "prompt_sha256": "064fcbeed221c15d230959ec6186ce153cb05706c47ae9fed7ee849a9ed0fa01"
+        }
+      ],
+      "handle": "klaus-age-29",
+      "kind": "Character",
+      "regeneration": {
+        "depends_on": [
+          "external:klaus-original-identity"
+        ],
+        "instructions": "Both preserved age generators require image 1 of the same original Klaus. No verified standalone bootstrap for that identity is included. Supply a clean approved identity after owner-approved transfer, or obtain explicit approval to cast a new identity and then use it consistently for both ages. Never submit this positional prompt without its image.",
+        "route": "blocked_clean_identity",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU03",
+        "AU04",
+        "AU09",
+        "AU10",
+        "AU11",
+        "AU12",
+        "AU13"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 6080613,
+            "sha256": "f2b6c185f685fabef8ba4f2a3a7faadd4461b36f23a14bd7eae631f0497128fb"
+          },
+          "retained_source_face": {
+            "bytes": 6516905,
+            "sha256": "57e474437498adadc064064999cbd91a6474708e140e59b587fb1bdee5eede56"
+          },
+          "selected_variant": {
+            "bytes": 6080613,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "f2b6c185f685fabef8ba4f2a3a7faadd4461b36f23a14bd7eae631f0497128fb"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": false,
+          "metadata_needs_references": true,
+          "required_input": "Actual existing Klaus identity image 1; young Klaus originally depends on adult Klaus age 29. Retained selected age-specific crop resolves this dependency without new casting."
+        }
+      },
+      "source_prompt_ids": [
+        "d3d456c2-a65b-54e4-8c17-7f2e1d7ca210",
+        "8b2030f7-6374-5e46-a383-5224df1872ee"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "f13b979b-10f5-56b6-8bc3-c86eb012a904",
+      "empty_reference_nodes": [
+        {
+          "node_id": "c02be28d-4ed2-5706-9a77-a7fd42c8d9b2",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "81b25dc0-eeaf-57a7-b615-8cd6d5b703ea",
+          "positional_tokens": [],
+          "prompt_sha256": "5cb2cfabb173abfb345bc7fd1244cded8e1df5d7af0dfb6115a30885a26bf180"
+        }
+      ],
+      "handle": "konrad-jungingen-age-43",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "712ab1bb-d3dd-5d33-b06c-a3804b1b4b68",
+        "bbec35b5-1762-5fda-8a3b-c006e4ebf81a"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "d039d2e0-81e1-5f60-861b-95573963c080",
+      "empty_reference_nodes": [
+        {
+          "node_id": "b9bce6d0-4896-5c97-bb04-5405e5703cca",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "230c5ac3-d9a1-5241-b745-bdb090556a81",
+          "positional_tokens": [],
+          "prompt_sha256": "1a93a1e949ccfc0953c135275727199c135f26c9c20e7eb5fee28e2f225843fa"
+        }
+      ],
+      "handle": "letter-bearer-age-30",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "ab1b36aa-78d9-541c-bba9-0585454635dd",
+        "3003e43f-f8ec-562f-b8e0-1c8540c5fd4f"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "da572a69-19ee-52e8-9375-74af52dccf92",
+      "empty_reference_nodes": [
+        {
+          "node_id": "2349877b-62d7-54d1-a739-b2254ad9b6d5",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "7d8b6faa-e2dc-52f6-9313-3f1a1680f89f",
+          "positional_tokens": [
+            "Image 1",
+            "Image 2"
+          ],
+          "prompt_sha256": "6664908b93bf48e74f1af442c361957f5bf1ff2aa98b55e54e277def04dcb3b4"
+        }
+      ],
+      "handle": "margaret",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "68aebcc9-d59c-5210-8bbe-ba0d9f75b95b"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "8d21a763-65f0-5509-9411-af6c0f6530f9",
+      "empty_reference_nodes": [
+        {
+          "node_id": "39ce9658-9919-50da-9a1a-4ba234492225",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        },
+        {
+          "node_id": "4177c0e2-a39f-5634-8f3c-968cced5e4d8",
+          "previously_had_image": true,
+          "role_text": "Facial identity only; no scene geometry or royal headwear ownership.",
+          "title": "source-margaret-face"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "3534b54f-5c68-580b-aaf1-e66166433a1f",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "0988cfd3b4a0ccc7ab817351dfb28661b8c92ee2329c8c3605a885f44b7b2caf"
+        }
+      ],
+      "handle": "margaret-age-35-bareheaded",
+      "kind": "Character",
+      "regeneration": {
+        "bootstrap_prompt_ids": [
+          "91427329-b040-5c93-8bba-f0c5b7f3de00",
+          "682bd0bb-653f-5bd8-ac05-fb97e9a95dee"
+        ],
+        "instructions": "Generate/review one original prose-defined cast sheet from the listed source prompts, derive a clean face crop, then attach that crop as image 1 to the preserved wardrobe generator. This rebuild can be done without transferring the old face, but creates a fresh take of the casting. Keep Albrecht/Margaret bareheaded. For Oluf derive an upper-body variant so shoes cannot migrate onto the bed.",
+        "route": "bootstrap_cast_then_wardrobe",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU07A",
+        "AU07B"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "wardrobe",
+        "excluded_clean_inputs": [
+          {
+            "bytes": 6004912,
+            "handle": "source-margaret-face",
+            "role": "Facial identity only; no scene geometry or royal headwear ownership.",
+            "sha256": "6312490084a6a4cde7884767825be30bd86fc045e62a657857f864c5a003659f"
+          }
+        ],
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 5837108,
+            "sha256": "c06e240890fc08b00e61d90e9fd0e9964e3ecaa32270ee83cf264645777c444c"
+          },
+          "retained_source_face": {
+            "bytes": 6004912,
+            "sha256": "6312490084a6a4cde7884767825be30bd86fc045e62a657857f864c5a003659f"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "91427329-b040-5c93-8bba-f0c5b7f3de00",
+        "682bd0bb-653f-5bd8-ac05-fb97e9a95dee"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "09bc57a7-55e6-5b84-a8c1-23783d75fb24",
+      "empty_reference_nodes": [
+        {
+          "node_id": "b5272c8a-8c1b-541e-9098-a05c50afba68",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "db77f80c-da1e-5e1c-b99f-a13f0547f02a",
+          "positional_tokens": [],
+          "prompt_sha256": "a51c73d45a6e16a0c19173c038d34690c2e163e3ecf3d26e8e2124a5942567c0"
+        }
+      ],
+      "handle": "new-crewmate-age-36",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU03",
+        "AU04",
+        "AU09"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 6362363,
+            "sha256": "b8642d1084246102e25481c50bb74dbb6de5c160adfc8b652486e40435aa9608"
+          },
+          "retained_source_face": {
+            "bytes": 7042423,
+            "sha256": "42130d48ac9bb7fe9275390b21a3cdaa4d40b5e37a7f5afe5d6fea72aa95fe37"
+          },
+          "selected_variant": {
+            "bytes": 6362363,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "b8642d1084246102e25481c50bb74dbb6de5c160adfc8b652486e40435aa9608"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "f834e7e5-5ecb-527c-afe1-e0472897a3ab",
+        "77898b32-1e8e-5a3f-8fe9-be4ba59a5ed5"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "c7b744a4-2f51-52a9-a2bf-9647b11e2d23",
+      "empty_reference_nodes": [
+        {
+          "node_id": "51985575-56b1-5446-8450-b540adab8367",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        },
+        {
+          "node_id": "9160b7ce-95ea-5940-8e30-3aa1a608e518",
+          "previously_had_image": true,
+          "role_text": "Facial identity only; no scene geometry or royal headwear ownership.",
+          "title": "source-oluf-face"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "30eb5cbe-1438-5add-b5fa-a38ee2cd4f31",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "5facfc5db7df1d85a8e6852a09f8613ea34aa1de88edfa42009453256d9bcd4b"
+        }
+      ],
+      "handle": "oluf-age-16-sickroom",
+      "kind": "Character",
+      "regeneration": {
+        "bootstrap_prompt_ids": [
+          "d4e1edbb-e4b8-590d-9dda-1b760937e91a",
+          "a29467bb-0e7a-57ef-85a0-32871d5e50d6"
+        ],
+        "instructions": "Generate/review one original prose-defined cast sheet from the listed source prompts, derive a clean face crop, then attach that crop as image 1 to the preserved wardrobe generator. This rebuild can be done without transferring the old face, but creates a fresh take of the casting. Keep Albrecht/Margaret bareheaded. For Oluf derive an upper-body variant so shoes cannot migrate onto the bed.",
+        "route": "bootstrap_cast_then_wardrobe",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU06"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "wardrobe",
+        "excluded_clean_inputs": [
+          {
+            "bytes": 5844202,
+            "handle": "source-oluf-face",
+            "role": "Facial identity only; no scene geometry or royal headwear ownership.",
+            "sha256": "c22456f7c322552d2bb0cc93af46ff7bb90847581b69c2e7bae4561300b3b094"
+          }
+        ],
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 5588043,
+            "sha256": "e24a363f7bd2b0b4627e43390f0702757ee836161cd82557756dbade68221c8c"
+          },
+          "retained_source_face": {
+            "bytes": 5844202,
+            "sha256": "c22456f7c322552d2bb0cc93af46ff7bb90847581b69c2e7bae4561300b3b094"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "d4e1edbb-e4b8-590d-9dda-1b760937e91a",
+        "a29467bb-0e7a-57ef-85a0-32871d5e50d6"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "ec488a12-0ddd-5aaf-9662-4fb2c0e1c5c3",
+      "empty_reference_nodes": [
+        {
+          "node_id": "ef4a0ec4-108d-5809-abbb-02c07fc1d0d3",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "e315ef68-549b-561e-9fba-80eec08063fd",
+          "positional_tokens": [
+            "Image 1",
+            "image 1"
+          ],
+          "prompt_sha256": "2b3ba9c1cb66a4b75a562c867425a5c772568291f323f7465db8e52803c71b31"
+        }
+      ],
+      "handle": "oluf-age-5",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "0edbd807-ee91-5e42-8b31-c25d73ee8481",
+        "b4a2736d-74b2-59e4-a484-fa7edfa236a8"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "c8f113e6-e575-571f-9241-a7514c0cf46c",
+      "empty_reference_nodes": [
+        {
+          "node_id": "04eff72e-7a3c-5891-a9b0-1f93e32e98d7",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "ce149fb9-123f-5223-be48-449d8f0f8dee",
+          "positional_tokens": [
+            "Image 1"
+          ],
+          "prompt_sha256": "dd2f8093d376187194105abfae71f37a035701f698b53b75c84d66c34f5af243"
+        }
+      ],
+      "handle": "oluf-age-5-v2",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "7ed44d73-cc90-5fd9-83d2-be0c98208f56",
+        "268c5d56-85e9-523b-9efc-3ab1129e4583"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "b55e7bf4-c53a-52c3-bb12-f057826d1fc3",
+      "empty_reference_nodes": [
+        {
+          "node_id": "f0027ff2-69a9-5f75-a798-ddf24364e75f",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "c5b1d9e5-22c1-5133-96df-855729ad17bd",
+          "positional_tokens": [],
+          "prompt_sha256": "ed0028ce75216fc9deba581a5c5436760513758e68a2013ecb1dfde7df09ae2f"
+        }
+      ],
+      "handle": "rudolf-bishop-age-50",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "95abe301-7cc2-5806-905b-98697afaa19e"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "a40b1a85-09c6-537d-8e36-0462feeb0d86",
+      "empty_reference_nodes": [
+        {
+          "node_id": "19ad9651-28c7-5c28-96d0-cf2adacad364",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "256f52bf-6706-5a23-906f-39246b4965b3",
+          "positional_tokens": [],
+          "prompt_sha256": "5d34108eed3987e8eaf3760d01d98927ef19665c1c0fc3dc3948eaef3e4a5197"
+        }
+      ],
+      "handle": "rudolf--bishop-of-schwerin",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "191213df-5885-541c-86fd-aede8fcbc2b3"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "c6ae5841-e9fb-58e1-8dd9-8e09e2b4dfde",
+      "empty_reference_nodes": [
+        {
+          "node_id": "a531d647-1f0d-5179-8345-b983e92648e1",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "576f6585-aa81-58d9-b1f1-902e30c745b1",
+          "positional_tokens": [],
+          "prompt_sha256": "1daebb926234e01219508784f891998a646d27a1d157f69298ce23e139c6ec8d"
+        }
+      ],
+      "handle": "sten-bengtsson",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "0aa8d4e4-1d83-50db-b7b2-a02673fea06c"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "f4e9f59e-0848-5925-bc50-1a692ebe052a",
+      "empty_reference_nodes": [
+        {
+          "node_id": "5b5c1643-5994-5302-b929-1d6da246a806",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "08582307-e187-5ddf-8117-4398b9a8e6a5",
+          "positional_tokens": [],
+          "prompt_sha256": "013107977fb3119b72ef84442c285c7e10cd3aa7ec8f68321a75d916d8e42e6a"
+        }
+      ],
+      "handle": "sten-bengtsson-age-45",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "c652d7b9-4c23-54b2-8162-43f75adc37d2"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "eacc9743-cc3c-5007-890b-ce7b87550cf5",
+      "empty_reference_nodes": [
+        {
+          "node_id": "4b3be9c0-869f-5d94-be39-bb0ca33b7af0",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "a412810b-23fc-501b-84e3-95d6083b65a9",
+          "positional_tokens": [],
+          "prompt_sha256": "3e803bd31af30137cf03741622391806dce4e41a5de42267050e83fc1112b9a0"
+        }
+      ],
+      "handle": "stockholm-dockside-household-rep",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "34306fd9-4417-567f-8e4b-7652cc369d56"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "20711fce-b0a9-5468-92e1-4c5952047265",
+      "empty_reference_nodes": [
+        {
+          "node_id": "0f99aea9-a72e-5760-9345-b140f3f64b89",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "0f80e8c7-60af-5eaa-9a4f-257621b261bd",
+          "positional_tokens": [],
+          "prompt_sha256": "4863c24170277022ca89b1d0c6ba4c6fbac0a64d425557cae8953d2c249d0729"
+        }
+      ],
+      "handle": "stockholm-grain-buyer",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "6e92d4ea-f632-57cf-ab60-5adb7ce58fd9"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "b82cbf1b-04ca-5892-b9d3-b5504104be31",
+      "empty_reference_nodes": [
+        {
+          "node_id": "39c0321d-4af8-577b-bef3-fac21821b9a3",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "3898a62a-a57a-5bfd-846f-b9f72c78c3d1",
+          "positional_tokens": [],
+          "prompt_sha256": "1cbb10210204cc73205ab00f1898d3ac7b65d0a998e1a3d488d63593e4b943c1"
+        }
+      ],
+      "handle": "stockholm-grain-buyer-age-50",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "27cb49c3-2cfa-5cb4-b6ec-58a66366c286"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "195d8691-8769-5bc5-94a1-54324dedef6b",
+      "empty_reference_nodes": [
+        {
+          "node_id": "70242dcd-9f62-52b4-945d-2b6e43a91c63",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "11c7fd49-415c-5757-98b2-35e5f68384fe",
+          "positional_tokens": [],
+          "prompt_sha256": "14f4c601cd93649cd7e0460ddeb5e433603e3bd27981be97c51f7bfa839e3739"
+        }
+      ],
+      "handle": "stockholm-household-age-40",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "2541b0ba-1442-5f0c-bf3f-1ff7f888a01d"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "3db1669f-ae91-592b-b245-f67a1937fc85",
+      "empty_reference_nodes": [
+        {
+          "node_id": "4373808c-092a-5ade-bfea-e29c05430213",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "27606a0d-d8fd-5c8f-ac3c-c660daf73069",
+          "positional_tokens": [],
+          "prompt_sha256": "e84bf27d4e6819164c8d776dc934e5539db54fe098e840b8527e6a93b618e39d"
+        }
+      ],
+      "handle": "sven-sture",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "0a65ef33-0964-5ff3-9435-def8d230573e"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "cc7d6de9-65ca-5660-9d00-eebca6983ae1",
+      "empty_reference_nodes": [
+        {
+          "node_id": "2f9a9ff6-540c-5c00-b08e-47355064e3a4",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "fff1cec7-dad0-56c6-8570-d1a50d16d9fd",
+          "positional_tokens": [],
+          "prompt_sha256": "3ef733c1afe8f53fc1ff8dcdde0ef8fd20ca8d9fa6c5465848268f9941e21036"
+        }
+      ],
+      "handle": "sven-sture-age-45",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "8f813002-f0df-5063-bef1-a67a8d1076e3"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "db8c3a03-bc20-5be7-a98e-2c8e82f1cd22",
+      "empty_reference_nodes": [
+        {
+          "node_id": "cafadb99-7c8a-5ac8-abf7-e12f369fa1c1",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "9b3b06ae-aa4f-5a07-8b55-68f35388688d",
+          "positional_tokens": [],
+          "prompt_sha256": "f521790c73877020e0a32f5565de8c3435a9d6f1765bfc35581ec597ba8a68f1"
+        }
+      ],
+      "handle": "tavern-drinker-crown-age-47",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU01",
+        "AU02"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 6300902,
+            "sha256": "42594feeaa5aa5c32a49598ab6b23491f1a03e36ed7aee41b7064a78ff71ec68"
+          },
+          "retained_source_face": {
+            "bytes": 6913980,
+            "sha256": "4aaac6939ad22b6d2b47f22c520371f8943ebdfab2ac3305702aacfdb2449b3c"
+          },
+          "selected_variant": {
+            "bytes": 6300902,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "42594feeaa5aa5c32a49598ab6b23491f1a03e36ed7aee41b7064a78ff71ec68"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "076836f3-7f26-5953-91cd-8362f48e6f49"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "0d723b12-0da5-5853-a5fa-3e2901f7468c",
+      "empty_reference_nodes": [
+        {
+          "node_id": "dbfcdfd9-329f-5a0f-9265-12f3fff70787",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "8ff0be1b-5dcd-5353-944c-55afa97f4432",
+          "positional_tokens": [],
+          "prompt_sha256": "303d074bb9ab0a18c293538ffcca60e2029c0e2017194de33697bad29e3d32ff"
+        }
+      ],
+      "handle": "tavern-drinker-question-age-60",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU01",
+        "AU02"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 6543626,
+            "sha256": "52052531280eefd17ec1cb579bbb4d1ab41df9e2157700f1c15f3d89c7f34fd4"
+          },
+          "retained_source_face": {
+            "bytes": 7059758,
+            "sha256": "73e7ce95690fddceddb24967a5c3bd993906e9748272de42c183407005314039"
+          },
+          "selected_variant": {
+            "bytes": 6543626,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "52052531280eefd17ec1cb579bbb4d1ab41df9e2157700f1c15f3d89c7f34fd4"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "d20730e2-8cca-5d69-b601-24738db7553b"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "21ba45cf-a819-5b64-9b65-9f3560251117",
+      "empty_reference_nodes": [
+        {
+          "node_id": "1b3e4685-bd8a-5424-b7f3-7e4ee4d87c75",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "9b7742e5-8d66-5996-b21a-88471671fcb8",
+          "positional_tokens": [],
+          "prompt_sha256": "e67513d23c673544c74b56016ac159e6f7ad6b3c3e230d267d09b981e4d9aad4"
+        }
+      ],
+      "handle": "tavern-drinker-who-questions-kla",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "04f42076-3856-5256-89c3-b57363a40a3c"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "69857a5d-0639-54ee-80ea-1281ccdd5107",
+      "empty_reference_nodes": [
+        {
+          "node_id": "7a648724-2d21-5f3a-af38-2a2dec728be3",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "75b52896-5c0e-5793-9d8d-75d326d6be08",
+          "positional_tokens": [],
+          "prompt_sha256": "ad2ae7ece04140a977f860b1f871d2982631a950056040ab7880091c4f08ceef"
+        }
+      ],
+      "handle": "tavern-drinker-with-the-napkin-c",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "dbb865d4-1327-521d-80d3-3238ee5d0951"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "7d3f6295-50dd-5da2-9693-99565f0dff29",
+      "empty_reference_nodes": [
+        {
+          "node_id": "97938a5d-7422-50c8-b640-cf52bc98fa70",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "ba6ba8ad-02e0-5b3a-8b99-6dc9fc2792f7",
+          "positional_tokens": [],
+          "prompt_sha256": "98734adfa46aad6cbc8082086c03a9be9e4bed89a5c8503b1fa586fcf2d840f2"
+        }
+      ],
+      "handle": "tavern-girl-age-14",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU01",
+        "AU02"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source_body": {
+            "bytes": 6093411,
+            "sha256": "73506c97bbaa6237659f02197143ab87cdfb262a3ee1e106665b182461db34c5"
+          },
+          "retained_source_face": {
+            "bytes": 6593399,
+            "sha256": "ed9de04624d2b95423b4eb7d10be8a50c9d72743f2ae45174b6f7f4bc5834f9c"
+          },
+          "selected_variant": {
+            "bytes": 6093411,
+            "dimensions": [
+              2363,
+              1771
+            ],
+            "sha256": "73506c97bbaa6237659f02197143ab87cdfb262a3ee1e106665b182461db34c5"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "metadata_needs_references": true,
+          "note": "The authored source defines a new original person in prose. Its generic SAME-person-across-panels wording does not require a foreign identity image. Reuse the accepted crop here to preserve current casting.",
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "2820d06c-489c-520f-8e84-66ae9fba6c4b"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "d52a388e-a66e-5504-832c-6d3f9c5fa797",
+      "empty_reference_nodes": [
+        {
+          "node_id": "759d6018-21de-556c-8afa-be8132aa7730",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "18723ad7-1fa6-5e00-a3b9-41e266549f50",
+          "positional_tokens": [],
+          "prompt_sha256": "25e25f5f1d9dfe629f0e61d2d3f6c155c58f37cc036b8d8f84e6f7635d63f0d5"
+        }
+      ],
+      "handle": "the-girl-in-the-tavern",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "2abab85c-93cb-54a2-981f-a53c9cfe0224"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "38c5b385-12da-53ad-af45-9658de057db2",
+      "empty_reference_nodes": [
+        {
+          "node_id": "eb2619d1-44fa-5e64-979d-f0862277d30b",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "8a5ea08f-6f2c-519a-aae2-52ff004b4763",
+          "positional_tokens": [],
+          "prompt_sha256": "fe6e8e4e63c7c233eeab26b774512bed8f8440d9fa0dc20c02ad9b73fd62152e"
+        }
+      ],
+      "handle": "the-younger-dock-thief",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "14340abd-47d1-5639-ad27-2756e3851dea"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "61f4ee73-7732-57ab-bc94-ce9148b7a31c",
+      "empty_reference_nodes": [
+        {
+          "node_id": "3de75380-2847-5beb-957c-e5399c8749ad",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "c37333f8-416a-5ab1-a180-7700ad108830",
+          "positional_tokens": [],
+          "prompt_sha256": "122aeec2520cff817bfdea2dfbf47a637777a92fbe5b49fbd9d6d9b6e729064a"
+        }
+      ],
+      "handle": "ture-bengtsson",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "77473c02-29be-5275-9e06-da35094a25be"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "34d3897e-d1e4-542f-a48c-2fbc9bd55927",
+      "empty_reference_nodes": [
+        {
+          "node_id": "bec9189c-b6ec-5057-8d40-48cff362715c",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "285754d3-ff97-55c4-94ec-dd960a9a43b6",
+          "positional_tokens": [],
+          "prompt_sha256": "e29f49e47ba391f1388ca569504e81fba416f9718245e5e95056960f280d5f29"
+        }
+      ],
+      "handle": "ture-bengtsson-age-40",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "87704843-ac44-5c51-8d91-a710e4a9f01a"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "1e0b0e51-0fa5-5851-a933-4280782cd96d",
+      "empty_reference_nodes": [
+        {
+          "node_id": "b167f1f1-5642-5c98-9e2f-2adf44d8f1e2",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "36614696-3633-573e-a733-e780fbe4de0f",
+          "positional_tokens": [],
+          "prompt_sha256": "ed51dfc22cb6183edb944e3cf9f003334671d8f332cefcfa7ab984b2b57a2aaf"
+        }
+      ],
+      "handle": "valdemar-iv-age-55",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "4a382765-1677-5b53-a010-3328f9b13f8b"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "fe8fcfc4-64ad-5be3-bba7-2f952c3bbd56",
+      "empty_reference_nodes": [
+        {
+          "node_id": "f613541d-11ce-5522-aa51-9011e099b777",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "20185961-deaf-5a47-b3e7-75fc7c655802",
+          "positional_tokens": [],
+          "prompt_sha256": "24082087840afb936f7828324e710ddf001c6f2ea542aa1ae923c8e8223f9efc"
+        }
+      ],
+      "handle": "valdemar-iv-atterdag",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "98232f9d-4674-5b62-9389-82dbc724ce41"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "5e9989b0-f932-559f-bf3d-5955718946df",
+      "empty_reference_nodes": [
+        {
+          "node_id": "423a83ae-25f9-5e66-a3c2-58c6a6d750a3",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "9dd8512b-4d87-51e3-abbe-18506f43fe42",
+          "positional_tokens": [],
+          "prompt_sha256": "53dc866f562c7bf643cd53aa3042de0b9cf000e4b95e56add51d72c95d97825f"
+        }
+      ],
+      "handle": "young-dock-thief-age-17",
+      "kind": "Character",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "4841496d-6fa4-5761-87f8-c93199f45ef0"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "46c30cbe-faaa-521c-b816-5ed6eeba109a",
+      "empty_reference_nodes": [
+        {
+          "node_id": "fc0e1d9a-97d5-5db8-89c0-0f662c94413b",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "2979eabd-57cd-592a-834a-a698a0743e7b",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "6b10af5921d35da7848857d2e27f606e4084250dc14f05807777b25385f94ccf"
+        }
+      ],
+      "handle": "a-respectable-entrance",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "8a6cf946-c327-56da-820f-e89d2a89b70d"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "7e6d6222-2d94-52f3-b7a3-0e8188f89dc9",
+      "empty_reference_nodes": [
+        {
+          "node_id": "ef87ff1d-16c7-5e70-affa-ef3d1864b5bb",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "1d1dad7a-ed75-5e59-be2e-b02872cff375",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "86ada53b8827c2a27b49b21407a7ecbf3c5e0ee0a2c0ed788dd3f0fcf8c04275"
+        }
+      ],
+      "handle": "a-shore-without-a-city",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "54717243-6a2a-50a8-abe9-8b0eff4aa810"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "a60b4448-920c-5bfa-8d0e-f45949beab6b",
+      "empty_reference_nodes": [
+        {
+          "node_id": "286ac2d5-f6d5-55b8-b28b-e88415cae4f4",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "000ac594-efad-51e2-a9c5-69bbfb753a30",
+          "positional_tokens": [],
+          "prompt_sha256": "b8e67bb582af171e96c8492a6ac743e4f3298301e11a0cefe2d30537bcd01aa1"
+        }
+      ],
+      "handle": "albrecht---letter-chamber",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "e7c7e75b-f1b6-539f-8cdc-c93cca70b11c"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "ed53cd15-4046-5d01-9a8f-dffd1d3e0e29",
+      "empty_reference_nodes": [
+        {
+          "node_id": "55afd188-41b1-58ad-89de-ef32104d8485",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "4b071f4a-443f-5d18-8c90-1335fff8e931",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "27ed6f93fccc48b10bf2628b2203b97571c477b26e8f37975e414157716a6a48"
+        }
+      ],
+      "handle": "before-the-market-rush",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "29e0ed80-4184-53a2-b06b-23efe4701ad4"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "f8fa3db3-8e8e-5c32-b86d-eab92cc652ab",
+      "empty_reference_nodes": [
+        {
+          "node_id": "9c2a88f3-ad40-5862-a137-3a7fa5e84f71",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "c6542fba-ebb1-5aad-a88b-8f0f2eb598fd",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "b7b326f70458b9489b8a4dd95d2807f1112b22ae17a7f71e6f5463b5af851012"
+        }
+      ],
+      "handle": "before-they-sit-down",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "c8a0fc8a-49b2-525f-9ff2-13dcb1a98b39"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "71b4c8a8-ca2a-5316-b3df-31368bebdccd",
+      "empty_reference_nodes": [
+        {
+          "node_id": "f7b89124-2eec-5eee-84bf-dc50c7b945d0",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "468eed92-acae-5e13-a27d-71508e6e76da",
+          "positional_tokens": [],
+          "prompt_sha256": "3a22ac20d2e2736dab51d053a425df2d01ea90d95b5c2f5e57e77626f5ea051b"
+        }
+      ],
+      "handle": "capture-yard-1389",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU08"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 10627479,
+            "sha256": "f32a8b9bb6d1b7b577f0b80eb51a9b24deca4d0075df30edc58d93100e8b5933"
+          },
+          "selected_variant": {
+            "bytes": 1686720,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "ef5044f726df61b44761145b2d13cef4242b0f4fee39110f4b671cafe1b2f561"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null,
+          "resolved_by": "Prose-defined set"
+        }
+      },
+      "source_prompt_ids": [
+        "a496219f-5f02-5787-a832-62304687142e",
+        "d3295e67-df59-5539-98f5-0a7a67e8ef3a"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "b8947d6b-b759-5486-973f-b6b9d53343bb",
+      "empty_reference_nodes": [
+        {
+          "node_id": "031ff88e-ee38-58c8-96d4-deec66cadfe5",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "b219e3fb-30d9-56da-9c6b-3dd5da61af9e",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "3018bdc7cac867d61ac714be9cf12a78cf954da48f843ec2824c2b29513338a6"
+        }
+      ],
+      "handle": "cog-deck-1391",
+      "kind": "Location",
+      "regeneration": {
+        "depends_on": [
+          "external:cog-exterior"
+        ],
+        "instructions": "The deck generator requires the cog exterior in image 1. Supply the approved exterior, or author/review a new exterior under separate approval before using the unchanged deck prompt. The required clean exterior is absent; its prompt is not established by the deck description.",
+        "route": "blocked_clean_vessel",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU03"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 27464539,
+            "sha256": "236eeac7af9d2edab814f8f6b6ff6a05a248524eda689d51f659acef1c1be77b"
+          },
+          "selected_variant": {
+            "bytes": 1351550,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "0eed7cdf7c084a6f2d7fce5e421387d84510aa042656e52baeeb0ffee16aa8e5"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": false,
+          "required_input": "Actual cog exterior image 1",
+          "resolved_by": "Retained accepted deck image"
+        }
+      },
+      "source_prompt_ids": [
+        "ac517f88-5008-544c-ab29-8963733145d2",
+        "7e2904fe-0bf8-590c-a457-2ed0629eefc4"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "8abc270d-b677-543a-95f4-0c548f2af578",
+      "empty_reference_nodes": [
+        {
+          "node_id": "6b605308-7b5a-5dbb-9ec3-38addc7f4de3",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "3ae9adca-df42-5078-9ccd-91c6e3addac2",
+          "positional_tokens": [],
+          "prompt_sha256": "d3da5b04fd599a69b504e5b7aa8f2e5edadd1911c8134ba0cd25e8cdaaa33189"
+        }
+      ],
+      "handle": "falsterbo-room-1387",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU06"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "t2i_geometry_correction",
+        "excluded_reference_hashes": {},
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null,
+          "resolved_by": "Prose-defined set"
+        }
+      },
+      "source_prompt_ids": [
+        "f267dc65-ba32-5747-a633-31ba1e06201c",
+        "e871a1e2-7d25-556a-915b-fd2f9f4c991e"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "b4b7c6df-1453-57c0-9243-cbd7c3ae245e",
+      "empty_reference_nodes": [
+        {
+          "node_id": "7521ac10-5551-5e50-843f-34e5cdc3bdef",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "600817ae-1017-5a1f-bba0-97dcac1ea98b",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>",
+            "<ref_image_2>"
+          ],
+          "prompt_sha256": "6cc50c838f35e5b4bd22645e52093f8beb1e7e974538bc77fae3b61ea83e5e6b"
+        }
+      ],
+      "handle": "hamburg-from-the-river",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "ff2acc43-18a4-59ca-99dc-254587a04cda",
+        "dd5c93c7-d3be-547a-9ea6-b618df801f97"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "ec04a0ea-1e6c-5b54-987d-a44823d7eb85",
+      "empty_reference_nodes": [
+        {
+          "node_id": "85d6dbd9-2bdc-51bb-b057-4fba887f314a",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "e65727da-d5ad-52ee-b2b2-97630014061b",
+          "positional_tokens": [],
+          "prompt_sha256": "d5cf65463a1f83b2ad3d46512885dce7102af21c2a470acf9dda9895e11111e6"
+        }
+      ],
+      "handle": "hamburg-tavern-1376-location",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "7627a063-69b5-5d3c-b52a-9ca3b66d2dac",
+        "085cf73b-b457-512e-b206-6beb29aa93e8"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "320ba6d3-9c76-521e-a22e-8befc01c2c42",
+      "empty_reference_nodes": [
+        {
+          "node_id": "bc7843d7-012b-59a1-9230-70f9bc75a45f",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "36df85b0-ed9b-59ff-ba3b-666a0fb533b2",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "bab27ecbb11553718a72c400a40e3ea5e261729feb4f59cf90701b3f0b876327"
+        }
+      ],
+      "handle": "hamburg-taproom-1376",
+      "kind": "Location",
+      "regeneration": {
+        "bootstrap_prompt_ids": [
+          "7627a063-69b5-5d3c-b52a-9ca3b66d2dac",
+          "085cf73b-b457-512e-b206-6beb29aa93e8"
+        ],
+        "instructions": "First generate/review the standalone four-view tavern master from one listed original location prompt. Use a clean approved main view as image 1 for this v2 taproom generator. The old source-dependency note calls the set prose-defined but the actual v2 generator has an image-1 dependency; this analysis takes precedence.",
+        "route": "bootstrap_layout_then_refine",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU01",
+        "AU02"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 26944647,
+            "sha256": "eab2a982f1a3b1bf2a178669ce1134a35c1a57741389c251046da42754a9cd76"
+          },
+          "selected_variant": {
+            "bytes": 1474069,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "d9e7f0119fab12f3166ddab0175711a8fa4cc12d59e8945f0f8dbc173a386399"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null,
+          "resolved_by": "Prose-defined set"
+        }
+      },
+      "source_prompt_ids": [
+        "dd2f1f49-fdbb-5339-8ba4-70dc9e9d92c0"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "28a60bbf-be39-5d3c-b0e7-b232229484b8",
+      "empty_reference_nodes": [
+        {
+          "node_id": "4808d2cf-3aad-51d4-b361-c0f0c9091e11",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "3fe7666c-28b8-5adb-a03d-be151a560b64",
+          "positional_tokens": [],
+          "prompt_sha256": "6c50c28250ceeaa5910ade88495e9e3931abebb7edbb4000691e572d7dc3a548"
+        }
+      ],
+      "handle": "lund-hall-1387",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU07B"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 27008851,
+            "sha256": "0fa776f260391ea8d46421a3d817c18db5c7d5bbc019124ad8bf62e0c9d15e50"
+          },
+          "selected_variant": {
+            "bytes": 1173396,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "bcaa14636976958fafd64a808d19007828efd9aa3ec1e20037145c005c14147d"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null,
+          "resolved_by": "Prose-defined set"
+        }
+      },
+      "source_prompt_ids": [
+        "e094333e-eb97-54de-ad7e-c502fa70afdb",
+        "0c5b7946-eace-53f5-a502-d364a67072ce"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "8aadee55-b0bd-54ee-842a-0ad9d6fd5bf5",
+      "empty_reference_nodes": [
+        {
+          "node_id": "427f8a88-a335-505e-bd66-a27edd483d2b",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "e374689b-a07e-55a7-8886-c407f48a1594",
+          "positional_tokens": [],
+          "prompt_sha256": "d6c5cbd8032032a155b4e937f29718a4a04ae2332f700a965062f13a56cb9da4"
+        }
+      ],
+      "handle": "margaret---private-news-at-ystad",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "4c2b6df9-d128-5907-8cda-a575494ca945"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "552d94fe-0847-5772-a3dc-11853496558c",
+      "empty_reference_nodes": [
+        {
+          "node_id": "03cbecde-62e8-5e7b-bd43-9fa8d7f2255f",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "a96e8fd0-aa4d-5000-a89d-4a3886396d87",
+          "positional_tokens": [
+            "Image 1"
+          ],
+          "prompt_sha256": "383479cd89fa6a67e5e2218167215cf1492567ff4c0f25df3966458cb748ef0c"
+        }
+      ],
+      "handle": "stockholm---flour-and-credit-qua",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "4599e273-a11f-52d7-8978-e4011f119e38"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "9aefdb15-45ca-5281-bfeb-0ffba5e9e93a",
+      "empty_reference_nodes": [
+        {
+          "node_id": "4b41c846-2890-5e16-bb47-e0696c85e03d",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "a655ff54-5c1c-5e65-9111-d92c69efc4d0",
+          "positional_tokens": [
+            "Image 1"
+          ],
+          "prompt_sha256": "46d9ebbf1e1707d5a57100dc98b4e1e3486f116baaeb78bb9a82a3dc2a05f0dd"
+        }
+      ],
+      "handle": "stockholm-quay-1391",
+      "kind": "Location",
+      "regeneration": {
+        "depends_on": [
+          "external:stockholm-waterfront-materials"
+        ],
+        "instructions": "The actual preserved generator explicitly uses image 1 for worn brick/timber/fabric material vocabulary and asks for new quay geometry. The old prose-defined dependency note is incomplete. The original clean material-reference image is absent and its exact provenance is not established here. Supply an approved clean source, or explicitly approve a regenerated material reference from a reviewed standalone environment, then attach it as image 1. Do not copy the source street/canal geometry and do not claim an exact source replica.",
+        "route": "blocked_material_reference",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU04",
+        "AU09"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 28329435,
+            "sha256": "15bf1cb16a84333fbb33fe5f7c8b56b2922ad3ad5d3499d0e2fe1d1a1d57c5a7"
+          },
+          "selected_variant": {
+            "bytes": 1307097,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "888393f26d4db7ef45ee7c6aa9c8456a064a211f310bfd697563e1719eb65dc8"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null,
+          "resolved_by": "Prose-defined set"
+        }
+      },
+      "source_prompt_ids": [
+        "ce43280e-3e46-5121-875b-b4a57551861d"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "8238f6d0-48ed-5577-a7d6-8386d5df4077",
+      "empty_reference_nodes": [
+        {
+          "node_id": "0374de88-825c-5d9f-b5c8-a1a77b9192cc",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "5b6f6684-15ef-578d-b10d-37a7ae226fc0",
+          "positional_tokens": [],
+          "prompt_sha256": "1e894a3a3f9c9c0c0b6b0116872c385b24bf6a9bbb821487913ec040d2a71d64"
+        }
+      ],
+      "handle": "royal-chamber-1386",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU05"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 26799224,
+            "sha256": "fa187e157fca81e771cba59091e9c3b8975863e07af3f441e10037541c6dc5e7"
+          },
+          "selected_variant": {
+            "bytes": 1202473,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "5655daf34a0212d61342e73b2c26cf5000d6b58b1b5eff9a974a8a25a164153e"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null,
+          "resolved_by": "Prose-defined set"
+        }
+      },
+      "source_prompt_ids": [
+        "a8f4e5d0-cc67-50f9-b69c-da55b686013e"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "b3524dcb-6722-5dd8-9436-4943f7ce879c",
+      "empty_reference_nodes": [
+        {
+          "node_id": "f235fdb8-90e0-50cb-acec-838d6e71e428",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "ebbe46a3-663f-5c56-a3b4-8d3c598ef45d",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "41e0bd92b1aa14cc5a5c8a33d5c1a1ae5a8772c8ed152b7a08fd98e9a420d092"
+        }
+      ],
+      "handle": "the-last-light-on-the-roofs",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "4473edc0-3195-5241-84b3-141bf470915c"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "702cdc95-ccf0-5731-bc70-e16089f44c97",
+      "empty_reference_nodes": [
+        {
+          "node_id": "8738ec05-7a0e-55bc-b594-cbab99d6aa6b",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "8f188063-a13d-5572-af1c-ad8e3a873290",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "bb390ec36aef3ac7b48cd062fc6dd382a6b749d5b64b01d7ae2b39cc85d61d91"
+        }
+      ],
+      "handle": "the-market-square",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "a1ef9f64-4c92-590a-857d-4f19abd36172"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "098507be-4d83-517f-aa63-bde5263d41f4",
+      "empty_reference_nodes": [
+        {
+          "node_id": "6b0f4c48-2243-5c23-ab19-83ec607e511d",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "3d4fc9a8-6235-5a70-901d-b41020dad14d",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "641bf1f92b27bfe5e9648b3e0d651ef34dc1b2192897de2bc7ffc7bb72d3bdc8"
+        }
+      ],
+      "handle": "the-quay-after-rain",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "699629d3-44ca-52d2-9617-16d357e8550d"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "a6c1ee5e-94fb-50a1-8fe9-446fa6b68feb",
+      "empty_reference_nodes": [
+        {
+          "node_id": "4a0d30c2-cb00-5787-88d2-f72db175c8d8",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "3fdcf533-0957-54b7-a0e9-a4a5c214fff2",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "e7b216ba8aeec948a4bf99ea4b5f694a83656229a76c5be4e100b86552cc069a"
+        }
+      ],
+      "handle": "the-reed-channel",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "e6c0a5a9-9f67-5c0f-b27d-776fa14d1442"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "bc127d64-070a-5748-89ec-f46615a6a663",
+      "empty_reference_nodes": [
+        {
+          "node_id": "cd5d486a-7603-5100-8cb6-1b61fb0a538c",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "cd4febe0-ff25-5ceb-970a-399b9ed2b018",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "dab13b4b58fd539b8bd8261f9a9b0d54da5fb35fbc7d0035357d182203e67e01"
+        }
+      ],
+      "handle": "the-store-behind-the-door",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "aaa774a8-e7de-5ce9-a5bc-b4ea9bfc931a"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "f1fdb716-a451-5f8c-80e7-750f9ced8a6e",
+      "empty_reference_nodes": [
+        {
+          "node_id": "88f501db-fc35-56ee-bf83-f5861a5f675e",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "4f37e6ab-5c25-58be-88e1-5ef0c374a0d3",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "40f963a932f9df71292724900a5754aa888ae8794ac719fe6cd3790ce151fba1"
+        }
+      ],
+      "handle": "the-warehouse-waterway",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "3abffe73-116d-5d57-aadf-25fb5e5f56d0"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "efaee239-0947-531a-bfbd-f0ac252630b7",
+      "empty_reference_nodes": [
+        {
+          "node_id": "c4e60d23-410c-5dea-81ee-575b56923770",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "afc701df-819d-5e01-b63f-d27d1447e7d5",
+          "positional_tokens": [
+            "Image 1"
+          ],
+          "prompt_sha256": "6a31795a2680b3da5c6c6f9dcfb70f9709f5bea7ecd0a79cc276f886bf2fbe38"
+        }
+      ],
+      "handle": "wismar---grain-bargain-quay",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "fb943060-d2ff-5a92-a164-32f435743324"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "ad91aca5-1418-5eca-a0fd-0016628837f7",
+      "empty_reference_nodes": [
+        {
+          "node_id": "edf15ecc-db11-56a0-89a3-3dde122befb6",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "afb407ab-160f-56ed-95d7-9b5e95c59185",
+          "positional_tokens": [
+            "Image 1"
+          ],
+          "prompt_sha256": "521df64931c5896f4765933c81f6d0b9ea57c35f9bfeec82f03b287db27700d5"
+        }
+      ],
+      "handle": "wismar-quay-1391",
+      "kind": "Location",
+      "regeneration": {
+        "depends_on": [
+          "external:wismar-town-materials"
+        ],
+        "instructions": "The actual preserved generator explicitly uses image 1 for worn brick/timber/fabric material vocabulary and asks for new quay geometry. The old prose-defined dependency note is incomplete. The original clean material-reference image is absent and its exact provenance is not established here. Supply an approved clean source, or explicitly approve a regenerated material reference from a reviewed standalone environment, then attach it as image 1. Do not copy the source street/canal geometry and do not claim an exact source replica.",
+        "route": "blocked_material_reference",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU10",
+        "AGREEMENT",
+        "AU11",
+        "AU12",
+        "TALLY",
+        "AU13"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 28098223,
+            "sha256": "79f9c623b6a5ff544874b12597a6b686a296275cccb6c2eb22def6c46e0f80bf"
+          },
+          "selected_variant": {
+            "bytes": 1341089,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "88cdc50f04b4f4514de226aa05f4c2ec2a25598b6d3504211030464d84eeba32"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null,
+          "resolved_by": "Prose-defined set"
+        }
+      },
+      "source_prompt_ids": [
+        "c6fba9a2-4a2a-53d7-9b3b-df1771159424"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "6d028659-4c06-5fff-a9b3-9d9221fc8485",
+      "empty_reference_nodes": [
+        {
+          "node_id": "8a968051-b708-500a-ae1c-d1a12592dd70",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "c7942fc9-4cd6-5a1d-939c-55055d587dff",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "6b5c917efe5bb7831bed4a16ec5aba149678541c1f51de7140f83725e378ce80"
+        }
+      ],
+      "handle": "working-hamburg-harbor-taproom--",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "d13f4d4a-96e6-53ea-8cb0-918f65489701"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "72101ea1-5f9f-5b16-ad91-759e098f91bf",
+      "empty_reference_nodes": [
+        {
+          "node_id": "6fd37503-3769-595d-87ce-394936a84e3d",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "3aba9f0a-009b-512f-9fc4-f14b7595d4cc",
+          "positional_tokens": [],
+          "prompt_sha256": "712be8366ae541b1f67d10dacc6481c721c9a0f418f1319cd2ba6fd82e3fbce8"
+        }
+      ],
+      "handle": "ystad-room-1387",
+      "kind": "Location",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU07A"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 25344440,
+            "sha256": "1a6fce32a7afe907bf6150d2f856c3e8e400a67fa1211c453e8b2e85af6b7f74"
+          },
+          "selected_variant": {
+            "bytes": 1076036,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "b6d3dad37fbc8d15debad7f7cc570a1314999bb4c527acadd9e954d25dd6613a"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null,
+          "resolved_by": "Prose-defined set"
+        }
+      },
+      "source_prompt_ids": [
+        "b908bd56-e6eb-5cf6-85cc-aef0c519b9a2"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "ca207793-10aa-5755-bef5-09bc42261308",
+      "empty_reference_nodes": [
+        {
+          "node_id": "3fbf372c-f253-549e-9faf-4dae937b07e0",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "ea781db8-ebe4-5422-a5cd-88e6aa361b6d",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "60873ab8716f72d6975c1b996a4a052a913f7a96bb0e3d67c811f94a1fb1287d"
+        }
+      ],
+      "handle": "a-place-to-steer",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "ae1346bc-22a0-539e-8677-75a5df3dc645"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "7b18f111-7501-5618-9aa7-2d2efa3dc2da",
+      "empty_reference_nodes": [
+        {
+          "node_id": "4937f2c1-7b65-5f9f-ad04-4f38d6a5da03",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "34743a79-beeb-5859-82c2-40f246b6e4ca",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "81261ff1be1102fd2bb13d306e799854f67508bce90e9904937e7594e4feb79e"
+        }
+      ],
+      "handle": "below-the-hatch",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "5b74d1e2-b0c7-5032-a245-99ece6ddbfd9"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "3d868880-b131-56a9-8fd3-45fdaaff7507",
+      "empty_reference_nodes": [
+        {
+          "node_id": "04164be7-2c84-5e7c-99d2-d6edd404b2a1",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "51c4e589-a78a-5ba4-95dd-2af47d2a141d",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "5694fa78fc529eef435bc5899b80185faf9e7a89156d39014c59ba2ecc9214a3"
+        }
+      ],
+      "handle": "eleven-in-the-fog",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "6b24c6bf-0b9c-5cee-899c-ea75859cacc9"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "3fcaaaaa-456e-5a07-8a33-fdd3caaf3a67",
+      "empty_reference_nodes": [
+        {
+          "node_id": "553f03b6-3edd-599c-8b4c-a0bb400f9193",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "2a32cd8d-f655-56a9-8a44-633393b18bc0",
+          "positional_tokens": [
+            "Image 1",
+            "image 1"
+          ],
+          "prompt_sha256": "77107d5e1d04ecf2e6908645242dfdd6d531721aa1a9a5192d07a68c474c635b"
+        }
+      ],
+      "handle": "tavern-work-props",
+      "kind": "Prop",
+      "regeneration": {
+        "depends_on": [
+          "external:heavy-pewter-beaker"
+        ],
+        "instructions": "The preserved props generator explicitly requires image 1 of the existing heavy beaker. No verified independent beaker bootstrap is included. Supply that clean object reference, or approve a new original prop design before binding it. Existing insert prompts also use references and do not resolve this dependency.",
+        "route": "blocked_clean_beaker",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU01",
+        "AU02"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 25163656,
+            "sha256": "7389afa20bd09aa84896d3ff9efc6543cdb3412ee568538f97a7c2afd9398085"
+          },
+          "selected_variant": {
+            "bytes": 1528965,
+            "dimensions": [
+              2048,
+              1536
+            ],
+            "sha256": "0dc899c53c9808e216e5ee19978187c2e73086ff606419c9d1e09c585ad2df5a"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "114eac16-f675-58a7-9041-7c4dde191ff2",
+        "8dd9aa9d-efa7-5d94-859a-6bdb1a8a852e"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "8248f780-32a3-54f8-b857-cbff0f698195",
+      "empty_reference_nodes": [
+        {
+          "node_id": "5a47945a-36ab-56cb-9d0e-cf05a3687a41",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "0217abf3-52a3-5aec-af15-15f356ac9ee2",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "8f6eef06e75d68ce04bb9cd88128daa7a38936c772dfebbdfbda8a89613c2514"
+        }
+      ],
+      "handle": "hemp-under-load",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "cf9ecf01-1b98-5a5b-9847-efa61418d841"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "e83c8fce-9994-5193-9941-43d52336b26c",
+      "empty_reference_nodes": [
+        {
+          "node_id": "4b080650-90f9-543c-9605-6837cef56f7b",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "bfc7eee0-0ea9-5f91-9567-f5361aa3a203",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "8f851fff1d162f57155032abf79b6e9483bcf23e5a6ea6a6e084b8a766d2bb5a"
+        }
+      ],
+      "handle": "oak-and-iron",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "1e20e5d2-bf9c-564f-a0e3-3dc5a284dde5"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "15b434ae-cdb6-5ae4-9efa-11488628f545",
+      "empty_reference_nodes": [
+        {
+          "node_id": "2112a004-bfe4-520b-b27f-a42dd68f8523",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "f7bc9445-cb0a-5f04-b111-dd55ea1e6c98",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "9dc7a0222a2d592d4aedc7ccc85556902307b9bd02e6afdc0971f9c52b5e2a29"
+        }
+      ],
+      "handle": "the-bow-takes-the-water",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "da666b83-00f3-53b3-a2f7-9b7f32096215"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "da49542b-c63e-5f5b-a16b-18dba96542f0",
+      "empty_reference_nodes": [
+        {
+          "node_id": "99dbfa9c-5b4b-57cf-a03c-d8645c4decbc",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "92d1466c-ca67-5762-a0ae-6a7519912545",
+          "positional_tokens": [
+            "<ref_image_0>",
+            "<ref_image_1>"
+          ],
+          "prompt_sha256": "2fd48e4eb19e38e749e2f9b20d84625c245ff4eaf64c0e0ddf93aa86152ac047"
+        }
+      ],
+      "handle": "the-cog-at-her-berth",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "42c8d572-0d29-54e3-9495-3618e04ebe3d"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "b6e4d65c-cde2-5aa2-86e9-ff83649a890e",
+      "empty_reference_nodes": [
+        {
+          "node_id": "8156ccbd-33cf-5dd9-8ddf-0bf4411b3a5b",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "19acc05b-3edc-5541-ba88-5cd2ef4acb05",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "79564f910a3438daf8c707608a10f9769d9f11de707a4939db7eeaf345bd80f2"
+        }
+      ],
+      "handle": "the-hasp-and-ring",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "d41d3783-2e10-5e12-abcf-dbb350076881"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "428a7f70-a9cc-5f99-9615-4a6ea6e28e26",
+      "empty_reference_nodes": [
+        {
+          "node_id": "c2a50fee-e5fb-570c-a48f-f62c272c9186",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "d9153e35-8680-50fb-bbcd-f614fd5bb07a",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "4103903fc6796f0b75d19ae5057cd0e4b07375054edc11082830ccb8e82ecabd"
+        }
+      ],
+      "handle": "the-heavy-beaker",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "d34e5d5c-e21c-549e-8544-4b65e0c0d23a"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "d25a5f4e-a056-59d4-b010-8c7a52ef09be",
+      "empty_reference_nodes": [
+        {
+          "node_id": "6d28b146-94f1-57f7-a198-40ee4cf556e5",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "f9ed44e1-dd38-595f-bd6d-d1570cd5e476",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "e6d6eb5adb189c5bb815b29275e4b302b2a45080c67b4186333190467be6fbfa"
+        }
+      ],
+      "handle": "the-marsh-berth",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "55060b16-6c34-5397-8950-a684f472b77c"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "4bf887e8-e287-5d1e-884d-544689e3528b",
+      "empty_reference_nodes": [
+        {
+          "node_id": "edbd48cf-af5a-578f-9fb8-3b3a9556f94d",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "97b8de6b-3241-5042-800f-a7ab1b4b275d",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "7320b555c52198475632443a64ce60e7103f4f03eb9cfdd8cfc0e4f2416cd55e"
+        }
+      ],
+      "handle": "the-returned-purse",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "b0bf3896-a3b2-5e14-8f98-a13b4e39affc"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "4d19e07c-b2ba-59ae-acbc-02256ef5961a",
+      "empty_reference_nodes": [
+        {
+          "node_id": "bd0aac7e-8c11-562b-9cb5-2bbae8443da1",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "9c0beec4-dd83-5a58-b98a-98518482e3f4",
+          "positional_tokens": [
+            "<ref_image_0>"
+          ],
+          "prompt_sha256": "4ba4df56b6b0106eb7bc0aacf1102e0c91acbde7022633de48d9ef6f17515702"
+        }
+      ],
+      "handle": "the-storeroom-chest",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Archive-only graph; do not include in the current-cut batch. Any positional or implicit reference requirement remains unresolved until reviewed.",
+        "route": "review_required_image_inputs",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [],
+      "scope": "archive_only_not_required_for_current_cut",
+      "selected_image": null,
+      "source_prompt_ids": [
+        "a8d8b36b-0f11-5d10-a1c5-f0035f0fb960"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0",
+      "empty_reference_nodes": [
+        {
+          "node_id": "fce4d04f-e911-53e1-b8ab-e328d947a13c",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "60905546-f917-5faa-809b-a8bd1207feff",
+          "positional_tokens": [],
+          "prompt_sha256": "741877fbc6eabe2fa50c646bbe3ae9d08cd996748d281cf9734c5ee9c5d66319"
+        }
+      ],
+      "handle": "trade-letter-props",
+      "kind": "Prop",
+      "regeneration": {
+        "instructions": "Use the preserved graph generator and review the result before binding it. Fresh generation changes the accepted visual identity/materials. Derive and select a sack-free clean trade-prop variant for AGREEMENT, AU12 and AU13. Exclude old tabletop/open-sack geometry; the single sack belongs on the ground beside Klaus in the new scene.",
+        "route": "prose_defined_generator",
+        "standalone_generator_ready": true
+      },
+      "required_by_shots": [
+        "AU04",
+        "AU05",
+        "AU07A",
+        "AU09",
+        "AU10",
+        "AGREEMENT",
+        "AU11",
+        "AU12",
+        "TALLY",
+        "AU13"
+      ],
+      "selected_image": null,
+      "source_evidence": {
+        "acquisition_in_original_run": "reuse",
+        "excluded_reference_hashes": {
+          "retained_source": {
+            "bytes": 27637858,
+            "sha256": "5408911d8cca6aeb85a29103f7a8c0b525b174b5b93fdc51d4bed14d42b50277"
+          },
+          "selected_variant": {
+            "bytes": 1536950,
+            "dimensions": [
+              2048,
+              1153
+            ],
+            "sha256": "8eebeb3be0f66f5e33c79ccae922175e1a711e306871ff40dd590b50cc9ca4da"
+          }
+        },
+        "original_dependency_note": {
+          "can_render_verbatim_without_images": true,
+          "required_input": null
+        }
+      },
+      "source_prompt_ids": [
+        "d955471b-dbba-5420-a3f9-a1f4f9262bea"
+      ],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "1c00c835-5a3e-5644-a0ec-165418f914a0",
+      "empty_reference_nodes": [
+        {
+          "node_id": "245616f6-2682-52f5-8c01-e0c3f7bdc576",
+          "previously_had_image": false,
+          "role_text": "",
+          "title": "References"
+        },
+        {
+          "node_id": "53e684f0-b36d-5d79-95c8-6326c2abd95f",
+          "previously_had_image": true,
+          "role_text": "Actual selected AU01 scene anchor, produced by FLUX 3.1 Image; retain its provenance and exact visible seating/headwear.",
+          "title": "Reviewed AU01 generated scene"
+        }
+      ],
+      "generators": [
+        {
+          "implicit_image_input": false,
+          "node_id": "6eb1e28f-33a7-59ac-a9f5-b183d9a576dd",
+          "positional_tokens": [
+            "image 1"
+          ],
+          "prompt_sha256": "bb2a8c67f44e2fba120f1df4bfd7f4c4f62589d53c830d59ee59050f26dbf31d"
+        }
+      ],
+      "handle": "tavern-scene-au01",
+      "kind": "Location",
+      "regeneration": {
+        "depends_on": [
+          "anchor:AU01"
+        ],
+        "instructions": "Review the newly generated source shot anchor, then select it explicitly as this concept output. Preserve the graph and reference role; do not generate a generic replacement from a relational description. Never bind an excluded old asset ID.",
+        "route": "bind_regenerated_scene_anchor",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU02"
+      ],
+      "selected_image": null,
+      "source_prompt_ids": [],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "b3cd76fb-73b9-50f8-abe1-e4f40b27fb11",
+      "empty_reference_nodes": [],
+      "generators": [],
+      "handle": "scene-au04",
+      "kind": "Location",
+      "regeneration": {
+        "depends_on": [
+          "anchor:AU04"
+        ],
+        "instructions": "Review the newly generated source shot anchor, then select it explicitly as this concept output. Preserve the graph and reference role; do not generate a generic replacement from a relational description. Never bind an excluded old asset ID.",
+        "route": "bind_regenerated_scene_anchor",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU09"
+      ],
+      "selected_image": null,
+      "source_prompt_ids": [],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "f39f9045-746a-5ff1-a632-7154fb3fd93a",
+      "empty_reference_nodes": [],
+      "generators": [],
+      "handle": "scene-au10",
+      "kind": "Location",
+      "regeneration": {
+        "depends_on": [
+          "anchor:AU10"
+        ],
+        "instructions": "Review the newly generated source shot anchor, then select it explicitly as this concept output. Preserve the graph and reference role; do not generate a generic replacement from a relational description. Never bind an excluded old asset ID.",
+        "route": "bind_regenerated_scene_anchor",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "AU11"
+      ],
+      "selected_image": null,
+      "source_prompt_ids": [],
+      "state": "unbuilt"
+    },
+    {
+      "concept_id": "aad3a989-927a-5f69-a3b5-5e9c5d5b9aa9",
+      "empty_reference_nodes": [],
+      "generators": [],
+      "handle": "scene-au12",
+      "kind": "Location",
+      "regeneration": {
+        "depends_on": [
+          "anchor:AU12"
+        ],
+        "instructions": "Review the newly generated source shot anchor, then select it explicitly as this concept output. Preserve the graph and reference role; do not generate a generic replacement from a relational description. Never bind an excluded old asset ID.",
+        "route": "bind_regenerated_scene_anchor",
+        "standalone_generator_ready": false
+      },
+      "required_by_shots": [
+        "TALLY",
+        "AU13"
+      ],
+      "selected_image": null,
+      "source_prompt_ids": [],
+      "state": "unbuilt"
+    }
+  ],
+  "external_roots": [
+    "external:cog-exterior",
+    "external:heavy-pewter-beaker",
+    "external:klaus-original-identity",
+    "external:stockholm-waterfront-materials",
+    "external:wismar-town-materials"
+  ],
+  "media_included": false,
+  "provider": {
+    "current_adapter": "qualified BFL Studio through API Anything 0.6.1",
+    "future_official_bfl_adapter_implemented": false,
+    "maximum_images_including_scene_anchor": 8,
+    "named_references_pin_first_frame": false,
+    "preset": "flux-3-omni appearance references"
+  },
+  "regenerate_order": [
+    "Login and qualify the dedicated Thor provider; no replica generation before login.",
+    "Resolve all five external clean-source blockers or explicitly approve replacement casting/object/vessel/material designs.",
+    "Build prose-defined cast/location/prop masters and the standalone Hamburg layout; inspect and select clean crops.",
+    "Build image-dependent age/wardrobe/taproom/deck/prop/quay graphs with explicit ordered image inputs; inspect outputs and derive required clean variants.",
+    "Build AU01, AU04, AU10 and AU12 anchors in editorial order and bind their reviewed outputs to the dependent scene concepts when reached.",
+    "Build all other anchors using the dependency rows, select per-shot variants, and inspect exact compiled image lists and reference budgets.",
+    "Generate only fourteen video shots with Omni after confirming their frozen inputs. Generate AGREEMENT/TALLY as stills, rebuild local title, and review coverage at every cut.",
+    "Reapply editorial target lengths to the new takes, preserve full native speech, then export and fully review the 180-second cut."
+  ],
+  "scenes": [
+    {
+      "location_prompt_ids": [
+        "7627a063-69b5-5d3c-b52a-9ca3b66d2dac",
+        "dd2f1f49-fdbb-5339-8ba4-70dc9e9d92c0",
+        "d13f4d4a-96e6-53ea-8cb0-918f65489701",
+        "085cf73b-b457-512e-b206-6beb29aa93e8"
+      ],
+      "required_concept_handles": [
+        "hamburg-taproom-1376",
+        "klaus-age-14",
+        "tavern-drinker-crown-age-47",
+        "tavern-drinker-question-age-60",
+        "tavern-girl-age-14",
+        "tavern-scene-au01",
+        "tavern-work-props"
+      ],
+      "scene_id": "5be31600-ac50-517b-b17d-22cc34989c69",
+      "shot_keys_in_order": [
+        "AU01",
+        "AU02"
+      ],
+      "state": "unbuilt",
+      "title": "Hamburg harbor tavern / 1376"
+    },
+    {
+      "location_prompt_ids": [
+        "ac517f88-5008-544c-ab29-8963733145d2",
+        "7e2904fe-0bf8-590c-a457-2ed0629eefc4"
+      ],
+      "required_concept_handles": [
+        "cog-deck-1391",
+        "klaus-age-29",
+        "new-crewmate-age-36"
+      ],
+      "scene_id": "3eec8e55-b9b0-5031-9b89-94db05d7484d",
+      "shot_keys_in_order": [
+        "AU03"
+      ],
+      "state": "unbuilt",
+      "title": "Baltic cog / working deck / 1391"
+    },
+    {
+      "location_prompt_ids": [
+        "ce43280e-3e46-5121-875b-b4a57551861d",
+        "4599e273-a11f-52d7-8978-e4011f119e38"
+      ],
+      "required_concept_handles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "scene-au04",
+        "stockholm-quay-1391",
+        "trade-letter-props"
+      ],
+      "scene_id": "5ac74e04-9450-514a-87bc-220d9287345f",
+      "shot_keys_in_order": [
+        "AU04",
+        "AU09"
+      ],
+      "state": "unbuilt",
+      "title": "Stockholm grain quay / 1391"
+    },
+    {
+      "location_prompt_ids": [
+        "a8f4e5d0-cc67-50f9-b69c-da55b686013e",
+        "e7c7e75b-f1b6-539f-8cdc-c93cca70b11c"
+      ],
+      "required_concept_handles": [
+        "albrecht-age-50-bareheaded",
+        "royal-chamber-1386",
+        "trade-letter-props"
+      ],
+      "scene_id": "0a6680aa-ab1c-5ed5-9b82-c670bf7ac7c5",
+      "shot_keys_in_order": [
+        "AU05"
+      ],
+      "state": "unbuilt",
+      "title": "Swedish royal chamber / 1386"
+    },
+    {
+      "location_prompt_ids": [
+        "f267dc65-ba32-5747-a633-31ba1e06201c",
+        "e871a1e2-7d25-556a-915b-fd2f9f4c991e"
+      ],
+      "required_concept_handles": [
+        "falsterbo-room-1387",
+        "oluf-age-16-sickroom"
+      ],
+      "scene_id": "d8caf4ff-88f3-5ad7-8910-27abf0885392",
+      "shot_keys_in_order": [
+        "AU06"
+      ],
+      "state": "unbuilt",
+      "title": "Falsterbo sickroom / 1387"
+    },
+    {
+      "location_prompt_ids": [
+        "b908bd56-e6eb-5cf6-85cc-aef0c519b9a2",
+        "4c2b6df9-d128-5907-8cda-a575494ca945"
+      ],
+      "required_concept_handles": [
+        "margaret-age-35-bareheaded",
+        "trade-letter-props",
+        "ystad-room-1387"
+      ],
+      "scene_id": "bf59fa79-2a9e-54f3-8f88-01efb128d1a4",
+      "shot_keys_in_order": [
+        "AU07A"
+      ],
+      "state": "unbuilt",
+      "title": "Ystad private chamber / 1387"
+    },
+    {
+      "location_prompt_ids": [
+        "e094333e-eb97-54de-ad7e-c502fa70afdb",
+        "0c5b7946-eace-53f5-a502-d364a67072ce"
+      ],
+      "required_concept_handles": [
+        "lund-hall-1387",
+        "margaret-age-35-bareheaded"
+      ],
+      "scene_id": "92ddb863-2178-545a-b504-66e0bfc22097",
+      "shot_keys_in_order": [
+        "AU07B"
+      ],
+      "state": "unbuilt",
+      "title": "Lund recognition hall / 1387"
+    },
+    {
+      "location_prompt_ids": [
+        "a496219f-5f02-5787-a832-62304687142e",
+        "d3295e67-df59-5539-98f5-0a7a67e8ef3a"
+      ],
+      "required_concept_handles": [
+        "albrecht-age-50-bareheaded",
+        "capture-yard-1389",
+        "erik-mecklenburg-age-30"
+      ],
+      "scene_id": "314f2510-9464-5d72-b1c8-091af0a0cde8",
+      "shot_keys_in_order": [
+        "AU08"
+      ],
+      "state": "unbuilt",
+      "title": "Capture yard / 1389"
+    },
+    {
+      "location_prompt_ids": [
+        "c6fba9a2-4a2a-53d7-9b3b-df1771159424",
+        "fb943060-d2ff-5a92-a164-32f435743324"
+      ],
+      "required_concept_handles": [
+        "anna-age-34",
+        "johan-elder-age-65",
+        "klaus-age-29",
+        "scene-au10",
+        "scene-au12",
+        "trade-letter-props",
+        "wismar-quay-1391"
+      ],
+      "scene_id": "63a5b4c7-f4e2-5d1e-bef2-54e844563772",
+      "shot_keys_in_order": [
+        "AU10",
+        "AGREEMENT",
+        "AU11",
+        "AU12",
+        "TALLY",
+        "AU13",
+        "TITLE"
+      ],
+      "state": "unbuilt",
+      "title": "Wismar grain quay / 1391"
+    }
+  ],
+  "shots": [
+    {
+      "anchor_prerequisites": [
+        "klaus-age-14",
+        "tavern-girl-age-14",
+        "tavern-drinker-question-age-60",
+        "tavern-drinker-crown-age-47",
+        "hamburg-taproom-1376",
+        "tavern-work-props"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-14",
+        "tavern-girl-age-14",
+        "tavern-drinker-question-age-60",
+        "tavern-drinker-crown-age-47",
+        "hamburg-taproom-1376",
+        "tavern-work-props"
+      ],
+      "concept_ids": [
+        "6c0fe368-df9a-5942-90f8-0fe3d7fe8195",
+        "7d3f6295-50dd-5da2-9693-99565f0dff29",
+        "0d723b12-0da5-5853-a5fa-3e2901f7468c",
+        "db8c3a03-bc20-5be7-a98e-2c8e82f1cd22",
+        "320ba6d3-9c76-521e-a22e-8befc01c2c42",
+        "3fcaaaaa-456e-5a07-8a33-fdd3caaf3a67"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU01",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 7,
+      "scene_id": "5be31600-ac50-517b-b17d-22cc34989c69",
+      "shot_id": "f4afb56d-679c-5a32-a698-7222cb34a7aa",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU01",
+        "klaus-age-14",
+        "tavern-girl-age-14",
+        "tavern-drinker-question-age-60",
+        "tavern-drinker-crown-age-47",
+        "hamburg-taproom-1376",
+        "tavern-work-props"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "klaus-age-14",
+        "tavern-girl-age-14",
+        "tavern-drinker-question-age-60",
+        "tavern-drinker-crown-age-47",
+        "hamburg-taproom-1376",
+        "tavern-work-props",
+        "tavern-scene-au01"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-14",
+        "tavern-girl-age-14",
+        "tavern-drinker-question-age-60",
+        "tavern-drinker-crown-age-47",
+        "hamburg-taproom-1376",
+        "tavern-work-props",
+        "tavern-scene-au01"
+      ],
+      "concept_ids": [
+        "6c0fe368-df9a-5942-90f8-0fe3d7fe8195",
+        "7d3f6295-50dd-5da2-9693-99565f0dff29",
+        "0d723b12-0da5-5853-a5fa-3e2901f7468c",
+        "db8c3a03-bc20-5be7-a98e-2c8e82f1cd22",
+        "320ba6d3-9c76-521e-a22e-8befc01c2c42",
+        "3fcaaaaa-456e-5a07-8a33-fdd3caaf3a67",
+        "1c00c835-5a3e-5644-a0ec-165418f914a0"
+      ],
+      "continuity": {
+        "historical": "AU01 last retained native frame 455 supplied time zero; girl coverage at 1.5 seconds; return frame at 3 seconds, in a Max request.",
+        "replica": "Clear those old assets. Omni preserves all seven concept appearances plus the reviewed own anchor (eight images), but does not pin the old AU01 boundary or timed girl coverage. Rebuild/review the girl reaction and answer coverage as a deliberate edit, or qualify another provider mode that preserves all required appearances and structured first/timed frames before submission. Full/Max that drop required concept references are blocked by the current compiler."
+      },
+      "current_model_preset": "flux-3-omni",
+      "key": "AU02",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 8,
+      "scene_id": "5be31600-ac50-517b-b17d-22cc34989c69",
+      "shot_id": "8a8f2ae9-589e-55c8-8b9c-8c26caced5f5",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU02",
+        "klaus-age-14",
+        "tavern-girl-age-14",
+        "tavern-drinker-question-age-60",
+        "tavern-drinker-crown-age-47",
+        "hamburg-taproom-1376",
+        "tavern-work-props",
+        "tavern-scene-au01"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "cog-deck-1391"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "cog-deck-1391"
+      ],
+      "concept_ids": [
+        "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+        "09bc57a7-55e6-5b84-a8c1-23783d75fb24",
+        "b8947d6b-b759-5486-973f-b6b9d53343bb"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU03",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 4,
+      "scene_id": "3eec8e55-b9b0-5031-9b89-94db05d7484d",
+      "shot_id": "cab6da62-5e8c-5694-8248-f2f5c1bd95f4",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU03",
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "cog-deck-1391"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "stockholm-quay-1391",
+        "trade-letter-props"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "stockholm-quay-1391",
+        "trade-letter-props"
+      ],
+      "concept_ids": [
+        "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+        "09bc57a7-55e6-5b84-a8c1-23783d75fb24",
+        "9aefdb15-45ca-5281-bfeb-0ffba5e9e93a",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU04",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 5,
+      "scene_id": "5ac74e04-9450-514a-87bc-220d9287345f",
+      "shot_id": "37ef62aa-46ad-5d32-ba26-2d00c7249fa4",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU04",
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "stockholm-quay-1391",
+        "trade-letter-props"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "albrecht-age-50-bareheaded",
+        "royal-chamber-1386",
+        "trade-letter-props"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "albrecht-age-50-bareheaded",
+        "royal-chamber-1386",
+        "trade-letter-props"
+      ],
+      "concept_ids": [
+        "8ed60c92-44cd-5082-99bd-cbb6b773fb72",
+        "8238f6d0-48ed-5577-a7d6-8386d5df4077",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU05",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 4,
+      "scene_id": "0a6680aa-ab1c-5ed5-9b82-c670bf7ac7c5",
+      "shot_id": "cce00101-5bee-5d2a-a577-7334a6b82787",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU05",
+        "albrecht-age-50-bareheaded",
+        "royal-chamber-1386",
+        "trade-letter-props"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "oluf-age-16-sickroom",
+        "falsterbo-room-1387"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "oluf-age-16-sickroom",
+        "falsterbo-room-1387"
+      ],
+      "concept_ids": [
+        "c7b744a4-2f51-52a9-a2bf-9647b11e2d23",
+        "8abc270d-b677-543a-95f4-0c548f2af578"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "geometry": "Use the newly corrected adult-size bed and upper-body Oluf appearance. Exclude all old sickroom images and shoe-bearing lower-body crops.",
+      "key": "AU06",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 3,
+      "scene_id": "d8caf4ff-88f3-5ad7-8910-27abf0885392",
+      "shot_id": "fda2b9d5-739a-54ba-a9f9-b12ce1935be4",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU06",
+        "oluf-age-16-sickroom",
+        "falsterbo-room-1387"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "margaret-age-35-bareheaded",
+        "ystad-room-1387",
+        "trade-letter-props"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "margaret-age-35-bareheaded",
+        "ystad-room-1387",
+        "trade-letter-props"
+      ],
+      "concept_ids": [
+        "8d21a763-65f0-5509-9411-af6c0f6530f9",
+        "72101ea1-5f9f-5b16-ad91-759e098f91bf",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU07A",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 4,
+      "scene_id": "bf59fa79-2a9e-54f3-8f88-01efb128d1a4",
+      "shot_id": "849b602d-d5d0-5405-8c16-6c40a8df3018",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU07A",
+        "margaret-age-35-bareheaded",
+        "ystad-room-1387",
+        "trade-letter-props"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "margaret-age-35-bareheaded",
+        "lund-hall-1387"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "margaret-age-35-bareheaded",
+        "lund-hall-1387"
+      ],
+      "concept_ids": [
+        "8d21a763-65f0-5509-9411-af6c0f6530f9",
+        "28a60bbf-be39-5d3c-b0e7-b232229484b8"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU07B",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 3,
+      "scene_id": "92ddb863-2178-545a-b504-66e0bfc22097",
+      "shot_id": "edb83481-527a-505d-9c53-70243506bc70",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU07B",
+        "margaret-age-35-bareheaded",
+        "lund-hall-1387"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "albrecht-age-50-bareheaded",
+        "erik-mecklenburg-age-30",
+        "capture-yard-1389"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "albrecht-age-50-bareheaded",
+        "erik-mecklenburg-age-30",
+        "capture-yard-1389"
+      ],
+      "concept_ids": [
+        "8ed60c92-44cd-5082-99bd-cbb6b773fb72",
+        "e6c1e9be-e640-530f-a363-3ffa2b94701d",
+        "71b4c8a8-ca2a-5316-b3df-31368bebdccd"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU08",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 4,
+      "scene_id": "314f2510-9464-5d72-b1c8-091af0a0cde8",
+      "shot_id": "3b6365f2-3621-5936-9717-6ebae006348b",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU08",
+        "albrecht-age-50-bareheaded",
+        "erik-mecklenburg-age-30",
+        "capture-yard-1389"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "stockholm-quay-1391",
+        "trade-letter-props",
+        "scene-au04"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "stockholm-quay-1391",
+        "trade-letter-props",
+        "scene-au04"
+      ],
+      "concept_ids": [
+        "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+        "09bc57a7-55e6-5b84-a8c1-23783d75fb24",
+        "9aefdb15-45ca-5281-bfeb-0ffba5e9e93a",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0",
+        "b3cd76fb-73b9-50f8-abe1-e4f40b27fb11"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU09",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 6,
+      "scene_id": "5ac74e04-9450-514a-87bc-220d9287345f",
+      "shot_id": "fc99b8c8-8111-5a5f-b66f-66d880f022a4",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU09",
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "stockholm-quay-1391",
+        "trade-letter-props",
+        "scene-au04"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "klaus-age-29",
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-29",
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ],
+      "concept_ids": [
+        "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+        "e3a4b5e4-c532-59e4-8e95-b52451980631",
+        "ad91aca5-1418-5eca-a0fd-0016628837f7",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU10",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 5,
+      "scene_id": "63a5b4c7-f4e2-5d1e-bef2-54e844563772",
+      "shot_id": "8fc7af2b-b777-5279-aa4e-2009489f4e02",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU10",
+        "klaus-age-29",
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ],
+      "concept_ids": [
+        "e3a4b5e4-c532-59e4-8e95-b52451980631",
+        "ad91aca5-1418-5eca-a0fd-0016628837f7",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "geometry": "Use the sack-free trade-prop variant. AU12 excludes scene-au10. Keep the single grain sack grounded beside Klaus; do not revive old tabletop or duplicate-sack scenes.",
+      "key": "AGREEMENT",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 3,
+      "render_as": "FLUX image anchor then local still insert; never submit as video",
+      "scene_id": "63a5b4c7-f4e2-5d1e-bef2-54e844563772",
+      "shot_id": "0e6a2cf1-bd79-5725-9f90-0f559df9b4d1",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": []
+    },
+    {
+      "anchor_prerequisites": [
+        "klaus-age-29",
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au10"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-29",
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au10"
+      ],
+      "concept_ids": [
+        "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+        "e3a4b5e4-c532-59e4-8e95-b52451980631",
+        "ad91aca5-1418-5eca-a0fd-0016628837f7",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0",
+        "f39f9045-746a-5ff1-a632-7154fb3fd93a"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "AU11",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 6,
+      "scene_id": "63a5b4c7-f4e2-5d1e-bef2-54e844563772",
+      "shot_id": "17f67228-d2ba-58df-a1a7-1761e9bff76b",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU11",
+        "klaus-age-29",
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au10"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "klaus-age-29",
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-29",
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ],
+      "concept_ids": [
+        "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+        "66639033-2be1-5a8e-ad05-eda9798a15fd",
+        "ad91aca5-1418-5eca-a0fd-0016628837f7",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "geometry": "Use the sack-free trade-prop variant. AU12 excludes scene-au10. Keep the single grain sack grounded beside Klaus; do not revive old tabletop or duplicate-sack scenes.",
+      "key": "AU12",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 5,
+      "scene_id": "63a5b4c7-f4e2-5d1e-bef2-54e844563772",
+      "shot_id": "0b9c429f-546f-5270-bfb9-e7d1a47f26e2",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU12",
+        "klaus-age-29",
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ]
+    },
+    {
+      "anchor_prerequisites": [
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au12"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au12"
+      ],
+      "concept_ids": [
+        "66639033-2be1-5a8e-ad05-eda9798a15fd",
+        "ad91aca5-1418-5eca-a0fd-0016628837f7",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0",
+        "aad3a989-927a-5f69-a3b5-5e9c5d5b9aa9"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "key": "TALLY",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 4,
+      "render_as": "FLUX image anchor then local still insert; never submit as video",
+      "scene_id": "63a5b4c7-f4e2-5d1e-bef2-54e844563772",
+      "shot_id": "91ba6923-6eac-5b51-b9b3-3eda28fe93c6",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": []
+    },
+    {
+      "anchor_prerequisites": [
+        "klaus-age-29",
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au12"
+      ],
+      "anchor_state": "not_generated",
+      "concept_handles": [
+        "klaus-age-29",
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au12"
+      ],
+      "concept_ids": [
+        "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+        "66639033-2be1-5a8e-ad05-eda9798a15fd",
+        "ad91aca5-1418-5eca-a0fd-0016628837f7",
+        "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0",
+        "aad3a989-927a-5f69-a3b5-5e9c5d5b9aa9"
+      ],
+      "current_model_preset": "flux-3-omni",
+      "geometry": "Use the sack-free trade-prop variant. AU12 excludes scene-au10. Keep the single grain sack grounded beside Klaus; do not revive old tabletop or duplicate-sack scenes.",
+      "key": "AU13",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 6,
+      "scene_id": "63a5b4c7-f4e2-5d1e-bef2-54e844563772",
+      "shot_id": "ae1d2342-912d-5f50-a60a-db5f866ebd7a",
+      "state": "blocked_until_references_are_built_and_bound",
+      "video_prerequisites": [
+        "reviewed_anchor:AU13",
+        "klaus-age-29",
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au12"
+      ]
+    },
+    {
+      "anchor_prerequisites": [],
+      "anchor_state": "not_applicable",
+      "concept_handles": [],
+      "concept_ids": [],
+      "current_model_preset": "flux-3-omni",
+      "key": "TITLE",
+      "named_anchor_is_pinned_first_frame": false,
+      "omni_max_appearance_images": 0,
+      "scene_id": "63a5b4c7-f4e2-5d1e-bef2-54e844563772",
+      "shot_id": "03d9b11a-85e2-5a4a-936e-3581841ebabb",
+      "state": "local_editorial_rebuild",
+      "video_prerequisites": []
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "media_included": false,
+  "network_calls_performed": false,
+  "purpose": "Optional authenticated library lookup can recover approved source appearances without metered SSH media transfer or identity recasting. These are text search/hash hints only; nothing is attached or automatically downloaded.",
+  "remote_bindings_included": false,
+  "required_concepts": [
+    {
+      "concept_handle": "albrecht-age-50-bareheaded",
+      "concept_id": "8ed60c92-44cd-5082-99bd-cbb6b773fb72",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "albrecht-age-50-bareheaded",
+          "sha256": "c657eaf22153c697125b2f5d4d154988c0327a09a8c53c9682482fa8b4a124f3",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 5455726,
+          "dimensions": [
+            1776,
+            2368
+          ],
+          "sha256": "c657eaf22153c697125b2f5d4d154988c0327a09a8c53c9682482fa8b4a124f3",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "anna-age-34",
+      "concept_id": "66639033-2be1-5a8e-ad05-eda9798a15fd",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "anna-age-34",
+          "sha256": "10bf052cb9db0c5d4d2f40e3710230c3229e083470b0ae89d2658aecec61ce15",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 5716512,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "10bf052cb9db0c5d4d2f40e3710230c3229e083470b0ae89d2658aecec61ce15",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "erik-mecklenburg-age-30",
+      "concept_id": "e6c1e9be-e640-530f-a363-3ffa2b94701d",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "erik-mecklenburg-age-30",
+          "sha256": "d92faed68f68d6c81e4df1e06e713fec352757dff8b273480ebfc1b9ce8209d4",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 5922427,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "d92faed68f68d6c81e4df1e06e713fec352757dff8b273480ebfc1b9ce8209d4",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "johan-elder-age-65",
+      "concept_id": "e3a4b5e4-c532-59e4-8e95-b52451980631",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "johan-elder-age-65",
+          "sha256": "0984cb725524ecbc17838b0405f704dc1d09956026eadf0d7a4730874d260828",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 5967415,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "0984cb725524ecbc17838b0405f704dc1d09956026eadf0d7a4730874d260828",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "klaus-age-14",
+      "concept_id": "6c0fe368-df9a-5942-90f8-0fe3d7fe8195",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "klaus-age-14",
+          "sha256": "be672dc394b4b2721288e30dcbd0f7efe4b137c2bf923f9fe3f3150dfe0190bc",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6098680,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "be672dc394b4b2721288e30dcbd0f7efe4b137c2bf923f9fe3f3150dfe0190bc",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "klaus-age-29",
+      "concept_id": "9142e220-7c41-5e18-9fa6-4b8a5c6f6156",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "klaus-age-29",
+          "sha256": "f2b6c185f685fabef8ba4f2a3a7faadd4461b36f23a14bd7eae631f0497128fb",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6080613,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "f2b6c185f685fabef8ba4f2a3a7faadd4461b36f23a14bd7eae631f0497128fb",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "margaret-age-35-bareheaded",
+      "concept_id": "8d21a763-65f0-5509-9411-af6c0f6530f9",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "margaret-age-35-bareheaded",
+          "sha256": "9df0bdecddb2b97a0c72f8d3561e0168b115b9675b935a653ee272ec15c79c93",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 5865477,
+          "dimensions": [
+            1776,
+            2368
+          ],
+          "sha256": "9df0bdecddb2b97a0c72f8d3561e0168b115b9675b935a653ee272ec15c79c93",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "new-crewmate-age-36",
+      "concept_id": "09bc57a7-55e6-5b84-a8c1-23783d75fb24",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "new-crewmate-age-36",
+          "sha256": "b8642d1084246102e25481c50bb74dbb6de5c160adfc8b652486e40435aa9608",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6362363,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "b8642d1084246102e25481c50bb74dbb6de5c160adfc8b652486e40435aa9608",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "oluf-age-16-sickroom",
+      "concept_id": "c7b744a4-2f51-52a9-a2bf-9647b11e2d23",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "oluf-age-16-sickroom",
+          "sha256": "27bd7bad0fc6969380f30e3dd2904fb3ea4a4a4754d8084e6db0c6ca6cb9d4fd",
+          "was_selected_variant_at_export": true
+        },
+        {
+          "handle": "oluf-age-16-sickroom",
+          "sha256": "30b7435623ff9ef88296a53d3f85231f6dfc3c272a85cd0111303868f25e68d2",
+          "was_selected_variant_at_export": false
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 4771982,
+          "dimensions": [
+            1776,
+            2368
+          ],
+          "sha256": "27bd7bad0fc6969380f30e3dd2904fb3ea4a4a4754d8084e6db0c6ca6cb9d4fd",
+          "was_selected_default": true
+        },
+        {
+          "bytes": 1915023,
+          "dimensions": [
+            976,
+            1500
+          ],
+          "sha256": "30b7435623ff9ef88296a53d3f85231f6dfc3c272a85cd0111303868f25e68d2",
+          "was_selected_default": false
+        }
+      ],
+      "shot_specific_variants": [
+        {
+          "bytes": 1915023,
+          "dimensions": [
+            976,
+            1500
+          ],
+          "sha256": "30b7435623ff9ef88296a53d3f85231f6dfc3c272a85cd0111303868f25e68d2",
+          "shot_key": "AU06"
+        }
+      ]
+    },
+    {
+      "concept_handle": "tavern-drinker-crown-age-47",
+      "concept_id": "db8c3a03-bc20-5be7-a98e-2c8e82f1cd22",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "tavern-drinker-crown-age-47",
+          "sha256": "42594feeaa5aa5c32a49598ab6b23491f1a03e36ed7aee41b7064a78ff71ec68",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6300902,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "42594feeaa5aa5c32a49598ab6b23491f1a03e36ed7aee41b7064a78ff71ec68",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "tavern-drinker-question-age-60",
+      "concept_id": "0d723b12-0da5-5853-a5fa-3e2901f7468c",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "tavern-drinker-question-age-60",
+          "sha256": "52052531280eefd17ec1cb579bbb4d1ab41df9e2157700f1c15f3d89c7f34fd4",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6543626,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "52052531280eefd17ec1cb579bbb4d1ab41df9e2157700f1c15f3d89c7f34fd4",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "tavern-girl-age-14",
+      "concept_id": "7d3f6295-50dd-5da2-9693-99565f0dff29",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "tavern-girl-age-14",
+          "sha256": "73506c97bbaa6237659f02197143ab87cdfb262a3ee1e106665b182461db34c5",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6093411,
+          "dimensions": [
+            2363,
+            1771
+          ],
+          "sha256": "73506c97bbaa6237659f02197143ab87cdfb262a3ee1e106665b182461db34c5",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "capture-yard-1389",
+      "concept_id": "71b4c8a8-ca2a-5316-b3df-31368bebdccd",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "capture-yard-1389",
+          "sha256": "ef5044f726df61b44761145b2d13cef4242b0f4fee39110f4b671cafe1b2f561",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1686720,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "ef5044f726df61b44761145b2d13cef4242b0f4fee39110f4b671cafe1b2f561",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "cog-deck-1391",
+      "concept_id": "b8947d6b-b759-5486-973f-b6b9d53343bb",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "cog-deck-1391",
+          "sha256": "0eed7cdf7c084a6f2d7fce5e421387d84510aa042656e52baeeb0ffee16aa8e5",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1351550,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "0eed7cdf7c084a6f2d7fce5e421387d84510aa042656e52baeeb0ffee16aa8e5",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "falsterbo-room-1387",
+      "concept_id": "8abc270d-b677-543a-95f4-0c548f2af578",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "falsterbo-room-1387",
+          "sha256": "7004a421bf0fabe802cbc33370e9d6181e94c0136c477cf1335fa52199b0abb5",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6921365,
+          "dimensions": [
+            2736,
+            1536
+          ],
+          "sha256": "7004a421bf0fabe802cbc33370e9d6181e94c0136c477cf1335fa52199b0abb5",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "hamburg-taproom-1376",
+      "concept_id": "320ba6d3-9c76-521e-a22e-8befc01c2c42",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "hamburg-taproom-1376",
+          "sha256": "d9e7f0119fab12f3166ddab0175711a8fa4cc12d59e8945f0f8dbc173a386399",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1474069,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "d9e7f0119fab12f3166ddab0175711a8fa4cc12d59e8945f0f8dbc173a386399",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "lund-hall-1387",
+      "concept_id": "28a60bbf-be39-5d3c-b0e7-b232229484b8",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "lund-hall-1387",
+          "sha256": "bcaa14636976958fafd64a808d19007828efd9aa3ec1e20037145c005c14147d",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1173396,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "bcaa14636976958fafd64a808d19007828efd9aa3ec1e20037145c005c14147d",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "stockholm-quay-1391",
+      "concept_id": "9aefdb15-45ca-5281-bfeb-0ffba5e9e93a",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "stockholm-quay-1391",
+          "sha256": "888393f26d4db7ef45ee7c6aa9c8456a064a211f310bfd697563e1719eb65dc8",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1307097,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "888393f26d4db7ef45ee7c6aa9c8456a064a211f310bfd697563e1719eb65dc8",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "royal-chamber-1386",
+      "concept_id": "8238f6d0-48ed-5577-a7d6-8386d5df4077",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "royal-chamber-1386",
+          "sha256": "5655daf34a0212d61342e73b2c26cf5000d6b58b1b5eff9a974a8a25a164153e",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1202473,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "5655daf34a0212d61342e73b2c26cf5000d6b58b1b5eff9a974a8a25a164153e",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "wismar-quay-1391",
+      "concept_id": "ad91aca5-1418-5eca-a0fd-0016628837f7",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "wismar-quay-1391",
+          "sha256": "88cdc50f04b4f4514de226aa05f4c2ec2a25598b6d3504211030464d84eeba32",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1341089,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "88cdc50f04b4f4514de226aa05f4c2ec2a25598b6d3504211030464d84eeba32",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "ystad-room-1387",
+      "concept_id": "72101ea1-5f9f-5b16-ad91-759e098f91bf",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "ystad-room-1387",
+          "sha256": "b6d3dad37fbc8d15debad7f7cc570a1314999bb4c527acadd9e954d25dd6613a",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1076036,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "b6d3dad37fbc8d15debad7f7cc570a1314999bb4c527acadd9e954d25dd6613a",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "tavern-work-props",
+      "concept_id": "3fcaaaaa-456e-5a07-8a33-fdd3caaf3a67",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "tavern-work-props",
+          "sha256": "0dc899c53c9808e216e5ee19978187c2e73086ff606419c9d1e09c585ad2df5a",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1528965,
+          "dimensions": [
+            2048,
+            1536
+          ],
+          "sha256": "0dc899c53c9808e216e5ee19978187c2e73086ff606419c9d1e09c585ad2df5a",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "trade-letter-props",
+      "concept_id": "34d1950a-a6c2-5d39-8cb4-a82a417bdaf0",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "trade-letter-props",
+          "sha256": "8eebeb3be0f66f5e33c79ccae922175e1a711e306871ff40dd590b50cc9ca4da",
+          "was_selected_variant_at_export": true
+        },
+        {
+          "handle": "trade-letter-props",
+          "sha256": "7277ebbf59bbffdfbee41412ebcbed8744462794a3f7a89b00f76170521766cc",
+          "was_selected_variant_at_export": false
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 1536950,
+          "dimensions": [
+            2048,
+            1153
+          ],
+          "sha256": "8eebeb3be0f66f5e33c79ccae922175e1a711e306871ff40dd590b50cc9ca4da",
+          "was_selected_default": true
+        },
+        {
+          "bytes": 2658478,
+          "dimensions": [
+            1273,
+            1153
+          ],
+          "sha256": "7277ebbf59bbffdfbee41412ebcbed8744462794a3f7a89b00f76170521766cc",
+          "was_selected_default": false
+        }
+      ],
+      "shot_specific_variants": [
+        {
+          "bytes": 2658478,
+          "dimensions": [
+            1273,
+            1153
+          ],
+          "sha256": "7277ebbf59bbffdfbee41412ebcbed8744462794a3f7a89b00f76170521766cc",
+          "shot_key": "AGREEMENT"
+        },
+        {
+          "bytes": 2658478,
+          "dimensions": [
+            1273,
+            1153
+          ],
+          "sha256": "7277ebbf59bbffdfbee41412ebcbed8744462794a3f7a89b00f76170521766cc",
+          "shot_key": "AU12"
+        },
+        {
+          "bytes": 2658478,
+          "dimensions": [
+            1273,
+            1153
+          ],
+          "sha256": "7277ebbf59bbffdfbee41412ebcbed8744462794a3f7a89b00f76170521766cc",
+          "shot_key": "AU13"
+        }
+      ]
+    },
+    {
+      "concept_handle": "tavern-scene-au01",
+      "concept_id": "1c00c835-5a3e-5644-a0ec-165418f914a0",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "tavern-scene-au01",
+          "sha256": "e2c785e8d11fda36a339756cc3a20375e9dbfdb2f7917226641dce05f512c3d8",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6677970,
+          "dimensions": [
+            2736,
+            1536
+          ],
+          "sha256": "e2c785e8d11fda36a339756cc3a20375e9dbfdb2f7917226641dce05f512c3d8",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "scene-au04",
+      "concept_id": "b3cd76fb-73b9-50f8-abe1-e4f40b27fb11",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "scene-au04",
+          "sha256": "0019b176524f692fac307ada11d6f14c44127c3f7c38972b20fa6d7e1bcbbcbd",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 7097806,
+          "dimensions": [
+            2736,
+            1536
+          ],
+          "sha256": "0019b176524f692fac307ada11d6f14c44127c3f7c38972b20fa6d7e1bcbbcbd",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "scene-au10",
+      "concept_id": "f39f9045-746a-5ff1-a632-7154fb3fd93a",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "scene-au10",
+          "sha256": "14a5da9b2236bd21f209a672712181978827422a9738d64ca5e0437e7f761ac5",
+          "was_selected_variant_at_export": true
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6911411,
+          "dimensions": [
+            2736,
+            1536
+          ],
+          "sha256": "14a5da9b2236bd21f209a672712181978827422a9738d64ca5e0437e7f761ac5",
+          "was_selected_default": true
+        }
+      ],
+      "shot_specific_variants": []
+    },
+    {
+      "concept_handle": "scene-au12",
+      "concept_id": "aad3a989-927a-5f69-a3b5-5e9c5d5b9aa9",
+      "confirmed_historical_library_candidates": [
+        {
+          "handle": "scene-au12",
+          "sha256": "9237683ebeac7092f82e186db9c4e602ab85ad6c26c63fdb473f0f8481bf95bc",
+          "was_selected_variant_at_export": false
+        },
+        {
+          "handle": "scene-au12",
+          "sha256": "32ab9ae2e4517597dc709a5ff3157abf72463067004e7f207ee4dc37fda5a6ba",
+          "was_selected_variant_at_export": false
+        }
+      ],
+      "instructions": "After dedicated Thor login, optionally search the existing BFL library by this handle/name. Confirm exact downloaded SHA-256/size/dimensions against the appropriate listed variant before importing it locally and explicitly selecting/binding it. A name match alone proves no identity or bytes. Availability and account access have not been checked by this export.",
+      "selected_or_retained_local_variants": [
+        {
+          "bytes": 6965343,
+          "dimensions": [
+            2736,
+            1536
+          ],
+          "sha256": "f359a61528b309f151078f59b32040dd763120b840cdbf460d3755fe1b661a6b",
+          "was_selected_default": true
+        },
+        {
+          "bytes": 6623067,
+          "dimensions": [
+            2736,
+            1536
+          ],
+          "sha256": "9237683ebeac7092f82e186db9c4e602ab85ad6c26c63fdb473f0f8481bf95bc",
+          "was_selected_default": false
+        },
+        {
+          "bytes": 7054567,
+          "dimensions": [
+            2736,
+            1536
+          ],
+          "sha256": "32ab9ae2e4517597dc709a5ff3157abf72463067004e7f207ee4dc37fda5a6ba",
+          "was_selected_default": false
+        }
+      ],
+      "shot_specific_variants": [
+        {
+          "bytes": 6623067,
+          "dimensions": [
+            2736,
+            1536
+          ],
+          "sha256": "9237683ebeac7092f82e186db9c4e602ab85ad6c26c63fdb473f0f8481bf95bc",
+          "shot_key": "TALLY"
+        }
+      ]
+    }
+  ]
+}

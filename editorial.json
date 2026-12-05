@@ -1,0 +1,397 @@
+{
+  "audio": "Keep each new video take's native soundtrack linked. Conform final master to 48 kHz; no historical soundtrack is included. Inserts/title are silent. Listen to every complete line and review motion/lip sync before approval.",
+  "fps": 24,
+  "ranges_are_half_open": true,
+  "raw_draft_duration_seconds": 182.0,
+  "shots": [
+    {
+      "draft_duration_seconds": 18,
+      "historical_selected_source_frames_half_open": [
+        24,
+        456
+      ],
+      "key": "AU01",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "f4afb56d-679c-5a32-a698-7222cb34a7aa",
+      "target_frames": 432,
+      "target_seconds": 18.0,
+      "timeline_frames_half_open": [
+        0,
+        432
+      ],
+      "title": "AU01 - Hamburg - The five-year-old king"
+    },
+    {
+      "draft_duration_seconds": 17,
+      "historical_selected_source_frames_half_open": [
+        0,
+        408
+      ],
+      "key": "AU02",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "8a8f2ae9-589e-55c8-8b9c-8c26caced5f5",
+      "target_frames": 408,
+      "target_seconds": 17.0,
+      "timeline_frames_half_open": [
+        432,
+        840
+      ],
+      "title": "AU02 - Hamburg - Make her my queen"
+    },
+    {
+      "draft_duration_seconds": 15,
+      "historical_selected_source_frames_half_open": [
+        24,
+        384
+      ],
+      "key": "AU03",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "cab6da62-5e8c-5694-8248-f2f5c1bd95f4",
+      "target_frames": 360,
+      "target_seconds": 15.0,
+      "timeline_frames_half_open": [
+        840,
+        1200
+      ],
+      "title": "AU03 - Baltic deck - Quiet competence"
+    },
+    {
+      "draft_duration_seconds": 15,
+      "historical_retime": {
+        "audio": "Only that take's native soundtrack; pitch-preserving atempo, 48 kHz exact sample length. Reassess against the new take before reuse.",
+        "filter_complex": "[0:v:0]trim=start_frame=0:end_frame=408,setpts=(PTS-STARTPTS)*15/17,fps=fps=24:round=near,trim=end_frame=360,setpts=PTS-STARTPTS[v];[0:a:0]aresample=48000,atrim=start_sample=0:end_sample=816000,asetpts=PTS-STARTPTS,atempo=1.1333333333333333,apad=whole_len=720000,atrim=end_sample=720000,asetpts=PTS-STARTPTS[a]",
+        "retained_source_frames_half_open": [
+          0,
+          408
+        ],
+        "source_seconds": 17,
+        "speed_ratio": {
+          "decimal": 1.1333333333333333,
+          "denominator": 15,
+          "numerator": 17
+        },
+        "target_frames": 360,
+        "target_seconds": 15
+      },
+      "historical_selected_source_frames_half_open": [
+        0,
+        360
+      ],
+      "key": "AU04",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "37ef62aa-46ad-5d32-ba26-2d00c7249fa4",
+      "target_frames": 360,
+      "target_seconds": 15.0,
+      "timeline_frames_half_open": [
+        1200,
+        1560
+      ],
+      "title": "AU04 - Stockholm - No more credit"
+    },
+    {
+      "accepted_decision": {
+        "limits": "ASR checks wording, not performance or lip sync.",
+        "reason": "The initial one-to-sixteen-second cut loses the final word buried. Full source ASR contains the complete question; retain two-to-seventeen seconds within the actual 409-frame source."
+      },
+      "draft_duration_seconds": 15,
+      "historical_selected_source_frames_half_open": [
+        48,
+        408
+      ],
+      "key": "AU05",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "cce00101-5bee-5d2a-a577-7334a6b82787",
+      "target_frames": 360,
+      "target_seconds": 15.0,
+      "timeline_frames_half_open": [
+        1560,
+        1920
+      ],
+      "title": "AU05 - Albrecht - Keys before burial"
+    },
+    {
+      "draft_duration_seconds": 12,
+      "historical_selected_source_frames_half_open": [
+        24,
+        312
+      ],
+      "key": "AU06",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "fda2b9d5-739a-54ba-a9f9-b12ce1935be4",
+      "target_frames": 288,
+      "target_seconds": 12.0,
+      "timeline_frames_half_open": [
+        1920,
+        2208
+      ],
+      "title": "AU06 - Oluf - Falsterbo sickroom"
+    },
+    {
+      "accepted_decision": {
+        "limits": "Sampled picture review. No claim of heard silence.",
+        "reason": "Keep the incoming letter/hand pose and the visible eye lift in a four-second reaction. Its shorter silent beat gives the closing scene two more seconds at natural speed."
+      },
+      "draft_duration_seconds": 6,
+      "historical_selected_source_frames_half_open": [
+        24,
+        120
+      ],
+      "key": "AU07A",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "849b602d-d5d0-5405-8c16-6c40a8df3018",
+      "target_frames": 96,
+      "target_seconds": 4.0,
+      "timeline_frames_half_open": [
+        2208,
+        2304
+      ],
+      "title": "AU07A - Margaret receives the news"
+    },
+    {
+      "accepted_decision": {
+        "limits": "Sampled picture review. No claim of heard silence.",
+        "reason": "Keep the seated council at the incoming frame, its complete rise and the settled recognition in four seconds. This gives the closing scene two more seconds at natural speed."
+      },
+      "draft_duration_seconds": 6,
+      "historical_selected_source_frames_half_open": [
+        24,
+        120
+      ],
+      "key": "AU07B",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "edb83481-527a-505d-9c53-70243506bc70",
+      "target_frames": 96,
+      "target_seconds": 4.0,
+      "timeline_frames_half_open": [
+        2304,
+        2400
+      ],
+      "title": "AU07B - The council rises"
+    },
+    {
+      "draft_duration_seconds": 8,
+      "historical_selected_source_frames_half_open": [
+        24,
+        216
+      ],
+      "key": "AU08",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "3b6365f2-3621-5936-9717-6ebae006348b",
+      "target_frames": 192,
+      "target_seconds": 8.0,
+      "timeline_frames_half_open": [
+        2400,
+        2592
+      ],
+      "title": "AU08 - Albrecht and Erik - Captive"
+    },
+    {
+      "draft_duration_seconds": 8,
+      "historical_selected_source_frames_half_open": [
+        24,
+        216
+      ],
+      "key": "AU09",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "fc99b8c8-8111-5a5f-b66f-66d880f022a4",
+      "target_frames": 192,
+      "target_seconds": 8.0,
+      "timeline_frames_half_open": [
+        2592,
+        2784
+      ],
+      "title": "AU09 - Stockholm - His men"
+    },
+    {
+      "draft_duration_seconds": 20,
+      "historical_selected_source_frames_half_open": [
+        0,
+        480
+      ],
+      "key": "AU10",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "8fc7af2b-b777-5279-aa4e-2009489f4e02",
+      "target_frames": 480,
+      "target_seconds": 20.0,
+      "timeline_frames_half_open": [
+        2784,
+        3264
+      ],
+      "title": "AU10 - Johan - First offer"
+    },
+    {
+      "draft_duration_seconds": 1.25,
+      "historical_selected_source_frames_half_open": null,
+      "key": "AGREEMENT",
+      "kind": "still_insert",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes. Preserve the accepted two-seal packet; conform the new FLUX still to the film canvas.",
+      "shot_id": "0e6a2cf1-bd79-5725-9f90-0f559df9b4d1",
+      "target_frames": 30,
+      "target_seconds": 1.25,
+      "timeline_frames_half_open": [
+        3264,
+        3294
+      ],
+      "title": "Agreement insert"
+    },
+    {
+      "draft_duration_seconds": 8.75,
+      "historical_retime": {
+        "audio": "Only that take's native soundtrack; pitch-preserving atempo, 48 kHz exact sample length. Reassess against the new take before reuse.",
+        "filter_complex": "[0:v:0]trim=start_frame=0:end_frame=264,setpts=(PTS-STARTPTS)*35/44,fps=fps=24:round=near,trim=end_frame=210,setpts=PTS-STARTPTS[v];[0:a:0]aresample=48000,atrim=start_sample=0:end_sample=528000,asetpts=PTS-STARTPTS,atempo=1.2571428571428571,apad=whole_len=420000,atrim=end_sample=420000,asetpts=PTS-STARTPTS[a]",
+        "retained_source_frames_half_open": [
+          0,
+          264
+        ],
+        "source_seconds": 11,
+        "speed_ratio": {
+          "decimal": 1.2571428571428571,
+          "denominator": 35,
+          "numerator": 44
+        },
+        "target_frames": 210,
+        "target_seconds": 8.75
+      },
+      "historical_selected_source_frames_half_open": [
+        0,
+        210
+      ],
+      "key": "AU11",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "17f67228-d2ba-58df-a1a7-1761e9bff76b",
+      "target_frames": 210,
+      "target_seconds": 8.75,
+      "timeline_frames_half_open": [
+        3294,
+        3504
+      ],
+      "title": "AU11 - Johan - Captain carries the loss"
+    },
+    {
+      "accepted_decision": {
+        "limits": "ASR checks wording; sampled pictures establish the settled coverage. No listening or full lip-sync approval.",
+        "reason": "The planned one-second head handle drops Anna's first complete sentence. Begin at native frame zero and retain fifteen seconds at original speed. Sampled frame348/360 show Klaus settled beside the sack and Anna checking the tally, supporting the insert bridge."
+      },
+      "draft_duration_seconds": 15,
+      "historical_selected_source_frames_half_open": [
+        0,
+        360
+      ],
+      "key": "AU12",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "0b9c429f-546f-5270-bfb9-e7d1a47f26e2",
+      "target_frames": 360,
+      "target_seconds": 15.0,
+      "timeline_frames_half_open": [
+        3504,
+        3864
+      ],
+      "title": "AU12 - Anna - Her terms and the torn sack"
+    },
+    {
+      "draft_duration_seconds": 1,
+      "historical_crop": {
+        "box_exclusive": [
+          800,
+          160,
+          2720,
+          1216
+        ],
+        "coordinate_system": "Top-left source pixels; right and bottom exclusive.",
+        "height": 1056,
+        "width": 1920,
+        "x": 800,
+        "y": 160
+      },
+      "historical_selected_source_frames_half_open": null,
+      "key": "TALLY",
+      "kind": "still_insert",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes. Rebuild a hands-only insert from the new AU12 geography; the historical pixel crop is not portable to new dimensions.",
+      "shot_id": "91ba6923-6eac-5b51-b9b3-3eda28fe93c6",
+      "target_frames": 24,
+      "target_seconds": 1.0,
+      "timeline_frames_half_open": [
+        3864,
+        3888
+      ],
+      "title": "Tally insert"
+    },
+    {
+      "accepted_decision": {
+        "limits": "Full-source ASR establishes the question/answer wording; sampled pictures establish the later signature and turn. No listening or full lip-sync approval.",
+        "reason": "The head handle clips Klaus's question, and the twelve-second cut loses the signature and ship turn. Retain the full native sixteen seconds at original speed; tighter Margaret beats save the four seconds elsewhere and keep total runtime at 180 seconds."
+      },
+      "draft_duration_seconds": 14,
+      "historical_selected_source_frames_half_open": [
+        0,
+        384
+      ],
+      "key": "AU13",
+      "kind": "video",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "ae1d2342-912d-5f50-a60a-db5f866ebd7a",
+      "target_frames": 384,
+      "target_seconds": 16.0,
+      "timeline_frames_half_open": [
+        3888,
+        4272
+      ],
+      "title": "AU13 - Anna - The joke and agreement"
+    },
+    {
+      "draft_duration_seconds": 2,
+      "historical_selected_source_frames_half_open": null,
+      "key": "TITLE",
+      "kind": "local_title",
+      "rebuild_rule": "Review the new take, retain complete speech and intended action, and conform to the target length. Historical source frame numbers belong only to the excluded takes.",
+      "shot_id": "03d9b11a-85e2-5a4a-936e-3581841ebabb",
+      "target_frames": 48,
+      "target_seconds": 2.0,
+      "timeline_frames_half_open": [
+        4272,
+        4320
+      ],
+      "title": "End Title - Klaus Stortebeker"
+    }
+  ],
+  "target_frames": 4320,
+  "target_seconds": 180.0,
+  "title_recipe": {
+    "audio": "silent",
+    "canvas": [
+      1280,
+      704
+    ],
+    "font_family": "Noto Serif Medium",
+    "font_sha256_historical": "afed2854f24565479063b854b22a21ec88673d9413fd3eb7a5b2a3b00f4dd64b",
+    "frames": 48,
+    "instructions": "Resolve the font locally and recreate the text with the recorded positions/colors on the recorded solid background. No font binary or old title movie is included.",
+    "kind": "local_editorial_no_generation",
+    "seconds": 2,
+    "style": {
+      "background": "#10191b",
+      "horizontal_alignment": "center",
+      "title_color": "#eee7d8",
+      "title_font_size": 82,
+      "title_text": "ST\u00d6RTEBEKER",
+      "title_y": 292,
+      "upper_color": "#b0a08a",
+      "upper_font_size": 23,
+      "upper_text": "K L A U S",
+      "upper_y": 242
+    }
+  }
+}

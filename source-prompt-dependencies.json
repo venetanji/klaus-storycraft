@@ -1,0 +1,3654 @@
+{
+  "records": [
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@03-cog-exterior-reference.png",
+        "@04-storm-deck-reference.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "c2603a26-27fe-5e4b-a03e-fe84a49eff97",
+      "title": "01 let it drown"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@07-Hamburg-market.jpg",
+        "@08-Hamburg-alley.png",
+        "@09-market-chase.png",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "7f9b55ae-b7ed-53aa-beb3-ba6899010df6",
+      "title": "02 three purses"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@11-tavern-crew.png",
+        "@12-tavern-crowd.jpg"
+      ],
+      "prompt_id": "5f2d3ef9-5586-5a24-9cf3-1d603dcf85cf",
+      "title": "03 equal shares"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@03-cog-exterior-reference.png",
+        "@04-storm-deck-reference.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@13-Asta-at-helm.png"
+      ],
+      "prompt_id": "d17a332f-4d7e-51ca-9778-64c23e3317a2",
+      "title": "04 hold fast"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@03-cog-exterior-reference.png",
+        "@08-Hamburg-alley.png",
+        "@10-city-flight.png",
+        "@14-Hamburg-rooftops.jpg"
+      ],
+      "prompt_id": "18148cfc-2d74-59f3-8a7e-9bd31bb33207",
+      "title": "05 the city closes"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@15-merchant-gate.png",
+        "@16-merchant-argument.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "0ba8bf42-4fca-5ebf-8a87-ac5f7330a723",
+      "title": "06 a respectable delivery"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "e2b3ac39-a93a-5bbc-9420-92d92096070a",
+      "title": "albert schreye age 50"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "692ba597-77e5-53cf-bed2-981d1ea3d2d9",
+      "title": "albrecht age 50"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "457e798a-9514-5320-b763-78395f38dc3e",
+      "title": "albrecht iv age 13"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "b173e556-fab1-5ad8-8bf0-3c4890d525f2",
+      "title": "almar age 35"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "6b619bf9-ced6-5f26-a331-9d97c230b7d7",
+      "title": "anna age 34"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "be5bde6b-17ea-57ae-9bd1-d90b40dfc136",
+      "title": "bo age 54"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "c6a5f770-49a9-5fc9-818e-824e366eb550",
+      "title": "bos executor age 55"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4810ff49-5cb9-51ad-84f1-00212f2cb1c3",
+      "title": "duchess sofia age 35"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "2206c9f4-68ba-5001-a815-ca2c6a5a72aa",
+      "title": "erik mecklenburg age 30"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "671efa66-6a58-5d3f-9f40-1f90b5381084",
+      "title": "erik pomerania age 15"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "816526f8-dd29-5154-a489-9c7c6db1b436",
+      "title": "former merchant clerk age 28"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "174a5b80-6d44-56b0-aaa3-59d5d904dbf1",
+      "title": "godeke michels age 45"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "1749bbb4-4faa-55e9-a250-d1bf1ee03433",
+      "title": "hanne age 32"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "7a058036-df17-5fab-afe2-6a2ee9f3c59b",
+      "title": "henning podebusk age 60"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "74c2a4d2-e58d-555e-b2e2-8cb9764152db",
+      "title": "henning rintelen age 50"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "585bb2e2-19b1-5607-87b6-db48a33b65ce",
+      "title": "henrik westhof age 60"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "316092f6-7e01-5cb1-9de9-a0d8ce15e771",
+      "title": "herman van der halle age 55"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "a45f4528-c312-5f4f-824a-716c8c70869c",
+      "title": "ingeborg age 23"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "f1538045-b236-5b5b-910e-fa1f9d74d7c4",
+      "title": "johan elder age 65"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "003f4068-9c2e-5907-a11b-54662f5dcfde",
+      "title": "johan ii age 28"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "eb9f5315-8bac-546d-b942-eb49103b7717",
+      "title": "johan iv age 25"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "11f7218b-1e1f-503d-a6e9-6fc774c7d79e",
+      "title": "johan nyebur age 55"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "image 1"
+      ],
+      "prompt_id": "737a51b3-f388-5737-88e8-9a397bbf1f53",
+      "title": "klaus age 14"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "image 1"
+      ],
+      "prompt_id": "d3d456c2-a65b-54e4-8c17-7f2e1d7ca210",
+      "title": "klaus age 29"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "712ab1bb-d3dd-5d33-b06c-a3804b1b4b68",
+      "title": "konrad jungingen age 43"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "ab1b36aa-78d9-541c-bba9-0585454635dd",
+      "title": "letter bearer age 30"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "f834e7e5-5ecb-527c-afe1-e0472897a3ab",
+      "title": "new crewmate age 36"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "d4e1edbb-e4b8-590d-9dda-1b760937e91a",
+      "title": "oluf age 16"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "image 1"
+      ],
+      "prompt_id": "0edbd807-ee91-5e42-8b31-c25d73ee8481",
+      "title": "oluf age 5"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1"
+      ],
+      "prompt_id": "7ed44d73-cc90-5fd9-83d2-be0c98208f56",
+      "title": "oluf age 5 v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "95abe301-7cc2-5806-905b-98697afaa19e",
+      "title": "rudolf bishop age 50"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "c652d7b9-4c23-54b2-8162-43f75adc37d2",
+      "title": "sten bengtsson age 45"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "27cb49c3-2cfa-5cb4-b6ec-58a66366c286",
+      "title": "stockholm grain buyer age 50"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "2541b0ba-1442-5f0c-bf3f-1ff7f888a01d",
+      "title": "stockholm household age 40"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "8f813002-f0df-5063-bef1-a67a8d1076e3",
+      "title": "sven sture age 45"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "076836f3-7f26-5953-91cd-8362f48e6f49",
+      "title": "tavern drinker crown age 47"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "d20730e2-8cca-5d69-b601-24738db7553b",
+      "title": "tavern drinker question age 60"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "2820d06c-489c-520f-8e84-66ae9fba6c4b",
+      "title": "tavern girl age 14"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "87704843-ac44-5c51-8d91-a710e4a9f01a",
+      "title": "ture bengtsson age 40"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4a382765-1677-5b53-a010-3328f9b13f8b",
+      "title": "valdemar iv age 55"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4841496d-6fa4-5761-87f8-c93199f45ef0",
+      "title": "young dock thief age 17"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2"
+      ],
+      "prompt_id": "68aebcc9-d59c-5210-8bbe-ba0d9f75b95b",
+      "title": "margaret"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "f5eb67e8-c676-55e1-87a6-af888b8c859a",
+      "title": "age 20 c1373"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "b127250b-b529-5107-8281-80306cbc0058",
+      "title": "age 47 c1400"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "91427329-b040-5c93-8bba-f0c5b7f3de00",
+      "title": "margaret royal v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "image 1",
+        "image 2"
+      ],
+      "prompt_id": "f4d81ef8-dee1-5e8e-a6f9-8e72d0cee06b",
+      "title": "oluf bed v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "a22f96b2-5c0d-5164-85d1-fc7e7a519470",
+      "title": "oluf bed v3"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "image 1",
+        "image 2",
+        "image 3"
+      ],
+      "prompt_id": "2929fa3b-bae1-5c46-bcdb-8393c5658dfc",
+      "title": "agreement closeup"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "image 1",
+        "image 2",
+        "image 3"
+      ],
+      "prompt_id": "0a27d9df-3fa7-55f9-a822-921e065478ec",
+      "title": "agreement closeup v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@cuff.",
+        "@hand",
+        "@insert",
+        "@johan.",
+        "@location",
+        "@music-practical.",
+        "@props",
+        "@seal"
+      ],
+      "prompt_id": "effa546f-58d8-5ae0-ae5b-67ecd76b4ad9",
+      "title": "au11"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@anna.",
+        "@cuff",
+        "@hands",
+        "@insert",
+        "@location",
+        "@music-practical.",
+        "@notches",
+        "@props"
+      ],
+      "prompt_id": "b8854e3f-0f37-563c-94b2-70df8e13579f",
+      "title": "au13"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "image 1",
+        "image 2",
+        "image 3"
+      ],
+      "prompt_id": "ccbc79fc-5274-58c1-9caa-2435d445a7bb",
+      "title": "tally closeup"
+    },
+    {
+      "implicit_image_input": true,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "c5ebe82d-289f-5747-8c2f-123920def64d",
+      "title": "Let It Drown"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@crown-drinker",
+        "@older-drinker",
+        "@opening-frame",
+        "@opening-frame.",
+        "@opening-premix",
+        "@tavern-girl",
+        "@tavern-location",
+        "@tavern-props",
+        "@young-klaus"
+      ],
+      "prompt_id": "6d6a5272-cbb2-5378-a3df-aef679c860c1",
+      "title": "rob blondie"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@crown-drinker",
+        "@older-drinker",
+        "@opening-frame",
+        "@opening-frame.",
+        "@opening-premix",
+        "@tavern-girl",
+        "@tavern-location",
+        "@tavern-props",
+        "@young-klaus"
+      ],
+      "prompt_id": "72bdcc69-8845-5fbd-8a2b-1902266ae17c",
+      "title": "rob jonathan"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@crown-drinker",
+        "@older-drinker",
+        "@opening-frame",
+        "@opening-frame.",
+        "@opening-premix",
+        "@opening-premix.",
+        "@tavern-girl",
+        "@tavern-location",
+        "@tavern-props",
+        "@young-klaus"
+      ],
+      "prompt_id": "2216bcac-bb15-5493-86e2-1085ea1ebaf4",
+      "title": "suno dialogue"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "7627a063-69b5-5d3c-b52a-9ca3b66d2dac",
+      "title": "hamburg tavern 1376 location"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "dd2f1f49-fdbb-5339-8ba4-70dc9e9d92c0",
+      "title": "hamburg tavern 1376 location v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "image 1"
+      ],
+      "prompt_id": "114eac16-f675-58a7-9041-7c4dde191ff2",
+      "title": "hamburg tavern 1376 props"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "Image 4",
+        "Image 5",
+        "Image 6"
+      ],
+      "prompt_id": "2b85ea6a-aacf-57ec-b948-413abed0ff2c",
+      "title": "opening tavern scene anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 2",
+        "Image 3",
+        "Image 4",
+        "Image 5",
+        "Image 6",
+        "image 1"
+      ],
+      "prompt_id": "10faf114-3021-59a3-952e-1d42bef95980",
+      "title": "opening tavern scene anchor v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 2",
+        "Image 3",
+        "Image 4",
+        "Image 5",
+        "Image 6",
+        "Image 7",
+        "image 1",
+        "image 6"
+      ],
+      "prompt_id": "95c12f7d-5dbe-51e7-a7aa-215c1826cb94",
+      "title": "tavern four beat board"
+    },
+    {
+      "implicit_image_input": true,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4c78abb7-b4b5-547e-9cb3-1c1dc277a5fb",
+      "title": "tavern four beat board v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@crown-drinker",
+        "@music-practical.",
+        "@older-drinker",
+        "@tavern-girl",
+        "@tavern-room.",
+        "@young-klaus"
+      ],
+      "prompt_id": "f2149385-1469-561b-be83-5d8af63069d1",
+      "title": "au01"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@crown-drinker",
+        "@music-practical",
+        "@older-drinker",
+        "@tavern-girl",
+        "@young-klaus."
+      ],
+      "prompt_id": "3264ba3b-8c18-535c-9d4c-9f7ccf395ec0",
+      "title": "au02"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@adult-klaus",
+        "@crewmate.",
+        "@location.",
+        "@music-practical"
+      ],
+      "prompt_id": "a4d4f26c-d3a3-536a-9e8c-017db41124f2",
+      "title": "au03"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@adult-klaus",
+        "@crewmate",
+        "@household.",
+        "@location.",
+        "@merchant",
+        "@music-practical"
+      ],
+      "prompt_id": "93f1e073-26b9-53a2-b509-eaab06b70a2e",
+      "title": "au04"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@albrecht",
+        "@letter-bearer",
+        "@location.",
+        "@music-practical"
+      ],
+      "prompt_id": "f049f978-05c9-5f8c-a659-472a50baab8d",
+      "title": "au05"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@music-practical.",
+        "@oluf.",
+        "@scene-opening."
+      ],
+      "prompt_id": "e3ad01b5-dca7-5163-9708-d166ec09131b",
+      "title": "au06 v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@location.",
+        "@music-practical",
+        "@oluf"
+      ],
+      "prompt_id": "f971665a-af98-51ce-a35f-4ca68ada5dc8",
+      "title": "au06"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@henning",
+        "@margaret",
+        "@music-practical",
+        "@private-location.",
+        "@public-location."
+      ],
+      "prompt_id": "5e062ec7-5510-5f21-8900-02275398d184",
+      "title": "au07"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@albrecht",
+        "@erik.",
+        "@location.",
+        "@music-practical."
+      ],
+      "prompt_id": "1d3cb5a4-69d2-59ef-aab4-90d6ed616ba3",
+      "title": "au08"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@adult-klaus",
+        "@crewmate.",
+        "@location.",
+        "@music-practical"
+      ],
+      "prompt_id": "819146e6-41d6-54d6-abc8-407c247b91cc",
+      "title": "au09"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@adult-klaus",
+        "@johan",
+        "@location.",
+        "@music-practical"
+      ],
+      "prompt_id": "e3b607b6-e69d-5166-ab4d-0993a8dfa14a",
+      "title": "au10"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@adult-klaus",
+        "@johan",
+        "@location.",
+        "@music-practical"
+      ],
+      "prompt_id": "47833214-8290-5228-9735-7ea285be4663",
+      "title": "au11"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@adult-klaus",
+        "@anna",
+        "@location.",
+        "@music-practical"
+      ],
+      "prompt_id": "33e2adb3-15fa-556c-8038-6024761382fb",
+      "title": "au12"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@adult-klaus",
+        "@anna.",
+        "@location.",
+        "@music-practical"
+      ],
+      "prompt_id": "2e6324f8-48f6-54f0-86f3-9646921a400f",
+      "title": "au13 v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@adult-klaus",
+        "@anna.",
+        "@location.",
+        "@music-practical"
+      ],
+      "prompt_id": "5a4accdf-37cc-5013-8b9c-d5a1593593a5",
+      "title": "au13"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3"
+      ],
+      "prompt_id": "13bf5512-3e67-572b-a9fa-b35832787fb6",
+      "title": "albrecht letter anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3"
+      ],
+      "prompt_id": "40a87187-c9fa-52cc-a211-dea2a573e5e7",
+      "title": "capture anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "a496219f-5f02-5787-a832-62304687142e",
+      "title": "capture yard 1389"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "ac517f88-5008-544c-ab29-8963733145d2",
+      "title": "cog working deck 1391"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "image 1"
+      ],
+      "prompt_id": "d7e62387-8ef5-5790-bca3-eca155604fb6",
+      "title": "deck anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "f267dc65-ba32-5747-a633-31ba1e06201c",
+      "title": "falsterbo sickroom 1387"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "e094333e-eb97-54de-ad7e-c502fa70afdb",
+      "title": "lund recognition hall 1387"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "image 2"
+      ],
+      "prompt_id": "26211dbc-c878-5b8b-88a2-4c37992cb968",
+      "title": "margaret private anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "image 2",
+        "image 3"
+      ],
+      "prompt_id": "85268e92-4a7d-5f98-907f-3d2835b67587",
+      "title": "margaret public anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "image 2"
+      ],
+      "prompt_id": "dd479df8-8b87-5916-b3a5-3ff741358992",
+      "title": "oluf anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "Image 4",
+        "Image 5"
+      ],
+      "prompt_id": "ec2e5773-b86e-58a1-8716-fd2245172ab1",
+      "title": "stockholm anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "Image 1"
+      ],
+      "prompt_id": "ce43280e-3e46-5121-875b-b4a57551861d",
+      "title": "stockholm quay 1391"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "a8f4e5d0-cc67-50f9-b69c-da55b686013e",
+      "title": "swedish royal chamber 1386"
+    },
+    {
+      "implicit_image_input": true,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "d26e5b98-6218-59d3-ad7a-95f7d7af0b03",
+      "title": "tavern four beat board v3"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "d955471b-dbba-5420-a3f9-a1f4f9262bea",
+      "title": "trade and letter props 1391"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "image 3"
+      ],
+      "prompt_id": "de652300-aa1a-5fed-af6e-dee2fb556787",
+      "title": "wismar anna anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "Image 1"
+      ],
+      "prompt_id": "c6fba9a2-4a2a-53d7-9b3b-df1771159424",
+      "title": "wismar grain quay 1391"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "image 3"
+      ],
+      "prompt_id": "7535e18e-1ebc-59ee-ab7a-09da662a6866",
+      "title": "wismar johan anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "b908bd56-e6eb-5cf6-85cc-aef0c519b9a2",
+      "title": "ystad private chamber 1387"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au09-premix",
+        "@crewmate-portrait",
+        "@klaus-age-29",
+        "@location-master",
+        "@new-crewmate-age-36",
+        "@stockholm-continuity",
+        "@stockholm-guide-01",
+        "@trade-props"
+      ],
+      "prompt_id": "f6c996d8-5bdd-5021-a351-48711ed6741f",
+      "title": "au09 v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au01-premix",
+        "@hamburg-tavern-1376-location-v2",
+        "@klaus-age-14",
+        "@opening-tavern-props",
+        "@tavern-board",
+        "@tavern-drinker-crown-age-47",
+        "@tavern-drinker-question-age-60",
+        "@tavern-girl-age-14"
+      ],
+      "prompt_id": "c6f9175a-fa73-5009-ade6-fbabd3c0d12b",
+      "title": "au01"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au02-premix",
+        "@hamburg-tavern-1376-location-v2",
+        "@klaus-age-14",
+        "@opening-tavern-props",
+        "@tavern-board",
+        "@tavern-drinker-crown-age-47",
+        "@tavern-drinker-question-age-60",
+        "@tavern-girl-age-14"
+      ],
+      "prompt_id": "af26d001-1d0e-5eac-855e-2800e6eb563b",
+      "title": "au02"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au03-premix",
+        "@deck-guide-01",
+        "@deck-guide-02",
+        "@deck-guide-03",
+        "@klaus-age-29",
+        "@location-master",
+        "@new-crewmate-age-36",
+        "@scene-anchor"
+      ],
+      "prompt_id": "c73d6d9f-eb9a-5682-b2e5-37b3b6d2dced",
+      "title": "au03"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au04-premix",
+        "@klaus-age-29",
+        "@location-master",
+        "@new-crewmate-age-36",
+        "@stockholm-grain-buyer-age-50",
+        "@stockholm-guide-01",
+        "@stockholm-household-age-40",
+        "@trade-props"
+      ],
+      "prompt_id": "368442b6-da8c-5374-a79a-71c55c36c532",
+      "title": "au04"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@albrecht-age-50",
+        "@albrecht-letter-guide-01",
+        "@albrecht-letter-guide-02",
+        "@albrecht-letter-guide-03",
+        "@au05-premix",
+        "@letter-bearer-age-30",
+        "@location-master",
+        "@scene-anchor"
+      ],
+      "prompt_id": "6fb2d42e-d8d6-5059-ab7e-f0bd0b86b2cd",
+      "title": "au05"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au06-premix",
+        "@location-master",
+        "@oluf-age-16",
+        "@oluf-guide-01",
+        "@oluf-guide-02",
+        "@oluf-guide-03",
+        "@oluf-guide-04",
+        "@scene-anchor"
+      ],
+      "prompt_id": "0c44ed97-53b6-5739-8ec2-52af99c289d1",
+      "title": "au06"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au07-premix",
+        "@henning-podebusk-age-60",
+        "@lund-location",
+        "@margaret-age-35",
+        "@margaret-public-guide-01",
+        "@private-location",
+        "@private-scene",
+        "@public-scene"
+      ],
+      "prompt_id": "2f66689e-1e41-524e-956f-c20531c3d954",
+      "title": "au07"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@albrecht-age-50",
+        "@au08-premix",
+        "@capture-guide-01",
+        "@capture-guide-02",
+        "@capture-guide-03",
+        "@erik-mecklenburg-age-30",
+        "@location-master",
+        "@scene-anchor"
+      ],
+      "prompt_id": "422b7c9d-aedc-522a-a961-d37bae557b16",
+      "title": "au08"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au09-premix",
+        "@klaus-age-29",
+        "@location-master",
+        "@new-crewmate-age-36",
+        "@stockholm-grain-buyer-age-50",
+        "@stockholm-guide-01",
+        "@stockholm-household-age-40",
+        "@trade-props"
+      ],
+      "prompt_id": "8be9068e-da81-5bc0-835c-7a0d2e7a311c",
+      "title": "au09"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au10-premix",
+        "@johan-elder-age-65",
+        "@klaus-age-29",
+        "@location-master",
+        "@scene-anchor",
+        "@trade-props",
+        "@wismar-johan-guide-01",
+        "@wismar-johan-guide-02"
+      ],
+      "prompt_id": "36d31b22-38fa-5e80-bf73-0c016728ff38",
+      "title": "au10"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@au11-premix",
+        "@johan-elder-age-65",
+        "@klaus-age-29",
+        "@location-master",
+        "@scene-anchor",
+        "@trade-props",
+        "@wismar-johan-guide-01",
+        "@wismar-johan-guide-02"
+      ],
+      "prompt_id": "2577f2f7-82d7-564f-b525-8524c214ec27",
+      "title": "au11"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@anna-age-34",
+        "@au12-premix",
+        "@klaus-age-29",
+        "@location-master",
+        "@trade-props",
+        "@wismar-anna-guide-01",
+        "@wismar-anna-guide-02",
+        "@wismar-anna-guide-03"
+      ],
+      "prompt_id": "1b75daf8-148f-5866-ab2f-3ebd36d46f7c",
+      "title": "au12"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@anna-age-34",
+        "@au13-premix",
+        "@klaus-age-29",
+        "@location-master",
+        "@trade-props",
+        "@wismar-anna-guide-01",
+        "@wismar-anna-guide-02",
+        "@wismar-anna-guide-03"
+      ],
+      "prompt_id": "dd8f31cc-81e1-5198-a53a-9436313b3af4",
+      "title": "au13"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png",
+        "@18-flat-north-sea-coast.png",
+        "@19-lone-cog-in-fog.png.",
+        "@20-tidal-dusk-palette.png.",
+        "@MUS_A_00-15.mp3"
+      ],
+      "prompt_id": "51e18c24-2ce1-5cab-b886-bdd664cc891b",
+      "title": "TL01 land and distance"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png.",
+        "@18-flat-north-sea-coast.png",
+        "@19-lone-cog-in-fog.png.",
+        "@20-tidal-dusk-palette.png",
+        "@MUS_A_15-35.mp3"
+      ],
+      "prompt_id": "2bc38c41-35c0-521e-92b0-23aba59f42ee",
+      "title": "TL02 the cog emerges"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@06-Hinnerk-identity.png.",
+        "@07-Hamburg-market.jpg",
+        "@11-tavern-crew.png.",
+        "@15-merchant-gate.png",
+        "@MUS_B_00-20.mp3"
+      ],
+      "prompt_id": "86cd3372-5f3c-55c1-896f-5162253607fe",
+      "title": "TL03 the crew gets to work"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png",
+        "@18-flat-north-sea-coast.png",
+        "@19-lone-cog-in-fog.png.",
+        "@20-tidal-dusk-palette.png"
+      ],
+      "prompt_id": "bfb64391-460d-5c65-a6ce-7fb12404ff84",
+      "title": "B01"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png.",
+        "@18-flat-north-sea-coast.png",
+        "@19-lone-cog-in-fog.png",
+        "@20-tidal-dusk-palette.png"
+      ],
+      "prompt_id": "0bc18a9c-7684-5d89-8e5e-9f136dcb8a87",
+      "title": "B02"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@03-cog-exterior-reference.png",
+        "@04-storm-deck-reference.png."
+      ],
+      "prompt_id": "d5a63a43-f2ac-5078-8676-ffd34025c536",
+      "title": "B03"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png",
+        "@08-Hamburg-alley.png",
+        "@18-flat-north-sea-coast.png"
+      ],
+      "prompt_id": "70d04039-1202-5df1-a345-b8926ff1671c",
+      "title": "B04"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@08-Hamburg-alley.png.",
+        "@16-merchant-argument.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "d05102d0-2fd9-52dd-9cd9-dcc0f478dbd3",
+      "title": "B05"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@07-Hamburg-market.jpg",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "986d2190-b190-5601-b015-5fab31ec7559",
+      "title": "B06"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@02-Ilyas-identity.png",
+        "@07-Hamburg-market.jpg",
+        "@09-market-chase.png",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "4afa77b0-d632-5cd4-b548-65b0601fb0e3",
+      "title": "B07"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@02-Ilyas-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@15-merchant-gate.png.",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "472004ad-051d-56fe-ad5b-bb387114ab86",
+      "title": "B08"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@06-Hinnerk-identity.png.",
+        "@11-tavern-crew.png",
+        "@12-tavern-crowd.jpg."
+      ],
+      "prompt_id": "c2c71eff-52ed-52ad-afa5-ff8a0c16c11e",
+      "title": "B09"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png.",
+        "@11-tavern-crew.png",
+        "@12-tavern-crowd.jpg."
+      ],
+      "prompt_id": "ec89154d-8166-542d-9691-d680e77b3cbe",
+      "title": "B10"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@08-Hamburg-alley.png.",
+        "@14-Hamburg-rooftops.jpg",
+        "@20-tidal-dusk-palette.png."
+      ],
+      "prompt_id": "8473c5f7-28a3-5f4a-9302-8b7da5a76370",
+      "title": "B11"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@11-tavern-crew.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "846ab699-523b-52cc-9962-8e56360f81de",
+      "title": "B12"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@08-Hamburg-alley.png.",
+        "@20-tidal-dusk-palette.png"
+      ],
+      "prompt_id": "1bf988f3-9310-5d33-a82e-f4587d93185f",
+      "title": "B13"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@15-merchant-gate.png.",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "fb7a96f5-2e6b-55ae-ac95-4767a9fdb443",
+      "title": "B14"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@11-tavern-crew.png",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "5ea9e21e-cb37-5375-9cf0-e6dade1a5d7c",
+      "title": "B15"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@08-Hamburg-alley.png.",
+        "@17-cargo-chest-detail.png."
+      ],
+      "prompt_id": "f5b3af48-a525-521d-a478-b0efca1f895c",
+      "title": "B16"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@08-Hamburg-alley.png.",
+        "@14-Hamburg-rooftops.jpg",
+        "@20-tidal-dusk-palette.png."
+      ],
+      "prompt_id": "3f1f8df6-0396-502d-b898-5e33f39be66e",
+      "title": "B17"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@03-cog-exterior-reference.png.",
+        "@04-storm-deck-reference.png.",
+        "@19-lone-cog-in-fog.png"
+      ],
+      "prompt_id": "b77605f7-a46b-5e5d-abe8-90ae96dd2e43",
+      "title": "B18"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@03-cog-exterior-reference.png.",
+        "@04-storm-deck-reference.png"
+      ],
+      "prompt_id": "a8268e6a-d0c5-59fe-9cc3-74c984039320",
+      "title": "B19"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png.",
+        "@04-storm-deck-reference.png",
+        "@05-Asta-identity.png",
+        "@13-Asta-at-helm.png."
+      ],
+      "prompt_id": "51a8a747-2570-5985-bd17-4a4c5bc304b7",
+      "title": "B20"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png.",
+        "@08-Hamburg-alley.png.",
+        "@09-market-chase.png",
+        "@10-city-flight.png"
+      ],
+      "prompt_id": "20d18f1a-50d6-5b0e-ae64-e3d2f5a6208a",
+      "title": "B21"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@05-Asta-identity.png",
+        "@11-tavern-crew.png.",
+        "@12-tavern-crowd.jpg"
+      ],
+      "prompt_id": "9d42fd93-b980-5469-b767-43aa7eb9f860",
+      "title": "B22"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@08-Hamburg-alley.png",
+        "@15-merchant-gate.png",
+        "@16-merchant-argument.png."
+      ],
+      "prompt_id": "d78591b1-3b9f-5e99-a52c-11465ce88665",
+      "title": "B23"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png.",
+        "@03-cog-exterior-reference.png.",
+        "@04-storm-deck-reference.png.",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "8901e6b0-4e3c-5b4a-9706-d725b0b25d4f",
+      "title": "B24"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@11-tavern-crew.png."
+      ],
+      "prompt_id": "f63c492f-85d1-5531-8c2f-5fcd7bdbb6b0",
+      "title": "B25"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@11-tavern-crew.png",
+        "@16-merchant-argument.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "1e882339-bafb-5f60-aa11-5badb538fd48",
+      "title": "B26"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png.",
+        "@14-Hamburg-rooftops.jpg."
+      ],
+      "prompt_id": "1ef195f0-5748-5d86-bc80-cf8d1b527b8a",
+      "title": "B27"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png",
+        "@19-lone-cog-in-fog.png.",
+        "@20-tidal-dusk-palette.png"
+      ],
+      "prompt_id": "ec4cee8d-b64a-5078-b5e7-1726bf30e7b4",
+      "title": "B28"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@03-cog-exterior-reference.png",
+        "@04-storm-deck-reference.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "d1f31405-432f-556c-a20b-24236473d133",
+      "title": "Let It Drown"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@07-Hamburg-market.jpg",
+        "@08-Hamburg-alley.png",
+        "@09-market-chase.png",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "9cc1f772-7ae7-517d-92d0-e743df4283b7",
+      "title": "Three Purses"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@11-tavern-crew.png",
+        "@12-tavern-crowd.jpg"
+      ],
+      "prompt_id": "4e7ec649-7eac-5b5f-880e-0d4486914150",
+      "title": "Equal Shares"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@03-cog-exterior-reference.png",
+        "@04-storm-deck-reference.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@13-Asta-at-helm.png"
+      ],
+      "prompt_id": "ebf65e09-95ae-56ab-bc4c-05d8584aee1b",
+      "title": "Hold Fast"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@03-cog-exterior-reference.png",
+        "@08-Hamburg-alley.png",
+        "@10-city-flight.png",
+        "@14-Hamburg-rooftops.jpg"
+      ],
+      "prompt_id": "7e1e2c4e-4143-5cfa-a7fd-6863be7cee28",
+      "title": "The City Closes"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@15-merchant-gate.png",
+        "@16-merchant-argument.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "6b3d1317-f39e-5415-96d4-9a1e6deff620",
+      "title": "A Respectable Delivery"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "1669ffc0-e0c8-5fe5-9fcc-b6ddc5adabcf",
+      "title": "albert schreye age 50"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "b280d83c-cbd4-5711-84f6-ca284dc412b2",
+      "title": "albrecht age 50"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "88d88572-9725-50ec-b216-d9bb9f03ffb5",
+      "title": "albrecht iv age 13"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "3cacd671-9a5e-525a-92f5-5c37960d784b",
+      "title": "almar age 35"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "9681bab9-3388-5b9d-8998-4bb5f8862ccb",
+      "title": "anna age 34"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "38bd125d-ea82-5b4b-bfa7-ad56a524d696",
+      "title": "bo age 54"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "51ba5f6f-7504-5aaa-8265-12b92272bd43",
+      "title": "bos executor age 55"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "e9d4598c-de51-5c8c-a00c-7ea72db3e938",
+      "title": "duchess sofia age 35"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "9d346a5f-5c01-566e-a987-0661d3559e12",
+      "title": "erik mecklenburg age 30"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "6d57f81b-bb04-56fe-8f12-52cf9169b078",
+      "title": "erik pomerania age 15"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "1603bcc3-2f54-5675-a3b3-564c91d6eaa8",
+      "title": "former merchant clerk age 28"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "db54d8de-f4e3-590e-8a19-f1615caaef37",
+      "title": "godeke michels age 45"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "b1e2aae1-e2d3-5cd3-a04c-b437c94ec5d1",
+      "title": "hanne age 32"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "1d0e1a7a-18ad-58e5-a4f3-453445c9fb66",
+      "title": "henning podebusk age 60"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "ad5d5c03-cbd4-5d81-b841-6c509cf4bd5e",
+      "title": "henning rintelen age 50"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "707b4011-5724-5fb6-a66d-f7f5bc293c30",
+      "title": "henrik westhof age 60"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "2c41414e-8bba-55d7-900f-35963c170c3c",
+      "title": "herman van der halle age 55"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4bb051db-63c9-5873-98fc-16f7855045fe",
+      "title": "ingeborg age 23"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "25ce0539-8564-590b-8f49-7b4307ecb5a0",
+      "title": "johan elder age 65"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "debe98c8-dc88-5695-b66b-fbe609ea4a1f",
+      "title": "johan ii age 28"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "35b94928-fc7d-55de-86f7-e7d3146322a5",
+      "title": "johan iv age 25"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "b2612831-89f6-55b0-a6c9-83467d6aab1c",
+      "title": "johan nyebur age 55"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "image 1"
+      ],
+      "prompt_id": "75ff1e73-22f8-55ba-97f2-d2aec5ac87ff",
+      "title": "klaus age 14"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "image 1"
+      ],
+      "prompt_id": "8b2030f7-6374-5e46-a383-5224df1872ee",
+      "title": "klaus age 29"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "bbec35b5-1762-5fda-8a3b-c006e4ebf81a",
+      "title": "konrad jungingen age 43"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "3003e43f-f8ec-562f-b8e0-1c8540c5fd4f",
+      "title": "letter bearer age 30"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "77898b32-1e8e-5a3f-8fe9-be4ba59a5ed5",
+      "title": "new crewmate age 36"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "a29467bb-0e7a-57ef-85a0-32871d5e50d6",
+      "title": "oluf age 16"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "image 1"
+      ],
+      "prompt_id": "b4a2736d-74b2-59e4-a484-fa7edfa236a8",
+      "title": "oluf age 5"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1"
+      ],
+      "prompt_id": "268c5d56-85e9-523b-9efc-3ab1129e4583",
+      "title": "oluf age 5 v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "0aa8d4e4-1d83-50db-b7b2-a02673fea06c",
+      "title": "Sten Bengtsson"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "77473c02-29be-5275-9e06-da35094a25be",
+      "title": "Ture Bengtsson"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "191213df-5885-541c-86fd-aede8fcbc2b3",
+      "title": "Rudolf, bishop of Schwerin"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "0a65ef33-0964-5ff3-9435-def8d230573e",
+      "title": "Sven Sture"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "98232f9d-4674-5b62-9389-82dbc724ce41",
+      "title": "Valdemar IV Atterdag"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "14340abd-47d1-5639-ad27-2756e3851dea",
+      "title": "The younger dock thief"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "2abab85c-93cb-54a2-981f-a53c9cfe0224",
+      "title": "The girl in the tavern"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "dbb865d4-1327-521d-80d3-3238ee5d0951",
+      "title": "Tavern drinker with the napkin crown"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "04f42076-3856-5256-89c3-b57363a40a3c",
+      "title": "Tavern drinker who questions Klaus"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "6e92d4ea-f632-57cf-ab60-5adb7ce58fd9",
+      "title": "Stockholm grain buyer"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "34306fd9-4417-567f-8e4b-7652cc369d56",
+      "title": "Stockholm dockside household representative"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "0c289547-c6dd-5374-8e28-3e5fed6e6c12",
+      "title": "age 20 c1373"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "5ac40028-1afb-5a70-9312-7b374b4c75a6",
+      "title": "age 47 c1400"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "682bd0bb-653f-5bd8-ac05-fb97e9a95dee",
+      "title": "margaret royal v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "3d7db67e-164f-5806-9450-f81c5649ed20",
+      "title": "Oluf   fresh single bed geometry"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1",
+        "image 2"
+      ],
+      "prompt_id": "b69e52bc-cbbc-5b54-935a-51568e890a21",
+      "title": "oluf bed v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1",
+        "image 2",
+        "image 3"
+      ],
+      "prompt_id": "1d95c5fb-94e6-5288-a26b-7ed02d879623",
+      "title": "agreement closeup"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1",
+        "image 2",
+        "image 3"
+      ],
+      "prompt_id": "e1b0ac9c-d0f8-543d-8fb2-dff4a51a0ea3",
+      "title": "agreement closeup v2"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1",
+        "image 2",
+        "image 3"
+      ],
+      "prompt_id": "91e8a474-5e93-5217-9423-50de9770e5d7",
+      "title": "Anna   tally close up"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "c950b7a8-82f2-54fd-bb6f-366461c92878",
+      "title": "The Hand Unanswered"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "4aae8217-fd0c-5d7c-99fc-33a133b2f475",
+      "title": "The Hand Accepted   Ending"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "9366355f-5ed7-5232-a317-62766a72f096",
+      "title": "The Long Drink"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "018e65fa-3601-5abb-b4f1-ee773a2e343a",
+      "title": "Rim And Eyes"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "2c3f2815-127e-5571-948a-ae2586b5e827",
+      "title": "After The Swallow"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>"
+      ],
+      "prompt_id": "391f4f65-c6d7-51ac-ba7e-95eaf5b41ebb",
+      "title": "The Beaker Lands"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>"
+      ],
+      "prompt_id": "73e83909-1816-5558-935b-52b6634ff0c5",
+      "title": "The Offered Hand"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>"
+      ],
+      "prompt_id": "ab404a9b-d43d-5499-8be7-6424c9ae8d83",
+      "title": "Keep Your Share"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>"
+      ],
+      "prompt_id": "b78aff12-3422-5a89-b95f-6d9e3f0ff42a",
+      "title": "The Door Between Them"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "89c8ac9c-bacc-50be-bbaa-5751ff83cbb3",
+      "title": "Alone With The Way Out"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>"
+      ],
+      "prompt_id": "bb067ddc-dbb3-5a44-9554-2e954b632210",
+      "title": "He Comes Back"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "808519f3-3983-5f0d-aa1f-44c33e2f9749",
+      "title": "The Cup Is Set Aside"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "69ffbb2e-3acf-5569-b9b1-d954c3e955c7",
+      "title": "The First Step Aboard"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>",
+        "<ref_image_3>"
+      ],
+      "prompt_id": "d0354cb1-5ee0-563c-a829-a532cf9bb877",
+      "title": "The Answer Final Frame"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "daa2340b-ecc3-58ae-bcbb-3e857ac24df4",
+      "title": "01 the long drink"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "662689ad-5faa-5b50-903e-55520dc1cd52",
+      "title": "02 rim and eyes"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "f58bac90-b716-502f-8fc9-ce8f10121627",
+      "title": "03 after the swallow"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "a01489df-02fd-57df-b6e7-d5cf3aee9b01",
+      "title": "04 the beaker lands"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "c48d0c62-2022-50bb-8c98-7413c3d8e00e",
+      "title": "05 the offered hand"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "3c84c9cc-9c83-508d-971f-0121f3f0ff91",
+      "title": "06 keep your share"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "3ae8ab80-0a40-5fb5-8040-e80e771a53f7",
+      "title": "07 the door between them"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "b518b992-1f06-5600-8279-e0ed2e69079b",
+      "title": "08 alone with the way out"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "c3912c25-a0a4-56ad-a640-a4893031218f",
+      "title": "09 he comes back"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "6ca7344c-fd57-5b34-a2fc-ee32166c55e3",
+      "title": "10 the cup is set aside"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "27f7fada-19ea-55f5-a737-6572ce9ee7a4",
+      "title": "11 the first step aboard"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "13b230a2-9c52-5d18-ab75-3bb5f895ee6f",
+      "title": "12 the answer final frame"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "0d8cbf03-81d2-51b5-a843-ef4a9d81d44c",
+      "title": "05a the hand unanswered"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "dfd7a836-2cd7-512d-92c5-bae76a747b8a",
+      "title": "10a the hand accepted"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 2",
+        "Image 3",
+        "Image 4",
+        "Image 5",
+        "Image 6",
+        "image 1"
+      ],
+      "prompt_id": "ca85bda3-4737-55bc-ad65-ec765d950c35",
+      "title": "Working Hamburg tavern / revised opening frame"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "d13f4d4a-96e6-53ea-8cb0-918f65489701",
+      "title": "Working Hamburg harbor taproom, 1376 / revised"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "085cf73b-b457-512e-b206-6beb29aa93e8",
+      "title": "hamburg tavern 1376 location"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "image 1"
+      ],
+      "prompt_id": "8dd9aa9d-efa7-5d94-859a-6bdb1a8a852e",
+      "title": "hamburg tavern 1376 props"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "Image 4",
+        "Image 5",
+        "Image 6"
+      ],
+      "prompt_id": "24e9748d-57c2-505b-bcaf-a3a6130a7d63",
+      "title": "opening tavern scene anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 2",
+        "Image 3",
+        "Image 4",
+        "Image 5",
+        "Image 6",
+        "Image 7",
+        "image 1",
+        "image 6"
+      ],
+      "prompt_id": "68ff5f4f-2c02-5e67-8a51-fd5bd52293e0",
+      "title": "The room notices him / four temporal frames of one shot"
+    },
+    {
+      "implicit_image_input": true,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4e0e8647-ca55-51a1-9230-e146b48cebd1",
+      "title": "The room notices him / compact reference retry"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3"
+      ],
+      "prompt_id": "b603b954-a631-578a-a53b-7df9c9d95de9",
+      "title": "albrecht letter anchor"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "image 1"
+      ],
+      "prompt_id": "c19d63fb-7dbc-55e8-b2df-32f355086490",
+      "title": "A useful pair of hands"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "Image 4",
+        "Image 5"
+      ],
+      "prompt_id": "70f1dd04-4e2f-5c6d-bd8b-e2381bd97253",
+      "title": "Who holds the city"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "image 2"
+      ],
+      "prompt_id": "d0514945-9ef3-5fe0-b0a1-294463916293",
+      "title": "The boy from their joke"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "image 2"
+      ],
+      "prompt_id": "d1f1b41d-bba8-5090-9c18-9d0b197549d4",
+      "title": "News in another room"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "image 2",
+        "image 3"
+      ],
+      "prompt_id": "f697235f-3a02-5b58-a58f-59c19985844f",
+      "title": "Authority in her own right"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3"
+      ],
+      "prompt_id": "fe3142fc-f272-512a-bcc9-bbd7c48ee21b",
+      "title": "A king taken alive"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "image 3"
+      ],
+      "prompt_id": "d5f3ff61-b150-5565-802b-124741c86a91",
+      "title": "Someone listens first"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "Image 1",
+        "Image 2",
+        "Image 3",
+        "image 3"
+      ],
+      "prompt_id": "16936e5b-a677-5d7f-a0bf-aa9deb6566ae",
+      "title": "A promise with a stake"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "d3295e67-df59-5539-98f5-0a7a67e8ef3a",
+      "title": "capture yard 1389"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "image 1"
+      ],
+      "prompt_id": "7e2904fe-0bf8-590c-a457-2ed0629eefc4",
+      "title": "cog working deck 1391"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "e871a1e2-7d25-556a-915b-fd2f9f4c991e",
+      "title": "falsterbo sickroom 1387"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "0c5b7946-eace-53f5-a502-d364a67072ce",
+      "title": "lund recognition hall 1387"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "Image 1"
+      ],
+      "prompt_id": "4599e273-a11f-52d7-8978-e4011f119e38",
+      "title": "Stockholm / flour and credit quay"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [
+        "Image 1"
+      ],
+      "prompt_id": "fb943060-d2ff-5a92-a164-32f435743324",
+      "title": "Wismar / grain bargain quay"
+    },
+    {
+      "implicit_image_input": true,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "6828c9b2-ce23-5628-8d4f-55d1d08286df",
+      "title": "Tavern / targeted eyeline correction"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "e7c7e75b-f1b6-539f-8cdc-c93cca70b11c",
+      "title": "Albrecht / letter chamber"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4c2b6df9-d128-5907-8cda-a575494ca945",
+      "title": "Margaret / private news at Ystad"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": false,
+      "positional_or_named_tokens": [],
+      "prompt_id": "b0fdd043-b354-5ede-b8a2-fe275a3e2dca",
+      "title": "Grain, agreements, tally and letter props"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png",
+        "@18-flat-north-sea-coast.png",
+        "@19-lone-cog-in-fog.png.",
+        "@20-tidal-dusk-palette.png"
+      ],
+      "prompt_id": "df9b63e1-e063-58e9-8014-6ea9ffabd37e",
+      "title": "The Coast Before The Story"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png.",
+        "@18-flat-north-sea-coast.png",
+        "@19-lone-cog-in-fog.png",
+        "@20-tidal-dusk-palette.png"
+      ],
+      "prompt_id": "82c151a6-c8c9-5b54-a78e-3b590fc25d5e",
+      "title": "A Mark Becomes A Ship"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@03-cog-exterior-reference.png",
+        "@04-storm-deck-reference.png."
+      ],
+      "prompt_id": "cb617f96-ec4f-53d5-a705-6a31af7ea7f7",
+      "title": "The Man On Deck"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png",
+        "@08-Hamburg-alley.png",
+        "@18-flat-north-sea-coast.png"
+      ],
+      "prompt_id": "1c3e8115-55e2-5a68-9932-eaa18f3fbda7",
+      "title": "Bread In A Sleeve"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@08-Hamburg-alley.png.",
+        "@16-merchant-argument.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "92bafbf5-6198-5000-94ee-48fdbe0f7225",
+      "title": "The Broken Circle"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@07-Hamburg-market.jpg",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "0fd24426-a5ff-5cfe-9356-835e8b819bc0",
+      "title": "An Expensive Fish"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@02-Ilyas-identity.png",
+        "@07-Hamburg-market.jpg",
+        "@09-market-chase.png",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "c9c13293-c05f-5b32-b3b0-eea90faca551",
+      "title": "Ilyas Does The Quiet Part"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@02-Ilyas-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@15-merchant-gate.png.",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "45a57b4b-048f-52bf-b4a6-d094b50037e2",
+      "title": "A Respectable Delivery"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@06-Hinnerk-identity.png.",
+        "@11-tavern-crew.png",
+        "@12-tavern-crowd.jpg."
+      ],
+      "prompt_id": "b0ccf344-6f20-5d31-8966-8c63141ad106",
+      "title": "Same Share"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png.",
+        "@11-tavern-crew.png",
+        "@12-tavern-crowd.jpg."
+      ],
+      "prompt_id": "a939c23f-d943-507f-a291-ba90470eceb9",
+      "title": "Four Bad Ideas"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@08-Hamburg-alley.png.",
+        "@14-Hamburg-rooftops.jpg",
+        "@20-tidal-dusk-palette.png."
+      ],
+      "prompt_id": "a253a8ba-7204-5521-a425-b9dac202d884",
+      "title": "The Other Shore"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@11-tavern-crew.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "b9064f83-79dd-5df6-a0e7-03ed26a6580e",
+      "title": "A Letter In The Accounts"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@08-Hamburg-alley.png.",
+        "@20-tidal-dusk-palette.png"
+      ],
+      "prompt_id": "85ff98e5-491b-547e-be57-3d2b236a0ada",
+      "title": "No Promise Of Possession"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@15-merchant-gate.png.",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "85feb284-4c59-51c2-9bd7-f5277d01fb4f",
+      "title": "An Offer With Names"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@11-tavern-crew.png",
+        "@16-merchant-argument.png"
+      ],
+      "prompt_id": "688a39ca-78c8-558f-b8f8-5e3c14c3965b",
+      "title": "Both Sides Of The Account"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@08-Hamburg-alley.png.",
+        "@17-cargo-chest-detail.png."
+      ],
+      "prompt_id": "a60f4d55-f17d-5878-9480-f28c786f679b",
+      "title": "A Memory In Wax"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@08-Hamburg-alley.png.",
+        "@14-Hamburg-rooftops.jpg",
+        "@20-tidal-dusk-palette.png."
+      ],
+      "prompt_id": "f17cb057-1f43-57e3-bd3c-e2b1505f65eb",
+      "title": "Anna Turns The Paper"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@03-cog-exterior-reference.png.",
+        "@04-storm-deck-reference.png.",
+        "@19-lone-cog-in-fog.png"
+      ],
+      "prompt_id": "7c924088-42e6-5380-a04e-aa136978d333",
+      "title": "The Hunters Answer"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@03-cog-exterior-reference.png.",
+        "@04-storm-deck-reference.png"
+      ],
+      "prompt_id": "7b0427de-7e39-5ecc-a0e9-d5e86c0882b9",
+      "title": "Hold The Rail"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png.",
+        "@04-storm-deck-reference.png",
+        "@05-Asta-identity.png",
+        "@13-Asta-at-helm.png."
+      ],
+      "prompt_id": "585e4fa7-ff4a-579c-b353-413a8c88b57f",
+      "title": "Asta Holds The Course"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png.",
+        "@08-Hamburg-alley.png.",
+        "@09-market-chase.png",
+        "@10-city-flight.png"
+      ],
+      "prompt_id": "a2f4d82e-9411-587e-beef-2920a6d3dbc2",
+      "title": "Hamburg Closes Behind Them"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@05-Asta-identity.png",
+        "@11-tavern-crew.png.",
+        "@12-tavern-crowd.jpg"
+      ],
+      "prompt_id": "bd78cc63-9bd4-5a90-bd6b-f85b1c938c18",
+      "title": "The Purse Comes Back"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png.",
+        "@08-Hamburg-alley.png",
+        "@15-merchant-gate.png",
+        "@16-merchant-argument.png."
+      ],
+      "prompt_id": "a83cb379-b7d0-56b8-b0c5-f942817c8fb1",
+      "title": "Stealing His Own Bargain Back"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png.",
+        "@03-cog-exterior-reference.png.",
+        "@04-storm-deck-reference.png.",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "e0481361-0675-540d-bc19-329ab797f457",
+      "title": "The Cargo Or The Crew \u2014 User Gate"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png",
+        "@11-tavern-crew.png."
+      ],
+      "prompt_id": "5f571b9f-2e67-5ae8-8062-ae934512de52",
+      "title": "The Empty Chair Is Offered"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@11-tavern-crew.png",
+        "@16-merchant-argument.png",
+        "@17-cargo-chest-detail.png"
+      ],
+      "prompt_id": "41513b62-2f04-5f23-9297-8929d10147c7",
+      "title": "The Page We Do Not See"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@01-Klaus-identity.png",
+        "@02-Ilyas-identity.png",
+        "@05-Asta-identity.png",
+        "@06-Hinnerk-identity.png.",
+        "@14-Hamburg-rooftops.jpg."
+      ],
+      "prompt_id": "ca0a4de4-9d3d-5ef4-ab53-942ce9d36157",
+      "title": "The Last Bargain \u2014 User Gate"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "@03-cog-exterior-reference.png",
+        "@19-lone-cog-in-fog.png.",
+        "@20-tidal-dusk-palette.png"
+      ],
+      "prompt_id": "37eb6654-6f6f-57c9-a691-f6c51726ce9d",
+      "title": "Klaus \u2014 The Question Remains"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "a8d8b36b-0f11-5d10-a1c5-f0035f0fb960",
+      "title": "The Storeroom Chest"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "ebf09887-00fe-5d11-a3f0-dd736e8e7518",
+      "title": "The Storeroom Chest"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "55060b16-6c34-5397-8950-a684f472b77c",
+      "title": "The Marsh Berth"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "8792b25b-374c-5ed6-b39c-ad08504536b0",
+      "title": "The Marsh Berth"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>",
+        "<ref_image_2>"
+      ],
+      "prompt_id": "ff2acc43-18a4-59ca-99dc-254587a04cda",
+      "title": "Hamburg From The River"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "5929b1cc-c1e7-588a-98ab-473b5d9154f5",
+      "title": "Hamburg From The River"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "a1ef9f64-4c92-590a-857d-4f19abd36172",
+      "title": "The Market Square"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "6c70a342-7ded-5853-9c33-67d218f55397",
+      "title": "The Market Square"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "d34e5d5c-e21c-549e-8544-4b65e0c0d23a",
+      "title": "The Heavy Beaker"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "a93511da-5ca6-5467-98c6-f194b4da798f",
+      "title": "The Heavy Beaker"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "b0bf3896-a3b2-5e14-8f98-a13b4e39affc",
+      "title": "The Returned Purse"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "c771bd8f-6623-5acd-aa42-14136b84a766",
+      "title": "The Returned Purse"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "1e20e5d2-bf9c-564f-a0e3-3dc5a284dde5",
+      "title": "Oak And Iron"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "42ac169c-f68c-527d-9d65-d80cd4419467",
+      "title": "Oak And Iron"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "d41d3783-2e10-5e12-abcf-dbb350076881",
+      "title": "The Hasp And Ring"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "7806c7c9-8b0a-5069-94b6-4b826ca98bf6",
+      "title": "The Hasp And Ring"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "cf9ecf01-1b98-5a5b-9847-efa61418d841",
+      "title": "Hemp Under Load"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "0572cb8a-a2e8-57b3-84e9-9f33017c0ac2",
+      "title": "Hemp Under Load"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "42c8d572-0d29-54e3-9495-3618e04ebe3d",
+      "title": "The Cog At Her Berth"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "19054f2d-1ab0-59a7-92b2-948ee876681a",
+      "title": "The Cog At Her Berth"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "ae1346bc-22a0-539e-8677-75a5df3dc645",
+      "title": "A Place To Steer"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "1f832f7a-0407-5d96-a99d-8f32ba193a1e",
+      "title": "A Place To Steer"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "da666b83-00f3-53b3-a2f7-9b7f32096215",
+      "title": "The Bow Takes The Water"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "5a0c4282-209d-51dc-b7f0-3f07187920bc",
+      "title": "The Bow Takes The Water"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "5b74d1e2-b0c7-5032-a245-99ece6ddbfd9",
+      "title": "Below The Hatch"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "ce2438a6-20ce-5c77-ab4c-4a952af664c5",
+      "title": "Below The Hatch"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "6b24c6bf-0b9c-5cee-899c-ea75859cacc9",
+      "title": "Eleven In The Fog"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "372b23be-35aa-5418-b0dc-74f28bc6efa1",
+      "title": "Eleven In The Fog"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "dd5c93c7-d3be-547a-9ea6-b618df801f97",
+      "title": "Hamburg From The River"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "82f646e7-db12-51a7-88d4-33ee34c58f1c",
+      "title": "Hamburg From The River"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "3abffe73-116d-5d57-aadf-25fb5e5f56d0",
+      "title": "The Warehouse Waterway"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "f9043b73-00ff-5c2b-b596-f7cb9bf550e0",
+      "title": "The Warehouse Waterway"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "29e0ed80-4184-53a2-b06b-23efe4701ad4",
+      "title": "Before The Market Rush"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "bde236ca-7422-5745-b901-7e0462697b06",
+      "title": "Before The Market Rush"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "8a6cf946-c327-56da-820f-e89d2a89b70d",
+      "title": "A Respectable Entrance"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "a824cc80-1083-513e-b02a-5f95cffcd4de",
+      "title": "A Respectable Entrance"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>"
+      ],
+      "prompt_id": "4473edc0-3195-5241-84b3-141bf470915c",
+      "title": "The Last Light On The Roofs"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4ec95cf2-0cc8-511d-b93a-b57177cea62d",
+      "title": "The Last Light On The Roofs"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "c8a0fc8a-49b2-525f-9ff2-13dcb1a98b39",
+      "title": "Before They Sit Down"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4ca6ea2c-5d52-514c-a05f-9d3bdd29042c",
+      "title": "Before They Sit Down"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "aaa774a8-e7de-5ce9-a5bc-b4ea9bfc931a",
+      "title": "The Store Behind The Door"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "2e7d1ff2-17db-50a8-9a15-009faaa8de28",
+      "title": "The Store Behind The Door"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "699629d3-44ca-52d2-9617-16d357e8550d",
+      "title": "The Quay After Rain"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "7923203d-8d39-5ab8-b5f6-a32e8fd16389",
+      "title": "The Quay After Rain"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "54717243-6a2a-50a8-abe9-8b0eff4aa810",
+      "title": "A Shore Without A City"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "4e15de55-1348-5547-b9db-fd8df37d6160",
+      "title": "A Shore Without A City"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Image",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [
+        "<ref_image_0>",
+        "<ref_image_1>"
+      ],
+      "prompt_id": "e6c0a5a9-9f67-5c0f-b27d-776fa14d1442",
+      "title": "The Reed Channel"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "d12fe0a6-5a47-5853-a3f2-74080f552561",
+      "title": "The Reed Channel"
+    },
+    {
+      "implicit_image_input": false,
+      "kind": "Video",
+      "metadata_needs_references": true,
+      "positional_or_named_tokens": [],
+      "prompt_id": "cd73c1df-7397-53c4-91b1-cb15ed61d49b",
+      "title": "Gateway And Porter"
+    }
+  ],
+  "warning": "Archive audit, not an executable batch. Reference tokens and implicit editing language are conservative input warnings; needs_references metadata alone does not establish attached images. Current-cut resolution is in dependencies.json."
+}

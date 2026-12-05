@@ -1,0 +1,192 @@
+{
+  "shots": [
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 20
+      },
+      "key": "AU01",
+      "shot_id": "f4afb56d-679c-5a32-a698-7222cb34a7aa",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-max",
+        "resolution": "hd",
+        "seconds": 19
+      },
+      "key": "AU02",
+      "shot_id": "8a8f2ae9-589e-55c8-8b9c-8c26caced5f5",
+      "use_anchor": false
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 17
+      },
+      "key": "AU03",
+      "shot_id": "cab6da62-5e8c-5694-8248-f2f5c1bd95f4",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 17
+      },
+      "key": "AU04",
+      "shot_id": "37ef62aa-46ad-5d32-ba26-2d00c7249fa4",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 17
+      },
+      "key": "AU05",
+      "shot_id": "cce00101-5bee-5d2a-a577-7334a6b82787",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 14
+      },
+      "key": "AU06",
+      "shot_id": "fda2b9d5-739a-54ba-a9f9-b12ce1935be4",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 8
+      },
+      "key": "AU07A",
+      "shot_id": "849b602d-d5d0-5405-8c16-6c40a8df3018",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 8
+      },
+      "key": "AU07B",
+      "shot_id": "edb83481-527a-505d-9c53-70243506bc70",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 10
+      },
+      "key": "AU08",
+      "shot_id": "3b6365f2-3621-5936-9717-6ebae006348b",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 10
+      },
+      "key": "AU09",
+      "shot_id": "fc99b8c8-8111-5a5f-b66f-66d880f022a4",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 20
+      },
+      "key": "AU10",
+      "shot_id": "8fc7af2b-b777-5279-aa4e-2009489f4e02",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 5
+      },
+      "key": "AGREEMENT",
+      "shot_id": "0e6a2cf1-bd79-5725-9f90-0f559df9b4d1",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 11
+      },
+      "key": "AU11",
+      "shot_id": "17f67228-d2ba-58df-a1a7-1761e9bff76b",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-max",
+        "resolution": "hd",
+        "seconds": 17
+      },
+      "key": "AU12",
+      "shot_id": "0b9c429f-546f-5270-bfb9-e7d1a47f26e2",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-video",
+        "resolution": "hd",
+        "seconds": 5
+      },
+      "key": "TALLY",
+      "shot_id": "91ba6923-6eac-5b51-b9b3-3eda28fe93c6",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-max",
+        "resolution": "hd",
+        "seconds": 16
+      },
+      "key": "AU13",
+      "shot_id": "ae1d2342-912d-5f50-a60a-db5f866ebd7a",
+      "use_anchor": true
+    },
+    {
+      "generation": {
+        "aspect_ratio": "16:9",
+        "model": "flux-3-omni",
+        "resolution": "hd",
+        "seconds": 5
+      },
+      "key": "TITLE",
+      "shot_id": "03d9b11a-85e2-5a4a-936e-3581841ebabb",
+      "use_anchor": false
+    }
+  ],
+  "warning": "Historical settings are provenance only. Current Full/Max may refuse required concept appearances. The portable shot preset is Omni; verify the current provider contract and frozen inputs."
+}
