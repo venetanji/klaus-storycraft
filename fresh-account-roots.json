@@ -1,0 +1,1021 @@
+{
+  "canonical_v2_source_sha256": "8ae4dd422c0b1779fdf9275320b5a287616461e0c639f44a9bafbe6f4cd02a06",
+  "format": "klaus-fresh-account-root-evidence",
+  "immutable_portable_inputs_sha256": {
+    "Klaus-Trailer-v2-prompts.storycraft.json": "8d143e67f3e680c47e389146202150f1e66cb292f65c70edd7636934cdb08d07",
+    "dependencies.json": "e39f47dc7651ff662da1cb971fc7ee23025b2d35c4a9663fd78cd966ce427845",
+    "editorial.json": "a60006ef78a26e1186df66567f3d5105100ecb7d5325ef88a54c6f39962a3f0b",
+    "historical-generation.json": "362a522baf3717db5d9666f6b6eabe9b1c72471278ea6e9397e6b0632eb6ebc6",
+    "library-lookup-hints.json": "0d3c67698a61b173c3bc52b936a31ce51e46467f7d0e3aec08fff3bdaee6346d",
+    "lineage.json": "573e33914492af6c8985313b7dd245b0cad247630062ba0a9693da91a692a09f",
+    "prompt-integrity.json": "23a32bb0ae287d86c96d436c23965a5abe655ddaf19a1dd78a73705446c65ce3",
+    "source-prompt-dependencies.json": "b57c10c06615ed427dc985414c846cf6a5381a22474420bf490f9b51f1269e43"
+  },
+  "known_outputs": {
+    "beaker-drinking-scene": {
+      "bytes": 1617098,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "path": "media/klaus-moods-20261201/generated/klaus_moods_action-10-beaker_00001_.png",
+      "sha256": "1c2896d067281c8c293b77e053edc26d094293e1320892b1c44e41e37f69c282"
+    },
+    "cog-batch-exterior": {
+      "bytes": 1638424,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "path": "media/klaus/Batch-Upload/03-cog-exterior-reference.png",
+      "sha256": "c82fc98068c0b6bafa55048d6113623b44fd7175fe6dd5840454b39821fe7c1f"
+    },
+    "hamburg-alley": {
+      "bytes": 1744042,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "path": "media/klaus/Batch-Upload/08-Hamburg-alley.png",
+      "sha256": "3e34dccf19be8d038cb3b691f556bc2c081425617aa8e5d6c66741bf1139839f"
+    },
+    "hamburg-iron-salt": {
+      "bytes": 1751056,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "path": "media/klaus-moods-20261201/generated/klaus_moods_01-iron-and-salt-hamburg_00001_.png",
+      "sha256": "8b9907a97d1821cbd011b4bd24688915c1afafef3b3fb5b273d1ac10417b45df"
+    },
+    "hamburg-waterfront": {
+      "bytes": 1618476,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "path": "media/klaus-moods-20261201/generated/klaus_moods_anchor-hamburg_00001_.png",
+      "sha256": "5b23e89c7d298b63f3b0ea3aacfffd445ef5ffdceed0182ca29fc2e145d44544"
+    },
+    "klaus-4k": {
+      "bytes": 14278279,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "path": "media/klaus-resolution-limit-20261201/native/flux_int8_3840x2160_00001_.png",
+      "sha256": "0956576fa2d0695e8df87d2a567df23661d27d500928c0bc404d8dde1bbb0dea"
+    },
+    "klaus-action02": {
+      "bytes": 1557849,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "path": "media/klaus-moods-20261201/generated/klaus_moods_action-02-klaus_00001_.png",
+      "sha256": "24beb76648fcb4ce583f9d3252f8fbc8f844281fd0074a6ee471af57621b8d60"
+    },
+    "klaus-batch-identity": {
+      "bytes": 1747089,
+      "dimensions": [
+        1024,
+        1005
+      ],
+      "path": "media/klaus/Batch-Upload/01-Klaus-identity.png",
+      "sha256": "690c88280ece5e0d99badec85066b6a016cf4318c1528a6b04615769cbd9a2a3"
+    },
+    "klaus-ensemble": {
+      "bytes": 1628343,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "path": "media/klaus-moods-20261201/generated/klaus_moods_anchor-crew_00001_.png",
+      "sha256": "e004d2bc1664ee7b859943e0645100c56bdb859c1d0a1a9c7ef8cfdd7a7ac545"
+    },
+    "klaus-eyes": {
+      "bytes": 58601,
+      "dimensions": [
+        190,
+        160
+      ],
+      "path": "media/klaus-moods-20261201/references/klaus-eyes.png",
+      "sha256": "c66ba3a9e6816d6cd9ce90b7b22a6d3cb66c4e6fefe787b64503367ac233482a"
+    },
+    "klaus-original-casting": {
+      "bytes": 1720036,
+      "dimensions": [
+        896,
+        1152
+      ],
+      "path": "media/klaus-lookdev-20261201/generated/klaus_20261201_01-peoples-captain_00001_.png",
+      "sha256": "34a44d05834fc6ad66bcdb58af7f5cd90c572d5322fbd8bd7e97448ed12b80b7"
+    }
+  },
+  "local_derivations": [
+    {
+      "crop_half_open": [
+        165,
+        45,
+        355,
+        205
+      ],
+      "id": "derived:klaus-upper-eye-crop",
+      "in_memory_reproduction": {
+        "bytes": 58601,
+        "matches_retained_file": true,
+        "sha256": "c66ba3a9e6816d6cd9ce90b7b22a6d3cb66c4e6fefe787b64503367ac233482a"
+      },
+      "output": "klaus-eyes",
+      "source_output": "klaus-ensemble",
+      "source_script": "media/klaus-moods-20261201/author-action-pass.py"
+    },
+    {
+      "description": "Use the existing comparison preparation: resize the 16:9 source to 1920x1080, then extend its top/bottom rows by four pixels each. Do not substitute a new identity image.",
+      "id": "derived:action02-1920x1088-reference",
+      "reference_sha256": "84d72f1cb4f6b36967f6ffb29083426153a83c4edc593e1a0333284ef0e54877",
+      "source_output": "klaus-action02",
+      "source_script": "media/klaus-model-comparison-20261201/prepare-comparison.py"
+    },
+    {
+      "crop_half_open": [
+        800,
+        0,
+        3000,
+        2160
+      ],
+      "id": "derived:klaus-batch-identity",
+      "in_memory_reproduction": {
+        "bytes": 1747089,
+        "dimensions": [
+          1024,
+          1005
+        ],
+        "matches_retained_file": true,
+        "sha256": "690c88280ece5e0d99badec85066b6a016cf4318c1528a6b04615769cbd9a2a3"
+      },
+      "output": "klaus-batch-identity",
+      "resize": "ImageOps.contain to 1024x1024, existing default bicubic; PNG encoding",
+      "source_output": "klaus-4k",
+      "source_script": "media/klaus-beta-scene-refs-20261201/run-anchors.py"
+    },
+    {
+      "crop_half_open": [
+        475,
+        135,
+        870,
+        570
+      ],
+      "id": "derived:action10-beaker-object-crop",
+      "role": "Existing object-only crop supplies World Round beaker.png; this proves that branch only, not the later BFL tavern-props upload binding.",
+      "source_manifest": "media/klaus/World-Round-20261202/references.json",
+      "source_output": "beaker-drinking-scene"
+    }
+  ],
+  "media_included": false,
+  "network_calls": 0,
+  "new_generation_authorized": false,
+  "prompts": [
+    {
+      "actual_saved_graph_prompt": {
+        "json_pointer": "/3/inputs/text",
+        "matches_verbatim": true,
+        "source": "media/klaus-lookdev-20261201/batch-graph.json"
+      },
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "klaus-peoples-captain",
+      "image_inputs_in_order": [
+        "public:bocksten-garment-crop",
+        "public:bremen-cog-timber-crop"
+      ],
+      "text": "A full-colour, photoreal live-action costume and casting still for an original film about Klaus Stortebeker, on a working Hanseatic cog in the Baltic around 1395. A single adult man is shown from his head to just below his knees, standing relaxed with one hand resting naturally on a broad wooden rail. His face is clearly visible and sharply focused, with believable skin pores and a restrained human expression. His clothes use the practical hand-sewn wool tunic, separate draped hood and shoulder cape construction visible in <ref_image_0>, fitted to a living working seaman; that reference supplies the construction and drape only. The ship's massive oak planks, exposed frames and simple working rail are informed by <ref_image_1>, shown as a complete, maintained working vessel outdoors, with tarred hemp ropes and a square sail softly out of focus behind him. Cool overcast North Sea daylight, a small warm reflected light across the face, subtle sea haze, natural muted colour, tactile wool and wet timber. The composition is a single uninterrupted vertical production photograph, camera at chest height, 50mm lens, face and clothing legible together. The character has an original invented face. The final environment is an open-air working ship at sea.\n\nKlaus is a lean man of about 33 with a long expressive face, a slightly crooked narrow nose, clear grey-green eyes, short untidy auburn hair and a compact reddish beard. He has a quick, warm, slightly dangerous half-smile, and looks just off camera as if listening to a crewmate. He wears a faded madder-red wool tunic, an undyed oatmeal wool hood folded back around his shoulders and a short charcoal shoulder cape. A narrow plain brown leather belt holds a small practical pouch. His hands look capable and worked. His presence suggests an intelligent, generous captain whose charm can become defiance.",
+      "text_sha256": "f60982867577c857022c19a52329a958a0db4cd39cd19535052d2913ebafce19",
+      "verbatim_source": {
+        "json_pointer": "/variants/0/prompt",
+        "source": "media/klaus-lookdev-20261201/lookdev-manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "actual_saved_graph_prompt": {
+        "json_pointer": "/26/inputs/text",
+        "matches_verbatim": true,
+        "source": "media/klaus-moods-20261201/anchors/batch-graph.json"
+      },
+      "completed_execution": {
+        "completed": true,
+        "phase": "anchors",
+        "source": "media/klaus-moods-20261201/verified-history.json",
+        "status": "success"
+      },
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "klaus-ensemble",
+      "image_inputs_in_order": [
+        "output:klaus-peoples-captain",
+        "public:bremen-cog-timber-crop",
+        "public:bocksten-garment-crop"
+      ],
+      "text": "Four adult pirate crewmates share a private joke on the broad deck of a working Hanseatic cog around 1395, in a candid medium-wide ensemble shot. Two stand and two lean naturally against the heavy oak rail, at slightly different depths; all four faces are visible and distinct. Asta has just made a dry remark, Hinnerk tries to suppress a grin, Ilyas looks at her with amused disbelief, and Klaus is openly laughing. This is companionable human humour inside a real working ship. <ref_image_1> informs broad oak planks and heavy ship construction; <ref_image_2> informs practical tunic and draped hood construction. Soft cloudy daylight and a small warm bounce preserve natural skin colour. 40mm lens at chest height, enough depth of field for every face, full torsos and naturally resting hands visible. The four fictional adult pirates are Klaus, the lean auburn-haired captain with a compact red beard, crooked narrow nose and madder-red wool tunic from <ref_image_0>; Asta, a tall strong forty-year-old woman with a long freckled face, dark hair braided tightly back, a charcoal wool tunic and ochre hood; Hinnerk, a stocky fifty-year-old man with a broad flat nose, silver-streaked black beard, thinning hair and patched dark green wool; and Ilyas, a lean thirty-year-old man with warm brown skin, a shaved head, close black beard, thoughtful dark eyes and an indigo wool hood. Each has an original invented face, practical layered late-medieval clothes and an individual silhouette. Their ease with one another suggests a mischievous, fiercely loyal working crew. Klaus is one member of this group. A single uninterrupted widescreen live-action production photograph for an original Klaus Stortebeker adventure set around 1395. Physically convincing scale, weather, water and gravity; restrained photographic detail, natural imperfect materials. The picture fills the entire 16:9 canvas. The world uses late-medieval oak cogs with one central mast, one square flax sail, a high sterncastle, simple stern rudder and tarred hemp rigging. Everyday wool, linen, leather, brick and oak, with modest practical ornament.",
+      "text_sha256": "87e644de69bf39c7c99eafe24180380d6b3ceb94225ce15c1816de39d5d34b29",
+      "verbatim_source": {
+        "json_pointer": "/jobs/3/effective_caption",
+        "source": "media/klaus-moods-20261201/manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "actual_saved_graph_prompt": {
+        "json_pointer": "/12/inputs/text",
+        "matches_verbatim": true,
+        "source": "media/klaus-moods-20261201/action-storm/batch-graph.json"
+      },
+      "completed_execution": {
+        "completed": true,
+        "phase": "action-storm",
+        "source": "media/klaus-moods-20261201/verified-history.json",
+        "status": "success"
+      },
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "klaus-storm-expression",
+      "image_inputs_in_order": [
+        "derived:klaus-upper-eye-crop"
+      ],
+      "text": "Extreme close-up of Klaus's rain-soaked face during a North Sea storm. Use <ref_image_0> only for his auburn hair, eye shape, nose and identity. His mouth is firmly closed with lips compressed, jaw clenched, brows drawn down and forehead deeply creased; eyes locked in fierce concentration at something off-frame left. His compact red beard is soaked, hair plastered to his brow, rain crosses his face. Only his head, throat and the top of his madder-red tunic are in frame, blurred dark sailcloth behind. Camera very close at eye level,85mm lens, dramatic silver side light, fear held under control. This is an intense new performance and a fresh head angle. An expressive live-action movie keyframe around1395, original fictional adult pirates, single full-frame 16:9 photograph, a moment caught in the middle of a clear physical action. Candid unposed bodies, believable weight and contact, readable foreground action with people at different depths. Late-medieval Hanseatic setting, simple wool hoods and tunics, oak cogs with one central mast and square flax sail, hemp rigging, swords, crossbows and grappling hooks. The emotion is visible in eyes, mouths, hands and shoulders.",
+      "text_sha256": "eb95533e687cf0db2619eb5f809e529cd9c79dbfe7fd05f0c885b818d8c22dfe",
+      "verbatim_source": {
+        "json_pointer": "/jobs/1/effective_caption",
+        "source": "media/klaus-moods-20261201/action-manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "klaus-photographic-4k",
+      "image_inputs_in_order": [
+        "derived:action02-1920x1088-reference"
+      ],
+      "text": "Change only the rendering of skin, cloth, timber, water and light in image 1 to convincing live-action film photography: natural weathered skin with fine pores, damp specular highlights, visibly woven wool, irregular oak grain and physically plausible reflected light. Keep the same people, faces, expressions, poses, action, clothing colours, objects, camera viewpoint and composition. Retain the story moment described here: Extreme close-up of Klaus's rain-soaked face during a North Sea storm. His mouth is firmly closed with lips compressed, jaw clenched, brows drawn down and forehead deeply creased; eyes locked in fierce concentration at something off-frame left. His compact red beard is soaked, hair plastered to his brow, rain crosses his face. Only his head, throat and the top of his madder-red tunic are in frame, blurred dark sailcloth behind. Camera very close at eye level,85mm lens, dramatic silver side light, fear held under control. This is an intense new performance and a fresh head angle. An expressive live-action movie keyframe around1395, original fictional adult pirates, single full-frame 16:9 photograph, a moment caught in the middle of a clear physical action. Candid unposed bodies, believable weight and contact, readable foreground action with people at different depths. Late-medieval Hanseatic setting, simple wool hoods and tunics, oak cogs with one central mast and square flax sail, hemp rigging, swords, crossbows and grappling hooks. The emotion is visible in eyes, mouths, hands and shoulders.",
+      "text_sha256": "d8f1158d307dc1a3e60157b60d21292e3d9ff835e73e13c06a9a1ea45e548243",
+      "verbatim_source": {
+        "json_pointer": "/cases/0/prompt",
+        "source": "media/klaus-model-comparison-20261201/manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "actual_saved_graph_prompt": {
+        "json_pointer": "/3/inputs/text",
+        "matches_verbatim": true,
+        "source": "media/klaus-moods-20261201/hero-ships/batch-graph.json"
+      },
+      "completed_execution": {
+        "completed": true,
+        "phase": "hero-ships",
+        "source": "media/klaus-moods-20261201/verified-history.json",
+        "status": "success"
+      },
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "cog-waterline",
+      "image_inputs_in_order": [
+        "public:bremen-cog-timber-crop"
+      ],
+      "text": "A full-sized working Hanseatic cargo cog around1395 viewed very low from a separate small tender floating on open sea. Use <ref_image_0> for heavy oak plank construction. The high rounded bow towers above the foreground water at right, and the high squared sterncastle recedes left. Show one central mast and one big cream square flax sail. The broad hull displaces green water with a convincing continuous waterline; a few ordinary adult sailors in wool at the rail give clear scale. Tarred hemp ropes, repaired sail panels, wet hull and natural spray. Silver side light beneath a black rain cloud, a physical 50mm photograph, danger and mass rather than fantasy ornament. A full-frame 16:9 live-action film still of an original maritime adventure around1395. Photographic materials, plausible human scale and period oak/brick/wool details. Hanseatic cogs have a single central mast, one square flax sail, high sterncastle, broad deep oak hull and simple stern rudder. This is an original imagined period world.",
+      "text_sha256": "8ab1dd359820040172e8e022a79f85ab2359b8011665c8e73e1c427ac8dc6d39",
+      "verbatim_source": {
+        "json_pointer": "/jobs/4/effective_caption",
+        "source": "media/klaus-moods-20261201/hero-manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "actual_saved_graph_prompt": {
+        "json_pointer": "/11/inputs/text",
+        "matches_verbatim": true,
+        "source": "media/klaus-moods-20261201/action-tavern/batch-graph.json"
+      },
+      "completed_execution": {
+        "completed": true,
+        "phase": "action-tavern",
+        "source": "media/klaus-moods-20261201/verified-history.json",
+        "status": "success"
+      },
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "beaker-drinking-source",
+      "image_inputs_in_order": [
+        "derived:klaus-upper-eye-crop"
+      ],
+      "text": "A tight side-on action still of adult Klaus drinking deeply from an unusually large plain pewter beaker in a crowded medieval dock tavern. <ref_image_0> supplies his auburn hair, eyes and nose only. He tilts his head and beaker back with eyes closed and forehead creased in effort; the metal rim covers his mouth completely. One hand grips the handle, the other steadies the heavy vessel, shoulders tense inside a faded red wool tunic. Behind him fifteen adult sailors crowd rough tables, a few cheer with open mouths, others keep drinking or look unimpressed. 50mm lens, close camera at table height, warm raking firelight and cool window fill, sweat, wool and rough timber. A bold living moment rather than a portrait. An expressive live-action movie keyframe around1395, original fictional adult pirates, single full-frame 16:9 photograph, a moment caught in the middle of a clear physical action. Candid unposed bodies, believable weight and contact, readable foreground action with people at different depths. Late-medieval Hanseatic setting, simple wool hoods and tunics, oak cogs with one central mast and square flax sail, hemp rigging, swords, crossbows and grappling hooks. The emotion is visible in eyes, mouths, hands and shoulders.",
+      "text_sha256": "846f49afaf74d0c35b9798f80e3fb718faedb649c62f519a56dcb436313cb328",
+      "verbatim_source": {
+        "json_pointer": "/jobs/9/effective_caption",
+        "source": "media/klaus-moods-20261201/action-manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "beaker-object-study",
+      "image_inputs_in_order": [
+        "derived:action10-beaker-object-crop"
+      ],
+      "text": "REFERENCE ROLES: <ref_image_0> fixes only the oversized worn pewter beaker: its broad cylindrical body, handle and scratched dull metal.\n\nAn intimate low three-quarter object study of the familiar oversized pewter beaker resting firmly on an uneven oak tavern table. Its whole handle and circular base are visible; the cup fills the left two thirds of the frame. A thin wet beer ring and two droplets catch cool window light. The far end of the empty tabletop falls into amber candle blur. The vessel has real thickness, dents and mass. Nobody touches it; there are no hands or people. 65mm lens, practical shallow focus.\n\nOne full-frame 16:9 live-action cinematic still for the established original maritime adventure near Hamburg around 1395. Natural photographic scale, rough oak, tarred hemp, practical wool, uneven brick and clay tile. An imagined late-medieval production world, not a claim of exact historical reconstruction. The reference supplies only the stated object or material vocabulary; create the new specified camera angle and composition. Keep all present-day buildings, cranes, engines, electric lights, modern typography, fantasy ornament and publicity poses outside this scene. One continuous photograph with no collage, diagram, captions or watermark.",
+      "text_sha256": "4103903fc6796f0b75d19ae5057cd0e4b07375054edc11082830ccb8e82ecabd",
+      "verbatim_source": {
+        "json_pointer": "/jobs/0/prompt",
+        "source": "media/klaus/World-Round-20261202/manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "actual_saved_graph_prompt": {
+        "json_pointer": "/12/inputs/text",
+        "matches_verbatim": true,
+        "source": "media/klaus-moods-20261201/hero-world/batch-graph.json"
+      },
+      "completed_execution": {
+        "completed": true,
+        "phase": "hero-world",
+        "source": "media/klaus-moods-20261201/verified-history.json",
+        "status": "success"
+      },
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "hamburg-alley-materials-candidate",
+      "image_inputs_in_order": [
+        "public:lubeck-materials-photo"
+      ],
+      "text": "A rain-soaked narrow Hamburg alley around1395, viewed from within a dark merchant gateway toward a bright busy harbour at its far end. Use <ref_image_0> solely for regional brick and tile textures. The camera is at the height of an adult walking through the street, 40mm lens. Tall imperfect brick walls crowd the left, a low timber tavern and hanging unlettered wooden beaker sign crowd the right; narrow worn planks bridge puddles. Small adult figures in wool hoods move cloth bales, a cart wheel cuts through mud. A square sail and single mast are visible at the far opening. Cool pewter daylight against warm candle-lit windows, wet red brick, a rich dangerous city with room for comic theft. A full-frame 16:9 live-action film still of an original maritime adventure around1395. Photographic materials, plausible human scale and period oak/brick/wool details. Hanseatic cogs have a single central mast, one square flax sail, high sterncastle, broad deep oak hull and simple stern rudder. This is an original imagined period world.",
+      "text_sha256": "50f6f039fcd3fe76f5f008e46acdbd667bb769f54c8e515de4f165c77e256e84",
+      "verbatim_source": {
+        "json_pointer": "/jobs/1/effective_caption",
+        "source": "media/klaus-moods-20261201/hero-manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "actual_saved_graph_prompt": {
+        "json_pointer": "/12/inputs/text",
+        "matches_verbatim": true,
+        "source": "media/klaus-moods-20261201/anchors/batch-graph.json"
+      },
+      "completed_execution": {
+        "completed": true,
+        "phase": "anchors",
+        "source": "media/klaus-moods-20261201/verified-history.json",
+        "status": "success"
+      },
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "hamburg-waterfront-master-candidate",
+      "image_inputs_in_order": [
+        "public:lubeck-materials-photo",
+        "public:bremen-cog-timber-crop"
+      ],
+      "text": "A convincing imagined reconstruction of Hamburg's working Elbe harbour around 1395, seen from a low wooden landing with a mooring post in the left foreground. <ref_image_0> supplies only the Hanseatic brick Gothic material and steep gabled roof vocabulary of Lubeck, a regional comparator. The resulting city is an invented period Hamburg, not a copy of the modern photo. Narrow red-brick merchant warehouses and small timber houses line muddy tidal quays; one brick church tower rises inland. Three oak cogs with square sails furled alongside their spars lie at different depths, using <ref_image_1> for hull construction. Quay porters handle barrels and cloth bales. A broad wet shipping channel leads into the frame. Early morning diffuse daylight, real brick reds, wool browns and grey-green water. 35mm camera at human eye height. A single uninterrupted widescreen live-action production photograph for an original Klaus Stortebeker adventure set around 1395. Physically convincing scale, weather, water and gravity; restrained photographic detail, natural imperfect materials. The picture fills the entire 16:9 canvas. The world uses late-medieval oak cogs with one central mast, one square flax sail, a high sterncastle, simple stern rudder and tarred hemp rigging. Everyday wool, linen, leather, brick and oak, with modest practical ornament.",
+      "text_sha256": "245b0327944a7d68b4d25878b6b98a0961b8dc62b714f17196c00d92cd9860ef",
+      "verbatim_source": {
+        "json_pointer": "/jobs/1/effective_caption",
+        "source": "media/klaus-moods-20261201/manifest.json"
+      },
+      "zero_image_ready": false
+    },
+    {
+      "actual_saved_graph_prompt": {
+        "json_pointer": "/3/inputs/text",
+        "matches_verbatim": true,
+        "source": "media/klaus-moods-20261201/01-iron-and-salt/batch-graph.json"
+      },
+      "completed_execution": {
+        "completed": true,
+        "phase": "01-iron-and-salt",
+        "source": "media/klaus-moods-20261201/verified-history.json",
+        "status": "success"
+      },
+      "current_Studio_reexecution_qualified": false,
+      "historical_model": "FLUX 3 Image Klein distilled INT8",
+      "id": "hamburg-iron-and-salt-candidate",
+      "image_inputs_in_order": [
+        "output:hamburg-waterfront-master-candidate"
+      ],
+      "text": "Relight and reweather the period location in <ref_image_0> for this complete scene. Retain the recognisable coastline or city, the camera position, the main ship hulls, the horizon and the foreground layout of the reference. Maintain the same late-medieval place and objects, with convincing tide and depth. The light is a hard silver break in a low winter storm, with slate-blue cloud, steel-green water, wet dark earth and restrained rust-red accents. Strong directional overcast side light, deep but legible shadows, fine rain carried almost horizontally by the wind. Real cold daylight retains subtle living colours. The emotional tone is danger, courage and salt. A single uninterrupted widescreen live-action production photograph for an original Klaus Stortebeker adventure set around 1395. Physically convincing scale, weather, water and gravity; restrained photographic detail, natural imperfect materials. The picture fills the entire 16:9 canvas. The world uses late-medieval oak cogs with one central mast, one square flax sail, a high sterncastle, simple stern rudder and tarred hemp rigging. Everyday wool, linen, leather, brick and oak, with modest practical ornament.",
+      "text_sha256": "6a27a448cf0eaa96ff3a3d5e9120ce049aeda3da81ba3ab3b2a173a8ae430af1",
+      "verbatim_source": {
+        "json_pointer": "/jobs/5/effective_caption",
+        "source": "media/klaus-moods-20261201/manifest.json"
+      },
+      "zero_image_ready": false
+    }
+  ],
+  "provider_calls": 0,
+  "public_inputs": [
+    {
+      "author": "Hallands kulturhistoriska museum",
+      "availability_in_fresh_account": "not attached; requires separately obtaining the licensed source and matching original/crop hashes",
+      "crop": {
+        "box_half_open": [
+          80,
+          70,
+          1060,
+          690
+        ],
+        "bytes": 639857,
+        "role": "Garment silhouette, hood/cape/tunic construction only; photograph crop, not a face or colour reference.",
+        "sha256": "baf70fd41544833b02f350baac428e46dec01485ba30d94427d692c795099067"
+      },
+      "id": "public:bocksten-garment-crop",
+      "input_kind": "photograph_crop_not_generated_identity",
+      "license_id": "CC BY-SA 4.0",
+      "license_page": {
+        "host": "creativecommons.org",
+        "page_path": "/licenses/by-sa/4.0/"
+      },
+      "local_availability": "original and crop retained locally; no bytes included or newly downloaded",
+      "original": {
+        "bytes": 640419,
+        "dimensions": [
+          1096,
+          848
+        ],
+        "filename": "bocksten-clothing.jpg",
+        "sha256": "2ba3e0659ae204d9cfa5084a099662afa648b923c32e10a69bbfa7dc18773629"
+      },
+      "rights_note": "Retain the recorded author, source page and CC BY-SA 4.0 attribution/share-alike notice; programme terms remain separate. The garment crop excludes the face reconstruction.",
+      "source": "media/klaus-lookdev-20261201/references/sources.json",
+      "source_page": {
+        "host": "commons.wikimedia.org",
+        "page_path": "/wiki/File:The_Bocksten_man_clothing.jpg"
+      }
+    },
+    {
+      "author": "Olga Ernst",
+      "availability_in_fresh_account": "not attached; requires separately obtaining the licensed source and matching original/crop hashes",
+      "crop": {
+        "box_half_open": [
+          80,
+          250,
+          1700,
+          1160
+        ],
+        "bytes": 2945661,
+        "role": "Hanseatic cog timberwork, hull/deck construction only; cropped museum photograph, not a final location or lighting reference.",
+        "sha256": "e3a6e6b4b2b23652bdca46d2d25641310057747650d3816df610fdbb1f01f1e3"
+      },
+      "id": "public:bremen-cog-timber-crop",
+      "input_kind": "photograph_crop_not_generated_identity",
+      "license_id": "CC BY-SA 4.0",
+      "license_page": {
+        "host": "creativecommons.org",
+        "page_path": "/licenses/by-sa/4.0/"
+      },
+      "local_availability": "original and crop retained locally; no bytes included or newly downloaded",
+      "original": {
+        "bytes": 752897,
+        "dimensions": [
+          1920,
+          1272
+        ],
+        "filename": "bremen-cog-1380.jpg",
+        "sha256": "daf64db45ed8f475cae4afc5d0ed088a6086a26aa96c6b3bf2465da69c785d7b"
+      },
+      "rights_note": "Retain the recorded author, source page and CC BY-SA 4.0 attribution/share-alike notice; programme terms remain separate. The crop supplies timber/construction evidence, not a final location or lighting reference.",
+      "source": "media/klaus-lookdev-20261201/references/sources.json",
+      "source_page": {
+        "host": "commons.wikimedia.org",
+        "page_path": "/wiki/File:Bremer_Kogge_(Schiff_1380),_Bremerhaven.jpg"
+      }
+    },
+    {
+      "author": "Oleg Dejan",
+      "availability_in_fresh_account": "not attached; requires separately obtaining this licensed photograph and matching its hash",
+      "id": "public:lubeck-materials-photo",
+      "input_kind": "modern_photograph_materials_only",
+      "license_id": "CC BY 3.0",
+      "license_page": {
+        "host": "creativecommons.org",
+        "page_path": "/licenses/by/3.0/"
+      },
+      "local_availability": "retained locally; no bytes included or newly downloaded",
+      "original": {
+        "bytes": 608036,
+        "filename": "harbour.jpg",
+        "sha256": "dcd5ec3e551b97904e4fddb3d7fd4878eddb5a43fa794502b8f9e6759de280b2"
+      },
+      "rights_note": "Retain author/source/CC BY 3.0 attribution. This modern Lubeck photo is a regional material comparator, not medieval Hamburg geography.",
+      "role": "Geography/material reference; modern buildings and infrastructure are not period evidence.",
+      "source": "media/klaus-moods-20261201/references/sources.json",
+      "source_page": {
+        "host": "commons.wikimedia.org",
+        "page_path": "/wiki/File:L%C3%BCbeck_-_panoramio.jpg"
+      }
+    }
+  ],
+  "roots": [
+    {
+      "accepted_authored_prompt_ids": [
+        "klaus-peoples-captain",
+        "klaus-ensemble",
+        "klaus-storm-expression",
+        "klaus-photographic-4k"
+      ],
+      "accepted_use_evidence": [
+        {
+          "json_pointer": "/user_selection",
+          "scope": "Explicit user choice of native4K source, not acceptance of every speculative early casting variant.",
+          "source": "media/klaus/Let-It-Drown/manifest.json",
+          "verbatim": "4K is better; use native4K source, exclude6K"
+        },
+        {
+          "fact": "Batch identity hash/size equals the actually reproduced 4K crop; role labels it preferred native4K face.",
+          "json_pointer": "/0",
+          "source": "media/klaus-beta-batch-20261201/assets.json"
+        },
+        {
+          "fact": "Age29 reuses an existing Klaus identity, and age14 depends on age29; the age prompts are not standalone casting prompts.",
+          "source": "media/klaus/Cast-PR2-20261202/plan-original.json"
+        }
+      ],
+      "downstream_use": {
+        "completed_provider_readback_source": "media/klaus/Cast-PR2-20261202/klaus-age-29/result.json",
+        "input_array_json_pointer": "/request/input/images",
+        "input_images_count": 1,
+        "input_reference_identity": "Original provider image reference is retained only in the private source receipt; no executable remote binding is copied.",
+        "readback_state": "ready",
+        "required_portable_handles": [
+          "klaus-age-14",
+          "klaus-age-29"
+        ],
+        "upload_to_local_hash_mapping": "unproved in searched saved upload/listing evidence; source asset has no saved content hash/name."
+      },
+      "historical_chain": [
+        "klaus-peoples-captain",
+        "klaus-ensemble",
+        "derived:klaus-upper-eye-crop",
+        "klaus-storm-expression",
+        "derived:action02-1920x1088-reference",
+        "klaus-photographic-4k",
+        "derived:klaus-batch-identity"
+      ],
+      "id": "external:klaus-original-identity",
+      "limits": [
+        "The original casting generator invents the face in prose but still requires both documented construction photographs. No accepted zero-image version was found.",
+        "A new generation from identical historical prompts creates a new take, not the exact selected face/pixels. The original chain used local Klein; equivalent current Studio behavior is not qualified here.",
+        "The exact preferred Batch identity is proven locally; an exact hash binding from the historical BFL input upload to that file is not recorded in the searched receipt."
+      ],
+      "needs_external_public_photos": [
+        "public:bocksten-garment-crop",
+        "public:bremen-cog-timber-crop"
+      ],
+      "needs_old_generated_image_to_restart_historical_specification": false,
+      "result": "accepted_reference_assisted_casting_chain_recovered",
+      "zero_image_readiness": false
+    },
+    {
+      "accepted_authored_prompt_ids": [
+        "cog-waterline"
+      ],
+      "accepted_use_evidence": [
+        {
+          "fact": "hero-cog-waterline output hash and byte count exactly equal Batch-Upload/03-cog-exterior-reference.png.",
+          "source": "media/klaus-moods-20261201/hero-ships/outputs.json"
+        },
+        {
+          "fact": "Names hero-cog-waterline as source_id and records its use as the working-cog exterior construction reference.",
+          "json_pointer": "/2",
+          "source": "media/klaus-beta-batch-20261201/assets.json"
+        },
+        {
+          "fact": "Actual graph contains the verbatim prompt and requires the Bremen timber crop.",
+          "source": "media/klaus-moods-20261201/hero-ships/batch-graph.json"
+        }
+      ],
+      "downstream_use": {
+        "completed_provider_readback_source": "media/klaus/Trailer-Production-20261202/assets/cog-working-deck-1391/result.json",
+        "input_array_json_pointer": "/request/input/images",
+        "input_images_count": 1,
+        "input_reference_identity": "Original provider image reference is retained only in the private source receipt; no executable remote binding is copied.",
+        "readback_state": "ready",
+        "required_portable_handles": [
+          "cog-deck-1391"
+        ],
+        "upload_to_local_hash_mapping": "unproved in searched saved upload/listing evidence; source asset has no saved content hash/name."
+      },
+      "id": "external:cog-exterior",
+      "limits": [
+        "No accepted standalone exterior prompt was found; do not remove ref_image_0.",
+        "The Batch exterior is proven, but the downstream deck receipt input upload has no saved SHA/name mapping to it. A filename or ship description is not enough to prove those bytes were submitted."
+      ],
+      "needs_external_public_photos": [
+        "public:bremen-cog-timber-crop"
+      ],
+      "needs_old_generated_image_to_restart_historical_specification": false,
+      "result": "accepted_reference_assisted_exterior_prompt_recovered",
+      "zero_image_readiness": false
+    },
+    {
+      "accepted_authored_candidate_prompt_ids": [
+        "beaker-drinking-source",
+        "beaker-object-study"
+      ],
+      "accepted_root_prompt_available": false,
+      "accepted_use_evidence": [
+        {
+          "fact": "Object crop of action-10-beaker explicitly supplies beaker.png to the World Round object-study prompt.",
+          "json_pointer": "/beaker.png",
+          "source": "media/klaus/World-Round-20261202/references.json"
+        },
+        {
+          "fact": "Completed action10 generated output hash is retained; the actual action prompt requires Klaus upper-eye identity input.",
+          "source": "media/klaus-moods-20261201/action-tavern/outputs.json"
+        },
+        {
+          "json_pointer": "/action-10-beaker",
+          "scope": "The source has a documented scene error; object cropping does not turn it into an accepted clean scene or prove later input identity.",
+          "source": "media/klaus-moods-20261201/visual-review-notes.json",
+          "verbatim": "Drinking action and crowd work; the image relocates the requested tavern performance onto a ship."
+        }
+      ],
+      "candidate_chain": [
+        "derived:klaus-upper-eye-crop",
+        "beaker-drinking-source",
+        "derived:action10-beaker-object-crop",
+        "beaker-object-study"
+      ],
+      "downstream_use": {
+        "completed_provider_readback_source": "media/klaus/Pilot-Opening-20s-20261202/visuals/hamburg-tavern-1376-props/result.json",
+        "input_array_json_pointer": "/request/input/images",
+        "input_images_count": 1,
+        "input_reference_identity": "Original provider image reference is retained only in the private source receipt; no executable remote binding is copied.",
+        "readback_state": "ready",
+        "required_portable_handles": [
+          "tavern-work-props"
+        ],
+        "upload_to_local_hash_mapping": "unproved in searched saved upload/listing evidence; source asset has no saved content hash/name."
+      },
+      "id": "external:heavy-pewter-beaker",
+      "limits": [
+        "The later props readback requires one existing image. The upload listing gives a 1280x720 image but no original content hash/name; no exact link to the World Round beaker crop or object-study output was found.",
+        "Recovered action and object-study prompts are historical candidates, not proof of the exact later accepted beaker root. Neither is zero-image ready.",
+        "No accepted independent standalone clean-beaker prompt was found in the targeted source text, saved graphs or retained receipts. Do not invent one or silently replace the object."
+      ],
+      "result": "accepted_candidate_chain_found_exact_tavern_prop_root_unmapped",
+      "zero_image_readiness": false
+    },
+    {
+      "accepted_authored_candidate_prompt_ids": [
+        "hamburg-waterfront-master-candidate",
+        "hamburg-iron-and-salt-candidate"
+      ],
+      "accepted_root_prompt_available": false,
+      "accepted_use_evidence": [
+        {
+          "fact": "Ready provider readback preserves the quay prompt and exactly one image-1 material reference; the reference cannot be omitted.",
+          "source": "media/klaus/Trailer-Production-20261202/assets/stockholm-quay-1391/result.json"
+        },
+        {
+          "fact": "Earlier generated Hamburg environment candidates exist with saved prompt/graph/completion/hash evidence. Their relation to the later uploaded material image is unproved.",
+          "source": "media/klaus-moods-20261201/anchors/outputs.json"
+        }
+      ],
+      "candidate_public_inputs": [
+        "public:lubeck-materials-photo",
+        "public:bremen-cog-timber-crop"
+      ],
+      "downstream_use": {
+        "completed_provider_readback_source": "media/klaus/Trailer-Production-20261202/assets/stockholm-quay-1391/result.json",
+        "input_array_json_pointer": "/request/input/images",
+        "input_images_count": 1,
+        "input_reference_identity": "Original provider image reference is retained only in the private source receipt; no executable remote binding is copied.",
+        "readback_state": "ready",
+        "required_portable_handles": [
+          "stockholm-quay-1391"
+        ],
+        "upload_to_local_hash_mapping": "unproved in searched saved upload/listing evidence; source asset has no saved content hash/name."
+      },
+      "id": "external:stockholm-waterfront-materials",
+      "limits": [
+        "The exact original material-upload bytes were not identified by a saved hash/name. Public source-photo descriptions and earlier Hamburg prompts are useful provenance, not approval to substitute a different input.",
+        "Candidate prompts remain reference-assisted. No accepted zero-image or exact fresh-account material-root bootstrap was established. The dependent quay prompt must keep image 1 and its materials-only role.",
+        "Historical visual-guide prose is research/design context, not evidence that a new source photograph or casting/design was accepted."
+      ],
+      "result": "required_material_image_confirmed_exact_upstream_prompt_unavailable",
+      "zero_image_readiness": false
+    },
+    {
+      "accepted_authored_candidate_prompt_ids": [
+        "hamburg-alley-materials-candidate"
+      ],
+      "accepted_root_prompt_available": false,
+      "accepted_use_evidence": [
+        {
+          "fact": "Ready provider readback preserves the quay prompt and exactly one image-1 material reference; the reference cannot be omitted.",
+          "source": "media/klaus/Trailer-Production-20261202/assets/wismar-grain-quay-1391/result.json"
+        },
+        {
+          "fact": "Earlier generated Hamburg environment candidates exist with saved prompt/graph/completion/hash evidence. Their relation to the later uploaded material image is unproved.",
+          "source": "media/klaus-moods-20261201/hero-world/outputs.json"
+        }
+      ],
+      "candidate_public_inputs": [
+        "public:lubeck-materials-photo"
+      ],
+      "downstream_use": {
+        "completed_provider_readback_source": "media/klaus/Trailer-Production-20261202/assets/wismar-grain-quay-1391/result.json",
+        "input_array_json_pointer": "/request/input/images",
+        "input_images_count": 1,
+        "input_reference_identity": "Original provider image reference is retained only in the private source receipt; no executable remote binding is copied.",
+        "readback_state": "ready",
+        "required_portable_handles": [
+          "wismar-quay-1391"
+        ],
+        "upload_to_local_hash_mapping": "unproved in searched saved upload/listing evidence; source asset has no saved content hash/name."
+      },
+      "id": "external:wismar-town-materials",
+      "limits": [
+        "The exact original material-upload bytes were not identified by a saved hash/name. Public source-photo descriptions and earlier Hamburg prompts are useful provenance, not approval to substitute a different input.",
+        "Candidate prompts remain reference-assisted. No accepted zero-image or exact fresh-account material-root bootstrap was established. The dependent quay prompt must keep image 1 and its materials-only role.",
+        "Historical visual-guide prose is research/design context, not evidence that a new source photograph or casting/design was accepted."
+      ],
+      "result": "required_material_image_confirmed_exact_upstream_prompt_unavailable",
+      "zero_image_readiness": false
+    }
+  ],
+  "scope": "Five missing upstream roots only. No speculative prompts, new casting, provider request, media transfer or live state change. Existing 334 prompt records and accepted project are immutable.",
+  "searched_evidence": {
+    "concrete_boundary": "Saved provider input readbacks prove one required image for each root consumer. Upload/listing records retain no original content hashes or filenames for those IDs, so candidate upstream material cannot be bound to them by assertion. No personal-data directories, live SQLite or remote provider were searched.",
+    "queries": [
+      "five named external roots and their current generator image-1 language",
+      "exact saved provider input UUID occurrences in local Klaus text/JSON",
+      "Batch identity/exterior hashes and source_id lineage",
+      "referenced native PNG prompt metadata, without exporting media",
+      "existing standalone visual/cast guide descriptions versus actual saved generation envelopes"
+    ],
+    "target_paths": [
+      "media/klaus/Cast-PR2-20261202",
+      "media/klaus/Character-Sheets-20261202/sources",
+      "media/klaus/Pilot-Opening-20s-20261202/visuals",
+      "media/klaus/Trailer-Production-20261202/assets",
+      "media/klaus/Trailer-Production-20261202/sources/studio-assets.json",
+      "media/klaus/Batch-Upload",
+      "media/klaus/Let-It-Drown",
+      "media/klaus-beta-batch-20261201",
+      "media/klaus-beta-scene-refs-20261201",
+      "media/klaus-lookdev-20261201",
+      "media/klaus-moods-20261201",
+      "media/klaus-model-comparison-20261201",
+      "media/klaus-resolution-limit-20261201",
+      "media/klaus/World-Round-20261202"
+    ]
+  },
+  "source_catalog": [
+    {
+      "bytes": 10459,
+      "path": "media/klaus-lookdev-20261201/lookdev-manifest.json",
+      "sha256": "44469c1dcdbd78927c5e829a8bbe0c839c1672af360fd00d76d947d192e46b5f"
+    },
+    {
+      "bytes": 11022,
+      "path": "media/klaus-lookdev-20261201/batch-graph.json",
+      "sha256": "ed642aa4520ef1bba9711d973e3466f74057c8eaaa5777ebc287ee39b2369c41"
+    },
+    {
+      "bytes": 52039,
+      "path": "media/klaus-moods-20261201/manifest.json",
+      "sha256": "451cdc0eff61d7748973af9510c313e462721360f4b7bf3e2a1e7baf8f1bd514"
+    },
+    {
+      "bytes": 12994,
+      "path": "media/klaus-moods-20261201/anchors/batch-graph.json",
+      "sha256": "337ee7bce65464ddd212bc34273fe56e4b16d465ed892bf5059e9c84d79bfbdf"
+    },
+    {
+      "bytes": 13716,
+      "path": "media/klaus-moods-20261201/verified-history.json",
+      "sha256": "5a701905d096f9d0f398ed1ca3d0d99d3c34b23e4bce223963bee281ca657444"
+    },
+    {
+      "bytes": 26262,
+      "path": "media/klaus-moods-20261201/action-manifest.json",
+      "sha256": "76366f399606d6306ec6ef694da9480b68eb93c2aa50da16d799703df7a6ad19"
+    },
+    {
+      "bytes": 11494,
+      "path": "media/klaus-moods-20261201/action-storm/batch-graph.json",
+      "sha256": "05b39e015ddf1ed32dd2215c3b30f9adbb5bb6104384dd64647209e3c74ce89f"
+    },
+    {
+      "bytes": 12010,
+      "path": "media/klaus-model-comparison-20261201/manifest.json",
+      "sha256": "cc60501201ccfefe9baec6e970d2a64b8ab70da9d347336842bb779015616f2a"
+    },
+    {
+      "bytes": 17468,
+      "path": "media/klaus-moods-20261201/hero-manifest.json",
+      "sha256": "c28b3439fc3d861921670d62d5230cdf5b83f551de1262fb3af99cb707a8d1da"
+    },
+    {
+      "bytes": 10363,
+      "path": "media/klaus-moods-20261201/hero-ships/batch-graph.json",
+      "sha256": "338c7faab877e757d5996d0fc0132f05c342e3ed756a9ea69728efb5ad05414f"
+    },
+    {
+      "bytes": 11673,
+      "path": "media/klaus-moods-20261201/action-tavern/batch-graph.json",
+      "sha256": "92f76b6e8718e8d2c54a1630064b20119f440957d7fc17033d6d4b96d0d30a6e"
+    },
+    {
+      "bytes": 59578,
+      "path": "media/klaus/World-Round-20261202/manifest.json",
+      "sha256": "8cbd5c450f2ea454f522e1bd38e0dab1078cd9a5ffac5b5be211fe94eacb70b9"
+    },
+    {
+      "bytes": 10596,
+      "path": "media/klaus-moods-20261201/hero-world/batch-graph.json",
+      "sha256": "1d7d089015d925ee561f2d9ab22065fbf3f5cc1595a2a7420513bf497fe89167"
+    },
+    {
+      "bytes": 8733,
+      "path": "media/klaus-moods-20261201/01-iron-and-salt/batch-graph.json",
+      "sha256": "89cf3d52687dc5e2a2e1b6058531e55248870c95f186d0e06aaa426e2bdbe3d3"
+    },
+    {
+      "bytes": 5530,
+      "path": "media/klaus-lookdev-20261201/references/sources.json",
+      "sha256": "ef511c35a0434c5bf1f5fa426acb24370ff7a9e009f084df80c6f09222ec822d"
+    },
+    {
+      "bytes": 2760,
+      "path": "media/klaus-moods-20261201/references/sources.json",
+      "sha256": "b7e1ec03a0624fe5aab0e45d60619d724e365eb84f4b6da9bb09ede86cc6a215"
+    },
+    {
+      "bytes": 636,
+      "path": "media/klaus-lookdev-20261201/outputs.json",
+      "sha256": "175cba4526030282f7287e22b768f94ad98007466ffb556c710d41052d8425f5"
+    },
+    {
+      "bytes": 765,
+      "path": "media/klaus-moods-20261201/anchors/outputs.json",
+      "sha256": "96a8671ecadd213e397291628656f3e98b420508f5d7fda9b97a7ffd9708976d"
+    },
+    {
+      "bytes": 801,
+      "path": "media/klaus-moods-20261201/hero-ships/outputs.json",
+      "sha256": "f07f214dd3bd231fbef1fa171bc8c586fd4f4696dc9d7fe8bad93d971cf54f47"
+    },
+    {
+      "bytes": 811,
+      "path": "media/klaus-moods-20261201/hero-world/outputs.json",
+      "sha256": "a1e8cadb83a62414c7a861c6723170271c49063687527473e4226456c3526156"
+    },
+    {
+      "bytes": 779,
+      "path": "media/klaus-moods-20261201/action-storm/outputs.json",
+      "sha256": "bd62baf342fbbcd5e58bd79ae3f71f2850449c5de61a65903f89694d0b7b7979"
+    },
+    {
+      "bytes": 789,
+      "path": "media/klaus-moods-20261201/action-tavern/outputs.json",
+      "sha256": "886ed2b240ec615a47599e7e3504e941af2ac90139c1638288ceb4574653c2c7"
+    },
+    {
+      "bytes": 16245,
+      "path": "media/klaus-moods-20261201/author-action-pass.py",
+      "sha256": "006c4542a92685a65c35fb92dbead24beef18a92f31e60acc21c0a66a4e5b085"
+    },
+    {
+      "bytes": 3217,
+      "path": "media/klaus-model-comparison-20261201/prepare-comparison.py",
+      "sha256": "9e0afba8dc5bec954687453edbc6301f9149c0f7741a50daeac112de2845e4ab"
+    },
+    {
+      "bytes": 6244,
+      "path": "media/klaus-resolution-limit-20261201/run-limit.py",
+      "sha256": "cb2558270ceed360e6fef6abadc1d4633cbd5db3a731c1013c3c31f834edf884"
+    },
+    {
+      "bytes": 4830,
+      "path": "media/klaus-beta-scene-refs-20261201/run-anchors.py",
+      "sha256": "12edcef1a082080f7ba2e10e48a1529a088a9c81a1cc641787d7ceba86a8f566"
+    },
+    {
+      "bytes": 1321,
+      "path": "media/klaus/Let-It-Drown/manifest.json",
+      "sha256": "d2b4b4776b3c1faf381bd3f601f5690c90f08c6b4ee203fa7788e37fe0738a45"
+    },
+    {
+      "bytes": 16716,
+      "path": "media/klaus-beta-batch-20261201/assets.json",
+      "sha256": "d2df4647543b0a8d68673fe380142b46656473bab93f9a851837455667af059e"
+    },
+    {
+      "bytes": 1234,
+      "path": "media/klaus-moods-20261201/visual-review-notes.json",
+      "sha256": "c7f0d37db60b00d97380d881d186aca71025aa765616ecccd41e35ec74bd8990"
+    },
+    {
+      "bytes": 1585,
+      "path": "media/klaus/World-Round-20261202/references.json",
+      "sha256": "fd97c933ed83b07fb499d2838b8d16a22f9cf3a72e6c8748ada2fc252918d8ca"
+    },
+    {
+      "bytes": 16922,
+      "path": "media/klaus/Character-Sheets-20261202/sources/stoertebeker-visual-reference.md",
+      "sha256": "fea11e66cdcf75fba68744e7195abb48f66561228282c085523c04c9505e9d3b"
+    },
+    {
+      "bytes": 17756,
+      "path": "media/klaus/Character-Sheets-20261202/sources/pr2-4b676047fe8b-stoertebeker-cast-guide.md",
+      "sha256": "1aefd22e903ea3fe0cb3ece83b119e7c83e48c9a69fc02c2ec2a2f59ffccf168"
+    },
+    {
+      "bytes": 117134,
+      "path": "media/klaus/Cast-PR2-20261202/plan-original.json",
+      "sha256": "166361c1268881c959e23b6b78a1c7bcc869949536880437e3f6830d451a1032"
+    },
+    {
+      "bytes": 55370,
+      "path": "media/klaus/Trailer-Production-20261202/sources/studio-assets.json",
+      "sha256": "a2bf0022e2a749d14172af916f0216eeee07e96ec5d529926c6cbe6740f9941c"
+    },
+    {
+      "bytes": 3145,
+      "path": "media/klaus/Cast-PR2-20261202/klaus-age-29/result.json",
+      "sha256": "8074b85643173c6c21ec3262bc5fba1e6cb0bb047611d78fbee384f899af5fdb"
+    },
+    {
+      "bytes": 2326,
+      "path": "media/klaus/Trailer-Production-20261202/assets/cog-working-deck-1391/result.json",
+      "sha256": "a53683e30ce4197ffd4ca6656d4e0147173f03919152f7d26ef19838231056db"
+    },
+    {
+      "bytes": 3035,
+      "path": "media/klaus/Pilot-Opening-20s-20261202/visuals/hamburg-tavern-1376-props/result.json",
+      "sha256": "f0ce0dd87a75ebfb42ab1a445ac1a4b66c0e50fc5afc4e54ea000b1b9736ab50"
+    },
+    {
+      "bytes": 3085,
+      "path": "media/klaus/Trailer-Production-20261202/assets/stockholm-quay-1391/result.json",
+      "sha256": "e11a755d38c9f71d1a1632bcc0f56b8ace1ec8193b3f48e3922807d5c2f507b2"
+    },
+    {
+      "bytes": 3322,
+      "path": "media/klaus/Trailer-Production-20261202/assets/wismar-grain-quay-1391/result.json",
+      "sha256": "f3b31462d22eaaeab9fde91ed7b6d60c637cb0f80b052d775912ac55866b1118"
+    },
+    {
+      "bytes": 2076,
+      "path": "media/klaus-lookdev-20261201/REFERENCE-NOTES.md",
+      "sha256": "434ebddaf10f09fddd6aa99658ac58f0735416bbc24f38c1c133be7b5c7bf78c"
+    },
+    {
+      "bytes": 6354,
+      "path": "media/klaus-moods-20261201/README.md",
+      "sha256": "538a7322c17a1ce7e48f414a4991a89fc5b33664f910e9240ecc8bfe74d5bc3d"
+    },
+    {
+      "bytes": 2375,
+      "path": "media/klaus-moods-20261201/fetch-references.py",
+      "sha256": "d1b50b2afde923da27e4c7ccdc8f006d4a257277494a11145bdf1af48e22939a"
+    },
+    {
+      "bytes": 178,
+      "path": "media/klaus-lookdev-20261201/batch-receipt.json",
+      "sha256": "668985e890c70b206508fd689c0bc285e21f8bd3aaf143236829b3b886041058"
+    },
+    {
+      "bytes": 1701118,
+      "path": "media/klaus/Storycraft-Trailer-v2-20261205/Klaus-Trailer-v2.storycraft.json",
+      "sha256": "8ae4dd422c0b1779fdf9275320b5a287616461e0c639f44a9bafbe6f4cd02a06"
+    }
+  ],
+  "source_project_pin": "02b23b86dbdee4c538e8a6d55bf75cf1d18c51e2",
+  "summary": {
+    "accepted_reference_assisted_specifications_recovered": [
+      "external:klaus-original-identity",
+      "external:cog-exterior"
+    ],
+    "accepted_zero_image_roots": [],
+    "all_required_images_retained_in_prompt_text": true,
+    "exact_root_prompt_or_upload_lineage_still_unavailable": [
+      "external:heavy-pewter-beaker",
+      "external:stockholm-waterfront-materials",
+      "external:wismar-town-materials"
+    ],
+    "roots": 5,
+    "same_account_recovery_status": "Thor already reports all 27 current handles recovered and verified. This offline investigation neither changes nor repeats that recovery or AU01 submission."
+  },
+  "terminology": {
+    "accepted_authored_prompt": "Verbatim text present in a saved authored manifest and, where stated, an actual used graph. This does not imply zero-image readiness.",
+    "candidate": "Historically generated material with no proved link to the exact missing root. Do not promote it into an accepted replacement.",
+    "exact_used_lineage": "Byte/hash evidence connects a specific retained output or crop to its source. A provider input UUID without a recorded content hash does not establish that mapping.",
+    "fresh_account_bootstrap": "An old specification can be rerun only with every actual input supplied and the current provider contract qualified. New pixels/identities are not guaranteed to equal the original take."
+  },
+  "version": 1
+}

@@ -78,14 +78,24 @@ only these text files; cloning does not fetch hidden LFS/media dependencies.
 
 ## Rebuild Dependencies
 
+For an empty provider account, read [FRESH-ACCOUNT.md](FRESH-ACCOUNT.md) and
+`fresh-account-roots.json`. The targeted recovery adds ten verbatim historical
+prompts and their input/provenance evidence. Accepted Klaus/cog specifications
+were recovered, but both are reference-assisted and their current Studio
+reexecution remains unqualified. Exact beaker/Stockholm/Wismar roots remain
+unproved; historical candidates are not approved replacements. This is not yet
+a demonstrated self-contained fresh-account rebuild. The original project,
+334 source records and existing dependency/integrity manifests are unchanged.
+
 Read `dependencies.json` before rendering. It describes every concept graph,
 each scene and each shot, including empty reference inputs, generator tokens,
 bootstrap prompt IDs, source hashes, required variants and scene dependencies.
 Only 27 of 100 concept outputs are required by this cut; the rest are preserved
 archive graphs and should not enter the current batch.
 
-Five external clean inputs remain unresolved when regenerating the preserved
-graphs from scratch:
+Five external clean inputs must be supplied when regenerating the preserved
+graphs from scratch; the new root evidence distinguishes recovered historical
+specifications from still-unproved exact sources:
 
 - Klaus's original identity: both age-14 and age-29 generators require the same
   image 1. Prose descriptions do not recover that individual identity.
@@ -93,6 +103,11 @@ graphs from scratch:
 - The heavy pewter beaker: the tavern prop sheet requires its existing object image.
 - Stockholm's original waterfront material reference, used as image 1 for materials.
 - Wismar's original town material reference, used as image 1 for materials.
+
+No accepted zero-image version was found for any root. The Klaus and cog
+historical chains have documented public-photo inputs and accepted local output
+evidence; exact mapping to the old BFL input uploads is not established. The
+other three roots retain their explicit limits in the new inventory.
 
 Recover an approved downstream concept output from the library to bypass its
 upstream rebuild, selectively supply the clean source after transfer approval,
