@@ -1,0 +1,162 @@
+{
+  "schema": "storycraft-reviewed-replica-edits/v1",
+  "name": "Thor v2 first replica, 2026-12-05",
+  "app_source_commit": "fc9fa10d7aee4bda8d7050d5a1868c1d66c37f41",
+  "project_source_commit": "02b23b86dbdee4c538e8a6d55bf75cf1d18c51e2",
+  "target_frames": 4320,
+  "fps": 24,
+  "warning": "This plan applies only to the recorded generated-media hashes. New takes require reviewed ranges, speech timing and crop coordinates; no media or runtime/account bindings are included.",
+  "edits": {
+    "AU01": {
+      "kind": "video",
+      "source_sha256": "100749b3001c5dbc437ee9c90cc28bbd515ed5fd9cfab1fb12d8140068aecbb4",
+      "source_frames_half_open": [
+        24,
+        456
+      ],
+      "target_frames": 432,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU02": {
+      "kind": "video",
+      "source_sha256": "2d83d0aa2ba72beb3686ed95c95d65c85039163df50d9d049835463fc4e671a9",
+      "source_frames_half_open": [
+        0,
+        408
+      ],
+      "target_frames": 408,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU03": {
+      "kind": "video",
+      "source_sha256": "c00c9d634aa8f4224bc10bda5a9a5763fafed8a8b56a7d32c5a453133205294f",
+      "source_frames_half_open": [
+        24,
+        384
+      ],
+      "target_frames": 360,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU04": {
+      "kind": "video",
+      "source_sha256": "79ff5b6b7634950dd43c5f73c4e2776765553a5e4c962c83d2cf201c4ee08fa0",
+      "source_frames_half_open": [
+        0,
+        348
+      ],
+      "target_frames": 360,
+      "reason": "Exclude a repeated final line beginning after 15.6s; retain the first complete delivery through14.5s and slow3.4% to15s with native pitch preserved."
+    },
+    "AU05": {
+      "kind": "video",
+      "source_sha256": "d886e1ee433f4b646360ec348e829d97c3cb530fd894bcede2a90c8b65a4a44d",
+      "source_frames_half_open": [
+        0,
+        348
+      ],
+      "target_frames": 360,
+      "reason": "Exclude a repeated final line beginning after 15.6s; retain the first complete delivery through14.5s and slow3.4% to15s with native pitch preserved."
+    },
+    "AU06": {
+      "kind": "video",
+      "source_sha256": "66d138e0feb903930e5181aee24ad06dbe445faea1191db94b71a8b7fe304896",
+      "source_frames_half_open": [
+        24,
+        312
+      ],
+      "target_frames": 288,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU07A": {
+      "kind": "video",
+      "source_sha256": "4d2ac26df42dbb50831ffded7975f4a8a345d79db236463941b1904ad0e52968",
+      "source_frames_half_open": [
+        24,
+        120
+      ],
+      "target_frames": 96,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU07B": {
+      "kind": "video",
+      "source_sha256": "421fe67ce66e76a607cdf9a6d1a1ec534466dbf9b54e09adfb3420887744fb2b",
+      "source_frames_half_open": [
+        24,
+        120
+      ],
+      "target_frames": 96,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU08": {
+      "kind": "video",
+      "source_sha256": "c3d7d5adcc7243e3328312519c805916bfeb2e7237f371da3c58348277732987",
+      "source_frames_half_open": [
+        24,
+        216
+      ],
+      "target_frames": 192,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU09": {
+      "kind": "video",
+      "source_sha256": "0a59dc7d14f559e682bceed0571be678e4c57049fa89ab815a26202542c68b2b",
+      "source_frames_half_open": [
+        24,
+        216
+      ],
+      "target_frames": 192,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU10": {
+      "kind": "video",
+      "source_sha256": "96d829335f58db35ba2dca045eb2ff85422c362483d0f2a8398c581f0be386d4",
+      "source_frames_half_open": [
+        0,
+        480
+      ],
+      "target_frames": 480,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU11": {
+      "kind": "video",
+      "source_sha256": "2107bbc256d399176ef78a476257a81f6d0edf247c7fcc91c9a9ddfb24ffc4b2",
+      "source_frames_half_open": [
+        0,
+        210
+      ],
+      "target_frames": 210,
+      "reason": "The complete offer finishes at5s in this take; retain natural cadence through8.75s without the historical retime."
+    },
+    "AU12": {
+      "kind": "video",
+      "source_sha256": "226e22f3c6ebb47ec05b704ad44c4ee49ec95982b80cc0d04c4a1c9cfef4b824",
+      "source_frames_half_open": [
+        0,
+        360
+      ],
+      "target_frames": 360,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "AU13": {
+      "kind": "video",
+      "source_sha256": "528ab453be4158c09c4570d23e782415a69c2ceb54f1b86c7c59de06bea30235",
+      "source_frames_half_open": [
+        0,
+        384
+      ],
+      "target_frames": 384,
+      "reason": "Reviewed samples and CPU ASR preserve the intended complete lines."
+    },
+    "TALLY": {
+      "kind": "crop",
+      "source_sha256": "3e6f4d10009916d56ec15462843b8ddb96841c26e2847cf849abc92e9b37c8fb",
+      "box_exclusive": [
+        1204,
+        276,
+        2736,
+        1118
+      ],
+      "reason": "Keep the hands and notched stick; exclude the generated tabletop sack to match the grounded sack in adjacent new video."
+    }
+  }
+}
