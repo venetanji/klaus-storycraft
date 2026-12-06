@@ -1,11 +1,13 @@
 # Storyworld register
 
+See [battle props and visual continuity](battle-props.md) for reusable weapon designs and artifact references.
+
 ## event.stockholm-under-siege — Stockholm Under Siege
 
 - **Record:** After Albrecht III was captured in 1389, his side retained Stockholm. Margaret’s side besieged it; provisioning by sea is attested in the winter of 1393–94. Treat the 1395 Lindholm truce as a change in political conditions, not a one-day end to all maritime conflict. [HanseLexikon: Vitalienbrüder](https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Vitalienbrueder_Rohmann.pdf#page=2) · [1395 regesta](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1395.html)
 - **Fiction:** The particular hungry households, Anna’s arrangement, Klaus’s cargo and the closed-credit ledger belong to this series. Klaus’s arrival in the existing 1391 trailer is not the documented winter relief mission. His involvement in a specific relief voyage is not established.
 - **Picture brief:** An elevated wide view resolves into the besieged city itself. Put the walled island, harbour and offshore ships in one legible frame. Hold long enough to see the scale, movement on the water and people crowded on the walls. The harbour and naval fighting are on screen, not represented by a ledger or an empty bin. This is a composite dramatic image, not a reconstruction of a specific day's engagement.
-- **Uses:** `place.stockholm-grain-quay`, `ship.klaus-merchant-cog`, `faction.victual-brothers`.
+- **Uses:** `place.stockholm-grain-quay`, `ship.klaus-merchant-cog`, `faction.victual-brothers`, [`prop.stockholm-stone-gun`](battle-props.md#propstockholm-stone-gun--stockholm-castle-stone-gun--attested-1395).
 
 ## place.lindholm-castle — Lindholm Castle · Prison and Negotiations
 
@@ -28,7 +30,7 @@
 
 - **Fiction based on context:** Klaus is the captain in our version; this Danish ship, its master, cargo, encounter and outcome are invented. Wartime sea raiding is documented, but these sources do not attribute this incident to Klaus. [HanseLexikon](https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Vitalienbrueder_Rohmann.pdf#page=2)
 - **Picture brief:** Show the raid in a sustained wide shot: two recognizably different ships rise on the same heavy sea, close into the same frame, and we see the clash. Cut to Hanne and Gese already doing their jobs on Klaus's deck. Use faces for scale, not as substitutes for seeing the ships. For the trailer, the raid's outcome is withheld. No modern national flags or pirate insignia without a verified reference.
-- **Uses:** `ship.klaus-merchant-cog`, `ship.danish-coaster`, `person.hinrik-voss`, `person.hanne`. Write remaining consequences in the episode notes: who gets fed, who is shorted, and what promise Klaus now owes.
+- **Uses:** `ship.klaus-merchant-cog`, `ship.danish-coaster`, `person.hinrik-voss`, `person.hanne`. See [optional merchant-ship gun](battle-props.md#propdanish-deck-gun--small-merchant-ship-gun--optional-raid-variant); the raid does not require it. Write remaining consequences in the episode notes: who gets fed, who is shorted, and what promise Klaus now owes.
 
 ## event.stockholm-provisioning — Grain for Stockholm
 
