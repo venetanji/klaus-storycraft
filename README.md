@@ -21,6 +21,17 @@ below only when a new editable replica is actually needed.
 For the optional faster trailer cut, use the [shot revision and audio audition
 runbook](docs/trailer-pacing-audition.md). The accepted v2 project remains unchanged.
 
+## Storyworld And Writing
+
+The [storyworld register](storyworld/README.md) holds shared historical and
+visual references. The [episode board](writing/episode-board.md) holds working
+story choices separately from the completed v2 trailer.
+
+## RC1 Review
+
+Use the [RC1 review checklist](docs/rc1-review.md) to check the portable archive
+and review the merged proposals alongside the matching Storycraft application.
+
 ## Install And Open
 
 Install/build the separate private `venetanji/storycraft` application using its
