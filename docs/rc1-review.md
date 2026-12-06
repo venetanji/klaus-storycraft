@@ -1,5 +1,7 @@
 # Klaus project RC1 review
 
+This document records the earlier v2 production. [Current contest cut and replay instructions](../selected-cut/README.md)
+
 Once published, use this repository's `0.0.1-rc1` tag with the same tag in the
 private `venetanji/storycraft` application repository. This project tag contains
 the portable v2 archive, production handoff, optional pacing audition and

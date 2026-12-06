@@ -1,5 +1,7 @@
 # Klaus v2: production handoff
 
+This document records the earlier v2 production. [Current contest cut and replay instructions](../selected-cut/README.md)
+
 ## Choose the path first
 
 | Goal | Start here |

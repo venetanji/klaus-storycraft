@@ -1,0 +1,1351 @@
+{
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "frame_rate": {
+      "num": 24,
+      "den": 1
+    },
+    "par": [
+      1,
+      1
+    ],
+    "sample_rate": 48000,
+    "drop_frame": false,
+    "display": "Timecode",
+    "preset": "1920x1080 24",
+    "audio_master": "Stereo",
+    "preview_codec": "ProRes 422",
+    "max_bit_depth": false,
+    "max_render_quality": false,
+    "working_space": "Rec. 709",
+    "color": {
+      "working": "Rec709",
+      "wide_gamut": false,
+      "auto_tone_map": true
+    }
+  },
+  "frames": 3091,
+  "assets": {
+    "file-1": {
+      "file": "media/file-1.mp4",
+      "name": "Ships collide and grapple - favorite",
+      "sha256": "e694585b2a3ab0673628a4d7994a4266d20133d3f347f112b1aa9990383d1ba3",
+      "bytes": 13413627
+    },
+    "file-2": {
+      "file": "media/file-2.png",
+      "name": "FLASH - Five years earlier",
+      "sha256": "7adb0fc87e30691564983897ed7cf8fc0212f8e794a78fe607fbc65ceac01037",
+      "bytes": 22854
+    },
+    "file-3": {
+      "file": "media/file-3.mp4",
+      "name": "01 asle battle",
+      "sha256": "1ce5d98314732431eabfbb9422b70381c589c71ee01000e43cc1025b0bc49fe6",
+      "bytes": 34297619
+    },
+    "file-4": {
+      "file": "media/file-4.mp4",
+      "name": "Cavalry charge - favorite",
+      "sha256": "e3b60ae0b8d51ac0fddb1140eb8f5da9226b67387bb787c4f2f06b4309adf7c2",
+      "bytes": 15193257
+    },
+    "file-5": {
+      "file": "media/file-5.mp4",
+      "name": "ALT 01 - Albrecht and Erik call for Johan",
+      "sha256": "bfac8bb48560e8ab4f6291e45b18daa26460173c09af12df8dfc805ebdd524cf",
+      "bytes": 27495563
+    },
+    "file-6": {
+      "file": "media/file-6.png",
+      "name": "king.png",
+      "sha256": "dca04e1daa7ea040e83351efcd74c102072df20a3ab93ae220d696b27e2e4117",
+      "bytes": 29937
+    },
+    "file-7": {
+      "file": "media/file-7.mp4",
+      "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+      "sha256": "7f3ee2d75279e5b791186baba5e10b693738b557ed61575ff616cf9b681f8cb9",
+      "bytes": 8915843
+    },
+    "file-8": {
+      "file": "media/file-8.png",
+      "name": "queen.png",
+      "sha256": "bae5d53db300a62d6b7d82e1cc582265757dffb1fb8cc9d6313fc1e4748eb18b",
+      "bytes": 27418
+    },
+    "file-9": {
+      "file": "media/file-9.mp4",
+      "name": "Margaret - Swedish claim and Stockholm resolve",
+      "sha256": "747bb8c0bf56fb1b14abbbb96c465e844296316d1e01d4169a014dad076412a2",
+      "bytes": 19802982
+    },
+    "file-10": {
+      "file": "media/file-10.png",
+      "name": "klaus.png",
+      "sha256": "717eba2b72187b75a9c3e8e0f3b1083092eaf430cece3f2122029381f1c6e7b5",
+      "bytes": 25127
+    },
+    "file-11": {
+      "file": "media/file-11.mp4",
+      "name": "03 wismar beaker",
+      "sha256": "fc243627cce8435ba6bcf59e23746094455c5490bcb429bc321d36025a91ca31",
+      "bytes": 24018616
+    },
+    "file-12": {
+      "file": "media/file-12.png",
+      "name": "drinker.png",
+      "sha256": "50e8d13d983ddb6852eb316b6bfcb99e31ef87ead451450348ea04427e34cc7a",
+      "bytes": 40711
+    },
+    "file-13": {
+      "file": "media/file-13.mp4",
+      "name": "Cog climbs storm wave - favorite",
+      "sha256": "eff0f26847ae944ab573ccc0cbbf6569258f2e5112f379c1668f2243dd5da06b",
+      "bytes": 11851229
+    },
+    "file-14": {
+      "file": "media/file-14.mp4",
+      "name": "ALT 04 - Anna - quiet grain agreement",
+      "sha256": "6d187953d51c6d1fb9f5d4154e4bd4f77e76d420b45f8884de20188f4f952fe5",
+      "bytes": 38513776
+    },
+    "file-15": {
+      "file": "media/file-15.mp4",
+      "name": "Anna and Klaus - sunset kiss - favorite",
+      "sha256": "e3039525cc3c2355a85847d8a10c874aab7897b06eb51d8dfb76e97db122c81a",
+      "bytes": 24533426
+    },
+    "file-16": {
+      "file": "media/file-16.mp4",
+      "name": "05 gese crew stakes",
+      "sha256": "2eb1c30e92764d9a24374f3c93d01952c60b1a944a8ac0f7992141d9b8c93012",
+      "bytes": 31757775
+    },
+    "file-17": {
+      "file": "media/file-17.mp4",
+      "name": "05b cord rescue",
+      "sha256": "6f7e4acfb50ea86a3013b2fa8fa2dc5812f4e775c01ee99aacd68f142ea05262",
+      "bytes": 42904730
+    },
+    "file-18": {
+      "file": "media/file-18.mp4",
+      "name": "Hinrik Cord Klaus - bread sharing - favorite",
+      "sha256": "94dfc1d37102a180ba0f43af0e46795dc0b5d88260b6edba4ec8209ab53b4bc7",
+      "bytes": 25014871
+    },
+    "file-19": {
+      "file": "media/file-19.mp4",
+      "name": "Maren close - favorite",
+      "sha256": "4f79d09b58f7d2233aa4dfda43c854c0a0e1c5761b24e3c46bc4a302cab9a40d",
+      "bytes": 43450543
+    },
+    "file-20": {
+      "file": "media/file-20.mp4",
+      "name": "07 stockholm siege",
+      "sha256": "a5f6294a2e4866d70ad7588f0f80365da4942c998f65c9a3803956fc90ff6283",
+      "bytes": 42956230
+    },
+    "file-21": {
+      "file": "media/file-21.mp4",
+      "name": "09 cord waiting",
+      "sha256": "1573c2ee864baac4ac7dc530464b9737ba076e98e850df55a64adc71de9126dc",
+      "bytes": 22193910
+    },
+    "file-22": {
+      "file": "media/file-22.mp4",
+      "name": "NEW HD - Johan - raiding Margarets ships under my protection",
+      "sha256": "ea156d6485427d86aa5a29b100b6f9b7e44d87d5c2eceb0c3ee8e8360cad7f83",
+      "bytes": 30394410
+    },
+    "file-23": {
+      "file": "media/file-23.mp4",
+      "name": "17 klaus decision",
+      "sha256": "83912a67e8236f1f045c040b7f9e16b17d1d8a486cdfadbf6d12949c2029df4a",
+      "bytes": 19283046
+    },
+    "file-24": {
+      "file": "media/file-24.mp4",
+      "name": "Klaus gold parchment burn - favorite",
+      "sha256": "0b24f0e146087de3cf17f675adc57bac68155363b3db26c5398d2d4587138f23",
+      "bytes": 4780522
+    },
+    "file-25": {
+      "file": "media/file-25.mp4",
+      "name": "02b albrecht keys",
+      "sha256": "69e9c1897a52de9096bd96d73dae70ed6a55b7294e84ed7f2d58608f1aea7642",
+      "bytes": 17485976
+    },
+    "file-26": {
+      "file": "media/file-26.mp4",
+      "name": "Visby harbour alternate - favorite",
+      "sha256": "629a5b8a99f448daa0c950ab3abf2064d56c2822e217c467a58bf7beb2186436",
+      "bytes": 16090710
+    },
+    "file-27": {
+      "file": "media/file-27.png",
+      "name": "END CARD - A promise",
+      "sha256": "696b8ce3671eda431237237aa1680c066466050159741b05ddbefb7ce267bfa0",
+      "bytes": 22670
+    },
+    "file-28": {
+      "file": "media/file-28.png",
+      "name": "END CARD - A journey",
+      "sha256": "a8ca9f993683cee48fb0fc192870c7ece20f0e50213da56553732eca76136bb4",
+      "bytes": 21826
+    },
+    "file-29": {
+      "file": "media/file-29.png",
+      "name": "END CARD - A choice",
+      "sha256": "888405c3032d5ef3b59ab596e7824adcc4c19245bd777096f4eeb063a5256e00",
+      "bytes": 18496
+    },
+    "file-30": {
+      "file": "media/file-30.wav",
+      "name": "dialogue-gese-crew-stakes.wav",
+      "sha256": "8f4e37a990ace1238470d31af87cc0b243427f13d183b9f6b2bf8a4f359d48eb",
+      "bytes": 2592102
+    },
+    "file-32": {
+      "file": "media/file-32.mp4",
+      "name": "02 asle captives",
+      "sha256": "c2584f529a5d2c3dfbf498bb165c5ab13f4886e793a494221db6717ec5ad96d2",
+      "bytes": 24556200
+    },
+    "file-33": {
+      "file": "media/file-33.wav",
+      "name": "ambience-gese-crew-stakes.wav",
+      "sha256": "57f477389e0a8ee531b3eb49ebcb2c913b4f94997d37d96b3ebb286aa9b2aa78",
+      "bytes": 2592102
+    },
+    "file-34": {
+      "file": "media/file-34.wav",
+      "name": "ambience-maren-storm.wav",
+      "sha256": "fbb8006533c7d7ff03728be008ae5c862fb0674712e3162932ff9672b476bc9e",
+      "bytes": 3456102
+    },
+    "file-35": {
+      "file": "media/file-35.wav",
+      "name": "Then-Carry-Theirs-Take-A-118s.wav",
+      "sha256": "d9dc0a736f5ee7987ad4291c72a650121c39287b91ca9f4f9ea09581cb15879a",
+      "bytes": 33984102
+    },
+    "file-36": {
+      "file": "media/file-36.wav",
+      "name": "narrator-card-king-20261207.wav",
+      "sha256": "5afaaee2a1a511105d0aacdc315d05ac0f6584b076c34d9844159e61607a675f",
+      "bytes": 612102
+    },
+    "file-37": {
+      "file": "media/file-37.wav",
+      "name": "narrator-card-queen-20261207.wav",
+      "sha256": "1f8b40d1b00639573dc06dc4fd8ed9f01a5721b1a8da114b748bc70275d90404",
+      "bytes": 636102
+    },
+    "file-38": {
+      "file": "media/file-38.wav",
+      "name": "narrator-card-klaus-20261207.wav",
+      "sha256": "b4f0d1af2d2b9141924a18cdb737efc779bb7c0a3de955489bd7ccbc8ab04ba0",
+      "bytes": 540102
+    },
+    "file-39": {
+      "file": "media/file-39.wav",
+      "name": "narrator-card-drinker-20261207.wav",
+      "sha256": "fc9c0f4ba6e1bb8164a73b86eb146bb16a58ce51f0128d9abdf03184a83b681b",
+      "bytes": 780102
+    },
+    "file-40": {
+      "file": "media/file-40.wav",
+      "name": "NARRATOR - A promise",
+      "sha256": "354363b892e28b25b3c18a4f3e4ab14be3e5b4d84fb4b3fd7263d3b45ca1f4d3",
+      "bytes": 492102
+    },
+    "file-41": {
+      "file": "media/file-41.wav",
+      "name": "NARRATOR - A journey",
+      "sha256": "c8dca3bbc71f730f82f9e08cbe03650dd679ca42e5dc1300ca43b9ca3f6d6b0c",
+      "bytes": 432102
+    },
+    "file-42": {
+      "file": "media/file-42.wav",
+      "name": "NARRATOR - A choice",
+      "sha256": "b2b8c70c2cc7b24a6fe33320cebfa3aa9fb368119fa41b3e31c98d678f614657",
+      "bytes": 468102
+    }
+  },
+  "clips": [
+    {
+      "source": "file-1",
+      "name": "Ships collide and grapple - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 9,
+      "end": 106,
+      "source_in": 96,
+      "source_out": 193,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-2",
+      "name": "FLASH - Five years earlier",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 231,
+      "end": 294,
+      "source_in": -41,
+      "source_out": 22,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-3",
+      "name": "01 asle battle",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 367,
+      "end": 406,
+      "source_in": 94,
+      "source_out": 133,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-4",
+      "name": "Cavalry charge - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 406,
+      "end": 478,
+      "source_in": 48,
+      "source_out": 120,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-5",
+      "name": "ALT 01 - Albrecht and Erik call for Johan",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 478,
+      "end": 573,
+      "source_in": 31,
+      "source_out": 126,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-6",
+      "name": "king.png",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 573,
+      "end": 609,
+      "source_in": 15,
+      "source_out": 51,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-7",
+      "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 609,
+      "end": 702,
+      "source_in": 0,
+      "source_out": 93,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-8",
+      "name": "queen.png",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 702,
+      "end": 737,
+      "source_in": 18,
+      "source_out": 53,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-9",
+      "name": "Margaret - Swedish claim and Stockholm resolve",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 737,
+      "end": 932,
+      "source_in": 0,
+      "source_out": 195,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-10",
+      "name": "klaus.png",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 932,
+      "end": 977,
+      "source_in": 0,
+      "source_out": 45,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-11",
+      "name": "03 wismar beaker",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 977,
+      "end": 1122,
+      "source_in": 0,
+      "source_out": 145,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-12",
+      "name": "drinker.png",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1122,
+      "end": 1172,
+      "source_in": 15,
+      "source_out": 65,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-13",
+      "name": "Cog climbs storm wave - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1172,
+      "end": 1292,
+      "source_in": 72,
+      "source_out": 192,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-14",
+      "name": "ALT 04 - Anna - quiet grain agreement",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1292,
+      "end": 1532,
+      "source_in": 0,
+      "source_out": 240,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-15",
+      "name": "Anna and Klaus - sunset kiss - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1571,
+      "end": 1645,
+      "source_in": 81,
+      "source_out": 155,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-16",
+      "name": "05 gese crew stakes",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1645,
+      "end": 1852,
+      "source_in": 0,
+      "source_out": 207,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-17",
+      "name": "05b cord rescue",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1861,
+      "end": 1942,
+      "source_in": 81,
+      "source_out": 162,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-18",
+      "name": "Hinrik Cord Klaus - bread sharing - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1942,
+      "end": 1994,
+      "source_in": 74,
+      "source_out": 126,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-19",
+      "name": "Maren close - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1994,
+      "end": 2280,
+      "source_in": 2,
+      "source_out": 288,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-20",
+      "name": "07 stockholm siege",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 2314,
+      "end": 2506,
+      "source_in": 0,
+      "source_out": 192,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-21",
+      "name": "09 cord waiting",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 2552,
+      "end": 2642,
+      "source_in": 48,
+      "source_out": 138,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-22",
+      "name": "NEW HD - Johan - raiding Margarets ships under my protection",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 2642,
+      "end": 2929,
+      "source_in": 0,
+      "source_out": 287,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-23",
+      "name": "17 klaus decision",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 2929,
+      "end": 3013,
+      "source_in": 61,
+      "source_out": 145,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-24",
+      "name": "Klaus gold parchment burn - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 3013,
+      "end": 3091,
+      "source_in": 6,
+      "source_out": 84,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-25",
+      "name": "02b albrecht keys",
+      "track": "Place / Date",
+      "track_id": 107,
+      "kind": "video",
+      "start": 294,
+      "end": 367,
+      "source_in": 75,
+      "source_out": 148,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-26",
+      "name": "Visby harbour alternate - favorite",
+      "track": "Place / Date",
+      "track_id": 107,
+      "kind": "video",
+      "start": 2687,
+      "end": 2768,
+      "source_in": 48,
+      "source_out": 129,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-23",
+      "name": "17 klaus decision",
+      "track": "Title FX / Overlays",
+      "track_id": 108,
+      "kind": "video",
+      "start": 106,
+      "end": 224,
+      "source_in": 0,
+      "source_out": 118,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-27",
+      "name": "END CARD - A promise",
+      "track": "Title FX / Overlays",
+      "track_id": 108,
+      "kind": "video",
+      "start": 1532,
+      "end": 1571,
+      "source_in": 0,
+      "source_out": 39,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-28",
+      "name": "END CARD - A journey",
+      "track": "Title FX / Overlays",
+      "track_id": 108,
+      "kind": "video",
+      "start": 2280,
+      "end": 2314,
+      "source_in": 0,
+      "source_out": 34,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-29",
+      "name": "END CARD - A choice",
+      "track": "Title FX / Overlays",
+      "track_id": 108,
+      "kind": "video",
+      "start": 2506,
+      "end": 2552,
+      "source_in": 0,
+      "source_out": 46,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-5",
+      "name": "ALT 01 - Albrecht and Erik call for Johan",
+      "track": "Dialogue - dry voices",
+      "track_id": 109,
+      "kind": "audio",
+      "start": 478,
+      "end": 573,
+      "source_in": 31,
+      "source_out": 126,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-7",
+      "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+      "track": "Dialogue - dry voices",
+      "track_id": 109,
+      "kind": "audio",
+      "start": 609,
+      "end": 702,
+      "source_in": 0,
+      "source_out": 93,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-9",
+      "name": "Margaret - Swedish claim and Stockholm resolve",
+      "track": "Dialogue - dry voices",
+      "track_id": 109,
+      "kind": "audio",
+      "start": 737,
+      "end": 978,
+      "source_in": 0,
+      "source_out": 241,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-30",
+      "name": "dialogue-gese-crew-stakes.wav",
+      "track": "Dialogue - dry voices",
+      "track_id": 109,
+      "kind": "audio",
+      "start": 1645,
+      "end": 1861,
+      "source_in": 0,
+      "source_out": 216,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-19",
+      "name": "Maren close - favorite",
+      "track": "Dialogue - dry voices",
+      "track_id": 109,
+      "kind": "audio",
+      "start": 1992,
+      "end": 2280,
+      "source_in": 0,
+      "source_out": 288,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-1",
+      "name": "Ships collide and grapple - favorite",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 0,
+      "end": 163,
+      "source_in": 30,
+      "source_out": 193,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-23",
+      "name": "17 klaus decision",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 215,
+      "end": 257,
+      "source_in": 103,
+      "source_out": 145,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-3",
+      "name": "01 asle battle",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 367,
+      "end": 406,
+      "source_in": 94,
+      "source_out": 133,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-4",
+      "name": "Cavalry charge - favorite",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 406,
+      "end": 478,
+      "source_in": 48,
+      "source_out": 120,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-32",
+      "name": "02 asle captives",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 478,
+      "end": 526,
+      "source_in": 0,
+      "source_out": 48,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-11",
+      "name": "03 wismar beaker",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 977,
+      "end": 1122,
+      "source_in": 0,
+      "source_out": 145,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-13",
+      "name": "Cog climbs storm wave - favorite",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 1172,
+      "end": 1292,
+      "source_in": 72,
+      "source_out": 192,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-14",
+      "name": "ALT 04 - Anna - quiet grain agreement",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 1292,
+      "end": 1532,
+      "source_in": 0,
+      "source_out": 240,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-17",
+      "name": "05b cord rescue",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 1861,
+      "end": 1948,
+      "source_in": 81,
+      "source_out": 168,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-18",
+      "name": "Hinrik Cord Klaus - bread sharing - favorite",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 1948,
+      "end": 1994,
+      "source_in": 80,
+      "source_out": 126,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-17",
+      "name": "05b cord rescue",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 1994,
+      "end": 1996,
+      "source_in": 214,
+      "source_out": 216,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-20",
+      "name": "07 stockholm siege",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 2314,
+      "end": 2506,
+      "source_in": 0,
+      "source_out": 192,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-21",
+      "name": "09 cord waiting",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 2552,
+      "end": 2642,
+      "source_in": 48,
+      "source_out": 138,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-22",
+      "name": "NEW HD - Johan - raiding Margarets ships under my protection",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 2642,
+      "end": 2929,
+      "source_in": 0,
+      "source_out": 287,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-23",
+      "name": "17 klaus decision",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 2929,
+      "end": 3044,
+      "source_in": 30,
+      "source_out": 145,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-23",
+      "name": "17 klaus decision",
+      "track": "Scene ambience / FX",
+      "track_id": 111,
+      "kind": "audio",
+      "start": 106,
+      "end": 224,
+      "source_in": 0,
+      "source_out": 118,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-25",
+      "name": "02b albrecht keys",
+      "track": "Scene ambience / FX",
+      "track_id": 111,
+      "kind": "audio",
+      "start": 294,
+      "end": 367,
+      "source_in": 75,
+      "source_out": 148,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-33",
+      "name": "ambience-gese-crew-stakes.wav",
+      "track": "Scene ambience / FX",
+      "track_id": 111,
+      "kind": "audio",
+      "start": 1645,
+      "end": 1861,
+      "source_in": 0,
+      "source_out": 216,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-34",
+      "name": "ambience-maren-storm.wav",
+      "track": "Scene ambience / FX",
+      "track_id": 111,
+      "kind": "audio",
+      "start": 1992,
+      "end": 2280,
+      "source_in": 0,
+      "source_out": 288,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-26",
+      "name": "Visby harbour alternate - favorite",
+      "track": "Scene ambience / FX",
+      "track_id": 111,
+      "kind": "audio",
+      "start": 2687,
+      "end": 2768,
+      "source_in": 48,
+      "source_out": 129,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-24",
+      "name": "Klaus gold parchment burn - favorite",
+      "track": "Scene ambience / FX",
+      "track_id": 111,
+      "kind": "audio",
+      "start": 3013,
+      "end": 3091,
+      "source_in": 6,
+      "source_out": 84,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-35",
+      "name": "Then-Carry-Theirs-Take-A-118s.wav",
+      "track": "Music - Then Carry Theirs A",
+      "track_id": 112,
+      "kind": "audio",
+      "start": 145,
+      "end": 2977,
+      "source_in": 0,
+      "source_out": 2832,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-36",
+      "name": "narrator-card-king-20261207.wav",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 573,
+      "end": 624,
+      "source_in": 0,
+      "source_out": 51,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-37",
+      "name": "narrator-card-queen-20261207.wav",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 684,
+      "end": 737,
+      "source_in": 0,
+      "source_out": 53,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-38",
+      "name": "narrator-card-klaus-20261207.wav",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 932,
+      "end": 977,
+      "source_in": 0,
+      "source_out": 45,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-39",
+      "name": "narrator-card-drinker-20261207.wav",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 1107,
+      "end": 1172,
+      "source_in": 0,
+      "source_out": 65,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-40",
+      "name": "NARRATOR - A promise",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 1532,
+      "end": 1571,
+      "source_in": 0,
+      "source_out": 39,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-41",
+      "name": "NARRATOR - A journey",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 2280,
+      "end": 2314,
+      "source_in": 0,
+      "source_out": 34,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "file-42",
+      "name": "NARRATOR - A choice",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 2506,
+      "end": 2552,
+      "source_in": 0,
+      "source_out": 46,
+      "speed": 1.0,
+      "reverse": false
+    }
+  ],
+  "visible": [
+    {
+      "source": null,
+      "start": 0,
+      "end": 9,
+      "source_in": 0,
+      "source_out": 9
+    },
+    {
+      "source": "file-1",
+      "start": 9,
+      "end": 106,
+      "source_in": 96,
+      "source_out": 193
+    },
+    {
+      "source": "file-23",
+      "start": 106,
+      "end": 224,
+      "source_in": 0,
+      "source_out": 118
+    },
+    {
+      "source": null,
+      "start": 224,
+      "end": 231,
+      "source_in": 0,
+      "source_out": 7
+    },
+    {
+      "source": "file-2",
+      "start": 231,
+      "end": 294,
+      "source_in": -41,
+      "source_out": 22
+    },
+    {
+      "source": "file-25",
+      "start": 294,
+      "end": 367,
+      "source_in": 75,
+      "source_out": 148
+    },
+    {
+      "source": "file-3",
+      "start": 367,
+      "end": 406,
+      "source_in": 94,
+      "source_out": 133
+    },
+    {
+      "source": "file-4",
+      "start": 406,
+      "end": 478,
+      "source_in": 48,
+      "source_out": 120
+    },
+    {
+      "source": "file-5",
+      "start": 478,
+      "end": 573,
+      "source_in": 31,
+      "source_out": 126
+    },
+    {
+      "source": "file-6",
+      "start": 573,
+      "end": 609,
+      "source_in": 15,
+      "source_out": 51
+    },
+    {
+      "source": "file-7",
+      "start": 609,
+      "end": 702,
+      "source_in": 0,
+      "source_out": 93
+    },
+    {
+      "source": "file-8",
+      "start": 702,
+      "end": 737,
+      "source_in": 18,
+      "source_out": 53
+    },
+    {
+      "source": "file-9",
+      "start": 737,
+      "end": 932,
+      "source_in": 0,
+      "source_out": 195
+    },
+    {
+      "source": "file-10",
+      "start": 932,
+      "end": 977,
+      "source_in": 0,
+      "source_out": 45
+    },
+    {
+      "source": "file-11",
+      "start": 977,
+      "end": 1122,
+      "source_in": 0,
+      "source_out": 145
+    },
+    {
+      "source": "file-12",
+      "start": 1122,
+      "end": 1172,
+      "source_in": 15,
+      "source_out": 65
+    },
+    {
+      "source": "file-13",
+      "start": 1172,
+      "end": 1292,
+      "source_in": 72,
+      "source_out": 192
+    },
+    {
+      "source": "file-14",
+      "start": 1292,
+      "end": 1532,
+      "source_in": 0,
+      "source_out": 240
+    },
+    {
+      "source": "file-27",
+      "start": 1532,
+      "end": 1571,
+      "source_in": 0,
+      "source_out": 39
+    },
+    {
+      "source": "file-15",
+      "start": 1571,
+      "end": 1645,
+      "source_in": 81,
+      "source_out": 155
+    },
+    {
+      "source": "file-16",
+      "start": 1645,
+      "end": 1852,
+      "source_in": 0,
+      "source_out": 207
+    },
+    {
+      "source": null,
+      "start": 1852,
+      "end": 1861,
+      "source_in": 0,
+      "source_out": 9
+    },
+    {
+      "source": "file-17",
+      "start": 1861,
+      "end": 1942,
+      "source_in": 81,
+      "source_out": 162
+    },
+    {
+      "source": "file-18",
+      "start": 1942,
+      "end": 1994,
+      "source_in": 74,
+      "source_out": 126
+    },
+    {
+      "source": "file-19",
+      "start": 1994,
+      "end": 2280,
+      "source_in": 2,
+      "source_out": 288
+    },
+    {
+      "source": "file-28",
+      "start": 2280,
+      "end": 2314,
+      "source_in": 0,
+      "source_out": 34
+    },
+    {
+      "source": "file-20",
+      "start": 2314,
+      "end": 2506,
+      "source_in": 0,
+      "source_out": 192
+    },
+    {
+      "source": "file-29",
+      "start": 2506,
+      "end": 2552,
+      "source_in": 0,
+      "source_out": 46
+    },
+    {
+      "source": "file-21",
+      "start": 2552,
+      "end": 2642,
+      "source_in": 48,
+      "source_out": 138
+    },
+    {
+      "source": "file-22",
+      "start": 2642,
+      "end": 2687,
+      "source_in": 0,
+      "source_out": 45
+    },
+    {
+      "source": "file-26",
+      "start": 2687,
+      "end": 2768,
+      "source_in": 48,
+      "source_out": 129
+    },
+    {
+      "source": "file-22",
+      "start": 2768,
+      "end": 2929,
+      "source_in": 126,
+      "source_out": 287
+    },
+    {
+      "source": "file-23",
+      "start": 2929,
+      "end": 3013,
+      "source_in": 61,
+      "source_out": 145
+    },
+    {
+      "source": "file-24",
+      "start": 3013,
+      "end": 3091,
+      "source_in": 6,
+      "source_out": 84
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "inputs": {
+    "input-01": {
+      "file": "inputs/input-01.png",
+      "kind": "image",
+      "bytes": 16408022,
+      "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b"
+    },
+    "input-02": {
+      "file": "inputs/input-02.png",
+      "kind": "image",
+      "bytes": 6080613,
+      "sha256": "f2b6c185f685fabef8ba4f2a3a7faadd4461b36f23a14bd7eae631f0497128fb"
+    },
+    "input-03": {
+      "file": "inputs/input-03.png",
+      "kind": "image",
+      "bytes": 5716512,
+      "sha256": "10bf052cb9db0c5d4d2f40e3710230c3229e083470b0ae89d2658aecec61ce15"
+    },
+    "input-04": {
+      "file": "inputs/input-04.png",
+      "kind": "image",
+      "bytes": 5977725,
+      "sha256": "b7bed5b751a6b820b1e9297452b35fde6a50375d14d8b39574d73f71e964b6ab"
+    },
+    "input-05": {
+      "file": "inputs/input-05.png",
+      "kind": "image",
+      "bytes": 6582330,
+      "sha256": "a9d3fb2b6be49b9a8bf85e5b792b348c8f770c2757130d3c5c3ce9aa42c2e879"
+    },
+    "input-06": {
+      "file": "inputs/input-06.png",
+      "kind": "image",
+      "bytes": 7047998,
+      "sha256": "d8013dca01cf48fda9ebdd01320e3fe297bc6d45eae2848066944e6342a05f89"
+    },
+    "input-07": {
+      "file": "inputs/input-07.mp3",
+      "kind": "audio",
+      "bytes": 217197,
+      "sha256": "1d5bc9829365b2f279f6bb32b8d081f857aaa5e7513f744dffd0e37de73ff4d4"
+    },
+    "input-08": {
+      "file": "inputs/input-08.mp3",
+      "kind": "audio",
+      "bytes": 289197,
+      "sha256": "5bf7774caa9aa3ba7aad3335c03f499a28795f71d69b916a5fb1653419bd6c6c"
+    },
+    "input-09": {
+      "file": "inputs/input-09.png",
+      "kind": "image",
+      "bytes": 7289089,
+      "sha256": "45c34466042a5aeb1242897fcd4f6f97b0bef88f5f207119a94b1f9601374c0c"
+    },
+    "input-10": {
+      "file": "inputs/input-10.png",
+      "kind": "image",
+      "bytes": 7994412,
+      "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a"
+    },
+    "input-11": {
+      "file": "inputs/input-11.png",
+      "kind": "image",
+      "bytes": 6117024,
+      "sha256": "7ae2ddd486bb67719eb3343cb007071f9bcd3d90475a748ce3bc3682cbcf46f5"
+    },
+    "input-12": {
+      "file": "inputs/input-12.png",
+      "kind": "image",
+      "bytes": 6603630,
+      "sha256": "3efd2cef434713cb93d7798f0f74b5444fead346777524286ea0647bf25988d2"
+    },
+    "input-13": {
+      "file": "inputs/input-13.png",
+      "kind": "image",
+      "bytes": 26368130,
+      "sha256": "c60b95ba9c217c3e1b5a0e52c3d4a0bac0395e18fb75da399dfd0653aee86e7c"
+    },
+    "input-14": {
+      "file": "inputs/input-14.png",
+      "kind": "image",
+      "bytes": 6362363,
+      "sha256": "b8642d1084246102e25481c50bb74dbb6de5c160adfc8b652486e40435aa9608"
+    },
+    "input-15": {
+      "file": "inputs/input-15.png",
+      "kind": "image",
+      "bytes": 6781080,
+      "sha256": "a91326c67f14d23cb006458cd417726ac8349e7a54a3f6a97d33d8cf55862a4e"
+    },
+    "input-16": {
+      "file": "inputs/input-16.mp3",
+      "kind": "audio",
+      "bytes": 193767,
+      "sha256": "9432d924f4ed2fb6d2177b0f7687e0c68ece88ce14fb39c6c640d10c6cdb9a8e"
+    },
+    "input-17": {
+      "file": "inputs/input-17.png",
+      "kind": "image",
+      "bytes": 5807546,
+      "sha256": "b94ce5385f0fd695e0c90c8ef5f6a096c76c13bbde32baa7e783b9242d8c0718"
+    },
+    "input-18": {
+      "file": "inputs/input-18.mp4",
+      "kind": "video",
+      "bytes": 155626,
+      "sha256": "69f5fda5f6ddb9905ff111e49a9dae1df195d1682b52e6ff0c136e7ab87ba46b"
+    },
+    "input-19": {
+      "file": "inputs/input-19.png",
+      "kind": "image",
+      "bytes": 8746825,
+      "sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6"
+    },
+    "input-20": {
+      "file": "inputs/input-20.png",
+      "kind": "image",
+      "bytes": 23460207,
+      "sha256": "13b4d27a0f4061742170a5869e43ce1dbab90eedb40b3014525f4f4c095177a4"
+    },
+    "input-21": {
+      "file": "inputs/input-21.png",
+      "kind": "image",
+      "bytes": 6249379,
+      "sha256": "cc1b7928ddc2194d32214131faf8260b22cce4d00ae2e210159ec3b382441bf5"
+    },
+    "input-22": {
+      "file": "inputs/input-22.png",
+      "kind": "image",
+      "bytes": 6442216,
+      "sha256": "12e5a5e99cb324528f68ea38ee01aff44bf6295fdb3329ecb7171d8391194fdb"
+    },
+    "input-23": {
+      "file": "inputs/input-23.mp3",
+      "kind": "audio",
+      "bytes": 721197,
+      "sha256": "6a71b268919d000f5f33090c81ec24ca00e09d003cf14c4bb84c51365dc78f35"
+    },
+    "input-24": {
+      "file": "inputs/input-24.png",
+      "kind": "image",
+      "bytes": 6076134,
+      "sha256": "d002a297b6fa672c5d703b019a3198f38afb23b7438edeb459586dbb144624f6"
+    },
+    "input-25": {
+      "file": "inputs/input-25.png",
+      "kind": "image",
+      "bytes": 7028653,
+      "sha256": "d1d84b33770a350b36976e397f4f36b6237cb27ae5953793c98a43b935cfab3b"
+    },
+    "input-26": {
+      "file": "inputs/input-26.png",
+      "kind": "image",
+      "bytes": 5895597,
+      "sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801"
+    },
+    "input-27": {
+      "file": "inputs/input-27.png",
+      "kind": "image",
+      "bytes": 7003832,
+      "sha256": "61da9e5ae39eff89dd2fa1aa6999c5bc7469acdcdcbc2ac0039610ab758645cb"
+    },
+    "input-28": {
+      "file": "inputs/input-28.png",
+      "kind": "image",
+      "bytes": 7137959,
+      "sha256": "c8a2378e31df71bce623087b62ddb54c759712e913991d60e014e879269a4eaf"
+    },
+    "input-29": {
+      "file": "inputs/input-29.png",
+      "kind": "image",
+      "bytes": 6288971,
+      "sha256": "b6775e370d6730c208fdb2047f7a7f1a86396a7183aa06f1284b5950f60c4b4a"
+    },
+    "input-30": {
+      "file": "inputs/input-30.png",
+      "kind": "image",
+      "bytes": 5955095,
+      "sha256": "c8ba2dfa0797079e7ec2b9c57032a483f4f8b6210134e4a838bc265aa6961641"
+    },
+    "input-31": {
+      "file": "inputs/input-31.png",
+      "kind": "image",
+      "bytes": 5671161,
+      "sha256": "224f126beb602cc03d789cae88d4411452019099f647389504358d4d81bf9731"
+    },
+    "input-32": {
+      "file": "inputs/input-32.png",
+      "kind": "image",
+      "bytes": 8039574,
+      "sha256": "39900fc77383c5e7e0937831e4c08bfdae96dd2f874e16fa90efdf2fdc4bd990"
+    },
+    "input-33": {
+      "file": "inputs/input-33.jpg",
+      "kind": "image",
+      "bytes": 1351550,
+      "sha256": "0eed7cdf7c084a6f2d7fce5e421387d84510aa042656e52baeeb0ffee16aa8e5"
+    }
+  },
+  "shots": {
+    "file-1": {
+      "model": "flux-3-omni",
+      "input": {
+        "prompt": "@cog and @coaster race side by side in black Baltic rain. Their rails scrape hard together; sailors stagger and seize the enemy rail. A grappling line pulls taut between the two distinct hulls. Keep both ships in one wide tracking shot as they continue forward. Timber impact, crew shouts, thunder. No cannon or music.",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-25",
+            "name": "cog"
+          },
+          {
+            "type": "image",
+            "source": "local:input-31",
+            "name": "coaster"
+          }
+        ],
+        "generation_mode": "fast",
+        "resolution": "hd",
+        "duration": 8,
+        "aspect_ratio": "16:9",
+        "prompt_upsampling": "argon"
+      }
+    },
+    "file-3": {
+      "model": "flux-3-omni",
+      "input": {
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-09",
+            "name": "scene"
+          }
+        ],
+        "generation_mode": "fast",
+        "prompt_upsampling": "none",
+        "prompt": "A mounted swordsman is already galloping through the battle in @scene. His blade strikes a raised wooden shield; the defender staggers sideways as the horse keeps moving through a clear gap. A second rider follows, splashing muddy slush while infantry turn to face him. Track alongside the moving riders in a grounded wide shot. Winter breath, hoofbeats, steel and adult battle shouts. No cannon, firearms or music.",
+        "aspect_ratio": "16:9",
+        "duration": 8,
+        "resolution": "fhd"
+      }
+    },
+    "file-4": {
+      "model": "flux-3-omni",
+      "input": {
+        "prompt": "Use @battle for period and landscape. a violent ferocious medieval battle with 100 horses charging a first lane of 2000 infantry screaming and yelling crushing them and initiating a bagarre",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-19",
+            "name": "battle"
+          },
+          {
+            "type": "audio",
+            "source": "local:input-23",
+            "name": "sounds_from_a_violen_-2-17965639"
+          }
+        ],
+        "generation_mode": "fast",
+        "duration": 8,
+        "aspect_ratio": "16:9",
+        "prompt_upsampling": "argon"
+      }
+    },
+    "file-5": {
+      "model": "flux-3-omni",
+      "input": {
+        "start_frame": "local:input-27",
+        "generation_mode": "quality",
+        "prompt_upsampling": "none",
+        "prompt": "After their capture, Albrecht in green stands on the left beside his adult son Erik in gold on the right, under guard in this opening frame. Albrecht turns toward an unseen messenger just beside the camera and says in a restrained, urgent baritone, \"Send for Johan. Stockholm must hold.\" Erik leans forward and adds in a younger, firmer voice, \"Ask him for ships.\" Keep each speaking face clear, then hold their shared look toward the messenger. A steady medium two-shot, cold breath, wind across the muddy field and a guard's shifting mail. No other words, music or captions.",
+        "aspect_ratio": "16:9",
+        "duration": 8,
+        "resolution": "fhd"
+      }
+    },
+    "file-7": {
+      "model": "flux-3-omni",
+      "input": {
+        "prompt": "queen margaret @golden-vale-3fe19b6b her maids tender to @a-quiet-medium-wide-bedside-film king oluf as he is struggling and dies in his mother arms",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-22",
+            "name": "a-quiet-medium-wide-bedside-film"
+          },
+          {
+            "type": "image",
+            "source": "local:input-01",
+            "name": "golden-vale-3fe19b6b"
+          }
+        ],
+        "generation_mode": "fast",
+        "duration": 10,
+        "aspect_ratio": "auto",
+        "prompt_upsampling": "argon"
+      }
+    },
+    "file-9": {
+      "model": "flux-3-omni",
+      "input": {
+        "start_frame": "local:input-13",
+        "generation_mode": "quality",
+        "prompt_upsampling": "none",
+        "prompt": "Margaret stands at the near end of the oak council table in this opening frame, bareheaded in her blue mantle and red-gold gown. She plants one palm on the declaration and looks directly along the table at the assembled lords. A restrained push brings her face into a steady medium close-up. In a low, mature, controlled voice, with the weight of recent grief and firm political authority, Margaret says once, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" She puts particular weight on \"Stockholm\" and lets the final threat land without raising her voice. Hold her clear speaking face and then her silent resolve. Soft cloth movement, a single bench creak and quiet room air beneath her complete speech. No other speaker, repeated words, music or captions.",
+        "aspect_ratio": "16:9",
+        "duration": 10,
+        "resolution": "fhd"
+      }
+    },
+    "file-11": {
+      "model": "flux-3-omni",
+      "input": {
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-26",
+            "name": "scene"
+          }
+        ],
+        "generation_mode": "fast",
+        "prompt_upsampling": "none",
+        "prompt": "Klaus in @scene takes the last gulp from the enormous stoneware stein, supporting its handle and base with both hands. He lowers its weight onto the oak table with a heavy knock. The sailors around him erupt in laughter and pound the table; he wipes his mouth with his wrist and catches a friend's eye with a satisfied grin. Hold a lively medium shot without changing his face or the vessel's scale. Warm tavern clatter and cheering, no intelligible dialogue or music.",
+        "aspect_ratio": "16:9",
+        "duration": 8,
+        "resolution": "fhd"
+      }
+    },
+    "file-13": {
+      "model": "flux-3-omni",
+      "input": {
+        "prompt": "Sea-level wide shot: a medieval merchant cog climbs a huge black-green wave, then its bow plunges through white spray. Eight sailors cling to the working deck. Dark thunderstorm, heavy rain, one lightning flash and rolling thunder. The camera tracks beside the hull. The mast stays fixed to the ship. Use @cog for the vessel design. No speech or music.",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-33",
+            "name": "cog"
+          }
+        ],
+        "generation_mode": "fast",
+        "resolution": "hd",
+        "duration": 8,
+        "aspect_ratio": "16:9",
+        "prompt_upsampling": "argon"
+      }
+    },
+    "file-14": {
+      "model": "flux-3-omni",
+      "input": {
+        "start_frame": "local:input-15",
+        "generation_mode": "quality",
+        "prompt_upsampling": "none",
+        "prompt": "At the grain table in this opening frame, Anna and Klaus speak at close conversational distance. Anna relaxes her shoulders and rests a hand beside the ledger. In a soft, warm, familiar adult voice she asks, \"Stockholm needs this grain. Can you get it through?\" Klaus meets her eye and answers easily, \"I can.\" Anna gives a small satisfied smile and says, \"Then bring me the tally.\" She closes the ledger as the camera settles closer on their faces. The exchange is a calm practical agreement between equals, with ordinary volume and a hint of shared humour. Soft water, quiet cloth movement and timber creaks beneath the complete words. No pet names, yelling, repeated dialogue, other voices, music or captions.",
+        "aspect_ratio": "16:9",
+        "duration": 10,
+        "resolution": "fhd"
+      }
+    },
+    "file-15": {
+      "model": "flux-3-omni",
+      "input": {
+        "prompt": "At @scene's sunset quay, @anna draws @klaus into a lingering kiss. He holds her waist; she laughs softly against his cheek as they part, then rests her forehead against his. Slow intimate camera move, warm harbour light, water and seabirds. No dialogue or music.",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-29",
+            "name": "scene"
+          },
+          {
+            "type": "image",
+            "source": "local:input-02",
+            "name": "klaus"
+          },
+          {
+            "type": "image",
+            "source": "local:input-03",
+            "name": "anna"
+          }
+        ],
+        "generation_mode": "fast",
+        "resolution": "fhd",
+        "duration": 7,
+        "aspect_ratio": "16:9",
+        "prompt_upsampling": "argon"
+      }
+    },
+    "file-16": {
+      "model": "flux-3-omni",
+      "input": {
+        "generation_mode": "quality",
+        "prompt_upsampling": "none",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-04",
+            "name": "scene"
+          },
+          {
+            "type": "image",
+            "source": "local:input-30",
+            "name": "gese"
+          },
+          {
+            "type": "image",
+            "source": "local:input-02",
+            "name": "klaus"
+          },
+          {
+            "type": "audio",
+            "source": "local:input-07",
+            "name": "dialogue"
+          }
+        ],
+        "prompt": "Gese braces her palm against the wet cog rail in @scene, turns toward Klaus and calls across a working deck. Follow the complete words, turns and timing in @dialogue. Her first line comes from the effort of being heard over the wind: \"You promised Anna her grain. What did you promise us?\" Her look demands a practical answer. Hard cut to a chest-up Klaus across the same rail; he grips the timber and calls back, \"A share!\" Hard cut back to Gese's close view. She lets his quick answer land, then her dry humor cuts through the wind as she shouts, \"Then keep us alive to spend it!\" Her hand stays braced while she resumes watching the sea. Gese looks screen right, Klaus looks screen left. The camera gently rides the ship; keep the visible speaker's face large and focused while the listener is soft or off screen. Water strikes the hull and rigging snaps around projected but intelligible speech. No music or captions.",
+        "aspect_ratio": "16:9",
+        "duration": 10,
+        "resolution": "fhd"
+      }
+    },
+    "file-17": {
+      "model": "flux-3-omni",
+      "input": {
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-28",
+            "name": "scene"
+          }
+        ],
+        "generation_mode": "fast",
+        "prompt_upsampling": "none",
+        "prompt": "A heavy wave washes the young sailor toward the dark cog's rail in @scene. Klaus in wet red wool catches his wrist and drops his weight backward. The blue-clad sailor braces Klaus at the shoulder; together they pull the young man clear of the rail and onto the flooded deck. Keep all three bodies and the water's direction readable in one low wide shot. Their boots slide, grip and stop; the young man finds his knees as the wave drains away. Forceful sea, breath, timber and effort sounds, no intelligible dialogue or music.",
+        "aspect_ratio": "16:9",
+        "duration": 10,
+        "resolution": "fhd"
+      }
+    },
+    "file-18": {
+      "model": "flux-3-omni",
+      "input": {
+        "prompt": "@hinrik and @klaus rest against @scene's cog rail. Hinrik breaks coarse bread and passes half to @cord, then offers Klaus the last piece. Klaus breaks it again and gives half back. A tired grin passes between the men. Other sailors repair rigging behind them. Warm unforced companionship, sea and creaking timber, no dialogue or music.",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-06",
+            "name": "scene"
+          },
+          {
+            "type": "image",
+            "source": "local:input-02",
+            "name": "klaus"
+          },
+          {
+            "type": "image",
+            "source": "local:input-14",
+            "name": "hinrik"
+          },
+          {
+            "type": "image",
+            "source": "local:input-11",
+            "name": "cord"
+          }
+        ],
+        "generation_mode": "fast",
+        "resolution": "fhd",
+        "duration": 7,
+        "aspect_ratio": "16:9",
+        "prompt_upsampling": "argon"
+      }
+    },
+    "file-19": {
+      "model": "flux-3-omni",
+      "input": {
+        "generation_mode": "quality",
+        "prompt_upsampling": "none",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-17",
+            "name": "scene"
+          },
+          {
+            "type": "image",
+            "source": "local:input-21",
+            "name": "maren"
+          },
+          {
+            "type": "audio",
+            "source": "local:input-08",
+            "name": "dialogue"
+          }
+        ],
+        "prompt": "A tight over-the-shoulder shot holds Maren's large, readable face in @scene at the cog's stern during a violent Baltic storm. She braces the steering tiller, plants her feet and leans into a gust. Follow the words, speaker turns and timing in @dialogue. Maren projects over the waves: \"The deep channel is watched! We take the shoals!\" Klaus calls from just off camera, \"With Anna's grain?\" She takes a breath against the wind and shouts back, \"I know this water! You promised to deliver. Let me get us there!\" Her effort serves the urgent navigation; her eyes return to the water as she steers. Keep the camera gently riding the deck, her face in focus and Klaus's foreground shoulder soft. Forceful wind, waves hitting the hull and snapping rigging remain around the intelligible shouted words. No music or captions.",
+        "aspect_ratio": "16:9",
+        "duration": 13,
+        "resolution": "fhd"
+      }
+    },
+    "file-20": {
+      "model": "flux-3-omni",
+      "input": {
+        "generation_mode": "quality",
+        "prompt_upsampling": "none",
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-10",
+            "name": "stockholm"
+          },
+          {
+            "type": "audio",
+            "source": "local:input-16",
+            "name": "battle_audio"
+          }
+        ],
+        "prompt": "An aerial tracking shot advances from the cold harbour toward the besieged medieval Stockholm island in @stockholm. Low provisioning boats row hard between the larger anchored cogs; every oar stroke drives a visible splash. Follow the impact and activity timing of @battle_audio. The camera passes above the boats toward the castle side, where guards duck behind stone cover. A single stone gun on the castle side fires one heavy report and a compact grey smoke cloud. Civilians shelter beneath wet timber awnings while sailors haul the small boats clear of the exposed water. Rain streaks the sea and wind tears the smoke sideways. Keep the island, narrow water channels, crowded town and castle in the geographic relationship of the reference. The sound comes from oars, harbour shouts, waves, rigging and that one castle report; the town streets remain a place of shelter. No music, narration or captions.",
+        "aspect_ratio": "16:9",
+        "duration": 9,
+        "resolution": "fhd"
+      }
+    },
+    "file-21": {
+      "model": "flux-3-omni",
+      "input": {
+        "references": [
+          {
+            "type": "image",
+            "source": "local:input-12",
+            "name": "scene"
+          }
+        ],
+        "generation_mode": "fast",
+        "prompt_upsampling": "none",
+        "prompt": "Cord waits on the bollard in @scene after the cargo is unloaded. He hears footsteps at the warehouse door and looks up hopefully, then sees the adults continue past without him. He looks down at his clean hands and rubs a thumb over his knuckles. The camera holds close enough to read the small change in his expression. Water moves below the quay; distant cart wheels and adult voices stay indistinct. No featured speech or music.",
+        "aspect_ratio": "16:9",
+        "duration": 6,
+        "resolution": "fhd"
+      }
+    },
+    "file-22": {
+      "model": "flux-3-omni",
+      "input": {
+        "start_frame": "local:input-20",
+        "generation_mode": "quality",
+        "prompt_upsampling": "none",
+        "prompt": "A continuous steady close view holds only Johan's face and upper body at the Wismar quay table in this opening frame. He looks toward Klaus off camera to the left and speaks in a low, confidential, practical older voice: \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" The offer begins casually. He lets a short pause reveal the risk before \"raiding\", rests his palm on the parchment at \"under my protection\", and finishes with a quiet direct challenge. His small facial reactions and breathing carry the scene while the camera stays settled on him. No other face enters; the off-camera listener stays outside the view. Quiet harbour water, cloth and parchment underneath the full speech once. No other voices, repeated words, music or captions.",
+        "aspect_ratio": "16:9",
+        "duration": 12,
+        "resolution": "fhd"
+      }
+    },
+    "file-23": {
+      "model": "flux-3-omni",
+      "input": {
+        "generation_mode": "quality",
+        "prompt_upsampling": "none",
+        "start_frame": "local:input-24",
+        "prompt": "Klaus braces against the rolling deck, one hand tightening on the taut hemp line. Rain runs through his auburn hair as he looks toward the other ship just beyond camera. He draws a breath and his uncertainty hardens into resolve. The camera makes a short steady push toward his eyes while the merchant ship remains soft behind him. He stays aboard his own cog throughout this close view. Waves strike the hull, wet rope strains and rigging knocks in the wind. His lips remain closed. No speech, music or captions.",
+        "aspect_ratio": "16:9",
+        "duration": 6,
+        "resolution": "fhd"
+      }
+    },
+    "file-24": {
+      "model": "flux-3-omni",
+      "input": {
+        "prompt": "an animation of the logo that burns and looks realistic parchment dissolving , but leaving Klaus text in gold paper and the seal melted, the sea appears behind it",
+        "references": [
+          {
+            "type": "video",
+            "source": "local:input-18",
+            "name": "klaus-parchment-preview"
+          }
+        ],
+        "generation_mode": "fast",
+        "duration": 5,
+        "aspect_ratio": "auto",
+        "prompt_upsampling": "argon"
+      }
+    },
+    "file-25": {
+      "model": "flux-3-video",
+      "input": {
+        "prompt": "A slow push across Albrecht's oak desk approaches the bareheaded king reading the opened letter. He draws a parchment fold flat with his thumb, stops reading, raises his eyes toward the messenger and asks, \"Who has the keys?\" The messenger shifts his weight and replies, \"His executors.\" Albrecht's fingers approach the ring of two iron keys, then stop short. The push slows at his face. After that answer settles, he looks down at the letter and asks more quietly, \"Where will he be buried?\" His hand stays on the paper while the messenger waits. The king's low English voice is controlled and close, softening only on the last question; the messenger's mid-register reply is brief and respectful. Paper creases, cloth brushes the chair and wind presses the window. The room is unscored. Leave a listening pause after the final question and keep written dialogue out of the picture.",
+        "duration": 17,
+        "resolution": "hd",
+        "aspect_ratio": "16:9",
+        "generate_audio": true,
+        "mode": "i2v",
+        "keyframes": "local:input-05"
+      }
+    },
+    "file-26": {
+      "model": "flux-3-omni",
+      "input": {
+        "prompt": "One slow unbroken aerial approach over the old harbour toward Visby's wall. Cogs rock gently at the timber quays; small crews unload sacks, sails flutter and gulls cross the cold morning sky. Hold the coast, harbour and rising town in a single legible view. Natural wind and harbour sound, no speech or music.",
+        "start_frame": "local:input-32",
+        "generation_mode": "fast",
+        "resolution": "hd",
+        "duration": 8,
+        "aspect_ratio": "16:9",
+        "prompt_upsampling": "argon"
+      }
+    }
+  }
+}

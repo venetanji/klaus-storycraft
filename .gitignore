@@ -25,3 +25,7 @@ __pycache__/
 *.wav
 *.mp3
 *.flac
+
+/selected-cut/media/
+/selected-cut/inputs/
+/selected-cut/bindings.json
