@@ -7,6 +7,11 @@
 - **Picture brief:** An elevated wide view resolves into the besieged city itself. Put the walled island, harbour and offshore ships in one legible frame. Hold long enough to see the scale, movement on the water and people crowded on the walls. The harbour and naval fighting are on screen, not represented by a ledger or an empty bin. This is a composite dramatic image, not a reconstruction of a specific day's engagement.
 - **Uses:** `place.stockholm-grain-quay`, `ship.klaus-merchant-cog`, `faction.victual-brothers`.
 
+## place.lindholm-castle — Lindholm Castle · Prison and Negotiations
+
+- **Record:** Danish royal fortress by Lake Börringe, in present-day Skåne. Albrecht and his son Erik were held there after the 1389 capture at Åsle; do not assert a continuous month-by-month itinerary. In June 1395, envoys camped outside the castle for about sixteen days. The release was documented separately at Helsingborg that September. [Site history](https://www.svedala.se/uppleva/destination-svedala/se--uppleva/sevardheter/fornminnen/lindholmens-borg/) · [Envoys' report](https://tekstnet.dk/books/dipdan/1395/dd_13950619001/) · [Release acknowledgment](https://tekstnet.dk/books/dipdan/1395/dd_13950926002/)
+- **Picture brief:** Keep the same square keep, double moats and wet lakeshore for both variants. First the isolated fortress in captivity; later the same vantage with a field of tents. No exact interior is established.
+
 ## place.stockholm-grain-quay — Stockholm · The Grain Quay
 
 - **Reference:** Stockholm City Museum’s archaeology distinguishes Kornhamn and Kogghamn and connects landed grain to the public weighing place. Use the [Slussen archaeological report](https://sklivedata.blob.core.windows.net/contentfiles/SSM/Texter/Text_0001/SSMB_0026073_01.pdf#page=18) for this geography, not an exact reconstruction of the trailer’s fictional counter.
@@ -24,6 +29,11 @@
 - **Fiction based on context:** Klaus is the captain in our version; this Danish ship, its master, cargo, encounter and outcome are invented. Wartime sea raiding is documented, but these sources do not attribute this incident to Klaus. [HanseLexikon](https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Vitalienbrueder_Rohmann.pdf#page=2)
 - **Picture brief:** Show the raid in a sustained wide shot: two recognizably different ships rise on the same heavy sea, close into the same frame, and we see the clash. Cut to Hanne and Gese already doing their jobs on Klaus's deck. Use faces for scale, not as substitutes for seeing the ships. For the trailer, the raid's outcome is withheld. No modern national flags or pirate insignia without a verified reference.
 - **Uses:** `ship.klaus-merchant-cog`, `ship.danish-coaster`, `person.hinrik-voss`, `person.hanne`. Write remaining consequences in the episode notes: who gets fed, who is shorted, and what promise Klaus now owes.
+
+## event.stockholm-provisioning — Grain for Stockholm
+
+- **Record:** Supplying the besieged city by sea and taking merchant prizes were related parts of the maritime war, not interchangeable. Ships, crews and harbours could overlap. The 1393–94 relief run is attested; there is no basis here to assign every prize cargo to the city, and Hanseatic merchants also reported losses. [HanseLexikon](https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Vitalienbrueder_Rohmann.pdf#page=2) · [Lübeck meeting record](https://tekstnet.dk/books/dipdan/1395/dd_13950929003/)
+- **Fiction:** Anna's commission is a lawful grain delivery, separate from the invented Danish raid. Leave any later transfer of captured grain an explicit story choice, not a default. Uses `place.stockholm-grain-quay`, `person.elin-stockholm` and `event.danish-cargo-raid`.
 
 ## ship.klaus-merchant-cog — Klaus’s Merchant Cog
 
@@ -55,6 +65,11 @@
 ## person.cord — Cord · Apprentice
 
 - **Fiction / new concept:** A deck apprentice who believes a promise is as good as a signed bargain. Keep him distinct from the existing young dock thief. Give him physical work first; first speaking scene belongs in the pilot or series, not necessarily the trailer.
+
+## person.elin-stockholm — Elin · Stockholm Grain-Quay Accounts
+
+- **Fiction / proposed recurring character:** She keeps the grain accounts and knows which households are waiting. Klaus attracts her, but when he promises the same sack twice, she expects him to face the person he'll disappoint. Separate from Anna, the Wismar merchant who puts up the grain. Elin isn't a renaming of the existing buyer or household representative, and has no approved likeness yet.
+- **Continuity:** Establish her working position by the balance and ledger, distinct from the merchant and waiting customers. For the trailer, prefer the look over an explanatory speech. For the pilot, give her the confrontation and an interest of her own beyond Klaus.
 
 ## person.maria-mecklenburg — Maria of Mecklenburg
 
