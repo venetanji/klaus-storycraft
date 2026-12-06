@@ -1,0 +1,13 @@
+# Klaus storyworld
+
+The storyworld is shared across the trailer, pilot and series. **It describes what persists; the writers’ room decides what happens in a particular cut.** Look up a stable ID before inventing another version of the same ship, port or person.
+
+- [World register](register.md): reusable people, factions, places, vessels and events, with picture briefs and evidence.
+- [Writers’ room](../writing/episode-board.md): provisional episode order, point of view and scene ideas. Change these without changing the world register.
+- The [portable v2 project](../Klaus-Trailer-v2-prompts.storycraft.json) remains the record of that cut, not the series bible.
+
+## Adding or revising a concept
+
+Use an ID of the form `kind.short-name`, a recognizable display name and, where useful, a dated variant. Keep existing Storycraft reference handles stable. Record existing handles as a crosswalk; a proposed visual has no approved asset until someone selects it in Storycraft. Add a **record**, **inference**, **fiction** or **open** label to each material claim. A plausible shot does not become an attested event, and a recurring fiction choice does not become approved canon without review.
+
+A production handoff should name the concept ID and variant, the accepted reference and its rights status, and any deliberate continuity change. Link to source pages for research; do not treat museum images as cleared generation inputs. Keep approved images, takes and provider jobs outside this text-only register. There is no app sync or live retrieval in this first pass.

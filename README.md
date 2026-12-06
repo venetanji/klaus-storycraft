@@ -11,6 +11,12 @@ rebuilds the project on Thor; it cannot recreate the exact original pixels,
 voices or performances from prompts alone. The QHD pilot and unfinished v3
 proposal are outside this repository.
 
+## Storyworld And Writing
+
+The [storyworld register](storyworld/README.md) holds shared historical and
+visual references. The [episode board](writing/episode-board.md) holds working
+story choices separately from the completed v2 trailer.
+
 ## Install And Open
 
 Install/build the separate private `venetanji/storycraft` application using its
