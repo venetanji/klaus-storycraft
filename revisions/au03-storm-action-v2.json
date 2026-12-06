@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "baseline_project": "Klaus-Trailer-v2-prompts.storycraft.json",
+  "baseline_commit": "4575d82faa1c64ed57dcf2cd9b727489079380c0",
+  "supersedes_shot_prompt": "revisions/trailer-pacing-v1.json#AU03",
+  "status": "unrendered_candidate",
+  "fps": 24,
+  "user_direction": "More people, more action, a dark thunderstorm.",
+  "scope": "Replace AU03 only in the separate pacing audition. Preserve the accepted v2 cut, the previous AU03 take and every other shot.",
+  "shots": [
+    {
+      "key": "AU03",
+      "base_shot_id": "cab6da62-5e8c-5694-8248-f2f5c1bd95f4",
+      "title": "All hands in the squall",
+      "baseline_frames": 360,
+      "retained_seconds_range": [9, 11],
+      "requested_generation_seconds": 12,
+      "anchor_reference_handles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "cog-deck-1391"
+      ],
+      "anchor_policy": "new",
+      "anchor_prompt": "A dark Baltic thunderstorm engulfs the established medieval oak cog at nightfall. Low, medium-wide live-action view along the violently heeling wet deck: eight to ten adult sailors work at different depths, their bodies already straining against wind and ship movement. Klaus is in the near foreground, knees bent and both hands locked around a heavy working line. The blue-clad crewmate braces beside the near rail, reaching to join him. Three sailors haul behind Klaus on that same continuous line; two farther aft wrestle a reefed strip of sailcloth down, while the remaining crew brace and work around the mast. Their separate tasks fill the deck. Image 1 supplies Klaus's face and madder-red and charcoal clothes; image 2 supplies the crewmate's face and blue clothes; image 3 supplies the cog's hull, mast, rail and rigging layout. The shot owns their new poses and storm lighting. Dense charcoal thunderheads swallow the horizon. Driving rain cuts diagonally through cold, dim skylight; a fork of lightning beyond the sail reveals a high black-green wave and silver spray breaking over the rail. Faces and working hands remain readable in the low light. Soaked dark wool, reefed sailcloth, planted boots and bent backs; the ship feels heavy and crowded with people fighting to keep it under control. The working line runs continuously from their hands through fixed wooden tackle toward the reefed sail.",
+      "dialogue": [
+        {"role": "adult_klaus", "text": "Hold that line!"}
+      ],
+      "motion_prompt": "Hard cut from the tavern's clay clack to wet hemp slamming oak in a dark Baltic thunderstorm. Eight to ten sailors are already working across the cog's heeling deck. Foreground Klaus, with the face and wet red-and-charcoal clothes of @klaus-age-29, is dragged half a step by a loaded working line, plants his back foot and takes the strain. A wave bursts over the near rail; the blue-clad @new-crewmate-age-36 skids, catches the rail and grabs Klaus's line with both hands. Klaus shouts aloud, \"Hold that line!\", while hauling. Three sailors behind them lean back together; farther aft, two crew pull the reefed sail down against the gust. One fork of lightning reveals the packed deck, then a heavy thunderclap rolls after Klaus's complete line. Their coordinated pull tightens the same continuous rope, the flogging canvas settles, and the deck begins to come back beneath their feet while rain and black water keep hammering the ship. Keep @cog-deck-1391's mast, rails and tackle fixed in the same physical layout. One continuous deck-level moving shot: the camera takes one short step with Klaus and rides the ship's roll, keeping his face, hands and the crew's coordinated effort legible. The danger comes from the gust, loaded rope and wave rather than random camera shake. Low storm exposure throughout, cold lightning flashes, wet wind, canvas cracks, boots, rope and timber. Klaus's command is the only spoken line; keep it intelligible against the weather. No score, narration or captions.",
+      "action_beats": [
+        {"seconds": [0, 2.5], "action": "The gust loads the rope and sea spray breaks over a crowded working deck."},
+        {"seconds": [2.5, 5], "action": "Klaus plants his feet and calls the line; the crewmate catches himself and joins the haul."},
+        {"seconds": [5, 9], "action": "The crew haul together and reef the flogging canvas; lightning reveals their coordinated effort."},
+        {"seconds": [9, 12], "action": "The sail comes under control and their footing recovers while the storm continues."}
+      ],
+      "beat_timing_note": "Prose timing is direction only. Review the returned action and complete speech before choosing the retained range; do not accelerate the take to fit.",
+      "reference_plan": {
+        "image_order": ["klaus-age-29", "new-crewmate-age-36", "cog-deck-1391"],
+        "video_named_appearance_inputs": ["klaus-age-29", "new-crewmate-age-36", "cog-deck-1391", "shot-anchor"],
+        "planned_video_reference_count": 4,
+        "anchor_source": "The reviewed new storm anchor; its asset ID does not exist yet.",
+        "attachment_rule": "Resolve the exact accepted variants to real Studio Library asset IDs and verify the frozen outgoing inputs. Textual handles alone attach no images.",
+        "continuity_limit": "Four named appearance inputs do not establish an exact first-frame pin. This plan makes no start-frame or voice-lock claim."
+      },
+      "model_plan": {
+        "surface": "BFL Studio MCP",
+        "image_model": "flux-3-1-image",
+        "video_model": "flux-3-omni",
+        "aspect_ratio": "16:9",
+        "image_resolution": "2k",
+        "video_resolution": "hd",
+        "generation_status": "not_submitted"
+      },
+      "review_checks": [
+        "The frame reads as a dark thunderstorm, with lightning and driving rain; the crew remain visible between flashes.",
+        "At least eight distinct adult crew are visible across the take, with separate working tasks and consistent bodies and clothes.",
+        "Klaus and the blue-clad crewmate retain the accepted faces and costumes.",
+        "Boots carry body weight on the deck; slipping and recovery follow the ship's roll.",
+        "The shared rope stays continuous and loaded; tackle, mast and rails remain attached to the ship.",
+        "The crew's pull visibly brings the sail under control, providing an action payoff before the cut.",
+        "The complete command is intelligible and no thunderclap or overlapping speech masks it."
+      ],
+      "edit_note": "Keep AU02's warm tavern exit and clay clack, then cut into the storm impact. Retain roughly 9-11 seconds only after reviewing the completed action. Keep the first comparison free of narration. Cut out as control returns, before a long recovery hold. Other pacing-pass shots and PR3's separate structural proposal remain unchanged."
+    }
+  ]
+}
