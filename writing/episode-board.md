@@ -2,6 +2,12 @@
 
 The framed trailer proposal below and the six-episode spine are provisional, not approved chronology or a revision to the completed v2 trailer. Use [the world register](../storyworld/register.md) for reusable details. Scenes may change POV, move or drop; a changed scene does not rename ships, reuse a face for a different person, or rewrite the historical record.
 
+## Possible cold open: the king's capture
+
+**Åsle, 1389.** Open on the aftermath: Albrecht stands his ground while Erik looks to his father for what to do next. They are both led away. Hard cut from their silence to the noisy Visby council years later, optionally retaining the Baltic map as a short transition. Klaus does not witness the capture. This is an alternative to opening on the map, not a decision to replace the current cut.
+
+If we use it, don't repeat the whole capture in the flashback run or imply the Stockholm siege captured the king. Return to the tavern, Albrecht's letter, Margaret and Oluf, and the deal. Keep the siege aerial distinct and end back on Klaus at the naval clash. See the [rough series timeline](../storyworld/timeline.md) for the dates.
+
 ## Alternate trailer: Gotland, before the fight
 
 **1. From the Baltic to the room.** Start top-down on a clean editorial map of the Baltic. Descend over Gotland; match the coastline in the map to a live-action high wide of Visby, then descend toward the working harbour. Cut inside on the harbour sound. Treat map, aerial and interior as three cuts matched on direction, not one expensive impossible take. Keep the date around 1394–95 in planning, and don't label this an actual recorded initiation.

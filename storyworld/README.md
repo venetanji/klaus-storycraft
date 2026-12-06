@@ -2,6 +2,7 @@
 
 The storyworld is shared across the trailer, pilot and series. **It describes what persists; the writers’ room decides what happens in a particular cut.** Look up a stable ID before inventing another version of the same ship, port or person.
 
+- [Rough series timeline](timeline.md): historical order, gaps in the record and possible scenes.
 - [World register](register.md): reusable people, factions, places, vessels and events, with picture briefs and evidence.
 - [Writers’ room](../writing/episode-board.md): provisional episode order, point of view and scene ideas. Change these without changing the world register.
 - The [portable v2 project](../Klaus-Trailer-v2-prompts.storycraft.json) remains the record of that cut, not the series bible.
