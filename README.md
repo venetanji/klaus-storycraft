@@ -16,6 +16,10 @@ the approved Studio library. Start with [Production handoff](docs/production-han
 for editorial sign-off and preparing the RTL packet. Use the rebuild instructions
 below only when a new editable replica is actually needed.
 
+## Contest work in progress
+
+The [December review page](docs/contest-wip.md) collects the current FilmCraft key frames, character sheets and the two submission links.
+
 ## Trailer Audition
 
 For the optional faster trailer cut, use the [shot revision and audio audition
