@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "baseline_project": "Klaus-Trailer-v2-prompts.storycraft.json",
+  "baseline_commit": "6a92d20cb913c2dd83211b3924a43a7e82527d8d",
+  "fps": 24,
+  "status": "unrendered_candidate",
+  "unchanged_shots": [
+    "AU01",
+    "AU02",
+    "AU07B",
+    "AU08",
+    "AGREEMENT",
+    "TALLY",
+    "TITLE"
+  ],
+  "narration": {
+    "speaker_role": "adult_klaus",
+    "text": "I used to think kings were a tavern joke. In Stockholm, I learned what they cost.",
+    "placement": "After AU03's deck action settles, over the approach to Stockholm or establishing coverage before the first AU04 line. Never over a speaking face.",
+    "delivery": "Dry and close, as a thought to one person. Conversational cadence, no grand trailer voice or pregnant pause.",
+    "target_seconds": [
+      5.5,
+      7
+    ]
+  },
+  "shots": [
+    {
+      "key": "AU03",
+      "base_shot_id": "cab6da62-5e8c-5694-8248-f2f5c1bd95f4",
+      "title": "The deck kicks",
+      "baseline_frames": 360,
+      "retained_seconds_range": [
+        9,
+        11
+      ],
+      "anchor_reference_handles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "cog-deck-1391"
+      ],
+      "anchor_policy": "new",
+      "anchor_prompt": "Cold Baltic daylight on the established oak cog. Medium-wide live-action frame, camera at shoulder height looking down the wet, visibly heeling deck. Adult Klaus in madder-red and charcoal is already bent into a heavy wet hemp line that runs uninterrupted from his hands past a fixed oak post and upward out of frame. The blue-clad crewmate is reaching for the near rail as a working sailor in muted wool hauls in the midground. A reef of pale sailcloth and a spray of water catch cool light, with the established rail, mast and working rigging in their correct places. Real body weight and planted boots, no heroic pose, no captions.",
+      "dialogue": [
+        {
+          "role": "adult_klaus",
+          "text": "Hold that line!"
+        }
+      ],
+      "motion_prompt": "Hard cut from the tavern's warm tray lift to a wet hemp line slapping oak. Adult Klaus is already braced on the heeling deck when the shot starts. A gust cracks the sail; a sailor behind them hauls while the blue-clad crewmate's boot skids half a step and he catches the rail. Klaus catches the working line and calls “Hold that line!” during the pull. The crewmate grabs the same line with both hands and leans in. The background sailor hauls once more, the sail snaps taut, and their weight comes back over their feet. One shoulder-height moving shot; the tilt is the deck's, not random camera shake. Rope stays continuous and under tension, rails stay fixed to the deck, and the sail never teleports. Wind, boots, hemp and sailcloth; no extra words, score or captions.",
+      "edit_note": "Preserve AU02's final clay clack and hard cut on the answering rope slap. Keep the first gust free of narration. Place VO only after the deck has steadied, over approach/Stockholm establishing coverage with no speaking lips; finish before AU04's merchant speaks."
+    },
+    {
+      "key": "AU04",
+      "base_shot_id": "37ef62aa-46ad-5d32-ba26-2d00c7249fa4",
+      "title": "No more credit",
+      "baseline_frames": 360,
+      "retained_seconds_range": [
+        9,
+        11
+      ],
+      "anchor_reference_handles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "stockholm-quay-1391",
+        "trade-letter-props"
+      ],
+      "anchor_policy": "reuse_reviewed",
+      "dialogue": [
+        {
+          "role": "merchant",
+          "text": "No more credit."
+        },
+        {
+          "role": "crewmate",
+          "text": "Not since Bo Jonsson died."
+        },
+        {
+          "role": "adult_klaus",
+          "text": "The king's steward?"
+        },
+        {
+          "role": "crewmate",
+          "text": "He held the castles."
+        }
+      ],
+      "motion_prompt": "In the anchored four-person arrangement at the Stockholm flour counter, the merchant shuts the ledger as he tells the woman “No more credit.” Her hand tightens on the empty sack. The blue-clad crewmate speaks to Klaus while the ledger is still coming down: “Not since Bo Jonsson died.” Klaus turns only his head: “The king's steward?” The crewmate replies “He held the castles.” Use quick, clean handoffs with no overlap on the name. Hold the quay axis and each person's place. Ledger, sackcloth and harbor water beneath speech. No captions. Cut on the complete answer, before a listening hold."
+    },
+    {
+      "key": "AU05",
+      "base_shot_id": "cce00101-5bee-5d2a-a577-7334a6b82787",
+      "title": "The keys",
+      "baseline_frames": 360,
+      "retained_seconds_range": [
+        8,
+        10
+      ],
+      "anchor_reference_handles": [
+        "albrecht-age-50-bareheaded",
+        "royal-chamber-1386",
+        "trade-letter-props"
+      ],
+      "anchor_policy": "reuse_reviewed",
+      "dialogue": [
+        {
+          "role": "albrecht",
+          "text": "Who has the keys?"
+        },
+        {
+          "role": "messenger",
+          "text": "His executors."
+        },
+        {
+          "role": "albrecht",
+          "text": "Where will he be buried?"
+        }
+      ],
+      "motion_prompt": "Start as the opened letter hits the oak desk. Bareheaded Albrecht flattens its fold and asks the messenger “Who has the keys?” while reading. The messenger answers “His executors” without waiting for eye contact. Albrecht reaches for the two iron keys and stops just short, then asks more quietly “Where will he be buried?” Let the softening happen in his voice, not in a slow push or a long pause. Stay close enough to see the halted fingers and his face. Paper, wool and window wind; no score, captions, or extra response. Cut as the question lands."
+    },
+    {
+      "key": "AU06",
+      "base_shot_id": "fda2b9d5-739a-54ba-a9f9-b12ce1935be4",
+      "title": "Oluf at Falsterbo",
+      "baseline_frames": 288,
+      "retained_seconds_range": [
+        9,
+        11
+      ],
+      "anchor_reference_handles": [
+        "oluf-age-16-sickroom",
+        "falsterbo-room-1387",
+        "margaret-age-35-bareheaded"
+      ],
+      "anchor_policy": "new",
+      "anchor_prompt": "Quiet blue daylight in the corrected Falsterbo room. Sixteen-year-old Oluf lies on a narrow adult-size oak bed with a small pillow, believable rail height, and blue wool coverlet reaching close to the footboard. Use the reviewed upper-body Oluf likeness; feet and shoes are completely covered. Bareheaded Margaret sits on the near side in her established blue cloak and restrained red-gold dress, holding his near hand. One adult attendant stands near the stool and water cup beyond the headboard, another waits by the back door. Frame from the near side so faces, joined hands, cup and doorway have clear geography. No parchment, excess furniture, crown or text.",
+      "dialogue": [],
+      "motion_prompt": "Start with Oluf's face, his hand in Margaret's, and the real scale of the narrow bed legible in one frame. Margaret never lets go. The cup attendant starts to move, then sees Margaret is watching and stops. The doorway attendant waits in view. Oluf's breathing slows, his eyes close and his hand slackens into hers. Margaret registers it without speaking. No medical diagnosis or dramatized symptoms. No score, captions or dialogue. Hold a single breath of silence after the movement stops; cut on the same side of the bed."
+    },
+    {
+      "key": "AU07A",
+      "base_shot_id": "849b602d-d5d0-5405-8c16-6c40a8df3018",
+      "title": "Leave us",
+      "baseline_frames": 96,
+      "retained_seconds_range": [
+        3.5,
+        4.5
+      ],
+      "anchor_reference_handles": [
+        "oluf-age-16-sickroom",
+        "falsterbo-room-1387",
+        "margaret-age-35-bareheaded"
+      ],
+      "anchor_policy": "new",
+      "anchor_prompt": "Same Falsterbo sickroom from the same side and at the same eye level as the accepted revised AU06 end frame. Oluf's eyes are closed and his near hand rests slack in bareheaded Margaret's hands. Margaret is still sitting at the bedside in the same clothes. Both attendants are upright at their previous marks and the door is in frame. Preserve exact cup, stool, pillow, bed, coverlet and cool window light. No letter, table or new location.",
+      "dialogue": [
+        {
+          "role": "margaret",
+          "text": "Leave us."
+        }
+      ],
+      "motion_prompt": "Same side of the bed, same light and positions as the end of AU06. Begin with Margaret still seated holding Oluf's now-still hand. She does not turn away when she says “Leave us.” Both attendants quietly file through the same doorway on her words. Margaret remains sitting beside him, hand in his, alone with him at the cut. Keep Oluf and the bed still; let the attendants' steps and the door latch be the only change. No letter, messenger, score, caption or added speech.",
+      "edit_note": "Match to reviewed AU06 end frame as an extra appearance reference; it is not a first-frame pin. Hard cut from the latch to the first scrape of a bench in existing AU07B. This replaces AU07A's Ystad private-message scene only in the audition."
+    },
+    {
+      "key": "AU09",
+      "base_shot_id": "fc99b8c8-8111-5a5f-b66f-66d880f022a4",
+      "title": "Who runs the city?",
+      "baseline_frames": 192,
+      "retained_seconds_range": [
+        5,
+        6.5
+      ],
+      "anchor_reference_handles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "stockholm-quay-1391",
+        "trade-letter-props",
+        "scene-au04"
+      ],
+      "anchor_policy": "reuse_reviewed",
+      "dialogue": [
+        {
+          "role": "adult_klaus",
+          "text": "Then who runs Stockholm?"
+        },
+        {
+          "role": "crewmate",
+          "text": "Albrecht's men."
+        }
+      ],
+      "motion_prompt": "Back at the same flour counter, Klaus starts asking “Then who runs Stockholm?” while brushing flour from his sleeve. The blue-clad crewmate answers “Albrecht's men” on Klaus's turn. Klaus looks past him to the storehouses as the answer lands. Keep the closed ledger, empty sack and background people where they were in revised AU04. Harbor water and a loose halyard; no listening hold, score or captions.",
+      "edit_note": "After reviewing AU04, update scene-au04 to its revised anchor before generating AU09."
+    },
+    {
+      "key": "AU10",
+      "base_shot_id": "8fc7af2b-b777-5279-aa4e-2009489f4e02",
+      "title": "The offer",
+      "baseline_frames": 480,
+      "retained_seconds_range": [
+        8,
+        10
+      ],
+      "anchor_reference_handles": [
+        "klaus-age-29",
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ],
+      "anchor_policy": "reuse_reviewed",
+      "dialogue": [
+        {
+          "role": "johan",
+          "text": "I need grain in Stockholm."
+        },
+        {
+          "role": "adult_klaus",
+          "text": "I carry cargo. I don't fight for kings."
+        }
+      ],
+      "motion_prompt": "Come in mid-action at the Wismar quay: Duke Johan slides the closed agreement toward Klaus as he says “I need grain in Stockholm.” Klaus catches the edge of the table, not the packet, and replies “I carry cargo. I don't fight for kings.” He begins to shift his weight away before the last word. Keep Johan, Klaus and the sealed parchment on the established table axis, with wet quay activity in the soft background. Short, close speech over paper and working tackle, without music or subtitles. Cut to the seal on the last consonant.",
+      "edit_note": "Hold the existing AGREEMENT insert as a quick punctuation beat. Update scene-au10 only after approving any new opening anchor."
+    },
+    {
+      "key": "AU11",
+      "base_shot_id": "17f67228-d2ba-58df-a1a7-1761e9bff76b",
+      "title": "Who takes the loss?",
+      "baseline_frames": 210,
+      "retained_seconds_range": [
+        5,
+        6.5
+      ],
+      "anchor_reference_handles": [
+        "klaus-age-29",
+        "johan-elder-age-65",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au10"
+      ],
+      "anchor_policy": "reuse_reviewed",
+      "dialogue": [
+        {
+          "role": "johan",
+          "text": "You take a share. You lose the cargo, you pay."
+        }
+      ],
+      "motion_prompt": "Return from the seal to Johan with his open hand above the still-closed packet. He says “You take a share. You lose the cargo, you pay” as Klaus's fingers let go of the table and he steps back. Keep Klaus in the same red and charcoal clothes, turning along the established quay. Do not follow him on a long walk; begin the cut as his boot lands and the condition is audible in full. Damp stone and a creaking rope; no captions or extra dialogue."
+    },
+    {
+      "key": "AU12",
+      "base_shot_id": "0b9c429f-546f-5270-bfb9-e7d1a47f26e2",
+      "title": "Anna's terms",
+      "baseline_frames": 360,
+      "retained_seconds_range": [
+        8,
+        10
+      ],
+      "anchor_reference_handles": [
+        "klaus-age-29",
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props"
+      ],
+      "anchor_policy": "reuse_reviewed",
+      "dialogue": [
+        {
+          "role": "anna",
+          "text": "I'll put up the grain. You sell to the buyers I name."
+        }
+      ],
+      "motion_prompt": "Start with Anna drawing her ledger toward her at the Wismar quay table, speaking on the movement: “I'll put up the grain. You sell to the buyers I name.” She lifts the notched tally as Klaus nods and crouches to check the drawstring of the single upright sack on the paving. The sack stays put and closes cleanly; there is no spill, fuss or extra sack. Leave Klaus low beside the fastening and Anna standing behind her ledger. Rope, cloth and a tally knock, no score over the words, no captions. Cut to the existing tally insert.",
+      "edit_note": "Keep the existing TALLY insert as an object beat and preserve the approved AU12-to-AU13 positions."
+    },
+    {
+      "key": "AU13",
+      "base_shot_id": "ae1d2342-912d-5f50-a60a-db5f866ebd7a",
+      "title": "Someone better",
+      "baseline_frames": 384,
+      "retained_seconds_range": [
+        9,
+        12
+      ],
+      "anchor_reference_handles": [
+        "klaus-age-29",
+        "anna-age-34",
+        "wismar-quay-1391",
+        "trade-letter-props",
+        "scene-au12"
+      ],
+      "anchor_policy": "reuse_reviewed",
+      "dialogue": [
+        {
+          "role": "adult_klaus",
+          "text": "And if I don't come back?"
+        },
+        {
+          "role": "anna",
+          "text": "I'll send someone better."
+        }
+      ],
+      "motion_prompt": "Klaus looks up from the drawstring beside the upright sack: “And if I don't come back?” Anna's eyes meet his and she answers on the beat, “I'll send someone better.” No smile before the words. He lets out one laugh while he tightens the last turn of the drawstring, rises and opens the folded agreement. One short quill stroke. She lowers the tally and watches; he turns toward the cog beyond the posts. Keep their marks, the same sack, two-seal agreement and quay axis. Let her line be the last voice in the film. No captions or extra dialogue. Cut from the ship direction into the existing title."
+    }
+  ]
+}

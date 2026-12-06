@@ -11,6 +11,11 @@ rebuilds the project on Thor; it cannot recreate the exact original pixels,
 voices or performances from prompts alone. The QHD pilot and unfinished v3
 proposal are outside this repository.
 
+## Trailer Audition
+
+For the optional faster trailer cut, use the [shot revision and audio audition
+runbook](docs/trailer-pacing-audition.md). The accepted v2 project remains unchanged.
+
 ## Install And Open
 
 Install/build the separate private `venetanji/storycraft` application using its
