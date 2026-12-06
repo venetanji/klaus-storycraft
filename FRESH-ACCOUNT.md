@@ -29,23 +29,7 @@ images and bypasses those upstream gaps for the current replica.
 
 ## Open And Qualify
 
-Use the Storycraft app's installation instructions. The Thor replica qualified
-app commit `fc9fa10d7aee4bda8d7050d5a1868c1d66c37f41`, API Anything 0.6.1 and
-MCP SDK 1.32.2. The later UI revision is optional for that run. Install the
-credential-free Studio catalog with `npm run studio:catalog` in the app checkout.
-
-Authenticate the intended account in its own approved dedicated browser and
-qualify BFL Studio in Settings. The read-only `storycraft --check-bfl` probe must
-succeed with configuration and the required models before preparing references.
-It checks admission internally; it does not print an account-identity field.
-Official BFL is a future provider; the qualified adapter here is Studio.
-
-Authentication is a separate local prerequisite. The standard dedicated-profile
-importer needs readable local cookies/keyring. Thor qualified a local CDP import
-and the SDK's encrypted `API_ANYTHING_KEY` store after its keyring stayed locked.
-That machine's helper and key remain private. A generic reviewed bootstrap for
-that locked-keyring case is not yet shipped in the app pin; this document does
-not claim a fully unattended fresh installation.
+Use the [Storycraft application](https://github.com/venetanji/storycraft) and its [Studio MCP workflow](https://github.com/venetanji/storycraft/blob/main/docs/STUDIO-MCP.md). The external agent authenticates to the connected BFL Studio MCP. For the selected contest shots, use the [selected-cut package](selected-cut/README.md), which includes the actual downstream inputs.
 
 With no owner running for the new replica workspace:
 

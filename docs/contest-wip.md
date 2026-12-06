@@ -12,8 +12,8 @@ The four original production sheets pair Klaus, Margaret, Anna and Johan with th
 
 Both links have anonymous, read-only access. The submission uses these links directly.
 
-## Storycraft handoff
+## Workflow and source
 
-The repository’s portable v2 project contains 9 scenes, 17 timeline shots and 334 source prompts. Its JSON passed native project validation and import in a separate local Storycraft data directory. It describes the earlier 180-second assembly. Subsequent FilmCraft cuts, manual favorites, voices and the new review boards belong to the December edit.
+[Open the selected cut and reproduce its shots](../selected-cut/README.md). The handoff includes a Storycraft project with the 21 moving-shot prompts, the matching FilmCraft timeline and the typed generation inputs for each shot. The older nine-scene v2 assembly remains available separately.
 
-A new generation requires a configured Studio account and resolved media references. The exact beaker and the Stockholm and Wismar material roots still lack a proven fresh-account reconstruction. Use the source-recovery notes before submitting jobs. [Portable project](../Klaus-Trailer-v2-prompts.storycraft.json) · [Fresh-account requirements and source-photo credits](../FRESH-ACCOUNT.md)
+[Browse the project repository](https://github.com/venetanji/klaus-storycraft) · [Explore the Storycraft application](https://github.com/venetanji/storycraft) · [Studio MCP handoff](https://github.com/venetanji/storycraft/blob/main/docs/STUDIO-MCP.md)

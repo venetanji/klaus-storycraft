@@ -1,10 +1,6 @@
-# Private Creative Material
+# Creative material
 
-This private repository contains authored Klaus story material, prompts, graphs,
-editorial instructions and provenance. It grants no public redistribution or
-open-source license for that creative material. Keep it private and use it for
-the authorized Prometheus/Thor production handoff. Programme text, partner
-materials and Black Forest Labs materials retain their respective rights.
+This repository shares the production workflow for review. The story, prompts and selected media retain their respective rights. Publication of the workflow grants no open-source license to the creative material. Programme text, partner materials and Black Forest Labs materials retain their respective rights.
 
 This is the RTL Stortebeker track: the historical figure may be used, but the
 work must remain original, use no footage from existing films or series and
@@ -14,8 +10,7 @@ compositing, keying and tracking. Model names recorded in old prompt metadata
 are historical provenance and do not authorize non-FLUX submission imagery.
 
 Do not train or fine-tune on programme assets, BFL materials or FLUX outputs.
-No programme assets, generated images/video/audio, fonts, binaries, credentials
-or account state are included here. Selectively recovered or regenerated media
+The repository stores project files and recipes. Selected media are supplied in a separate review download. Selectively recovered or regenerated media
 retains its own applicable rights and provider terms. This handoff does not
 invent a license for it.
 

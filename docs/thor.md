@@ -1,5 +1,7 @@
 # Thor Replica
 
+This document records the earlier v2 production. [Current contest cut and replay instructions](../selected-cut/README.md)
+
 The 5 December 2026 Thor run regenerated fourteen videos with FLUX 3.1 Video
 (`flux-3-omni`) and two inserts with FLUX 3.1 Image through BFL Studio/API
 Anything. Each intended generation was submitted once. The app's native serial

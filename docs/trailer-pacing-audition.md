@@ -1,5 +1,7 @@
 # Klaus trailer: tighter cut audition
 
+This document records the earlier v2 production. [Current contest cut and replay instructions](../selected-cut/README.md)
+
 Use [the candidate prompt pack](../revisions/trailer-pacing-v1.json) in a **separate clone** of the reviewed v2 project. It is a prompt pack, not a Storycraft import or an edit decision list. It does not change the accepted 180-second cut, original prompt archive, stored takes, or master. Shot IDs identify the portable baseline; in a clone or the original production workspace match by the AU key in the title, since IDs can differ.
 
 ## Apply and compare
