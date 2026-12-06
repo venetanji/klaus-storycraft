@@ -9,6 +9,9 @@ import time
 from fractions import Fraction
 from pathlib import Path
 
+# Storycraft MCP assets.import is intentionally limited independently of the UI.
+MCP_IMPORT_MAX_BYTES = 32 * 1024 * 1024
+
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -199,16 +202,18 @@ def main():
                     (shot['anchor_asset'] or shot['asset']) != sources[key]['asset_id']):
                 raise ValueError('An unchanged still slot differs from its frozen source: ' + key)
     if not args.apply:
-        print(json.dumps({'dry_run': True, 'verified_sources': len(plan['edits']),
+        print(json.dumps({'dry_run': True, 'verified_sources': len(verified),
                           'target_frames': editorial['target_frames'], 'generation_posts': 0}))
         return
 
+    # Stage all required local derivatives before changing any native selection.
+    # A later retime may exceed the MCP import cap even if its input fits.
+    derivatives = {}
     for key, edit in plan['edits'].items():
         definition = definitions[key]
         source = Path(sources[key]['path']).resolve()
         if digest(source) != sources[key]['sha256']:
             raise ValueError('The source changed after preflight: ' + key)
-        asset_id = sources[key]['asset_id']
         target_frames = definition['target_frames']
         derivative = None
         if edit['kind'] == 'crop':
@@ -244,6 +249,21 @@ def main():
                 subprocess.run(command, check=True)
                 state['derivatives'][key] = {'sha256': digest(derivative), 'command': command}
                 save()
+            if key not in state['imports'] and derivative.stat().st_size > MCP_IMPORT_MAX_BYTES:
+                size = derivative.stat().st_size
+                raise ValueError(
+                    f'{key} derivative is {size:,} bytes; Storycraft MCP assets.import accepts at most 32 MiB. '
+                    'No project changes were applied in this run. '
+                    'Use the native file picker and an explicitly reviewed conform for this take.'
+                )
+            derivatives[key] = derivative
+
+    for key, edit in plan['edits'].items():
+        definition = definitions[key]
+        asset_id = sources[key]['asset_id']
+        target_frames = definition['target_frames']
+        derivative = derivatives.get(key)
+        if derivative is not None:
             if key not in state['imports']:
                 response = mutate('assets.import', 'import:' + key,
                                   {'path': str(derivative), 'name': key + ' / FLUX native editorial derivative',
