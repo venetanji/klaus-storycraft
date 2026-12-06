@@ -4,7 +4,7 @@
 
 - **Record:** After Albrecht III was captured in 1389, his side retained Stockholm. Margaret’s side besieged it; provisioning by sea is attested in the winter of 1393–94. Treat the 1395 Lindholm truce as a change in political conditions, not a one-day end to all maritime conflict. [HanseLexikon: Vitalienbrüder](https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Vitalienbrueder_Rohmann.pdf#page=2) · [1395 regesta](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/pub/orden1395.html)
 - **Fiction:** The particular hungry households, Anna’s arrangement, Klaus’s cargo and the closed-credit ledger belong to this series. Klaus’s arrival in the existing 1391 trailer is not the documented winter relief mission. His involvement in a specific relief voyage is not established.
-- **Picture brief:** One broad image to establish a fortified island city and its waters. Then put us beside the weighing table: a hand spreads out a too-light measure, an almost empty bin, a merchant closes the ledger. Use the same quay and queue geography every time, but change the stock and the people’s patience. No generic burning skyline to stand in for a siege.
+- **Picture brief:** An elevated wide view resolves into the besieged city itself. Put the walled island, harbour and offshore ships in one legible frame. Hold long enough to see the scale, movement on the water and people crowded on the walls. The harbour and naval fighting are on screen, not represented by a ledger or an empty bin. This is a composite dramatic image, not a reconstruction of a specific day's engagement.
 - **Uses:** `place.stockholm-grain-quay`, `ship.klaus-merchant-cog`, `faction.victual-brothers`.
 
 ## place.stockholm-grain-quay — Stockholm · The Grain Quay
@@ -22,7 +22,7 @@
 ## event.danish-cargo-raid — The Danish Cargo
 
 - **Fiction based on context:** Klaus is the captain in our version; this Danish ship, its master, cargo, encounter and outcome are invented. Wartime sea raiding is documented, but these sources do not attribute this incident to Klaus. [HanseLexikon](https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Vitalienbrueder_Rohmann.pdf#page=2)
-- **Picture brief:** Establish two clearly distinct workboats on a cold sea; cut from the home crew’s anticipation to the Danish master’s face and the tally he will have to carry home. The point is the change in ownership and the cost to ordinary people, not a step-by-step capture. Show the aftermath through a newly empty hold, cut to a fuller grain bin in Stockholm. No modern national flags or pirate insignia without separately verified reference.
+- **Picture brief:** Show the raid in a sustained wide shot: two recognizably different ships rise on the same heavy sea, close into the same frame, and we see the clash. Cut to Hanne and Gese already doing their jobs on Klaus's deck. Use faces for scale, not as substitutes for seeing the ships. For the trailer, the raid's outcome is withheld. No modern national flags or pirate insignia without a verified reference.
 - **Uses:** `ship.klaus-merchant-cog`, `ship.danish-coaster`, `person.hinrik-voss`, `person.hanne`. Write remaining consequences in the episode notes: who gets fed, who is shorted, and what promise Klaus now owes.
 
 ## ship.klaus-merchant-cog — Klaus’s Merchant Cog
@@ -37,6 +37,7 @@
 ## faction.victual-brothers — Victual Brothers
 
 - **Record:** The label appears in period correspondence, but membership and whether it denotes one unified brotherhood are more uncertain than the legend suggests. War service, provisioning and predation overlap; do not use an exact date when every sailor magically becomes a pirate. [HanseLexikon](https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Vitalienbrueder_Rohmann.pdf#page=2)
+- **Open / fiction:** No surviving roster identified for Klaus's crew in the sources consulted, and no named woman verified aboard his ship or in this company. That does not establish an all-male crew or a uniform membership rule. Our admission scene and women's named shipboard roles are inventions. Use [Gregor Rohmann's Hansemuseum account](https://www.hansemuseum.eu/records/was-waren-die-vitalienbrueder/) for the limits of treating the brothers as one formal organization. Jeanne de Belleville is a separate French case whose pirate legend exceeds the documentation; not evidence for the Baltic crew. [Archival study](https://doi.org/10.1007/978-3-030-01346-2_7)
 - **Continuity proposal:** Different crews wear work clothes, not matching uniforms. Keep Mecklenburg patrons and Margaret’s allies distinct from merchants, and individual Hanseatic towns distinct from one another. Show the word “pirate” as someone’s judgment, not a generic costume category.
 
 ## person.hinrik-voss — Hinrik Voss · Senior Sailor
@@ -46,6 +47,10 @@
 ## person.hanne — Hanne · Pilot
 
 - **Fiction:** Use the existing navigator/smuggler design and skeptical gaze. Introduce her doing her job before giving her exposition. She can say no to Klaus and still stand beside him. Existing handle: `hanne-age-32`.
+
+## person.gese — Gese · Sail Mender and Raider
+
+- **Fiction / new concept:** A working sailor who knows how badly neglected canvas behaves in a Baltic gust. Rough ochre wool, a patched shoulder and a rolled piece of canvas distinguish her from Hanne. Give her dialogue and standing in the island council as well as visible work on deck. She and Hanne are members in our story, not passengers or documented historical figures.
 
 ## person.cord — Cord · Apprentice
 
