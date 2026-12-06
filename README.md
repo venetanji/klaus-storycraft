@@ -76,6 +76,22 @@ An official BFL provider is a future adapter, not an implemented selectable path
 in this snapshot. Obtain current provider capabilities through the app before
 preparing any request.
 
+### Optional: BFL Studio MCP in Codex
+
+On the machine where you run Codex, register the BFL Studio preview MCP:
+
+```sh
+codex mcp add bfl-studio --url https://bfl-studio.preview.bfl.ai/mcp
+codex mcp list
+```
+
+Complete sign-in if prompted. Seeing `bfl-studio` in the list confirms the
+configuration entry, not successful authentication or access to generation.
+This is separate from both a custom ChatGPT plugin and Storycraft's native
+Studio adapter; the command does not install either one. Keep authorization
+and tokens local. Verify available tools before using them, and do not submit
+a generation job just to check the connection.
+
 `library-lookup-hints.json` supplies optional authenticated library search
 names/handles and SHA-256, byte counts and dimensions for all 27 required
 concepts' available local variants. Confirmed historical library candidates
