@@ -282,6 +282,242 @@
       "source_status": "submitted_sample_not_approved",
       "dialogue_text_status": "user_approved_wording",
       "direct_character_references_in_video": false
+    },
+    {
+      "id": "cavalry-gap-drive-v1",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Use @battle for period and landscape. Side-tracking shot of six lancers already galloping through a broken infantry line. Soldiers jump aside; a rider's lance strikes a raised shield and knocks it backward. Horses gallop out the far side and keep going as foot soldiers rush after them. Hooves, shield impact and shouts. No music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "asle-pr5-arms-anchor"
+      ],
+      "source_status": "provider_ready_visual_review_pending",
+      "named_reference_aliases": [
+        "battle"
+      ]
+    },
+    {
+      "id": "cavalry-rideby-strikes-v1",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Use @battle for period and landscape. Low camera retreats along a clear muddy lane. Cavalry gallops through scattered fighters; riders strike raised shields as they pass, infantry parry and stumble aside. One horse gallops close past camera, followed by three more. Clear forward movement through an active fight. Hooves and steel, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "asle-pr5-arms-anchor"
+      ],
+      "source_status": "provider_ready_visual_review_pending",
+      "named_reference_aliases": [
+        "battle"
+      ]
+    },
+    {
+      "id": "cavalry-running-melee-v1",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Use @battle for period and landscape. Start inside an ongoing clash. A mounted swordsman rides between two foot soldiers; one raises his shield, the rider's blade hits it, and the rider gallops on. The second soldier pulls his companion clear. Camera tracks sideways with the horse. Breath, hoofbeats and metal impact, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "asle-pr5-arms-anchor"
+      ],
+      "source_status": "provider_ready_visual_review_pending",
+      "named_reference_aliases": [
+        "battle"
+      ]
+    },
+    {
+      "id": "raid-hulls-lock-v1",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "@cog and @coaster race side by side in black Baltic rain. Their rails scrape hard together; sailors stagger and seize the enemy rail. A grappling line pulls taut between the two distinct hulls. Keep both ships in one wide tracking shot as they continue forward. Timber impact, crew shouts, thunder. No cannon or music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "boat-exterior-reference",
+        "story-danish-coaster-reference"
+      ],
+      "source_status": "provider_ready_visual_review_pending",
+      "named_reference_aliases": [
+        "cog",
+        "coaster"
+      ]
+    },
+    {
+      "id": "raid-hook-and-board-v1",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "On @cog beside @coaster, a sailor throws an iron grappling hook over the other rail. It catches; two crew haul the line tight and draw the moving hulls together. The first boarder steps across and an opposing sailor blocks him with a wooden shield. Close deck-height shot, clear hook-to-boarding action. Rain, rope, wood and steel. No music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "boat-exterior-reference",
+        "story-danish-coaster-reference"
+      ],
+      "source_status": "provider_ready_visual_review_pending",
+      "named_reference_aliases": [
+        "cog",
+        "coaster"
+      ]
+    },
+    {
+      "id": "cavalry-gap-midstride-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Asle, winter 1389. Use image 1 for period and landscape. Low side view of cavalry already passing through scattered infantry. A galloping horse is fully extended mid-stride beside a soldier's raised shield. An open muddy lane leads out to the right; other riders follow through it. Mail, helmets, coats of plates, spears and straight swords. Cold breath and slush.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "asle-pr5-arms-anchor"
+      ],
+      "source_status": "provider_ready_visual_review_pending"
+    },
+    {
+      "id": "cavalry-shield-contact-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Use image 1 for period and landscape. Asle 1389, close side view inside an active melee. A mounted swordsman's straight blade meets a foot soldier's raised wooden shield. His horse is mid-gallop, its path ahead clear. Other soldiers scramble behind the rider. Mail, helmets and padded wool, muddy snow. Clear physical contact and forward momentum.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "asle-pr5-arms-anchor"
+      ],
+      "source_status": "provider_ready_visual_review_pending"
+    },
+    {
+      "id": "raid-klaus-boarding-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Klaus from image 1, red tunic, steps onto a short boarding plank; Hinrik from image 2, blue wool, follows. The dark cog from image 3 lies on the left, the pale coaster from image 4 on the right, their rails level across a narrow gap. Enemy sailors brace wooden shields beyond the plank; straight swords and axes. Both hulls distinct, dark Baltic rain, medium-wide deck-level view.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "klaus-age-29",
+        "new-crewmate-age-36",
+        "boat-exterior-reference",
+        "story-danish-coaster-reference"
+      ],
+      "source_status": "provider_ready_visual_review_pending"
+    },
+    {
+      "id": "cavalry-midstride-firstframe-v2",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "The lead horse keeps galloping through the gap and passes the shield-bearer. The following rider knocks a raised spear aside with his lance and rides through after him. Foot soldiers rush into the gap behind the horses, trading blows with shields and swords. Side-track with the riders, continuous forward motion. Hooves, steel and shouts; no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "cavalry-gap-midstride-anchor"
+      ],
+      "source_status": "provider_ready_visual_review_pending"
+    },
+    {
+      "id": "cavalry-contact-firstframe-v2",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "The sword strikes the raised shield with a hard jolt. The rider keeps galloping past as the defender staggers sideways. A second rider charges through the same opening; infantry turn and swing at his shield. Camera pans with the moving horses, keeping the clash visible. A fast passing fight, hoofbeats and metal impacts, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "cavalry-shield-contact-anchor"
+      ],
+      "source_status": "provider_ready_visual_review_pending"
+    },
+    {
+      "id": "raid-klaus-breakthrough-v2",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Use @opening for the two ships and weather. @klaus crosses onto the enemy deck, strikes a defender's shield with his sword and shoves past him. @hinrik follows and parries a raised axe. Three more boarders surge across behind them. Camera moves onto the deck with Klaus; show the actual shield clash. Rain, steel and shouted orders, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "raid-klaus-boarding-anchor",
+        "klaus-age-29",
+        "new-crewmate-age-36"
+      ],
+      "source_status": "provider_ready_visual_review_pending",
+      "named_reference_aliases": [
+        "opening",
+        "klaus",
+        "hinrik"
+      ]
+    },
+    {
+      "id": "raid-hinrik-deck-melee-v2",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Use @opening for ship layout and storm. Start in an ongoing fight on the pale ship's deck. @hinrik blocks an axe blow with his shield, then drives the attacker backward into grain sacks. @klaus parries a sword beside him. Tight handheld side view keeps both fighters and clear weapon contact visible. Rain, timber and steel, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "raid-klaus-boarding-anchor",
+        "klaus-age-29",
+        "new-crewmate-age-36"
+      ],
+      "source_status": "provider_ready_visual_review_pending",
+      "named_reference_aliases": [
+        "opening",
+        "klaus",
+        "hinrik"
+      ]
+    },
+    {
+      "id": "raid-wide-boarding-wave-v2",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "@cog and @coaster are lashed side by side in dark rain. In one high wide tracking shot, six raiders surge across a short boarding plank. Defenders meet them with shields; the first clash drives the defenders back along the pale deck. Both separate hulls rise on the same wave. Hold the wide through boarding and contact. Crew shouts and timber, no cannon or music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "boat-exterior-reference",
+        "story-danish-coaster-reference"
+      ],
+      "source_status": "provider_ready_visual_review_pending",
+      "named_reference_aliases": [
+        "cog",
+        "coaster"
+      ]
     }
   ],
   "review_limits": [
@@ -297,5 +533,6 @@
     "former_name": "Hanne",
     "rule": "Keep existing reference IDs and immutable submitted prompts; use Maren in future dialogue and pilot as a neutral future reference alias."
   },
-  "prompt_expansion": "Provider default; effective expanded captions not exposed."
+  "prompt_expansion": "Provider default; effective expanded captions not exposed.",
+  "action_coverage_feedback": "Prior cavalry stalled before contact. New shots begin inside a broken line or active melee, with clear run-out lanes, shield contact and riders continuing through. Separate fictional sea-raid samples cover hull contact, grappling, boarding and deck melee."
 }

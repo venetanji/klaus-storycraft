@@ -167,3 +167,23 @@ pass. Its compiled read-only `--check-project` accepts the unchanged portable
 project as 9 scenes, 17 shots, 334 prompts, no assets or jobs. That tree has no
 tracked changes. No production owner or workspace was restarted or migrated;
 this offline source check is separate from the external Studio sample calls.
+
+
+## Additional cavalry and sea-raiding coverage
+
+The previous cavalry take stopped before the fight. A new batch adds five
+eight-second cavalry videos and five eight-second raiding videos, plus three
+image anchors. Cavalry starts inside broken lines or an active melee with a
+clear lane to keep moving through; shield and weapon contact is explicit.
+Three cavalry takes use a named battlefield reference, two use new mid-action
+first frames. These are alternative motion tests, not accepted battle footage.
+
+The separate Danish raid covers hulls closing, a hook catching the enemy rail,
+Klaus boarding, Hinrik fighting on deck and a wide boarding wave. The two
+character-led takes attach actual Klaus and Hinrik image references alongside
+the new scene image in named-reference mode; they do not also pin frame zero.
+All ten videos are fast HD, 16:9, with no score. Asle has no cannon; the ship
+raid has no cannon report and remains separate from Stockholm. Original media
+stays online; no new full-quality downloads were needed. Exact short prompts
+and reference roles are retained in the sample revision above. Performance,
+contact, horse motion, ship geometry and cast identity require visual review.
