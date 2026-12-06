@@ -142,7 +142,7 @@ class ReplicaFixture:
         self.journal[identity] = (fingerprint, copy.deepcopy(result))
         return result
 
-    def invoke(self, apply=False, workspace=None, project_id=None, sources_file=None, probe=None):
+    def invoke(self, apply=False, workspace=None, project_id=None, sources_file=None, probe=None, process=None):
         argv = ["thor_replica.py", "--app", str(self.root / "no-running-app"),
                 "--workspace", str(workspace or self.workspace), "--media", str(self.media),
                 "--plan", str(self.plan_file), "--sources", str(sources_file or self.sources_file),
@@ -152,7 +152,7 @@ class ReplicaFixture:
         output = io.StringIO()
         with patch.object(DRIVER, "native_call", self.native), \
                 patch.object(DRIVER, "probe", probe or self.probe), \
-                patch.object(DRIVER.subprocess, "run", self.process), \
+                patch.object(DRIVER.subprocess, "run", process or self.process), \
                 patch.object(DRIVER.subprocess, "check_output", side_effect=AssertionError("Real process forbidden")), \
                 patch.object(sys, "argv", argv), contextlib.redirect_stdout(output):
             DRIVER.main()
@@ -252,6 +252,19 @@ class ThorReplicaTests(unittest.TestCase):
                 target.write_bytes(b"source changed after its initial hash check")
             return result
         self.reject_before_mutation(probe=changing_probe)
+
+    def test_oversized_late_retime_fails_before_any_native_mutation(self):
+        def process(command, **kwargs):
+            result = self.fixture.process(command, **kwargs)
+            if Path(command[-1]).name == "AU05.mp4":
+                with Path(command[-1]).open("r+b") as handle:
+                    handle.truncate(DRIVER.MCP_IMPORT_MAX_BYTES + 1)
+            return result
+
+        with self.assertRaisesRegex(ValueError, "AU05 derivative.*at most 32 MiB"):
+            self.fixture.invoke(apply=True, process=process)
+        self.assertEqual([], self.fixture.mutations)
+        self.assertEqual(0, self.fixture.import_count)
 
     def test_same_plan_has_independent_project_operation_scope(self):
         self.fixture.invoke(apply=True)

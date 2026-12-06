@@ -13,6 +13,9 @@ Individual videos and the complete master pass full decoding. Motion samples
 were inspected for every video; local CPU ASR checked the spoken lines.
 Listening, acting and lip-sync approval remain human review steps.
 
+For selection, human sign-off and preparation of the RTL delivery packet, see
+[Production handoff](production-handoff.md).
+
 ## Source And Reference Reuse
 
 The run starts from Storycraft `fc9fa10d7aee4bda8d7050d5a1868c1d66c37f41` and
@@ -91,7 +94,12 @@ python3 tools/thor_replica.py \
   --plan replica-plans/your-reviewed-plan.json --apply --export
 ```
 
-Derived files and replay state stay under the specified media directory.
+Derived files and replay state stay under the specified media directory. Apply
+renders and checks all derivatives before the first native mutation; a new
+derivative over the MCP import cap (32 MiB) stops this run before changing the
+project. For that case, use Storycraft's native file picker and have the editor
+review and apply the conform in a separate, explicit step. Do not replace the
+driver's recorded derivative in place or delete replay state.
 Reusing the same plan and source snapshot in the same workspace/project/media
 scope preserves native operation IDs. Other projects, workspaces and snapshots
 have independent derivative/import state. The real Thor run also

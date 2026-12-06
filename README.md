@@ -11,6 +11,11 @@ rebuilds the project on Thor; it cannot recreate the exact original pixels,
 voices or performances from prompts alone. The QHD pilot and unfinished v3
 proposal are outside this repository.
 
+**Already choosing a master?** Thor completed a separate 180-second replica using
+the approved Studio library. Start with [Production handoff](docs/production-handoff.md)
+for editorial sign-off and preparing the RTL packet. Use the rebuild instructions
+below only when a new editable replica is actually needed.
+
 ## Install And Open
 
 Install/build the separate private `venetanji/storycraft` application using its
