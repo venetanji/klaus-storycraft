@@ -2,6 +2,8 @@
 
 The framed trailer proposal below and the six-episode spine are provisional, not approved chronology or a revision to the completed v2 trailer. Use [the world register](../storyworld/register.md) for reusable details and [crew and relationship backstories](../storyworld/crew-and-relationships.md) for character choices. Scenes may change POV, move or drop; a changed scene does not rename ships, reuse a face for a different person, or rewrite the historical record.
 
+**Battle staging proposal:** Keep the Åsle opening to horses, crossbows and steel. Save the first gunpowder report for the Stockholm siege wide, from the castle side. Keep any optional gun on the Danish ship silent if that encounter appears first. See [battle props](../storyworld/battle-props.md) for references and what is invented.
+
 ## Opening to try first: Åsle to Wismar
 
 1. **Åsle, 1389.** One wide of the battle, then close on Albrecht and his adult son Erik as Margaret's forces take them captive. Erik looks to his father for what happens next. No answer. Cut before either speaks. The capture is not at Stockholm, and Klaus is not there.
