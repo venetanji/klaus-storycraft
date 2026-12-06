@@ -29,7 +29,7 @@ See [battle props and visual continuity](battle-props.md) for reusable weapon de
 ## event.danish-cargo-raid — The Danish Cargo
 
 - **Fiction based on context:** Klaus is the captain in our version; this Danish ship, its master, cargo, encounter and outcome are invented. Wartime sea raiding is documented, but these sources do not attribute this incident to Klaus. [HanseLexikon](https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Vitalienbrueder_Rohmann.pdf#page=2)
-- **Picture brief:** Show the raid in a sustained wide shot: two recognizably different ships rise on the same heavy sea, close into the same frame, and we see the clash. Cut to Hanne and Gese already doing their jobs on Klaus's deck. Use faces for scale, not as substitutes for seeing the ships. For the trailer, the raid's outcome is withheld. No modern national flags or pirate insignia without a verified reference.
+- **Picture brief:** Show the raid in a sustained wide shot: two recognizably different ships rise on the same heavy sea, close into the same frame, and we see the clash. Cut to Maren and Gese already doing their jobs on Klaus's deck. Use faces for scale, not as substitutes for seeing the ships. For the trailer, the raid's outcome is withheld. No modern national flags or pirate insignia without a verified reference.
 - **Uses:** `ship.klaus-merchant-cog`, `ship.danish-coaster`, `person.hinrik-voss`, `person.hanne`. See [optional merchant-ship gun](battle-props.md#propdanish-deck-gun--small-merchant-ship-gun--optional-raid-variant); the raid does not require it. Write remaining consequences in the episode notes: who gets fed, who is shorted, and what promise Klaus now owes.
 
 ## event.stockholm-provisioning — Grain for Stockholm
@@ -56,13 +56,13 @@ See [battle props and visual continuity](battle-props.md) for reusable weapon de
 
 - **Fiction:** The slate-blue, nicked-ear sailor already on the deck and at the Stockholm counter. His Stockholm family makes bread and credit personal. Keep his existing likeness and clothes; the name is a proposed label, not a new face. Existing handle: `new-crewmate-age-36`.
 
-## person.hanne — Hanne · Pilot
+## person.hanne — Maren · Pilot
 
-- **Fiction:** Use the existing navigator/smuggler design and skeptical gaze. Introduce her doing her job before giving her exposition. She can say no to Klaus and still stand beside him. Existing handle: `hanne-age-32`.
+- **Fiction:** Use the existing navigator/smuggler design and skeptical gaze. Introduce her doing her job before giving her exposition. She can say no to Klaus and still stand beside him. The working name is now Maren to distinguish her from Anna the merchant. Keep stable ID `person.hanne`, existing handle `hanne-age-32` and selected reference identity; older prompts and receipts call her Hanne.
 
 ## person.gese — Gese · Sail Mender and Raider
 
-- **Fiction / new concept:** A working sailor who knows how badly neglected canvas behaves in a Baltic gust. Rough ochre wool, a patched shoulder and a rolled piece of canvas distinguish her from Hanne. Give her dialogue and standing in the island council as well as visible work on deck. She and Hanne are members in our story, not passengers or documented historical figures.
+- **Fiction / new concept:** A working sailor who knows how badly neglected canvas behaves in a Baltic gust. Rough ochre wool, a patched shoulder and a rolled piece of canvas distinguish her from Maren. Give her dialogue and standing in the island council as well as visible work on deck. She and Maren are members in our story, not passengers or documented historical figures.
 
 ## person.cord — Cord · Apprentice
 

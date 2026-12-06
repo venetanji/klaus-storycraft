@@ -12,9 +12,13 @@ In the Hamburg tavern, a good line earned him a seat beside people who usually o
 
 **First delivery:** Hinrik knows whom to ask when the quay is crowded, but his sister is one of the people waiting for grain. He will not ask Klaus to put her first. Klaus promises anyway, and Hinrik hears it. At the Visby council, Hinrik can vouch for Klaus's seamanship without vouching for his word. Those are different favors.
 
-## Hanne · Pilot
+## Maren · Pilot
 
-**Before Klaus:** She learned the approaches from an older relative on short coastal runs. When the relative stopped sailing, merchants kept offering Hanne work but wanted someone else to be named responsible for the passage. She joined a crew where she could negotiate her own share and be heard. She wants the right to say when her ship shouldn't sail, not praise for getting it through after someone else decides.
+Formerly Hanne. Maren is the working display name; keep her existing concept
+and reference IDs. Anna remains the Wismar merchant. Frozen historical prompts
+and provider receipts retain the names actually submitted.
+
+**Before Klaus:** She learned the approaches from an older relative on short coastal runs. When the relative stopped sailing, merchants kept offering Maren work but wanted someone else to be named responsible for the passage. She joined a crew where she could negotiate her own share and be heard. She wants the right to say when her ship shouldn't sail, not praise for getting it through after someone else decides.
 
 **First delivery:** She makes a call Klaus doesn't like, and he backs her in front of the crew. That earns more trust than the drink he offers afterward. She can be his closest friend without being his lover. At Visby she makes room for him at the table, then is the first to vote against him when he treats the vote like gratitude.
 
@@ -22,7 +26,7 @@ In the Hamburg tavern, a good line earned him a seat beside people who usually o
 
 **Before Klaus:** Gese repaired canvas ashore and got tired of captains arguing down the price of her work before disappearing for a season. Going aboard gave her a share and a say, but she still notices when a deal counts the cargo and forgets the people keeping it dry. She wants enough of her own to buy a share in a boat rather than spend her life asking for a berth.
 
-**First delivery:** Klaus calls a worn sail “good for one more trip.” Gese makes him hold it up to the light. He sees what she saw without being told. Later, when Johan offers the raid, Gese is willing to take the job; she just won't let Klaus pretend it's charity. She and Hanne needn't agree. That's what makes them feel like two women with standing, not one position represented twice.
+**First delivery:** Gese pins a torn sail seam to the hatch where Klaus can see it. “You promised Anna her grain. What did you promise us?” “A share.” “Then keep us alive to spend it.” He takes the other edge to help. This new audition replaces the rejected backlit-cloth gesture. Later, when Johan offers the raid, Gese is willing to take the job; she just won't let Klaus pretend it's charity. She and Maren needn't agree. That's what makes them feel like two women with standing, not one position represented twice.
 
 ## Cord · Apprentice
 
@@ -44,6 +48,6 @@ In the Hamburg tavern, a good line earned him a seat beside people who usually o
 
 ## Put the backstory into scenes
 
-- **Trailer:** Hanne steers, Gese shows Klaus the light through the canvas, Hinrik recognizes someone in the grain queue, Anna names the buyers, Elin gives Klaus the look. No biography monologues. Let the captives' silence at Åsle contrast with the Wismar tavern, and end on the first clash without resolving it.
+- **Trailer:** Maren chooses a channel and explains the danger, Gese makes Klaus answer for the crew's promised share while they mend the sail, Hinrik recognizes someone in the grain queue, Anna names the buyers, Elin gives Klaus the look. No biography monologues. Let the captives' silence at Åsle contrast with the Wismar tavern, and end on the first clash without resolving it. See the [short dialogue auditions](../docs/short-dialogue-battle-samples.md) for the new exchanges and reference modes.
 - **Pilot:** Show the grain delivered, Cord left waiting and Klaus at one household's door. Let Anna and Elin make decisions about trade and credit that matter even without Klaus in the room.
-- **Series:** Return to those people when Klaus no longer has either a patron or a good answer. Hanne, Gese, Hinrik and Cord can each make a different choice about whether to stay. The lovers aren't in a contest, and jealousy isn't the only cost of a broken promise.
+- **Series:** Return to those people when Klaus no longer has either a patron or a good answer. Maren, Gese, Hinrik and Cord can each make a different choice about whether to stay. The lovers aren't in a contest, and jealousy isn't the only cost of a broken promise.

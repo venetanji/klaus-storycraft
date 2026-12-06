@@ -1,0 +1,301 @@
+{
+  "format": "klaus-authoring-samples/v1",
+  "status": "Thor auditions; not an executable payload, EDL or Storycraft import",
+  "storyworld_main_pin": "f3a33cec74e5eefddf2da4f583b212f34a2b7b92",
+  "supersedes_for_new_action": "The long rope-hauling candidate in au03-storm-action-v2.json and the backlit-canvas One more trip scene were rejected; keep as comparison only.",
+  "dialogue_order": [
+    "Anna commissions legitimate grain delivery",
+    "Gese raises crew risk and promised share OR supports Maren authority",
+    "Maren navigates",
+    "Delivery and Elin consequences",
+    "Johan offers a separate raid"
+  ],
+  "battle_prop_ids": [
+    "prop.asle-arms",
+    "prop.stockholm-stone-gun",
+    "prop.stockholm-handgonne",
+    "prop.danish-deck-gun"
+  ],
+  "prop": {
+    "handle": "klaus-four-litre-stein",
+    "kind": "Prop",
+    "nominal_capacity_litres": 4,
+    "target_outer_dimensions_cm": {
+      "height": 30,
+      "body_diameter": 17
+    },
+    "status": "Standalone Studio prop reference; native concept registration pending",
+    "history_note": "Legend-inspired design, not a measured surviving historical object"
+  },
+  "samples": [
+    {
+      "id": "gese-crew-stakes-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Gese from image 1 pins a torn sail seam flat on a timber hatch. Klaus from image 2 faces her across it, both faces visible, hands below their chests. Cog construction from image 3; grain sacks lashed behind them. Gese wears patched ochre wool, Klaus wet red and charcoal. Medium two-shot on a crowded working deck under dark Baltic storm clouds.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "person.gese",
+        "klaus-age-29",
+        "ship.klaus-merchant-cog"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "gese-crew-stakes-video",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Gese taps the torn sail and asks Klaus, \"You promised Anna her grain. What did you promise us?\" He answers, \"A share.\" Gese holds his gaze: \"Then keep us alive to spend it.\" Klaus stops smiling and takes the sail edge to help. Tight two-shot, brisk natural speech. Wind and canvas, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 12,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "gese-crew-stakes-anchor"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "gese-hanne-warning-video",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Gese presses the torn seam flat: \"You told Anna you could get it there.\" Klaus answers, \"I can.\" She points at the tear: \"Not on this sail. Listen to Hanne.\" He looks toward the helm and nods. Stay close on their faces and the damaged canvas. Brisk speech, deck sounds, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 12,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "gese-crew-stakes-anchor"
+      ],
+      "source_status": "comparison_only_spoken_former_pilot_name",
+      "future_prompt": "Gese presses the torn seam flat: \"You told Anna you could get it there.\" Klaus answers, \"I can.\" She points at the tear: \"Not on this sail. Listen to Maren.\" He looks toward the helm and nods. Stay close on their faces and the damaged canvas. Brisk speech, deck sounds, no music.",
+      "future_prompt_status": "not_submitted"
+    },
+    {
+      "id": "stockholm-real-geography-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Rebuild image 1 as besieged Stockholm circa 1394. Preserve the island, water channels and aerial viewpoint. Replace the modern palace with medieval Tre Kronor castle; use low timber quays, town walls and small steep-roofed houses. Baltic cogs offshore. Civilians shelter indoors; guards crouch behind parapets. Dark rain clouds. Remove modern bridges, roads and later landmarks. A dramatic reconstruction, not an exact historical survey.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "photo.stockholm-real-aerial"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "stockholm-castle-report-video",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Slow aerial push toward the besieged island. Ships tack offshore; guards crouch behind the walls and civilians hurry through the gate. One early stone gun fires from the castle: a single dull report and a low white smoke cloud. People duck, then stay sheltered. Dark rain sweeps the water. Hold the wide; no street battle, dialogue or music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 10,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "stockholm-real-geography-anchor"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "visby-real-geography-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Use image 1 for Visby coastline, slope, town-wall route and aerial viewpoint. Rebuild the town circa 1395: the medieval harbour occupies the Almedalen basin below the walls, small cogs at timber quays, working crews, warehouses and steep roofs. Replace modern roads, ferry terminal and housing. Cold Baltic morning, camera looking from sea toward the rising town. A lived-in medieval port, grounded in this real geography.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "photo.visby-real-aerial"
+      ],
+      "source_status": "ambiguous_acceptance_recover_only"
+    },
+    {
+      "id": "asle-pr5-arms-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Keep image 1 battle landscape and scale. Asle, February 1389: lancers on horses charge a braced spear line; crossbowmen shelter behind shields. Give soldiers helmets, mail, padded wool and coats of plates, varied rather than uniform polished armour. Churned slush, dark banners and breath in cold air. No cannon or firearms. Wide grounded action; Klaus is absent.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "story-asle-battle-anchor"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "prop-four-litre-stein",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Prop reference for Klaus: a gigantic four-litre late-medieval stoneware beer tankard, roughly 30 cm tall and 17 cm wide, with one thick loop handle. Plain dark grey-brown glaze, heavy base. Two views: the tankard alone, then the same tankard gripped in two adult hands for scale. It dwarfs an ordinary beer mug. Neutral background, no lettering or decoration.",
+      "aspect_ratio": "4:3",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "four-litre-tavern-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "In a crowded Wismar tavern, Klaus from image 1 holds the gigantic four-litre stein from image 2 at chest height. Its body is as long as his forearm. Both hands support its base and handle. Sailors lean in, cheering the drinking bet. Warm firelight, oak tables and brick vaults, late fourteenth century. Keep the giant prop scale.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "klaus-age-29",
+        "klaus-four-litre-stein"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "four-litre-tavern-video",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Klaus tilts the enormous stein with both hands and takes the last gulp. He lowers it heavily onto the table; sailors roar and pound the oak. He wipes his mouth and grins. The same gigantic four-litre vessel throughout, with its weight visible in his two-handed grip. Lively tavern sound, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "four-litre-tavern-anchor"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "action-rescue-firstframe-video",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "A wave sweeps the young sailor toward the rail. Red-coated Klaus catches his wrist; the blue-clad sailor braces Klaus and helps drag him back onto the deck. Crew pull the young man clear as another wave hits. Klaus shouts, \"I have got you!\" Dark thunderstorm, rain and lightning. One continuous wide shot shows the complete rescue. No music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 12,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "action-rescue-anchor"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "rescue-continuation-12s",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Klaus and the sailors help the young man stand. He grips the rail and nods. Klaus pats his shoulder, then turns toward another approaching wave. The camera eases back to the working crew. Same dark storm, wet costumes and rolling deck. Wind and sea only; no dialogue or music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 12,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "last-retained-frame-of-action-rescue-firstframe-video"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "hanne-channel-dialogue-reference-video",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "At the tiller @hanne says, \"The deep channel is watched. We take the shoals.\" @klaus asks, \"With Anna's grain?\" She answers, \"I know this water. You promised to deliver. Let me get us there.\" She steers; the crew obey. Use @opening for the opening composition. Brisk speech, wind and wood, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 14,
+      "reference_mode": "named_references",
+      "ordered_reference_roles": [
+        "story-hanne-helm-anchor",
+        "person.hanne",
+        "klaus-age-29"
+      ],
+      "source_status": "moderated_no_output",
+      "dialogue_text_status": "user_approved_wording; provider returned no video",
+      "named_reference_aliases": [
+        "opening",
+        "hanne",
+        "klaus"
+      ]
+    },
+    {
+      "id": "maren-two-speaker-anchor",
+      "task": "image",
+      "model": "flux-3-1-image",
+      "prompt": "Use image 1 for the cog stern and storm lighting, image 2 for Maren's face and blue-green pilot clothes, image 3 for Klaus's face and red tunic. Medium two-shot: Maren holds a long wooden tiller, Klaus stands beside her facing her. Both adult faces fully visible at the same scale. Wet oak deck, working crew behind them, low dark clouds over Baltic water.",
+      "aspect_ratio": "16:9",
+      "resolution": "2k",
+      "quality": "fast",
+      "requested_seconds": null,
+      "reference_mode": "ordered_images",
+      "ordered_reference_roles": [
+        "story-hanne-helm-anchor",
+        "person.hanne",
+        "klaus-age-29"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "asle-pr5-battle-video",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Mounted lancers charge the braced spear line across churned slush. Infantry duck behind shields; crossbowmen loose and immediately reload under cover. The collision forces the line back and men scramble to hold it. Keep the wide long enough to read both forces. Hooves, steel and shouted commands; no cannon, firearms, music or graphic injuries.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 8,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "asle-pr5-arms-anchor"
+      ],
+      "source_status": "submitted_sample_not_approved"
+    },
+    {
+      "id": "maren-channel-dialogue-firstframe-video",
+      "task": "video",
+      "model": "flux-3-omni",
+      "prompt": "Maren at the tiller says, \"The deep channel is watched. We take the shoals.\" Klaus asks, \"With Anna's grain?\" She answers, \"I know this water. You promised to deliver. Let me get us there.\" She steers; he nods and relays her order to the crew. Keep both speakers visible. Brisk speech, wind and wood, no music.",
+      "aspect_ratio": "16:9",
+      "resolution": "hd",
+      "quality": "fast",
+      "requested_seconds": 14,
+      "reference_mode": "first_frame_only",
+      "ordered_reference_roles": [
+        "maren-two-speaker-anchor"
+      ],
+      "source_status": "submitted_sample_not_approved",
+      "dialogue_text_status": "user_approved_wording",
+      "direct_character_references_in_video": false
+    }
+  ],
+  "review_limits": [
+    "Provider-ready does not mean accepted performance or dialogue.",
+    "First-frame-only takes receive parent image, not direct character sheets.",
+    "Modern photographs guide geography; historical buildings and castle layout are dramatized.",
+    "No paid generation through the new native Storycraft owner, production runtime migration or three completed trailer exports is claimed; isolated source checks are recorded separately."
+  ],
+  "pilot_naming": {
+    "world_id": "person.hanne",
+    "legacy_handle": "hanne-age-32",
+    "display_name": "Maren",
+    "former_name": "Hanne",
+    "rule": "Keep existing reference IDs and immutable submitted prompts; use Maren in future dialogue and pilot as a neutral future reference alias."
+  },
+  "prompt_expansion": "Provider default; effective expanded captions not exposed."
+}
