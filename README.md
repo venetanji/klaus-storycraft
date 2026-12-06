@@ -16,6 +16,11 @@ the approved Studio library. Start with [Production handoff](docs/production-han
 for editorial sign-off and preparing the RTL packet. Use the rebuild instructions
 below only when a new editable replica is actually needed.
 
+## Trailer Audition
+
+For the optional faster trailer cut, use the [shot revision and audio audition
+runbook](docs/trailer-pacing-audition.md). The accepted v2 project remains unchanged.
+
 ## Install And Open
 
 Install/build the separate private `venetanji/storycraft` application using its
