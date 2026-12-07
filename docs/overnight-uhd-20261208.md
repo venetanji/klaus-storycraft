@@ -1,5 +1,10 @@
 # Overnight UHD auditions
 
+The [eight-slot expansion](overnight-uhd-highrate-20261208.md) supersedes the
+original pacing below. Its additional 384 tests target 48 submissions per hour,
+with eight nonterminal jobs maximum. This original 54-test source pack and all
+its accepted/uncertain receipts remain unchanged.
+
 Gio authorized a paced overnight exploration on 8 December: highest-resolution
 shots, varied prompts and references, dialogue/voices, sound, camera, 3D guides
 and titles. Outputs stay in Studio for his next-day review and download.
