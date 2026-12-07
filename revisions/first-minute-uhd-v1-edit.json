@@ -1,0 +1,677 @@
+{
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "frame_rate": {
+      "num": 24,
+      "den": 1
+    },
+    "par": [
+      1,
+      1
+    ],
+    "sample_rate": 48000,
+    "drop_frame": false,
+    "display": "Timecode",
+    "preset": "3840x2160 24",
+    "audio_master": "Stereo",
+    "preview_codec": "ProRes 422",
+    "max_bit_depth": false,
+    "max_render_quality": true,
+    "working_space": "Rec. 709",
+    "color": {
+      "working": "Rec709",
+      "wide_gamut": false,
+      "auto_tone_map": true
+    }
+  },
+  "frames": 1440,
+  "assets": {
+    "take-ef754d5294cc7936": {
+      "file": "media/take-ef754d5294cc7936.mp4",
+      "name": "Ships collide and grapple - favorite",
+      "sha256": "ef754d5294cc79360575b056b9adc9e0481a2156fd2b6a90aaaadba9b1cbc342",
+      "bytes": 266877058
+    },
+    "take-04e8603cf0fca2c3": {
+      "file": "media/take-04e8603cf0fca2c3.png",
+      "name": "FLASH - Five years earlier",
+      "sha256": "04e8603cf0fca2c372f0c5db509ce95e771c77acc37dbe091d843bacd1dde988",
+      "bytes": 176016
+    },
+    "take-7de4da635c4e1d25": {
+      "file": "media/take-7de4da635c4e1d25.mp4",
+      "name": "01 asle battle",
+      "sha256": "7de4da635c4e1d25dcf6b369f41d5e2d57631243e3a3e2e93ee9711cc8ef4589",
+      "bytes": 112802354
+    },
+    "take-567d538a2aa74755": {
+      "file": "media/take-567d538a2aa74755.mp4",
+      "name": "Cavalry charge - favorite",
+      "sha256": "567d538a2aa74755a51145b0593a3b8ab455c539a2c1430ae5fa667331bd8a70",
+      "bytes": 117655046
+    },
+    "take-7886f2fa99b6c3b3": {
+      "file": "media/take-7886f2fa99b6c3b3.mp4",
+      "name": "ALT 01 - Albrecht and Erik call for Johan",
+      "sha256": "7886f2fa99b6c3b3bc48bae3cd1c2f71febb95d5e35ae36cb70057d0fc7c53f7",
+      "bytes": 109859854
+    },
+    "take-07e1b2b222859ad6": {
+      "file": "media/take-07e1b2b222859ad6.png",
+      "name": "king.png",
+      "sha256": "07e1b2b222859ad6dde84587428f19e2f512065042992e84b051e2f826f210aa",
+      "bytes": 181425
+    },
+    "take-98c883cd3e4bedc5": {
+      "file": "media/take-98c883cd3e4bedc5.mp4",
+      "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+      "sha256": "98c883cd3e4bedc59a06f450be6af929efc1ee8b95201a1918bb2bf3f7d65ad6",
+      "bytes": 114347042
+    },
+    "take-11265cef5c1843e0": {
+      "file": "media/take-11265cef5c1843e0.png",
+      "name": "queen.png",
+      "sha256": "11265cef5c1843e01095fcc6aeb34e9ad1df0bba8a553a62658a09089ad4d3c4",
+      "bytes": 187820
+    },
+    "take-359ab866e3bef830": {
+      "file": "media/take-359ab866e3bef830.mp4",
+      "name": "Margaret - Swedish claim and Stockholm resolve",
+      "sha256": "359ab866e3bef830fb2312fd3a8573001a5757f3be10544fcb7702c13a87fe4c",
+      "bytes": 94168956
+    },
+    "take-02ab56360d93128f": {
+      "file": "media/take-02ab56360d93128f.png",
+      "name": "klaus.png",
+      "sha256": "02ab56360d93128f262be72e688e036829fbf4ce15a8df371896f49fa4b6a5e2",
+      "bytes": 180491
+    },
+    "take-6b102b5703f8a350": {
+      "file": "media/take-6b102b5703f8a350.mp4",
+      "name": "03 wismar beaker",
+      "sha256": "6b102b5703f8a3508e2e73075074f30c7960b3f04e33139567fbb5a4a4215bc6",
+      "bytes": 81901266
+    },
+    "take-e33c734e08d09616": {
+      "file": "media/take-e33c734e08d09616.png",
+      "name": "drinker.png",
+      "sha256": "e33c734e08d096161a49ff6cd15e12a0a5131867cb839ca4acac8f777bacd212",
+      "bytes": 178986
+    },
+    "take-9cf1c737fc871458": {
+      "file": "media/take-9cf1c737fc871458.mp4",
+      "name": "Cog climbs storm wave - favorite",
+      "sha256": "9cf1c737fc8714586101dce6ef09a408722b46e0dce434c8e1b8c5cc58a0a8be",
+      "bytes": 96437962
+    },
+    "take-102ab28ad968c33a": {
+      "file": "media/take-102ab28ad968c33a.mp4",
+      "name": "02b albrecht keys",
+      "sha256": "102ab28ad968c33a485de23cb69d7ee02098a793eeeaca37b58de67b697eb538",
+      "bytes": 192922649
+    },
+    "take-86b15187803b011d": {
+      "file": "media/take-86b15187803b011d.mp4",
+      "name": "17 klaus decision",
+      "sha256": "86b15187803b011dcff3bbe2eb5df269f60c14cb43cc469aeb940ec4eda1db3b",
+      "bytes": 61293567
+    },
+    "take-476de41ceb458725": {
+      "file": "media/take-476de41ceb458725.wav",
+      "name": "Then-Carry-Theirs-Take-A-118s.wav",
+      "sha256": "476de41ceb45872595adf47c405b1e84eb5e4f9b2fc2b26c789709975b4289e9",
+      "bytes": 33982230
+    },
+    "take-b53ba0a25426438c": {
+      "file": "media/take-b53ba0a25426438c.wav",
+      "name": "narrator-card-king-20261207.wav",
+      "sha256": "b53ba0a25426438cbb98256a96e5a846bba82a3604ef3d7d45b429f223973f4b",
+      "bytes": 599142
+    },
+    "take-8b2eeced336803a5": {
+      "file": "media/take-8b2eeced336803a5.wav",
+      "name": "narrator-card-queen-20261207.wav",
+      "sha256": "8b2eeced336803a5f1fecfba03fe91eb103ea18d912b0a56c50422d73c4bd6a4",
+      "bytes": 518502
+    },
+    "take-6a5b474567fc8f77": {
+      "file": "media/take-6a5b474567fc8f77.wav",
+      "name": "narrator-card-klaus-20261207.wav",
+      "sha256": "6a5b474567fc8f774729def05db9a96fd3dd8cd63027a8460a9fcd678164f6f4",
+      "bytes": 679782
+    },
+    "take-2ecc60ed8b8655ae": {
+      "file": "media/take-2ecc60ed8b8655ae.wav",
+      "name": "narrator-card-drinker-20261207.wav",
+      "sha256": "2ecc60ed8b8655ae9c45caf53e7324a00afdb7d5ba86b269cf0e027fa9830e39",
+      "bytes": 599142
+    }
+  },
+  "clips": [
+    {
+      "source": "take-ef754d5294cc7936",
+      "name": "Ships collide and grapple - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 9,
+      "end": 346,
+      "source_in": 24,
+      "source_out": 361,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-04e8603cf0fca2c3",
+      "name": "FLASH - Five years earlier",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 471,
+      "end": 519,
+      "source_in": -41,
+      "source_out": 7,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-7de4da635c4e1d25",
+      "name": "01 asle battle",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 607,
+      "end": 646,
+      "source_in": 94,
+      "source_out": 133,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-567d538a2aa74755",
+      "name": "Cavalry charge - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 646,
+      "end": 718,
+      "source_in": 48,
+      "source_out": 120,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-7886f2fa99b6c3b3",
+      "name": "ALT 01 - Albrecht and Erik call for Johan",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 718,
+      "end": 825,
+      "source_in": 57,
+      "source_out": 164,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-07e1b2b222859ad6",
+      "name": "king.png",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 825,
+      "end": 861,
+      "source_in": 15,
+      "source_out": 51,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-98c883cd3e4bedc5",
+      "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 861,
+      "end": 954,
+      "source_in": 0,
+      "source_out": 93,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-11265cef5c1843e0",
+      "name": "queen.png",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 954,
+      "end": 989,
+      "source_in": 18,
+      "source_out": 53,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-359ab866e3bef830",
+      "name": "Margaret - Swedish claim and Stockholm resolve",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 989,
+      "end": 1184,
+      "source_in": 38,
+      "source_out": 233,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-02ab56360d93128f",
+      "name": "klaus.png",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1184,
+      "end": 1229,
+      "source_in": 0,
+      "source_out": 45,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-6b102b5703f8a350",
+      "name": "03 wismar beaker",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1229,
+      "end": 1374,
+      "source_in": 0,
+      "source_out": 145,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-e33c734e08d09616",
+      "name": "drinker.png",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1374,
+      "end": 1412,
+      "source_in": 15,
+      "source_out": 53,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-9cf1c737fc871458",
+      "name": "Cog climbs storm wave - favorite",
+      "track": "Picture",
+      "track_id": 106,
+      "kind": "video",
+      "start": 1412,
+      "end": 1440,
+      "source_in": 72,
+      "source_out": 100,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-102ab28ad968c33a",
+      "name": "02b albrecht keys",
+      "track": "Place / Date",
+      "track_id": 107,
+      "kind": "video",
+      "start": 519,
+      "end": 607,
+      "source_in": 146,
+      "source_out": 234,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-86b15187803b011d",
+      "name": "17 klaus decision",
+      "track": "Title FX / Overlays",
+      "track_id": 108,
+      "kind": "video",
+      "start": 346,
+      "end": 464,
+      "source_in": 0,
+      "source_out": 118,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-7886f2fa99b6c3b3",
+      "name": "ALT 01 - Albrecht and Erik call for Johan",
+      "track": "Dialogue - dry voices",
+      "track_id": 109,
+      "kind": "audio",
+      "start": 718,
+      "end": 825,
+      "source_in": 57,
+      "source_out": 164,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-98c883cd3e4bedc5",
+      "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+      "track": "Dialogue - dry voices",
+      "track_id": 109,
+      "kind": "audio",
+      "start": 861,
+      "end": 954,
+      "source_in": 0,
+      "source_out": 93,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-359ab866e3bef830",
+      "name": "Margaret - Swedish claim and Stockholm resolve",
+      "track": "Dialogue - dry voices",
+      "track_id": 109,
+      "kind": "audio",
+      "start": 989,
+      "end": 1184,
+      "source_in": 38,
+      "source_out": 233,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-ef754d5294cc7936",
+      "name": "Ships collide and grapple - favorite",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 0,
+      "end": 403,
+      "source_in": 15,
+      "source_out": 418,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-86b15187803b011d",
+      "name": "17 klaus decision",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 455,
+      "end": 497,
+      "source_in": 103,
+      "source_out": 145,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-7de4da635c4e1d25",
+      "name": "01 asle battle",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 607,
+      "end": 646,
+      "source_in": 94,
+      "source_out": 133,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-567d538a2aa74755",
+      "name": "Cavalry charge - favorite",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 646,
+      "end": 718,
+      "source_in": 48,
+      "source_out": 120,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-6b102b5703f8a350",
+      "name": "03 wismar beaker",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 1229,
+      "end": 1374,
+      "source_in": 0,
+      "source_out": 145,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-9cf1c737fc871458",
+      "name": "Cog climbs storm wave - favorite",
+      "track": "Native scenes / practical sound",
+      "track_id": 110,
+      "kind": "audio",
+      "start": 1412,
+      "end": 1440,
+      "source_in": 72,
+      "source_out": 100,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-86b15187803b011d",
+      "name": "17 klaus decision",
+      "track": "Scene ambience / FX",
+      "track_id": 111,
+      "kind": "audio",
+      "start": 346,
+      "end": 464,
+      "source_in": 0,
+      "source_out": 118,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-102ab28ad968c33a",
+      "name": "02b albrecht keys",
+      "track": "Scene ambience / FX",
+      "track_id": 111,
+      "kind": "audio",
+      "start": 519,
+      "end": 607,
+      "source_in": 146,
+      "source_out": 234,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-476de41ceb458725",
+      "name": "Then-Carry-Theirs-Take-A-118s.wav",
+      "track": "Music - Then Carry Theirs A",
+      "track_id": 112,
+      "kind": "audio",
+      "start": 385,
+      "end": 1440,
+      "source_in": 0,
+      "source_out": 1055,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-b53ba0a25426438c",
+      "name": "narrator-card-king-20261207.wav",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 825,
+      "end": 875,
+      "source_in": 0,
+      "source_out": 50,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-8b2eeced336803a5",
+      "name": "narrator-card-queen-20261207.wav",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 936,
+      "end": 979,
+      "source_in": 0,
+      "source_out": 43,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-6a5b474567fc8f77",
+      "name": "narrator-card-klaus-20261207.wav",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 1184,
+      "end": 1241,
+      "source_in": 0,
+      "source_out": 57,
+      "speed": 1.0,
+      "reverse": false
+    },
+    {
+      "source": "take-2ecc60ed8b8655ae",
+      "name": "narrator-card-drinker-20261207.wav",
+      "track": "Narrator - third person",
+      "track_id": 113,
+      "kind": "audio",
+      "start": 1359,
+      "end": 1409,
+      "source_in": 0,
+      "source_out": 50,
+      "speed": 1.0,
+      "reverse": false
+    }
+  ],
+  "visible": [
+    {
+      "source": null,
+      "start": 0,
+      "end": 9,
+      "source_in": 0,
+      "source_out": 9
+    },
+    {
+      "source": "take-ef754d5294cc7936",
+      "start": 9,
+      "end": 346,
+      "source_in": 24,
+      "source_out": 361
+    },
+    {
+      "source": "take-86b15187803b011d",
+      "start": 346,
+      "end": 464,
+      "source_in": 0,
+      "source_out": 118
+    },
+    {
+      "source": null,
+      "start": 464,
+      "end": 471,
+      "source_in": 0,
+      "source_out": 7
+    },
+    {
+      "source": "take-04e8603cf0fca2c3",
+      "start": 471,
+      "end": 519,
+      "source_in": -41,
+      "source_out": 7
+    },
+    {
+      "source": "take-102ab28ad968c33a",
+      "start": 519,
+      "end": 607,
+      "source_in": 146,
+      "source_out": 234
+    },
+    {
+      "source": "take-7de4da635c4e1d25",
+      "start": 607,
+      "end": 646,
+      "source_in": 94,
+      "source_out": 133
+    },
+    {
+      "source": "take-567d538a2aa74755",
+      "start": 646,
+      "end": 718,
+      "source_in": 48,
+      "source_out": 120
+    },
+    {
+      "source": "take-7886f2fa99b6c3b3",
+      "start": 718,
+      "end": 825,
+      "source_in": 57,
+      "source_out": 164
+    },
+    {
+      "source": "take-07e1b2b222859ad6",
+      "start": 825,
+      "end": 861,
+      "source_in": 15,
+      "source_out": 51
+    },
+    {
+      "source": "take-98c883cd3e4bedc5",
+      "start": 861,
+      "end": 954,
+      "source_in": 0,
+      "source_out": 93
+    },
+    {
+      "source": "take-11265cef5c1843e0",
+      "start": 954,
+      "end": 989,
+      "source_in": 18,
+      "source_out": 53
+    },
+    {
+      "source": "take-359ab866e3bef830",
+      "start": 989,
+      "end": 1184,
+      "source_in": 38,
+      "source_out": 233
+    },
+    {
+      "source": "take-02ab56360d93128f",
+      "start": 1184,
+      "end": 1229,
+      "source_in": 0,
+      "source_out": 45
+    },
+    {
+      "source": "take-6b102b5703f8a350",
+      "start": 1229,
+      "end": 1374,
+      "source_in": 0,
+      "source_out": 145
+    },
+    {
+      "source": "take-e33c734e08d09616",
+      "start": 1374,
+      "end": 1412,
+      "source_in": 15,
+      "source_out": 53
+    },
+    {
+      "source": "take-9cf1c737fc871458",
+      "start": 1412,
+      "end": 1440,
+      "source_in": 72,
+      "source_out": 100
+    }
+  ]
+}

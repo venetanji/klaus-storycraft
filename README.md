@@ -10,9 +10,13 @@ In the fourteenth-century Baltic, Klaus earns a name in a Wismar tavern and a du
 
 ## Open the production
 
+Before authoring new generations, read the [required prompt guide](docs/prompt-authoring.md).
+Current shot drafts use concise action and separate camera direction; historical
+requests and selected takes retain their original provenance.
+
 [Canvas camera tests and FLUX 3.1 migration](docs/canvas-camera.md) record the
 current character-sheet audition, separate camera directions and exact inputs.
 
-[The selected-cut guide](selected-cut/README.md) covers three views of the same work. FilmCraft holds the 1080p edit and mix. Storycraft holds the 21 selected moving-shot prompts and an ordered picture sequence derived from the edit. The generation recipes preserve the exact reference roles for the BFL Studio MCP.
+[The selected-cut guide](selected-cut/README.md) covers the production views. FilmCraft holds the 1080p edit and mix. Storycraft holds 21 reviewed moving-shot drafts and a historical picture sequence derived from the edit. Original generation recipes preserve the exact inputs behind the selected takes; the reviewed overlay supplies future authoring without rewriting those records.
 
 [Get Storycraft](https://github.com/venetanji/storycraft) · [Read the Studio MCP workflow](https://github.com/venetanji/storycraft/blob/main/docs/STUDIO-MCP.md) · [Earlier three-minute assembly](docs/v2-project.md) · [Rights and source credits](RIGHTS.md)

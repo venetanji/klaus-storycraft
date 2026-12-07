@@ -353,12 +353,17 @@ def validate(root=ROOT, source_file=None):
     for path in root.rglob("*"):
         if not path.is_file() or ".git" in path.parts or "__pycache__" in path.parts:
             continue
-        is_selected_edit = path.relative_to(root).as_posix() == "selected-cut/Klaus.fcproj"
+        is_selected_edit = path.relative_to(root).as_posix() in {
+            "selected-cut/Klaus.fcproj", "revisions/first-minute-uhd-v1.fcproj"
+        }
         assert is_selected_edit or path.suffix in [".json", ".md", ".py", ".txt"] or path.name in [".gitignore", "SHA256SUMS"], "unexpected binary/media: " + str(path)
         text = path.read_text(encoding="utf-8")
         assert "\x00" not in text, "binary content"
         if path.suffix == ".json" or is_selected_edit:
-            scan_text(json.loads(text))
+            document = json.loads(text)
+            if is_selected_edit:
+                assert document.get("format") == "filmcraft.project", "invalid FilmCraft project"
+            scan_text(document)
     if source_file:
         source = read(source_file)["project"]
         mapping = read(root / "lineage.json")["id_map"]

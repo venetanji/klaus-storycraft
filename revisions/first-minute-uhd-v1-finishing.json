@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "purpose": "Reproducible first-minute finishing; existing paid receipts are historical, never a submission queue.",
+  "source_selected_cut_commit": "7b850452bccd77a2c3024cf6bad3a7d20eb8b685",
+  "filmcraft": {
+    "repository": "storytold/filmcraft",
+    "version": "0.21.0",
+    "linux_archive_sha256": "4023f8c864ee2bf9b66319cd5b6e719e66c5f49b892720ae78bf62253af8d39d",
+    "project": "first-minute-uhd-v1.fcproj",
+    "edit": "first-minute-uhd-v1-edit.json",
+    "export": {
+      "preset": "High Quality 2160p 4K",
+      "start_seconds": 0,
+      "end_seconds": 60,
+      "gpu_rendering": "off",
+      "width": 3840,
+      "height": 2160,
+      "fps": 24,
+      "frames": 1440
+    },
+    "native_video_dimensions": [
+      3840,
+      2176
+    ],
+    "framing": "Center crop eight rows at top and bottom; no upscaling.",
+    "mixer_db": {
+      "native_scenes": -3,
+      "music": -13,
+      "master": -1.8
+    }
+  },
+  "editorial_adjustments": {
+    "opening_extension_frames": 240,
+    "flashback_card_delta_frames": -15,
+    "keys_exchange_delta_frames": 15,
+    "captives_exchange_delta_frames": 12,
+    "drinker_card_delta_frames": -12,
+    "keys_source_frames": [
+      146,
+      234
+    ],
+    "captives_source_frames": [
+      57,
+      164
+    ],
+    "queen_source_frames": [
+      38,
+      233
+    ],
+    "narrator_voice_id": "HWDDFlsSVOpTSkiLijPq",
+    "export_frames": 1440,
+    "picture_spans": 17,
+    "relinked_sources": 20
+  },
+  "narrator": {
+    "request": {
+      "cli_package": "@elevenlabs/cli",
+      "cli_version": "1.16.1",
+      "command": "text-to-dialogue convert_with_timestamps",
+      "body": {
+        "model_id": "eleven_v4",
+        "language_code": "en",
+        "seed": 20261207,
+        "settings": {
+          "stability": 0.65
+        },
+        "inputs": [
+          {
+            "text": "A king without a crown.",
+            "voice_id": "HWDDFlsSVOpTSkiLijPq"
+          },
+          {
+            "text": "A queen without a son.",
+            "voice_id": "HWDDFlsSVOpTSkiLijPq"
+          },
+          {
+            "text": "And a sailor caught between them.",
+            "voice_id": "HWDDFlsSVOpTSkiLijPq"
+          },
+          {
+            "text": "For now, just a drinker.",
+            "voice_id": "HWDDFlsSVOpTSkiLijPq"
+          }
+        ]
+      },
+      "output_format": "mp3_44100_128",
+      "note": "One request, one fixed narrator voice; timing used to cut all four card lines."
+    },
+    "receipt": {
+      "state": "completed",
+      "bytes": 134207,
+      "sha256": "ac1cc637bb3e4ed487c69e68d424fb841a86e44a2f9f04344cac48b0aed62a7a",
+      "voice_id": "HWDDFlsSVOpTSkiLijPq",
+      "model_id": "eleven_v4",
+      "lines": [
+        "A king without a crown.",
+        "A queen without a son.",
+        "And a sailor caught between them.",
+        "For now, just a drinker."
+      ],
+      "metadata_keys": [
+        "alignment",
+        "normalized_alignment",
+        "voice_segments"
+      ]
+    },
+    "normalization": {
+      "integrated_lufs": -16,
+      "true_peak_db": -1.5,
+      "loudness_range": 7,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s24le"
+    },
+    "cuts": [
+      {
+        "key": "file-36",
+        "voice_id": "HWDDFlsSVOpTSkiLijPq",
+        "master_samples": [
+          0,
+          99840
+        ],
+        "duration": 2.08,
+        "sha256": "b53ba0a25426438cbb98256a96e5a846bba82a3604ef3d7d45b429f223973f4b"
+      },
+      {
+        "key": "file-37",
+        "voice_id": "HWDDFlsSVOpTSkiLijPq",
+        "master_samples": [
+          99840,
+          186240
+        ],
+        "duration": 1.8,
+        "sha256": "8b2eeced336803a5f1fecfba03fe91eb103ea18d912b0a56c50422d73c4bd6a4"
+      },
+      {
+        "key": "file-38",
+        "voice_id": "HWDDFlsSVOpTSkiLijPq",
+        "master_samples": [
+          186240,
+          299520
+        ],
+        "duration": 2.36,
+        "sha256": "6a5b474567fc8f774729def05db9a96fd3dd8cd63027a8460a9fcd678164f6f4"
+      },
+      {
+        "key": "file-39",
+        "voice_id": "HWDDFlsSVOpTSkiLijPq",
+        "master_samples": [
+          299520,
+          399360
+        ],
+        "duration": 2.08,
+        "sha256": "2ecc60ed8b8655ae9c45caf53e7324a00afdb7d5ba86b269cf0e027fa9830e39",
+        "requested_alignment_samples": [
+          299520,
+          403200
+        ],
+        "note": "Provider punctuation alignment ends 80ms beyond the decoded master; all spoken characters end before 8.08s."
+      }
+    ]
+  },
+  "cards": {
+    "dimensions": [
+      3840,
+      2160
+    ],
+    "renderer": "../selected-cut/title_cards.py",
+    "tested_dependencies": {
+      "Pillow": "13.0.0",
+      "numpy": "2.5.4"
+    },
+    "font": {
+      "repository": "google/fonts",
+      "commit": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
+      "path": "ofl/cinzel/Cinzel[wght].ttf",
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+      "license": "SIL Open Font License, retained in OFL.txt"
+    },
+    "background_channel_ranges": [
+      [
+        4,
+        15
+      ],
+      [
+        8,
+        20
+      ],
+      [
+        10,
+        23
+      ]
+    ],
+    "items": [
+      {
+        "id": "file-2",
+        "title": "FIVE YEARS EARLIER",
+        "subtitle": "",
+        "title_size": 150,
+        "sha256": "04e8603cf0fca2c372f0c5db509ce95e771c77acc37dbe091d843bacd1dde988",
+        "bytes": 176016
+      },
+      {
+        "id": "file-6",
+        "title": "A KING",
+        "subtitle": "ALBRECHT",
+        "title_size": 218,
+        "sha256": "07e1b2b222859ad6dde84587428f19e2f512065042992e84b051e2f826f210aa",
+        "bytes": 181425
+      },
+      {
+        "id": "file-8",
+        "title": "A QUEEN",
+        "subtitle": "MARGARET",
+        "title_size": 218,
+        "sha256": "11265cef5c1843e01095fcc6aeb34e9ad1df0bba8a553a62658a09089ad4d3c4",
+        "bytes": 187820
+      },
+      {
+        "id": "file-10",
+        "title": "KLAUS",
+        "subtitle": "ST\u00d6RTEBEKER",
+        "title_size": 218,
+        "sha256": "02ab56360d93128f262be72e688e036829fbf4ce15a8df371896f49fa4b6a5e2",
+        "bytes": 180491
+      },
+      {
+        "id": "file-12",
+        "title": "A DRINKER",
+        "subtitle": "",
+        "title_size": 218,
+        "sha256": "e33c734e08d096161a49ff6cd15e12a0a5131867cb839ca4acac8f777bacd212",
+        "bytes": 178986
+      }
+    ]
+  },
+  "music": {
+    "title": "Then Carry Theirs TAKE A",
+    "suno_song_id": "0dc93fc9-75e3-49fb-8ab6-26b766b75a1e",
+    "source": "Previously accepted Thor audio master; reuse, do not generate a new song.",
+    "decoded_seconds": 118,
+    "format": "stereo 48000Hz PCM24"
+  },
+  "limits": [
+    "This audition replaces the original narrator and title PNGs; they are not claimed recovered.",
+    "No direct listening or frame-by-frame lip-sync qualification; ASR timing and sampled visual checks are recorded separately.",
+    "All image/video source remains local or in the authorized Studio Library; Git contains text and code only."
+  ]
+}

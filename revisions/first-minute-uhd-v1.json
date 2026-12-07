@@ -1,0 +1,139 @@
+{
+  "title": "First minute UHD v1 - crewed dramatic opening",
+  "source_app_commit": "6a40bf87ff6dc232dd7b16807cf077939bcb8abe",
+  "source_klaus_commit": "7b850452bccd77a2c3024cf6bad3a7d20eb8b685",
+  "generation_owner": "Storycraft native Studio MCP queue",
+  "editorial_owner": "FilmCraft",
+  "video_resolution": "uhd",
+  "omni_generation_mode": "quality",
+  "aspect_ratio": "16:9",
+  "preview_frames": 1440,
+  "fps": 24,
+  "opening_edit_extension_frames": 240,
+  "opening_requested_seconds": 20,
+  "opening_retained_seconds": 14,
+  "selected_source_ids": [
+    "file-1",
+    "file-23",
+    "file-25",
+    "file-3",
+    "file-4",
+    "file-5",
+    "file-7",
+    "file-9",
+    "file-11",
+    "file-13"
+  ],
+  "unchanged_shots": "Keep selected-cut/generation.json prompts and exact reference input roles/order/hashes; set resolution uhd and Omni generation_mode quality.",
+  "anchor_inputs": {
+    "input-01": {
+      "file": "inputs/input-01.png",
+      "kind": "image",
+      "bytes": 16408022,
+      "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b"
+    },
+    "input-02": {
+      "file": "inputs/input-02.png",
+      "kind": "image",
+      "bytes": 6080613,
+      "sha256": "f2b6c185f685fabef8ba4f2a3a7faadd4461b36f23a14bd7eae631f0497128fb"
+    },
+    "input-11": {
+      "file": "inputs/input-11.png",
+      "kind": "image",
+      "bytes": 6117024,
+      "sha256": "7ae2ddd486bb67719eb3343cb007071f9bcd3d90475a748ce3bc3682cbcf46f5"
+    },
+    "input-14": {
+      "file": "inputs/input-14.png",
+      "kind": "image",
+      "bytes": 6362363,
+      "sha256": "b8642d1084246102e25481c50bb74dbb6de5c160adfc8b652486e40435aa9608"
+    },
+    "input-25": {
+      "file": "inputs/input-25.png",
+      "kind": "image",
+      "bytes": 7028653,
+      "sha256": "d1d84b33770a350b36976e397f4f36b6237cb27ae5953793c98a43b935cfab3b"
+    },
+    "input-31": {
+      "file": "inputs/input-31.png",
+      "kind": "image",
+      "bytes": 5671161,
+      "sha256": "224f126beb602cc03d789cae88d4411452019099f647389504358d4d81bf9731"
+    }
+  },
+  "anchors": [
+    {
+      "id": "opening-anchor",
+      "prompt": "Low wide deck-level shot of @cog overtaking @coaster in a black Baltic thunderstorm. Both decks crowded with active adult sailors. @klaus leads at the near rail; @cord swings a grappling hook; @hinrik hauls its hemp rope. Men on the other ship brace around sacks of grain. Two distinct hulls, narrow water gap, wet timber, hard rain and lightning. Grounded live-action historical film.",
+      "resolution": "4k",
+      "model": "flux-3-1-image",
+      "inputs": [
+        {
+          "source": "local:input-25",
+          "name": "cog",
+          "type": "image",
+          "sha256": "d1d84b33770a350b36976e397f4f36b6237cb27ae5953793c98a43b935cfab3b"
+        },
+        {
+          "source": "local:input-31",
+          "name": "coaster",
+          "type": "image",
+          "sha256": "224f126beb602cc03d789cae88d4411452019099f647389504358d4d81bf9731"
+        },
+        {
+          "source": "local:input-02",
+          "name": "klaus",
+          "type": "image",
+          "sha256": "f2b6c185f685fabef8ba4f2a3a7faadd4461b36f23a14bd7eae631f0497128fb"
+        },
+        {
+          "source": "local:input-11",
+          "name": "cord",
+          "type": "image",
+          "sha256": "7ae2ddd486bb67719eb3343cb007071f9bcd3d90475a748ce3bc3682cbcf46f5"
+        },
+        {
+          "source": "local:input-14",
+          "name": "hinrik",
+          "type": "image",
+          "sha256": "b8642d1084246102e25481c50bb74dbb6de5c160adfc8b652486e40435aa9608"
+        }
+      ]
+    },
+    {
+      "id": "queen-anchor",
+      "prompt": "Medium-wide historical film frame. @margaret, bareheaded in her blue ermine mantle and red-gold gown, stands at the near end of an oak council table. One palm rests on a parchment declaration; assembled medieval lords listen across the table. Her mature face carries grief and firm political resolve. Cold window light, restrained court interior. Her speaking face is clear. No written words.",
+      "resolution": "4k",
+      "model": "flux-3-1-image",
+      "inputs": [
+        {
+          "source": "local:input-01",
+          "name": "margaret",
+          "type": "image",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b"
+        }
+      ]
+    }
+  ],
+  "shot_overrides": {
+    "file-1": {
+      "prompt": "The crewed cog gains on the merchant ship in heavy rain. Men on both decks shout and brace. A sailor casts his grappling hook; it catches the far rail and the rope snaps taut. The hulls scrape together as sailors struggle to hold their footing and merchantmen defend their grain cargo. Track close beside the working decks through spray, then widen to both ships pitching in black swell. One continuous shot. Thunder, timber impact and crew shouts; no music.",
+      "duration": 20,
+      "prompt_upsampling": "none",
+      "use_anchor": "opening-anchor"
+    },
+    "file-9": {
+      "use_anchor": "queen-anchor",
+      "reason": "New explicitly authored council frame; historical input-13 is unavailable locally and is not silently substituted."
+    }
+  },
+  "reference_policy": [
+    "Freeze every local input hash and bind exact verified Library IDs through Storycraft.",
+    "Opening/queen cast refs condition their anchor image; resulting videos are explicitly first-frame-only.",
+    "Never combine Omni start_frame with required named references.",
+    "Video guides stay type video and MP3 guides stay type audio.",
+    "Existing receipts belong to already submitted jobs; recover their original operation IDs rather than dispatch again."
+  ]
+}

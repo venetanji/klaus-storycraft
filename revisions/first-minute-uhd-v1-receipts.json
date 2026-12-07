@@ -1,0 +1,515 @@
+{
+  "owner": "Thor",
+  "purpose": "Historical acceptance/recovery identities, not a new submission queue",
+  "updated": "2026-12-07",
+  "renders": [
+    {
+      "unit": "opening-anchor",
+      "operation_id": "7032a1ce-4fe0-4c93-8eec-fe28c2ef984d",
+      "request_id": "f85a7186-22b9-4d77-b42f-c743d41773fd",
+      "state": "ready",
+      "output_ids": [
+        "8c2469d9-baf2-4c4b-be9b-0b4681983837"
+      ],
+      "model": "flux-3-1-image",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "images": [
+            "asset:cddf49a4-bdc1-43f0-b805-5c739199e5cf",
+            "asset:e85a3ee1-31cf-4522-96de-174909431d0f",
+            "asset:07ec2b5a-8f25-4a4e-b090-f298c8471acf",
+            "asset:4b4116b5-619c-473d-aa71-510fb301a389",
+            "asset:59986f9d-0fab-43a4-9938-c0fa34249931"
+          ],
+          "prompt": "Low wide deck-level shot of the cog from image 1 overtaking the coaster from image 2 in a black Baltic thunderstorm. Both decks crowded with active adult sailors. the klaus from image 3 leads at the near rail; the cord from image 4 swings a grappling hook; the hinrik from image 5 hauls its hemp rope. Men on the other ship brace around sacks of grain. Two distinct hulls, narrow water gap, wet timber, hard rain and lightning. Grounded live-action historical film.",
+          "quality": "fast",
+          "resolution": "4k"
+        },
+        "model": "flux-3-1-image",
+        "operationId": "7032a1ce-4fe0-4c93-8eec-fe28c2ef984d",
+        "task": "image",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "fa5f8055-7b1d-4830-85ce-23a542b0aaa1",
+        "kind": "Image",
+        "sha256": "bc7d28dc442c03d7a4937378df197b8f536930ac9c4e288e8c6a46e05fce010d",
+        "bytes": 27804488,
+        "status": "completed",
+        "image_dimensions": [
+          5456,
+          3072
+        ]
+      }
+    },
+    {
+      "unit": "queen-anchor",
+      "operation_id": "d2d46073-c674-4b42-9ba1-be06e3dba2da",
+      "request_id": "c6d56285-83f1-4144-9025-0cba68f9f564",
+      "state": "ready",
+      "output_ids": [
+        "313a28ad-b662-4174-9431-704cfe9e80f2"
+      ],
+      "model": "flux-3-1-image",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "images": [
+            "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b"
+          ],
+          "prompt": "Medium-wide historical film frame. the margaret from image 1, bareheaded in her blue ermine mantle and red-gold gown, stands at the near end of an oak council table. One palm rests on a parchment declaration; assembled medieval lords listen across the table. Her mature face carries grief and firm political resolve. Cold window light, restrained court interior. Her speaking face is clear. No written words.",
+          "quality": "fast",
+          "resolution": "4k"
+        },
+        "model": "flux-3-1-image",
+        "operationId": "d2d46073-c674-4b42-9ba1-be06e3dba2da",
+        "task": "image",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "6f1cdccf-1c87-47da-9f38-932e667ff6aa",
+        "kind": "Image",
+        "sha256": "fb84f9518cd596d6aabc408b9023d746dd6f5b5d6ae595d4cedc29d57aa5ffc2",
+        "bytes": 24060563,
+        "status": "completed",
+        "image_dimensions": [
+          5456,
+          3072
+        ]
+      }
+    },
+    {
+      "unit": "file-23",
+      "operation_id": "69414392-45d2-482f-875e-685a1a0c1a3d",
+      "request_id": "e3a23b32-d1ca-445e-90ff-f61ddb8cdf62",
+      "state": "ready",
+      "output_ids": [
+        "5bea4c18-decd-4ff2-8590-8e7640c2c4b0"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 6,
+          "generation_mode": "quality",
+          "prompt": "Klaus braces against the rolling deck, one hand tightening on the taut hemp line. Rain runs through his auburn hair as he looks toward the other ship just beyond camera. He draws a breath and his uncertainty hardens into resolve. The camera makes a short steady push toward his eyes while the merchant ship remains soft behind him. He stays aboard his own cog throughout this close view. Waves strike the hull, wet rope strains and rigging knocks in the wind. His lips remain closed. No speech, music or captions.",
+          "prompt_upsampling": "none",
+          "resolution": "uhd",
+          "start_frame": "asset:c8f999cd-705a-4b59-ab3d-3536068888d0"
+        },
+        "model": "flux-3-omni",
+        "operationId": "69414392-45d2-482f-875e-685a1a0c1a3d",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "18291680-a8a2-4393-a75d-815e91e17ddc",
+        "kind": "Video",
+        "sha256": "86b15187803b011dcff3bbe2eb5df269f60c14cb43cc469aeb940ec4eda1db3b",
+        "bytes": 61293567,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 145,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-25",
+      "operation_id": "aae62c41-0c1b-404f-8da8-05e73706c57f",
+      "request_id": "7f0e9cca-89c7-47fb-b334-68bfb8dedbfd",
+      "state": "ready",
+      "output_ids": [
+        "57be9a8c-07bb-4020-91ed-75733b52a7a6"
+      ],
+      "model": "flux-3-video",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 17,
+          "generate_audio": true,
+          "keyframes": [
+            "asset:23be6f9b-a3be-4ff9-b880-2af68a5948f5"
+          ],
+          "mode": "i2v",
+          "prompt": "A slow push across Albrecht's oak desk approaches the bareheaded king reading the opened letter. He draws a parchment fold flat with his thumb, stops reading, raises his eyes toward the messenger and asks, \"Who has the keys?\" The messenger shifts his weight and replies, \"His executors.\" Albrecht's fingers approach the ring of two iron keys, then stop short. The push slows at his face. After that answer settles, he looks down at the letter and asks more quietly, \"Where will he be buried?\" His hand stays on the paper while the messenger waits. The king's low English voice is controlled and close, softening only on the last question; the messenger's mid-register reply is brief and respectful. Paper creases, cloth brushes the chair and wind presses the window. The room is unscored. Leave a listening pause after the final question and keep written dialogue out of the picture.",
+          "resolution": "uhd"
+        },
+        "model": "flux-3-video",
+        "operationId": "aae62c41-0c1b-404f-8da8-05e73706c57f",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "b23ad47b-c480-4054-95be-4f35031e4df0",
+        "kind": "Video",
+        "sha256": "102ab28ad968c33a485de23cb69d7ee02098a793eeeaca37b58de67b697eb538",
+        "bytes": 192922649,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 409,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-3",
+      "operation_id": "e03bbffe-14c1-4537-89c7-6957dfb5c7fc",
+      "request_id": "a2418db5-c749-40fc-b71d-81d191841d76",
+      "state": "ready",
+      "output_ids": [
+        "b302a080-f1f1-4b24-b640-3c1f5c519fe1"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 8,
+          "generation_mode": "quality",
+          "prompt": "A mounted swordsman is already galloping through the battle in @scene. His blade strikes a raised wooden shield; the defender staggers sideways as the horse keeps moving through a clear gap. A second rider follows, splashing muddy slush while infantry turn to face him. Track alongside the moving riders in a grounded wide shot. Winter breath, hoofbeats, steel and adult battle shouts. No cannon, firearms or music.",
+          "prompt_upsampling": "none",
+          "references": [
+            {
+              "name": "scene",
+              "source": "asset:4492730b-1d78-4dfa-8857-4b91e308cc7f",
+              "type": "image"
+            }
+          ],
+          "resolution": "uhd"
+        },
+        "model": "flux-3-omni",
+        "operationId": "e03bbffe-14c1-4537-89c7-6957dfb5c7fc",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "3b72cc93-b54d-4dbd-9cb8-e433d6b8a1e9",
+        "kind": "Video",
+        "sha256": "7de4da635c4e1d25dcf6b369f41d5e2d57631243e3a3e2e93ee9711cc8ef4589",
+        "bytes": 112802354,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 193,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-1",
+      "operation_id": "f084d0cd-322d-4b78-88d3-b0209005c12b",
+      "request_id": "88b5a902-30db-41e3-99cf-f39a3e56cd1b",
+      "state": "ready",
+      "output_ids": [
+        "43f55db5-889a-4eb2-975f-9f597a6b2518"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 20,
+          "generation_mode": "quality",
+          "prompt": "The crewed cog gains on the merchant ship in heavy rain. Men on both decks shout and brace. A sailor casts his grappling hook; it catches the far rail and the rope snaps taut. The hulls scrape together as sailors struggle to hold their footing and merchantmen defend their grain cargo. Track close beside the working decks through spray, then widen to both ships pitching in black swell. One continuous shot. Thunder, timber impact and crew shouts; no music.",
+          "prompt_upsampling": "none",
+          "resolution": "uhd",
+          "start_frame": "asset:8c2469d9-baf2-4c4b-be9b-0b4681983837"
+        },
+        "model": "flux-3-omni",
+        "operationId": "f084d0cd-322d-4b78-88d3-b0209005c12b",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "b86d7077-74d8-438e-93cd-4aa2de7d9f56",
+        "kind": "Video",
+        "sha256": "ef754d5294cc79360575b056b9adc9e0481a2156fd2b6a90aaaadba9b1cbc342",
+        "bytes": 266877058,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 481,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-9",
+      "operation_id": "21e2d42c-e503-473b-a459-da27c04da359",
+      "request_id": "0f49e7c0-f7fa-43d9-aaf8-3f762b8823a6",
+      "state": "ready",
+      "output_ids": [
+        "15010749-3b15-4369-93b7-89c95eebe32b"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 10,
+          "generation_mode": "quality",
+          "prompt": "Margaret stands at the near end of the oak council table in this opening frame, bareheaded in her blue mantle and red-gold gown. She plants one palm on the declaration and looks directly along the table at the assembled lords. A restrained push brings her face into a steady medium close-up. In a low, mature, controlled voice, with the weight of recent grief and firm political authority, Margaret says once, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" She puts particular weight on \"Stockholm\" and lets the final threat land without raising her voice. Hold her clear speaking face and then her silent resolve. Soft cloth movement, a single bench creak and quiet room air beneath her complete speech. No other speaker, repeated words, music or captions.",
+          "prompt_upsampling": "none",
+          "resolution": "uhd",
+          "start_frame": "asset:313a28ad-b662-4174-9431-704cfe9e80f2"
+        },
+        "model": "flux-3-omni",
+        "operationId": "21e2d42c-e503-473b-a459-da27c04da359",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "dfc6514a-fc72-41e0-ae43-ddd10b54cbbf",
+        "kind": "Video",
+        "sha256": "359ab866e3bef830fb2312fd3a8573001a5757f3be10544fcb7702c13a87fe4c",
+        "bytes": 94168956,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 241,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-4",
+      "operation_id": "19ae9c27-8f43-4417-b1a5-0b7ca07ee526",
+      "request_id": "7f75c146-04b6-4505-a5e6-45aaccfb6ca7",
+      "state": "ready",
+      "output_ids": [
+        "bd79dd2d-fcf4-49c7-97de-b6a59a5dcee0"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 8,
+          "generation_mode": "quality",
+          "prompt": "Use @battle for period and landscape. a violent ferocious medieval battle with 100 horses charging a first lane of 2000 infantry screaming and yelling crushing them and initiating a bagarre",
+          "prompt_upsampling": "argon",
+          "references": [
+            {
+              "name": "battle",
+              "source": "asset:94311047-3406-4eaf-ae8e-dac743fe9049",
+              "type": "image"
+            },
+            {
+              "name": "sounds_from_a_violen_-2-17965639",
+              "source": "asset:c0553d67-ead2-4f2b-bfa2-4113d2617633",
+              "type": "audio"
+            }
+          ],
+          "resolution": "uhd"
+        },
+        "model": "flux-3-omni",
+        "operationId": "19ae9c27-8f43-4417-b1a5-0b7ca07ee526",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "5025cdc9-c163-4e16-b381-c280110e6e7d",
+        "kind": "Video",
+        "sha256": "567d538a2aa74755a51145b0593a3b8ab455c539a2c1430ae5fa667331bd8a70",
+        "bytes": 117655046,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 193,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-5",
+      "operation_id": "0c2a332b-ec06-46be-86ad-5aba48134055",
+      "request_id": "d822b5ee-eb96-468d-a022-ad55c750fa82",
+      "state": "ready",
+      "output_ids": [
+        "cc7b9fd6-87c4-4f98-ae2a-4879a475f985"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 8,
+          "generation_mode": "quality",
+          "prompt": "After their capture, Albrecht in green stands on the left beside his adult son Erik in gold on the right, under guard in this opening frame. Albrecht turns toward an unseen messenger just beside the camera and says in a restrained, urgent baritone, \"Send for Johan. Stockholm must hold.\" Erik leans forward and adds in a younger, firmer voice, \"Ask him for ships.\" Keep each speaking face clear, then hold their shared look toward the messenger. A steady medium two-shot, cold breath, wind across the muddy field and a guard's shifting mail. No other words, music or captions.",
+          "prompt_upsampling": "none",
+          "resolution": "uhd",
+          "start_frame": "asset:d8155ad4-a6fe-4ff7-a7d8-df969821a35e"
+        },
+        "model": "flux-3-omni",
+        "operationId": "0c2a332b-ec06-46be-86ad-5aba48134055",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "1e79d1be-8412-47c4-baed-8d04f74d0b21",
+        "kind": "Video",
+        "sha256": "7886f2fa99b6c3b3bc48bae3cd1c2f71febb95d5e35ae36cb70057d0fc7c53f7",
+        "bytes": 109859854,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 193,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-7",
+      "operation_id": "d36fc1a9-56be-42a9-9e09-e1446d0afa02",
+      "request_id": "aafe8a83-2c3b-4000-8219-425669966acb",
+      "state": "ready",
+      "output_ids": [
+        "a3c0e49c-49a5-4c5a-a431-6ca71cd70a09"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "auto",
+          "duration": 10,
+          "generation_mode": "quality",
+          "prompt": "queen margaret @golden-vale-3fe19b6b her maids tender to @a-quiet-medium-wide-bedside-film king oluf as he is struggling and dies in his mother arms",
+          "prompt_upsampling": "argon",
+          "references": [
+            {
+              "name": "a-quiet-medium-wide-bedside-film",
+              "source": "asset:bea355c1-be6f-4c0b-b80f-ebd4565d06cc",
+              "type": "image"
+            },
+            {
+              "name": "golden-vale-3fe19b6b",
+              "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+              "type": "image"
+            }
+          ],
+          "resolution": "uhd"
+        },
+        "model": "flux-3-omni",
+        "operationId": "d36fc1a9-56be-42a9-9e09-e1446d0afa02",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "6b446b7f-65f4-4786-aa46-9a1f3e0a22f6",
+        "kind": "Video",
+        "sha256": "98c883cd3e4bedc59a06f450be6af929efc1ee8b95201a1918bb2bf3f7d65ad6",
+        "bytes": 114347042,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 241,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-11",
+      "operation_id": "5c49d809-98a0-410b-bfc6-b09f7b58ce35",
+      "request_id": "369399de-2840-4ede-852b-816165067a52",
+      "state": "ready",
+      "output_ids": [
+        "c69a576b-3d57-455b-9f28-239c21461681"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 8,
+          "generation_mode": "quality",
+          "prompt": "Klaus in @scene takes the last gulp from the enormous stoneware stein, supporting its handle and base with both hands. He lowers its weight onto the oak table with a heavy knock. The sailors around him erupt in laughter and pound the table; he wipes his mouth with his wrist and catches a friend's eye with a satisfied grin. Hold a lively medium shot without changing his face or the vessel's scale. Warm tavern clatter and cheering, no intelligible dialogue or music.",
+          "prompt_upsampling": "none",
+          "references": [
+            {
+              "name": "scene",
+              "source": "asset:cde3b8f2-290f-4e69-b825-103bd244a352",
+              "type": "image"
+            }
+          ],
+          "resolution": "uhd"
+        },
+        "model": "flux-3-omni",
+        "operationId": "5c49d809-98a0-410b-bfc6-b09f7b58ce35",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "9460007e-3d05-44c3-8dde-a9803fbe4ba9",
+        "kind": "Video",
+        "sha256": "6b102b5703f8a3508e2e73075074f30c7960b3f04e33139567fbb5a4a4215bc6",
+        "bytes": 81901266,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 193,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    },
+    {
+      "unit": "file-13",
+      "operation_id": "53f299aa-990e-4cb7-8337-af2d9f65709a",
+      "request_id": "1b1cfea6-7820-4a5b-b00e-82282b1365eb",
+      "state": "ready",
+      "output_ids": [
+        "04f04b7b-d0c3-4283-8e9d-f919b926310c"
+      ],
+      "model": "flux-3-omni",
+      "frozen_call": {
+        "input": {
+          "aspect_ratio": "16:9",
+          "duration": 8,
+          "generation_mode": "quality",
+          "prompt": "Sea-level wide shot: a medieval merchant cog climbs a huge black-green wave, then its bow plunges through white spray. Eight sailors cling to the working deck. Dark thunderstorm, heavy rain, one lightning flash and rolling thunder. The camera tracks beside the hull. The mast stays fixed to the ship. Use @cog for the vessel design. No speech or music.",
+          "prompt_upsampling": "argon",
+          "references": [
+            {
+              "name": "cog",
+              "source": "asset:ffa35420-ec94-41b6-9209-029ecf36978b",
+              "type": "image"
+            }
+          ],
+          "resolution": "uhd"
+        },
+        "model": "flux-3-omni",
+        "operationId": "53f299aa-990e-4cb7-8337-af2d9f65709a",
+        "task": "video",
+        "waitSeconds": 0
+      },
+      "native_import": {
+        "id": "72b58a4c-07b7-4fc3-8bcc-1334478ac562",
+        "kind": "Video",
+        "sha256": "9cf1c737fc8714586101dce6ef09a408722b46e0dce434c8e1b8c5cc58a0a8be",
+        "bytes": 96437962,
+        "status": "completed",
+        "video_info": {
+          "fps_den": 1,
+          "fps_num": 24,
+          "frames": 193,
+          "height": 2176,
+          "width": 3840
+        }
+      }
+    }
+  ]
+}
