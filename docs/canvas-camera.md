@@ -1,5 +1,12 @@
 # Canvas camera directions and FLUX 3.1
 
+Current reviewed drafts are in
+[prompt-review-v2.json](../revisions/prompt-review-v2.json), following the
+[required prompt guide](prompt-authoring.md). The v1 snapshot below records
+the earlier saved authoring; it is historical provenance, not the current
+prompt source. Existing takes keep their actual submitted prompts. The prompt
+review changes authored drafts only and leaves generation paused.
+
 The 7 December 2026 upstream baseline is
 `7a91add421f2fe5542bd7765cc432c6ef3023396`. The new audition is recorded in
 [canvas-camera-v1.json](../revisions/canvas-camera-v1.json). It keeps short

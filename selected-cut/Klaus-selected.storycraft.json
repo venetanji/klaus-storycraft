@@ -2,8 +2,8 @@
   "format": "storycraft-project",
   "version": 1,
   "project": {
-    "name": "Klaus - Selected moving shots",
-    "id": "f1afdb14-6049-5269-b499-6f854e3b270f",
+    "name": "Klaus - Reviewed shot drafts",
+    "id": "b555c982-2ae3-5570-b731-32571e378b29",
     "scenes": [
       {
         "id": "160bef06-9b78-513d-b7fe-30d60426c87c",
@@ -15,16 +15,17 @@
     ],
     "shots": [
       {
-        "id": "4e70b101-722a-5250-b0d3-b770237ca4ed",
+        "id": "369ba93b-d038-5017-a88f-2d74c34c3ff1",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Ships collide and grapple - favorite",
         "unit": "file-1",
         "duration": 8,
-        "description": "@cog and @coaster race side by side in black Baltic rain. Their rails scrape hard together; sailors stagger and seize the enemy rail. A grappling line pulls taut between the two distinct hulls. Keep both ships in one wide tracking shot as they continue forward. Timber impact, crew shouts, thunder. No cannon or music.",
+        "description": "@cog and @coaster race side by side in black Baltic rain. Their rails collide; sailors stagger and grab the opposing rail. A grappling line snaps taut across the water between the hulls. Timber impact, crew shouts and thunder; no music.",
+        "camera": "Wide tracking shot alongside both moving ships.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "37c75102-d933-54ea-8df2-a0a69faa4b26"
+          "2880ab1a-dcb3-566c-b1c1-1c67ba516dbc"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -32,22 +33,23 @@
           "seconds": 8,
           "resolution": "hd"
         },
-        "source_status": "See typed MCP recipe file-1",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-1",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "258a1103-7ca0-5f20-acda-92ce99cecc81",
+        "id": "34881a29-534f-5dd3-a3b7-8bf8304153d5",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "17 klaus decision",
         "unit": "file-23",
         "duration": 6,
-        "description": "Klaus braces against the rolling deck, one hand tightening on the taut hemp line. Rain runs through his auburn hair as he looks toward the other ship just beyond camera. He draws a breath and his uncertainty hardens into resolve. The camera makes a short steady push toward his eyes while the merchant ship remains soft behind him. He stays aboard his own cog throughout this close view. Waves strike the hull, wet rope strains and rigging knocks in the wind. His lips remain closed. No speech, music or captions.",
+        "description": "Klaus grips the taut hemp line on his rolling cog. Rain runs through his auburn hair. He watches the merchant ship beyond camera, draws a breath and tightens his grip. His mouth stays closed. Waves, rope strain and knocking rigging; no speech or music.",
+        "camera": "Short steady push toward Klaus's eyes, the other ship soft behind him.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "2a8453ae-e74c-5304-84df-4f385b81fa58"
+          "851d6df9-b4c9-5ba0-9b8f-b6c498e1ed9c"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -55,22 +57,23 @@
           "seconds": 6,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-23",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-23",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "8ed53687-ed4a-508e-a8e4-711e103a7999",
+        "id": "139949fa-e219-5567-8451-c9c22cbc917f",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "02b albrecht keys",
         "unit": "file-25",
         "duration": 17,
-        "description": "A slow push across Albrecht's oak desk approaches the bareheaded king reading the opened letter. He draws a parchment fold flat with his thumb, stops reading, raises his eyes toward the messenger and asks, \"Who has the keys?\" The messenger shifts his weight and replies, \"His executors.\" Albrecht's fingers approach the ring of two iron keys, then stop short. The push slows at his face. After that answer settles, he looks down at the letter and asks more quietly, \"Where will he be buried?\" His hand stays on the paper while the messenger waits. The king's low English voice is controlled and close, softening only on the last question; the messenger's mid-register reply is brief and respectful. Paper creases, cloth brushes the chair and wind presses the window. The room is unscored. Leave a listening pause after the final question and keep written dialogue out of the picture.",
+        "description": "At his oak desk, Albrecht flattens an opened letter and looks toward the messenger: \"Who has the keys?\" The messenger replies, \"His executors.\" Albrecht reaches toward two iron keys, stops, then asks more quietly, \"Where will he be buried?\" He waits with his hand on the paper. A controlled low king's voice and a respectful mid-register reply; paper, cloth and wind at the window, no music.",
+        "camera": "Slow push across the desk toward Albrecht's face.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "fc699939-e933-559b-95bd-9410a631bce3"
+          "1a15f680-6fde-53a2-b4d7-cc463ee95194"
         ],
         "generation": {
           "model": "flux-3-video",
@@ -78,22 +81,23 @@
           "seconds": 17,
           "resolution": "hd"
         },
-        "source_status": "See typed MCP recipe file-25",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-25",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "4559ae9e-36f7-5f52-b0fa-2721d933d317",
+        "id": "c5528d18-ec1d-5824-86e5-52e95c571f89",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "01 asle battle",
         "unit": "file-3",
         "duration": 8,
-        "description": "A mounted swordsman is already galloping through the battle in @scene. His blade strikes a raised wooden shield; the defender staggers sideways as the horse keeps moving through a clear gap. A second rider follows, splashing muddy slush while infantry turn to face him. Track alongside the moving riders in a grounded wide shot. Winter breath, hoofbeats, steel and adult battle shouts. No cannon, firearms or music.",
+        "description": "A mounted swordsman gallops through the winter battle in @scene. His blade hits a raised wooden shield; the defender staggers as the rider passes through the gap. A second rider follows through muddy slush. Hoofbeats, steel, breath and battle cries; swords, spears and shields, no firearms or music.",
+        "camera": "Low wide tracking shot alongside the riders.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "f90df5ad-939e-52b3-91b8-dad2def0f9a9"
+          "055aef40-ce53-5daf-b2dd-bee3e73ef9d4"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -101,22 +105,23 @@
           "seconds": 8,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-3",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-3",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "c71b7441-0cd2-577f-a8cd-d1685a97e710",
+        "id": "809de0fc-448f-5ec5-8eed-fc1e6444a676",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Cavalry charge - favorite",
         "unit": "file-4",
         "duration": 8,
-        "description": "Use @battle for period and landscape. a violent ferocious medieval battle with 100 horses charging a first lane of 2000 infantry screaming and yelling crushing them and initiating a bagarre",
+        "description": "Mounted swordsmen charge the infantry line across @battle's muddy field. The front horses surge through a gap between raised shields; riders strike as foot soldiers recoil and fight back. Hooves, steel and battle cries follow @sounds_from_a_violen_-2-17965639. Swords and spears, no firearms or music.",
+        "camera": "Wide lateral track following the charge into contact.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "65fabb84-4696-5026-8e7d-62496e612ac4"
+          "51bd8aa3-9200-56ac-b1c1-e3350bd30512"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -124,22 +129,23 @@
           "seconds": 8,
           "resolution": "hd"
         },
-        "source_status": "See typed MCP recipe file-4",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-4",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "25c02a4f-eea5-5a3d-8a9b-247bb15825ee",
+        "id": "51a78382-2aa5-52e4-a990-8b071a7e2097",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "ALT 01 - Albrecht and Erik call for Johan",
         "unit": "file-5",
         "duration": 8,
-        "description": "After their capture, Albrecht in green stands on the left beside his adult son Erik in gold on the right, under guard in this opening frame. Albrecht turns toward an unseen messenger just beside the camera and says in a restrained, urgent baritone, \"Send for Johan. Stockholm must hold.\" Erik leans forward and adds in a younger, firmer voice, \"Ask him for ships.\" Keep each speaking face clear, then hold their shared look toward the messenger. A steady medium two-shot, cold breath, wind across the muddy field and a guard's shifting mail. No other words, music or captions.",
+        "description": "Under guard after their capture, Albrecht in green turns toward a messenger off camera. In an urgent restrained baritone he says, \"Send for Johan. Stockholm must hold.\" His adult son Erik, in gold beside him, leans forward: \"Ask him for ships.\" They wait for the answer. Cold breath, wind and shifting mail; no music.",
+        "camera": "Steady medium two-shot, both speaking faces visible.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "207628fd-6813-5a79-91b8-376fe570db9c"
+          "c02f1c09-b7ed-5703-89b0-8589f99de475"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -147,22 +153,23 @@
           "seconds": 8,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-5",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-5",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "d78c0422-fa18-5cc5-8c54-35701b0a5f1a",
+        "id": "1d5c7070-a282-5104-960e-741327dfbcdd",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
         "unit": "file-7",
         "duration": 10,
-        "description": "queen margaret @golden-vale-3fe19b6b her maids tender to @a-quiet-medium-wide-bedside-film king oluf as he is struggling and dies in his mother arms",
+        "description": "Queen Margaret, the woman in @golden-vale-3fe19b6b, cradles her dying son Oluf at the bedside in @a-quiet-medium-wide-bedside-film. His laboured breathing fades. She holds him closer as the maids fall still.",
+        "camera": "Quiet medium-wide bedside view, slowly closing on mother and son.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "8098e5ec-e085-5d95-90ea-93d12c84bf89"
+          "affb2727-b774-5c27-9938-f00436b2bded"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -170,22 +177,23 @@
           "seconds": 10,
           "resolution": "hd"
         },
-        "source_status": "See typed MCP recipe file-7",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-7",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "5f3ef924-62d7-593d-ab90-1e46b0f4e8dd",
+        "id": "b9970fbf-d725-5542-88c8-c5f9131a6228",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Margaret - Swedish claim and Stockholm resolve",
         "unit": "file-9",
         "duration": 10,
-        "description": "Margaret stands at the near end of the oak council table in this opening frame, bareheaded in her blue mantle and red-gold gown. She plants one palm on the declaration and looks directly along the table at the assembled lords. A restrained push brings her face into a steady medium close-up. In a low, mature, controlled voice, with the weight of recent grief and firm political authority, Margaret says once, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" She puts particular weight on \"Stockholm\" and lets the final threat land without raising her voice. Hold her clear speaking face and then her silent resolve. Soft cloth movement, a single bench creak and quiet room air beneath her complete speech. No other speaker, repeated words, music or captions.",
+        "description": "Margaret plants her palm on the declaration and faces the lords across the oak table. In a mature, low voice with quiet authority she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" The room falls still under her gaze. Cloth, a bench creak and room air beneath her speech; no music.",
+        "camera": "Slow push from the council table to a steady medium close-up of Margaret.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "04efc5f2-e642-5561-8d0f-57a428515977"
+          "55bf0940-4632-536d-b680-e38652267181"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -193,22 +201,23 @@
           "seconds": 10,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-9",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-9",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "60bd8745-afbd-5583-b2af-a19605793b63",
+        "id": "7d6603c9-239e-563c-b6e6-e0d89fa513d1",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "03 wismar beaker",
         "unit": "file-11",
         "duration": 8,
-        "description": "Klaus in @scene takes the last gulp from the enormous stoneware stein, supporting its handle and base with both hands. He lowers its weight onto the oak table with a heavy knock. The sailors around him erupt in laughter and pound the table; he wipes his mouth with his wrist and catches a friend's eye with a satisfied grin. Hold a lively medium shot without changing his face or the vessel's scale. Warm tavern clatter and cheering, no intelligible dialogue or music.",
+        "description": "Klaus in @scene takes the last gulp from his heavy four-litre stoneware stein, supporting the handle and base with both hands. He sets it on the oak table with a thud. Sailors laugh and pound the table; he wipes his mouth and grins at a friend. Tavern clatter and cheers; no music.",
+        "camera": "Lively medium shot showing Klaus, the stein and his friends.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "1b338c79-664e-5125-8cb4-c0c31832fb3d"
+          "88f28fd2-23c5-5e37-85ff-0b1e41b6bb0a"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -216,22 +225,23 @@
           "seconds": 8,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-11",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-11",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "8bf98c46-7c82-50f6-8cef-05041139acc3",
+        "id": "27f8544a-8617-5052-a757-0c2f55a2a2a3",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Cog climbs storm wave - favorite",
         "unit": "file-13",
         "duration": 8,
-        "description": "Sea-level wide shot: a medieval merchant cog climbs a huge black-green wave, then its bow plunges through white spray. Eight sailors cling to the working deck. Dark thunderstorm, heavy rain, one lightning flash and rolling thunder. The camera tracks beside the hull. The mast stays fixed to the ship. Use @cog for the vessel design. No speech or music.",
+        "description": "The medieval merchant ship from @cog climbs a black-green wave and plunges through white spray. Eight sailors brace against the deck's pitch, gripping rails and rigging. Heavy rain, a lightning flash, rolling thunder and straining timber; no speech or music.",
+        "camera": "Sea-level wide track alongside the hull, level horizon.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "8bca0f51-15b0-54ab-805d-bf523faebc8d"
+          "d56a2ff1-f535-5e4f-9658-42ab58a7fdaa"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -239,22 +249,23 @@
           "seconds": 8,
           "resolution": "hd"
         },
-        "source_status": "See typed MCP recipe file-13",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-13",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "dfcbd3f6-7326-5a8b-a880-8d3c7bcd633e",
+        "id": "1f7fe266-6468-5a9c-8447-70791c3fd96b",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "ALT 04 - Anna - quiet grain agreement",
         "unit": "file-14",
         "duration": 10,
-        "description": "At the grain table in this opening frame, Anna and Klaus speak at close conversational distance. Anna relaxes her shoulders and rests a hand beside the ledger. In a soft, warm, familiar adult voice she asks, \"Stockholm needs this grain. Can you get it through?\" Klaus meets her eye and answers easily, \"I can.\" Anna gives a small satisfied smile and says, \"Then bring me the tally.\" She closes the ledger as the camera settles closer on their faces. The exchange is a calm practical agreement between equals, with ordinary volume and a hint of shared humour. Soft water, quiet cloth movement and timber creaks beneath the complete words. No pet names, yelling, repeated dialogue, other voices, music or captions.",
+        "description": "Anna rests a hand beside the grain ledger and asks Klaus warmly, \"Stockholm needs this grain. Can you get it through?\" He meets her eye: \"I can.\" She smiles: \"Then bring me the tally.\" She closes the ledger. Quiet harbour water, cloth and timber beneath their ordinary conversation; no music.",
+        "camera": "Intimate eye-level two-shot, gently pushing closer across the ledger.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "1cf81bea-cbcf-5480-9928-df19cd38a37c"
+          "e414084e-a3d0-5632-9900-1d44f56e503d"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -262,22 +273,23 @@
           "seconds": 10,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-14",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-14",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "cd110cb7-380f-5745-a451-3ab650d99ca0",
+        "id": "08fcd134-6eb3-5f35-90b3-adb7fd05d35a",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Anna and Klaus - sunset kiss - favorite",
         "unit": "file-15",
         "duration": 7,
-        "description": "At @scene's sunset quay, @anna draws @klaus into a lingering kiss. He holds her waist; she laughs softly against his cheek as they part, then rests her forehead against his. Slow intimate camera move, warm harbour light, water and seabirds. No dialogue or music.",
+        "description": "At the sunset quay in @scene, @anna draws @klaus into a lingering kiss. His hand settles at her waist. They part with a soft laugh and rest their foreheads together. Warm harbour light, water and seabirds; no dialogue or music.",
+        "camera": "Slow intimate arc around the two-shot.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "717dce59-0f0f-5782-a3eb-de0936a20099"
+          "ceb73986-c119-5828-b817-64200131ebb8"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -285,22 +297,23 @@
           "seconds": 7,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-15",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-15",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "a495f167-dcdb-5c21-a75e-61bab999be39",
+        "id": "137d898b-d335-5df4-b020-e063b492c1e1",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "05 gese crew stakes",
         "unit": "file-16",
         "duration": 10,
-        "description": "Gese braces her palm against the wet cog rail in @scene, turns toward Klaus and calls across a working deck. Follow the complete words, turns and timing in @dialogue. Her first line comes from the effort of being heard over the wind: \"You promised Anna her grain. What did you promise us?\" Her look demands a practical answer. Hard cut to a chest-up Klaus across the same rail; he grips the timber and calls back, \"A share!\" Hard cut back to Gese's close view. She lets his quick answer land, then her dry humor cuts through the wind as she shouts, \"Then keep us alive to spend it!\" Her hand stays braced while she resumes watching the sea. Gese looks screen right, Klaus looks screen left. The camera gently rides the ship; keep the visible speaker's face large and focused while the listener is soft or off screen. Water strikes the hull and rigging snaps around projected but intelligible speech. No music or captions.",
+        "description": "At @scene's wet rail, @gese braces against the rolling deck and shouts to @klaus, \"You promised Anna her grain. What did you promise us?\" He grips the rail: \"A share!\" She answers with dry anger, \"Then keep us alive to spend it!\" Dialogue voices and timing from @dialogue. Wind, waves and snapping rigging surround their projected speech; no music.",
+        "camera": "Chest-up shot/reverse-shot, changing angle between lines. Gentle movement with the deck.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "9bb31e76-8844-5d40-95af-82a1db7516d3"
+          "071aaa9d-d7fd-550b-b0ad-e378dca67132"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -308,22 +321,23 @@
           "seconds": 10,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-16",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-16",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "7e9cedb1-4f3a-5ecb-bfdc-a49f1ffc8e2b",
+        "id": "c2f09cb1-c7db-5e27-b391-2b37d3661d85",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "05b cord rescue",
         "unit": "file-17",
         "duration": 10,
-        "description": "A heavy wave washes the young sailor toward the dark cog's rail in @scene. Klaus in wet red wool catches his wrist and drops his weight backward. The blue-clad sailor braces Klaus at the shoulder; together they pull the young man clear of the rail and onto the flooded deck. Keep all three bodies and the water's direction readable in one low wide shot. Their boots slide, grip and stop; the young man finds his knees as the wave drains away. Forceful sea, breath, timber and effort sounds, no intelligible dialogue or music.",
+        "description": "A wave sweeps the young sailor toward @scene's cog rail. Klaus in red catches his wrist and drops his weight backward. The sailor in blue braces Klaus's shoulder; together they pull the young man onto the flooded deck. He scrambles to his knees as the water drains. Crashing sea, breath and effort; no dialogue or music.",
+        "camera": "Low wide shot of the three sailors and the rail.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "f12d2b32-6294-5137-90cb-3586fa40b358"
+          "559abff5-8837-5aa7-b636-c69d756356e9"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -331,22 +345,23 @@
           "seconds": 10,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-17",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-17",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "85d1f1bc-972d-59f6-ba64-2b4f2c4b9fb9",
+        "id": "dace4ff5-bfa3-5da7-965c-82fedea9f4e5",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Hinrik Cord Klaus - bread sharing - favorite",
         "unit": "file-18",
         "duration": 7,
-        "description": "@hinrik and @klaus rest against @scene's cog rail. Hinrik breaks coarse bread and passes half to @cord, then offers Klaus the last piece. Klaus breaks it again and gives half back. A tired grin passes between the men. Other sailors repair rigging behind them. Warm unforced companionship, sea and creaking timber, no dialogue or music.",
+        "description": "At @scene's cog rail, @hinrik breaks coarse bread and passes half to @cord. He offers the last piece to @klaus, who breaks it again and gives half back. They share a tired grin while sailors mend rigging behind them. Sea and creaking timber; no dialogue or music.",
+        "camera": "Eye-level medium three-shot with the passing bread visible.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "d700520b-9b2c-57ff-b400-3c744f793a85"
+          "29c96534-bc94-54ef-b086-c61f9b8042ca"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -354,22 +369,23 @@
           "seconds": 7,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-18",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-18",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "e98e98a6-8d8c-597f-ad72-70f524903d9a",
+        "id": "a4e3d1f0-39b0-5abd-8e97-743c89bc4616",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Maren close - favorite",
         "unit": "file-19",
         "duration": 13,
-        "description": "A tight over-the-shoulder shot holds Maren's large, readable face in @scene at the cog's stern during a violent Baltic storm. She braces the steering tiller, plants her feet and leans into a gust. Follow the words, speaker turns and timing in @dialogue. Maren projects over the waves: \"The deep channel is watched! We take the shoals!\" Klaus calls from just off camera, \"With Anna's grain?\" She takes a breath against the wind and shouts back, \"I know this water! You promised to deliver. Let me get us there!\" Her effort serves the urgent navigation; her eyes return to the water as she steers. Keep the camera gently riding the deck, her face in focus and Klaus's foreground shoulder soft. Forceful wind, waves hitting the hull and snapping rigging remain around the intelligible shouted words. No music or captions.",
+        "description": "@maren braces the stern tiller at @scene and shouts over the storm, \"The deep channel is watched! We take the shoals!\" Klaus calls from off camera, \"With Anna's grain?\" She draws breath against a gust: \"I know this water! You promised to deliver. Let me get us there!\" Dialogue voices and timing from @dialogue. Waves hit the hull and rigging snaps around her forceful speech; no music.",
+        "camera": "Tight over Klaus's shoulder on Maren at the tiller, riding the deck's movement.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "85abf674-dedd-5045-9b91-1e440cc798d9"
+          "7e25d066-b1f9-5a4f-82c4-bb38159b70f7"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -377,22 +393,23 @@
           "seconds": 13,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-19",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-19",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "af1fa318-1ee9-5b39-9406-26bd5f246351",
+        "id": "e51a40b3-ae76-511c-b741-738ab5be8f0a",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "07 stockholm siege",
         "unit": "file-20",
         "duration": 9,
-        "description": "An aerial tracking shot advances from the cold harbour toward the besieged medieval Stockholm island in @stockholm. Low provisioning boats row hard between the larger anchored cogs; every oar stroke drives a visible splash. Follow the impact and activity timing of @battle_audio. The camera passes above the boats toward the castle side, where guards duck behind stone cover. A single stone gun on the castle side fires one heavy report and a compact grey smoke cloud. Civilians shelter beneath wet timber awnings while sailors haul the small boats clear of the exposed water. Rain streaks the sea and wind tears the smoke sideways. Keep the island, narrow water channels, crowded town and castle in the geographic relationship of the reference. The sound comes from oars, harbour shouts, waves, rigging and that one castle report; the town streets remain a place of shelter. No music, narration or captions.",
+        "description": "Provisioning boats row through the narrow harbour channels of @stockholm toward the besieged castle. Guards duck behind stone cover as one castle gun fires, throwing grey smoke across the rain. Civilians huddle beneath timber awnings. Oars, shouts, waves and the single report follow @battle_audio; no narration or music.",
+        "camera": "Continuous aerial approach over the boats toward the castle, following the reference geography.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "bee445d5-965d-5573-bae9-f55a2274af56"
+          "815d6811-eaf8-534f-81ec-d54732db6ba6"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -400,22 +417,23 @@
           "seconds": 9,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-20",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-20",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "ae2a9997-6e15-50ba-84e7-39e2c8f4e5fa",
+        "id": "5b895c61-3b17-5dcf-b1ea-e274b5c12b73",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "09 cord waiting",
         "unit": "file-21",
         "duration": 6,
-        "description": "Cord waits on the bollard in @scene after the cargo is unloaded. He hears footsteps at the warehouse door and looks up hopefully, then sees the adults continue past without him. He looks down at his clean hands and rubs a thumb over his knuckles. The camera holds close enough to read the small change in his expression. Water moves below the quay; distant cart wheels and adult voices stay indistinct. No featured speech or music.",
+        "description": "Cord waits on the bollard at @scene after unloading the cargo. Footsteps make him look up hopefully. The adults pass him by; he lowers his eyes and rubs a thumb over his clean knuckles. Harbour water, distant carts and indistinct voices; no featured speech or music.",
+        "camera": "Still medium close-up on Cord.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "f0d00d52-7764-5a3f-9e01-c59cd6564527"
+          "34418493-a2e3-51a8-ab78-a79963205d5c"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -423,22 +441,23 @@
           "seconds": 6,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-21",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-21",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "dc8fbfe2-85f8-5be4-8164-e67d4b0759ff",
+        "id": "b85badc5-85c7-5d13-aa4e-5b90960441f0",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "NEW HD - Johan - raiding Margarets ships under my protection",
         "unit": "file-22",
         "duration": 12,
-        "description": "A continuous steady close view holds only Johan's face and upper body at the Wismar quay table in this opening frame. He looks toward Klaus off camera to the left and speaks in a low, confidential, practical older voice: \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" The offer begins casually. He lets a short pause reveal the risk before \"raiding\", rests his palm on the parchment at \"under my protection\", and finishes with a quiet direct challenge. His small facial reactions and breathing carry the scene while the camera stays settled on him. No other face enters; the off-camera listener stays outside the view. Quiet harbour water, cloth and parchment underneath the full speech once. No other voices, repeated words, music or captions.",
+        "description": "At the Wismar quay table, Johan looks toward Klaus off camera. In a low confidential older voice he says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" His palm settles on the parchment as the offer turns into a challenge. Quiet harbour water and cloth beneath his speech; no music.",
+        "camera": "Continuous steady close-up of Johan. Klaus remains off camera.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "26ebf09a-5241-5d5c-af4a-dcc9135c90df"
+          "7dae651c-7742-5f95-acf5-ff326da781f3"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -446,22 +465,23 @@
           "seconds": 12,
           "resolution": "fhd"
         },
-        "source_status": "See typed MCP recipe file-22",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-22",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "40342229-0e53-5186-a420-6d4028b2b97b",
+        "id": "56d54d22-e2c4-54fa-a674-75ab63f48686",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Visby harbour alternate - favorite",
         "unit": "file-26",
         "duration": 8,
-        "description": "One slow unbroken aerial approach over the old harbour toward Visby's wall. Cogs rock gently at the timber quays; small crews unload sacks, sails flutter and gulls cross the cold morning sky. Hold the coast, harbour and rising town in a single legible view. Natural wind and harbour sound, no speech or music.",
+        "description": "Cogs rock at Visby's timber quays. Small crews unload sacks beneath the town wall; sails flutter and gulls cross the cold morning sky. Wind, water and harbour sounds; no speech or music.",
+        "camera": "One slow unbroken aerial approach across the harbour toward the wall.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "81fff939-29b7-530e-a9a1-c711cfeb2006"
+          "88590bfb-66d2-5c27-a621-c1dedf98e255"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -469,22 +489,23 @@
           "seconds": 8,
           "resolution": "hd"
         },
-        "source_status": "See typed MCP recipe file-26",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-26",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
       },
       {
-        "id": "ad023687-f4fd-5122-91ed-9aba9adda95f",
+        "id": "d3c0fc36-36e3-5b52-b8a4-d3bf3c0bee77",
         "scene": "160bef06-9b78-513d-b7fe-30d60426c87c",
         "title": "Klaus gold parchment burn - favorite",
         "unit": "file-24",
         "duration": 5,
-        "description": "an animation of the logo that burns and looks realistic parchment dissolving , but leaving Klaus text in gold paper and the seal melted, the sea appears behind it",
+        "description": "The parchment from @klaus-parchment-preview burns away around the gold word \"Klaus\". The wax seal melts. Dark sea emerges through the charred edges while the gold lettering remains.",
+        "camera": "Locked frontal view of the parchment title.",
         "anchor_prompt": "",
         "use_anchor": false,
         "prompt_ids": [
-          "c6925d37-7502-558c-9b17-581bb3c236a7"
+          "7d081817-afef-5e80-ad8c-08528ca44950"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -492,7 +513,7 @@
           "seconds": 5,
           "resolution": "hd"
         },
-        "source_status": "See typed MCP recipe file-24",
+        "source_status": "Unrendered reviewed draft; selected media uses historical recipe file-24",
         "video_asset": null,
         "asset": null,
         "anchor_asset": null
@@ -501,13 +522,13 @@
     "assets": [],
     "prompts": [
       {
-        "id": "37c75102-d933-54ea-8df2-a0a69faa4b26",
+        "id": "2880ab1a-dcb3-566c-b1c1-1c67ba516dbc",
         "title": "Ships collide and grapple - favorite",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "@cog and @coaster race side by side in black Baltic rain. Their rails scrape hard together; sailors stagger and seize the enemy rail. A grappling line pulls taut between the two distinct hulls. Keep both ships in one wide tracking shot as they continue forward. Timber impact, crew shouts, thunder. No cannon or music.",
+        "text": "@cog and @coaster race side by side in black Baltic rain. Their rails collide; sailors stagger and grab the opposing rail. A grappling line snaps taut across the water between the hulls. Timber impact, crew shouts and thunder; no music.",
         "sources": [
-          "generation.json#file-1"
+          "reviewed-prompts.json#/shots/file-1"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -518,13 +539,13 @@
         "needs_references": true
       },
       {
-        "id": "2a8453ae-e74c-5304-84df-4f385b81fa58",
+        "id": "851d6df9-b4c9-5ba0-9b8f-b6c498e1ed9c",
         "title": "17 klaus decision",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "Klaus braces against the rolling deck, one hand tightening on the taut hemp line. Rain runs through his auburn hair as he looks toward the other ship just beyond camera. He draws a breath and his uncertainty hardens into resolve. The camera makes a short steady push toward his eyes while the merchant ship remains soft behind him. He stays aboard his own cog throughout this close view. Waves strike the hull, wet rope strains and rigging knocks in the wind. His lips remain closed. No speech, music or captions.",
+        "text": "Klaus grips the taut hemp line on his rolling cog. Rain runs through his auburn hair. He watches the merchant ship beyond camera, draws a breath and tightens his grip. His mouth stays closed. Waves, rope strain and knocking rigging; no speech or music.",
         "sources": [
-          "generation.json#file-23"
+          "reviewed-prompts.json#/shots/file-23"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -535,13 +556,13 @@
         "needs_references": true
       },
       {
-        "id": "fc699939-e933-559b-95bd-9410a631bce3",
+        "id": "1a15f680-6fde-53a2-b4d7-cc463ee95194",
         "title": "02b albrecht keys",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "A slow push across Albrecht's oak desk approaches the bareheaded king reading the opened letter. He draws a parchment fold flat with his thumb, stops reading, raises his eyes toward the messenger and asks, \"Who has the keys?\" The messenger shifts his weight and replies, \"His executors.\" Albrecht's fingers approach the ring of two iron keys, then stop short. The push slows at his face. After that answer settles, he looks down at the letter and asks more quietly, \"Where will he be buried?\" His hand stays on the paper while the messenger waits. The king's low English voice is controlled and close, softening only on the last question; the messenger's mid-register reply is brief and respectful. Paper creases, cloth brushes the chair and wind presses the window. The room is unscored. Leave a listening pause after the final question and keep written dialogue out of the picture.",
+        "text": "At his oak desk, Albrecht flattens an opened letter and looks toward the messenger: \"Who has the keys?\" The messenger replies, \"His executors.\" Albrecht reaches toward two iron keys, stops, then asks more quietly, \"Where will he be buried?\" He waits with his hand on the paper. A controlled low king's voice and a respectful mid-register reply; paper, cloth and wind at the window, no music.",
         "sources": [
-          "generation.json#file-25"
+          "reviewed-prompts.json#/shots/file-25"
         ],
         "generation": {
           "model": "flux-3-video",
@@ -552,13 +573,13 @@
         "needs_references": true
       },
       {
-        "id": "f90df5ad-939e-52b3-91b8-dad2def0f9a9",
+        "id": "055aef40-ce53-5daf-b2dd-bee3e73ef9d4",
         "title": "01 asle battle",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "A mounted swordsman is already galloping through the battle in @scene. His blade strikes a raised wooden shield; the defender staggers sideways as the horse keeps moving through a clear gap. A second rider follows, splashing muddy slush while infantry turn to face him. Track alongside the moving riders in a grounded wide shot. Winter breath, hoofbeats, steel and adult battle shouts. No cannon, firearms or music.",
+        "text": "A mounted swordsman gallops through the winter battle in @scene. His blade hits a raised wooden shield; the defender staggers as the rider passes through the gap. A second rider follows through muddy slush. Hoofbeats, steel, breath and battle cries; swords, spears and shields, no firearms or music.",
         "sources": [
-          "generation.json#file-3"
+          "reviewed-prompts.json#/shots/file-3"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -569,13 +590,13 @@
         "needs_references": true
       },
       {
-        "id": "65fabb84-4696-5026-8e7d-62496e612ac4",
+        "id": "51bd8aa3-9200-56ac-b1c1-e3350bd30512",
         "title": "Cavalry charge - favorite",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "Use @battle for period and landscape. a violent ferocious medieval battle with 100 horses charging a first lane of 2000 infantry screaming and yelling crushing them and initiating a bagarre",
+        "text": "Mounted swordsmen charge the infantry line across @battle's muddy field. The front horses surge through a gap between raised shields; riders strike as foot soldiers recoil and fight back. Hooves, steel and battle cries follow @sounds_from_a_violen_-2-17965639. Swords and spears, no firearms or music.",
         "sources": [
-          "generation.json#file-4"
+          "reviewed-prompts.json#/shots/file-4"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -586,13 +607,13 @@
         "needs_references": true
       },
       {
-        "id": "207628fd-6813-5a79-91b8-376fe570db9c",
+        "id": "c02f1c09-b7ed-5703-89b0-8589f99de475",
         "title": "ALT 01 - Albrecht and Erik call for Johan",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "After their capture, Albrecht in green stands on the left beside his adult son Erik in gold on the right, under guard in this opening frame. Albrecht turns toward an unseen messenger just beside the camera and says in a restrained, urgent baritone, \"Send for Johan. Stockholm must hold.\" Erik leans forward and adds in a younger, firmer voice, \"Ask him for ships.\" Keep each speaking face clear, then hold their shared look toward the messenger. A steady medium two-shot, cold breath, wind across the muddy field and a guard's shifting mail. No other words, music or captions.",
+        "text": "Under guard after their capture, Albrecht in green turns toward a messenger off camera. In an urgent restrained baritone he says, \"Send for Johan. Stockholm must hold.\" His adult son Erik, in gold beside him, leans forward: \"Ask him for ships.\" They wait for the answer. Cold breath, wind and shifting mail; no music.",
         "sources": [
-          "generation.json#file-5"
+          "reviewed-prompts.json#/shots/file-5"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -603,13 +624,13 @@
         "needs_references": true
       },
       {
-        "id": "8098e5ec-e085-5d95-90ea-93d12c84bf89",
+        "id": "affb2727-b774-5c27-9938-f00436b2bded",
         "title": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "queen margaret @golden-vale-3fe19b6b her maids tender to @a-quiet-medium-wide-bedside-film king oluf as he is struggling and dies in his mother arms",
+        "text": "Queen Margaret, the woman in @golden-vale-3fe19b6b, cradles her dying son Oluf at the bedside in @a-quiet-medium-wide-bedside-film. His laboured breathing fades. She holds him closer as the maids fall still.",
         "sources": [
-          "generation.json#file-7"
+          "reviewed-prompts.json#/shots/file-7"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -620,13 +641,13 @@
         "needs_references": true
       },
       {
-        "id": "04efc5f2-e642-5561-8d0f-57a428515977",
+        "id": "55bf0940-4632-536d-b680-e38652267181",
         "title": "Margaret - Swedish claim and Stockholm resolve",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "Margaret stands at the near end of the oak council table in this opening frame, bareheaded in her blue mantle and red-gold gown. She plants one palm on the declaration and looks directly along the table at the assembled lords. A restrained push brings her face into a steady medium close-up. In a low, mature, controlled voice, with the weight of recent grief and firm political authority, Margaret says once, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" She puts particular weight on \"Stockholm\" and lets the final threat land without raising her voice. Hold her clear speaking face and then her silent resolve. Soft cloth movement, a single bench creak and quiet room air beneath her complete speech. No other speaker, repeated words, music or captions.",
+        "text": "Margaret plants her palm on the declaration and faces the lords across the oak table. In a mature, low voice with quiet authority she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" The room falls still under her gaze. Cloth, a bench creak and room air beneath her speech; no music.",
         "sources": [
-          "generation.json#file-9"
+          "reviewed-prompts.json#/shots/file-9"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -637,13 +658,13 @@
         "needs_references": true
       },
       {
-        "id": "1b338c79-664e-5125-8cb4-c0c31832fb3d",
+        "id": "88f28fd2-23c5-5e37-85ff-0b1e41b6bb0a",
         "title": "03 wismar beaker",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "Klaus in @scene takes the last gulp from the enormous stoneware stein, supporting its handle and base with both hands. He lowers its weight onto the oak table with a heavy knock. The sailors around him erupt in laughter and pound the table; he wipes his mouth with his wrist and catches a friend's eye with a satisfied grin. Hold a lively medium shot without changing his face or the vessel's scale. Warm tavern clatter and cheering, no intelligible dialogue or music.",
+        "text": "Klaus in @scene takes the last gulp from his heavy four-litre stoneware stein, supporting the handle and base with both hands. He sets it on the oak table with a thud. Sailors laugh and pound the table; he wipes his mouth and grins at a friend. Tavern clatter and cheers; no music.",
         "sources": [
-          "generation.json#file-11"
+          "reviewed-prompts.json#/shots/file-11"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -654,13 +675,13 @@
         "needs_references": true
       },
       {
-        "id": "8bca0f51-15b0-54ab-805d-bf523faebc8d",
+        "id": "d56a2ff1-f535-5e4f-9658-42ab58a7fdaa",
         "title": "Cog climbs storm wave - favorite",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "Sea-level wide shot: a medieval merchant cog climbs a huge black-green wave, then its bow plunges through white spray. Eight sailors cling to the working deck. Dark thunderstorm, heavy rain, one lightning flash and rolling thunder. The camera tracks beside the hull. The mast stays fixed to the ship. Use @cog for the vessel design. No speech or music.",
+        "text": "The medieval merchant ship from @cog climbs a black-green wave and plunges through white spray. Eight sailors brace against the deck's pitch, gripping rails and rigging. Heavy rain, a lightning flash, rolling thunder and straining timber; no speech or music.",
         "sources": [
-          "generation.json#file-13"
+          "reviewed-prompts.json#/shots/file-13"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -671,13 +692,13 @@
         "needs_references": true
       },
       {
-        "id": "1cf81bea-cbcf-5480-9928-df19cd38a37c",
+        "id": "e414084e-a3d0-5632-9900-1d44f56e503d",
         "title": "ALT 04 - Anna - quiet grain agreement",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "At the grain table in this opening frame, Anna and Klaus speak at close conversational distance. Anna relaxes her shoulders and rests a hand beside the ledger. In a soft, warm, familiar adult voice she asks, \"Stockholm needs this grain. Can you get it through?\" Klaus meets her eye and answers easily, \"I can.\" Anna gives a small satisfied smile and says, \"Then bring me the tally.\" She closes the ledger as the camera settles closer on their faces. The exchange is a calm practical agreement between equals, with ordinary volume and a hint of shared humour. Soft water, quiet cloth movement and timber creaks beneath the complete words. No pet names, yelling, repeated dialogue, other voices, music or captions.",
+        "text": "Anna rests a hand beside the grain ledger and asks Klaus warmly, \"Stockholm needs this grain. Can you get it through?\" He meets her eye: \"I can.\" She smiles: \"Then bring me the tally.\" She closes the ledger. Quiet harbour water, cloth and timber beneath their ordinary conversation; no music.",
         "sources": [
-          "generation.json#file-14"
+          "reviewed-prompts.json#/shots/file-14"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -688,13 +709,13 @@
         "needs_references": true
       },
       {
-        "id": "717dce59-0f0f-5782-a3eb-de0936a20099",
+        "id": "ceb73986-c119-5828-b817-64200131ebb8",
         "title": "Anna and Klaus - sunset kiss - favorite",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "At @scene's sunset quay, @anna draws @klaus into a lingering kiss. He holds her waist; she laughs softly against his cheek as they part, then rests her forehead against his. Slow intimate camera move, warm harbour light, water and seabirds. No dialogue or music.",
+        "text": "At the sunset quay in @scene, @anna draws @klaus into a lingering kiss. His hand settles at her waist. They part with a soft laugh and rest their foreheads together. Warm harbour light, water and seabirds; no dialogue or music.",
         "sources": [
-          "generation.json#file-15"
+          "reviewed-prompts.json#/shots/file-15"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -705,13 +726,13 @@
         "needs_references": true
       },
       {
-        "id": "9bb31e76-8844-5d40-95af-82a1db7516d3",
+        "id": "071aaa9d-d7fd-550b-b0ad-e378dca67132",
         "title": "05 gese crew stakes",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "Gese braces her palm against the wet cog rail in @scene, turns toward Klaus and calls across a working deck. Follow the complete words, turns and timing in @dialogue. Her first line comes from the effort of being heard over the wind: \"You promised Anna her grain. What did you promise us?\" Her look demands a practical answer. Hard cut to a chest-up Klaus across the same rail; he grips the timber and calls back, \"A share!\" Hard cut back to Gese's close view. She lets his quick answer land, then her dry humor cuts through the wind as she shouts, \"Then keep us alive to spend it!\" Her hand stays braced while she resumes watching the sea. Gese looks screen right, Klaus looks screen left. The camera gently rides the ship; keep the visible speaker's face large and focused while the listener is soft or off screen. Water strikes the hull and rigging snaps around projected but intelligible speech. No music or captions.",
+        "text": "At @scene's wet rail, @gese braces against the rolling deck and shouts to @klaus, \"You promised Anna her grain. What did you promise us?\" He grips the rail: \"A share!\" She answers with dry anger, \"Then keep us alive to spend it!\" Dialogue voices and timing from @dialogue. Wind, waves and snapping rigging surround their projected speech; no music.",
         "sources": [
-          "generation.json#file-16"
+          "reviewed-prompts.json#/shots/file-16"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -722,13 +743,13 @@
         "needs_references": true
       },
       {
-        "id": "f12d2b32-6294-5137-90cb-3586fa40b358",
+        "id": "559abff5-8837-5aa7-b636-c69d756356e9",
         "title": "05b cord rescue",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "A heavy wave washes the young sailor toward the dark cog's rail in @scene. Klaus in wet red wool catches his wrist and drops his weight backward. The blue-clad sailor braces Klaus at the shoulder; together they pull the young man clear of the rail and onto the flooded deck. Keep all three bodies and the water's direction readable in one low wide shot. Their boots slide, grip and stop; the young man finds his knees as the wave drains away. Forceful sea, breath, timber and effort sounds, no intelligible dialogue or music.",
+        "text": "A wave sweeps the young sailor toward @scene's cog rail. Klaus in red catches his wrist and drops his weight backward. The sailor in blue braces Klaus's shoulder; together they pull the young man onto the flooded deck. He scrambles to his knees as the water drains. Crashing sea, breath and effort; no dialogue or music.",
         "sources": [
-          "generation.json#file-17"
+          "reviewed-prompts.json#/shots/file-17"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -739,13 +760,13 @@
         "needs_references": true
       },
       {
-        "id": "d700520b-9b2c-57ff-b400-3c744f793a85",
+        "id": "29c96534-bc94-54ef-b086-c61f9b8042ca",
         "title": "Hinrik Cord Klaus - bread sharing - favorite",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "@hinrik and @klaus rest against @scene's cog rail. Hinrik breaks coarse bread and passes half to @cord, then offers Klaus the last piece. Klaus breaks it again and gives half back. A tired grin passes between the men. Other sailors repair rigging behind them. Warm unforced companionship, sea and creaking timber, no dialogue or music.",
+        "text": "At @scene's cog rail, @hinrik breaks coarse bread and passes half to @cord. He offers the last piece to @klaus, who breaks it again and gives half back. They share a tired grin while sailors mend rigging behind them. Sea and creaking timber; no dialogue or music.",
         "sources": [
-          "generation.json#file-18"
+          "reviewed-prompts.json#/shots/file-18"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -756,13 +777,13 @@
         "needs_references": true
       },
       {
-        "id": "85abf674-dedd-5045-9b91-1e440cc798d9",
+        "id": "7e25d066-b1f9-5a4f-82c4-bb38159b70f7",
         "title": "Maren close - favorite",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "A tight over-the-shoulder shot holds Maren's large, readable face in @scene at the cog's stern during a violent Baltic storm. She braces the steering tiller, plants her feet and leans into a gust. Follow the words, speaker turns and timing in @dialogue. Maren projects over the waves: \"The deep channel is watched! We take the shoals!\" Klaus calls from just off camera, \"With Anna's grain?\" She takes a breath against the wind and shouts back, \"I know this water! You promised to deliver. Let me get us there!\" Her effort serves the urgent navigation; her eyes return to the water as she steers. Keep the camera gently riding the deck, her face in focus and Klaus's foreground shoulder soft. Forceful wind, waves hitting the hull and snapping rigging remain around the intelligible shouted words. No music or captions.",
+        "text": "@maren braces the stern tiller at @scene and shouts over the storm, \"The deep channel is watched! We take the shoals!\" Klaus calls from off camera, \"With Anna's grain?\" She draws breath against a gust: \"I know this water! You promised to deliver. Let me get us there!\" Dialogue voices and timing from @dialogue. Waves hit the hull and rigging snaps around her forceful speech; no music.",
         "sources": [
-          "generation.json#file-19"
+          "reviewed-prompts.json#/shots/file-19"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -773,13 +794,13 @@
         "needs_references": true
       },
       {
-        "id": "bee445d5-965d-5573-bae9-f55a2274af56",
+        "id": "815d6811-eaf8-534f-81ec-d54732db6ba6",
         "title": "07 stockholm siege",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "An aerial tracking shot advances from the cold harbour toward the besieged medieval Stockholm island in @stockholm. Low provisioning boats row hard between the larger anchored cogs; every oar stroke drives a visible splash. Follow the impact and activity timing of @battle_audio. The camera passes above the boats toward the castle side, where guards duck behind stone cover. A single stone gun on the castle side fires one heavy report and a compact grey smoke cloud. Civilians shelter beneath wet timber awnings while sailors haul the small boats clear of the exposed water. Rain streaks the sea and wind tears the smoke sideways. Keep the island, narrow water channels, crowded town and castle in the geographic relationship of the reference. The sound comes from oars, harbour shouts, waves, rigging and that one castle report; the town streets remain a place of shelter. No music, narration or captions.",
+        "text": "Provisioning boats row through the narrow harbour channels of @stockholm toward the besieged castle. Guards duck behind stone cover as one castle gun fires, throwing grey smoke across the rain. Civilians huddle beneath timber awnings. Oars, shouts, waves and the single report follow @battle_audio; no narration or music.",
         "sources": [
-          "generation.json#file-20"
+          "reviewed-prompts.json#/shots/file-20"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -790,13 +811,13 @@
         "needs_references": true
       },
       {
-        "id": "f0d00d52-7764-5a3f-9e01-c59cd6564527",
+        "id": "34418493-a2e3-51a8-ab78-a79963205d5c",
         "title": "09 cord waiting",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "Cord waits on the bollard in @scene after the cargo is unloaded. He hears footsteps at the warehouse door and looks up hopefully, then sees the adults continue past without him. He looks down at his clean hands and rubs a thumb over his knuckles. The camera holds close enough to read the small change in his expression. Water moves below the quay; distant cart wheels and adult voices stay indistinct. No featured speech or music.",
+        "text": "Cord waits on the bollard at @scene after unloading the cargo. Footsteps make him look up hopefully. The adults pass him by; he lowers his eyes and rubs a thumb over his clean knuckles. Harbour water, distant carts and indistinct voices; no featured speech or music.",
         "sources": [
-          "generation.json#file-21"
+          "reviewed-prompts.json#/shots/file-21"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -807,13 +828,13 @@
         "needs_references": true
       },
       {
-        "id": "26ebf09a-5241-5d5c-af4a-dcc9135c90df",
+        "id": "7dae651c-7742-5f95-acf5-ff326da781f3",
         "title": "NEW HD - Johan - raiding Margarets ships under my protection",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "A continuous steady close view holds only Johan's face and upper body at the Wismar quay table in this opening frame. He looks toward Klaus off camera to the left and speaks in a low, confidential, practical older voice: \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" The offer begins casually. He lets a short pause reveal the risk before \"raiding\", rests his palm on the parchment at \"under my protection\", and finishes with a quiet direct challenge. His small facial reactions and breathing carry the scene while the camera stays settled on him. No other face enters; the off-camera listener stays outside the view. Quiet harbour water, cloth and parchment underneath the full speech once. No other voices, repeated words, music or captions.",
+        "text": "At the Wismar quay table, Johan looks toward Klaus off camera. In a low confidential older voice he says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" His palm settles on the parchment as the offer turns into a challenge. Quiet harbour water and cloth beneath his speech; no music.",
         "sources": [
-          "generation.json#file-22"
+          "reviewed-prompts.json#/shots/file-22"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -824,13 +845,13 @@
         "needs_references": true
       },
       {
-        "id": "81fff939-29b7-530e-a9a1-c711cfeb2006",
+        "id": "88590bfb-66d2-5c27-a621-c1dedf98e255",
         "title": "Visby harbour alternate - favorite",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "One slow unbroken aerial approach over the old harbour toward Visby's wall. Cogs rock gently at the timber quays; small crews unload sacks, sails flutter and gulls cross the cold morning sky. Hold the coast, harbour and rising town in a single legible view. Natural wind and harbour sound, no speech or music.",
+        "text": "Cogs rock at Visby's timber quays. Small crews unload sacks beneath the town wall; sails flutter and gulls cross the cold morning sky. Wind, water and harbour sounds; no speech or music.",
         "sources": [
-          "generation.json#file-26"
+          "reviewed-prompts.json#/shots/file-26"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -841,13 +862,13 @@
         "needs_references": true
       },
       {
-        "id": "c6925d37-7502-558c-9b17-581bb3c236a7",
+        "id": "7d081817-afef-5e80-ad8c-08528ca44950",
         "title": "Klaus gold parchment burn - favorite",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "an animation of the logo that burns and looks realistic parchment dissolving , but leaving Klaus text in gold paper and the seal melted, the sea appears behind it",
+        "text": "The parchment from @klaus-parchment-preview burns away around the gold word \"Klaus\". The wax seal melts. Dark sea emerges through the charred edges while the gold lettering remains.",
         "sources": [
-          "generation.json#file-24"
+          "reviewed-prompts.json#/shots/file-24"
         ],
         "generation": {
           "model": "flux-3-omni",
@@ -860,211 +881,211 @@
     ],
     "nodes": [
       {
-        "id": "d8a7702d-e1dd-54af-beb5-aabaebd0ff7b",
+        "id": "87c5390d-1bf7-5563-a267-bf761732dbdc",
         "kind": "Video",
         "title": "Ships collide and grapple - favorite",
-        "prompt": "@cog and @coaster race side by side in black Baltic rain. Their rails scrape hard together; sailors stagger and seize the enemy rail. A grappling line pulls taut between the two distinct hulls. Keep both ships in one wide tracking shot as they continue forward. Timber impact, crew shouts, thunder. No cannon or music.",
-        "shot_id": "4e70b101-722a-5250-b0d3-b770237ca4ed",
+        "prompt": "@cog and @coaster race side by side in black Baltic rain. Their rails collide; sailors stagger and grab the opposing rail. A grappling line snaps taut across the water between the hulls. Timber impact, crew shouts and thunder; no music.",
+        "shot_id": "369ba93b-d038-5017-a88f-2d74c34c3ff1",
         "asset": null,
         "x": 280,
         "y": 240
       },
       {
-        "id": "a40348f7-468e-5bbb-ad80-9390e52a97e6",
+        "id": "23cf0005-a454-5248-b2d1-5d46c3fe7b79",
         "kind": "Video",
         "title": "17 klaus decision",
-        "prompt": "Klaus braces against the rolling deck, one hand tightening on the taut hemp line. Rain runs through his auburn hair as he looks toward the other ship just beyond camera. He draws a breath and his uncertainty hardens into resolve. The camera makes a short steady push toward his eyes while the merchant ship remains soft behind him. He stays aboard his own cog throughout this close view. Waves strike the hull, wet rope strains and rigging knocks in the wind. His lips remain closed. No speech, music or captions.",
-        "shot_id": "258a1103-7ca0-5f20-acda-92ce99cecc81",
+        "prompt": "Klaus grips the taut hemp line on his rolling cog. Rain runs through his auburn hair. He watches the merchant ship beyond camera, draws a breath and tightens his grip. His mouth stays closed. Waves, rope strain and knocking rigging; no speech or music.",
+        "shot_id": "34881a29-534f-5dd3-a3b7-8bf8304153d5",
         "asset": null,
         "x": 280,
         "y": 480
       },
       {
-        "id": "0c235730-1662-5f98-bdd8-be5845d44795",
+        "id": "60731af2-cdc1-5991-89ee-4d2f3a34d696",
         "kind": "Video",
         "title": "02b albrecht keys",
-        "prompt": "A slow push across Albrecht's oak desk approaches the bareheaded king reading the opened letter. He draws a parchment fold flat with his thumb, stops reading, raises his eyes toward the messenger and asks, \"Who has the keys?\" The messenger shifts his weight and replies, \"His executors.\" Albrecht's fingers approach the ring of two iron keys, then stop short. The push slows at his face. After that answer settles, he looks down at the letter and asks more quietly, \"Where will he be buried?\" His hand stays on the paper while the messenger waits. The king's low English voice is controlled and close, softening only on the last question; the messenger's mid-register reply is brief and respectful. Paper creases, cloth brushes the chair and wind presses the window. The room is unscored. Leave a listening pause after the final question and keep written dialogue out of the picture.",
-        "shot_id": "8ed53687-ed4a-508e-a8e4-711e103a7999",
+        "prompt": "At his oak desk, Albrecht flattens an opened letter and looks toward the messenger: \"Who has the keys?\" The messenger replies, \"His executors.\" Albrecht reaches toward two iron keys, stops, then asks more quietly, \"Where will he be buried?\" He waits with his hand on the paper. A controlled low king's voice and a respectful mid-register reply; paper, cloth and wind at the window, no music.",
+        "shot_id": "139949fa-e219-5567-8451-c9c22cbc917f",
         "asset": null,
         "x": 280,
         "y": 720
       },
       {
-        "id": "1fdcb246-8dab-51da-8c5d-4e237af9be32",
+        "id": "6fec9e7a-c7a7-5442-b8bc-36e9276a9517",
         "kind": "Video",
         "title": "01 asle battle",
-        "prompt": "A mounted swordsman is already galloping through the battle in @scene. His blade strikes a raised wooden shield; the defender staggers sideways as the horse keeps moving through a clear gap. A second rider follows, splashing muddy slush while infantry turn to face him. Track alongside the moving riders in a grounded wide shot. Winter breath, hoofbeats, steel and adult battle shouts. No cannon, firearms or music.",
-        "shot_id": "4559ae9e-36f7-5f52-b0fa-2721d933d317",
+        "prompt": "A mounted swordsman gallops through the winter battle in @scene. His blade hits a raised wooden shield; the defender staggers as the rider passes through the gap. A second rider follows through muddy slush. Hoofbeats, steel, breath and battle cries; swords, spears and shields, no firearms or music.",
+        "shot_id": "c5528d18-ec1d-5824-86e5-52e95c571f89",
         "asset": null,
         "x": 280,
         "y": 960
       },
       {
-        "id": "3e579b03-4d17-5e68-adb0-65326e7637b7",
+        "id": "f043c9b9-7904-5f54-90ed-0aca3b7bc808",
         "kind": "Video",
         "title": "Cavalry charge - favorite",
-        "prompt": "Use @battle for period and landscape. a violent ferocious medieval battle with 100 horses charging a first lane of 2000 infantry screaming and yelling crushing them and initiating a bagarre",
-        "shot_id": "c71b7441-0cd2-577f-a8cd-d1685a97e710",
+        "prompt": "Mounted swordsmen charge the infantry line across @battle's muddy field. The front horses surge through a gap between raised shields; riders strike as foot soldiers recoil and fight back. Hooves, steel and battle cries follow @sounds_from_a_violen_-2-17965639. Swords and spears, no firearms or music.",
+        "shot_id": "809de0fc-448f-5ec5-8eed-fc1e6444a676",
         "asset": null,
         "x": 280,
         "y": 1200
       },
       {
-        "id": "d2aedb70-63f0-5a3e-9d9d-3ef8fe42dbc5",
+        "id": "30a910b5-1a16-5deb-95d5-d67ab0505754",
         "kind": "Video",
         "title": "ALT 01 - Albrecht and Erik call for Johan",
-        "prompt": "After their capture, Albrecht in green stands on the left beside his adult son Erik in gold on the right, under guard in this opening frame. Albrecht turns toward an unseen messenger just beside the camera and says in a restrained, urgent baritone, \"Send for Johan. Stockholm must hold.\" Erik leans forward and adds in a younger, firmer voice, \"Ask him for ships.\" Keep each speaking face clear, then hold their shared look toward the messenger. A steady medium two-shot, cold breath, wind across the muddy field and a guard's shifting mail. No other words, music or captions.",
-        "shot_id": "25c02a4f-eea5-5a3d-8a9b-247bb15825ee",
+        "prompt": "Under guard after their capture, Albrecht in green turns toward a messenger off camera. In an urgent restrained baritone he says, \"Send for Johan. Stockholm must hold.\" His adult son Erik, in gold beside him, leans forward: \"Ask him for ships.\" They wait for the answer. Cold breath, wind and shifting mail; no music.",
+        "shot_id": "51a78382-2aa5-52e4-a990-8b071a7e2097",
         "asset": null,
         "x": 280,
         "y": 1440
       },
       {
-        "id": "a2bb09ac-da1a-57e2-bba9-d16a2e4ed7b1",
+        "id": "6953b365-5702-5fda-9d2a-82bb71112f86",
         "kind": "Video",
         "title": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
-        "prompt": "queen margaret @golden-vale-3fe19b6b her maids tender to @a-quiet-medium-wide-bedside-film king oluf as he is struggling and dies in his mother arms",
-        "shot_id": "d78c0422-fa18-5cc5-8c54-35701b0a5f1a",
+        "prompt": "Queen Margaret, the woman in @golden-vale-3fe19b6b, cradles her dying son Oluf at the bedside in @a-quiet-medium-wide-bedside-film. His laboured breathing fades. She holds him closer as the maids fall still.",
+        "shot_id": "1d5c7070-a282-5104-960e-741327dfbcdd",
         "asset": null,
         "x": 280,
         "y": 1680
       },
       {
-        "id": "b60b7329-b14e-5484-bf76-6001b1176580",
+        "id": "199d3bbb-69b7-5d68-8837-883e0606c45c",
         "kind": "Video",
         "title": "Margaret - Swedish claim and Stockholm resolve",
-        "prompt": "Margaret stands at the near end of the oak council table in this opening frame, bareheaded in her blue mantle and red-gold gown. She plants one palm on the declaration and looks directly along the table at the assembled lords. A restrained push brings her face into a steady medium close-up. In a low, mature, controlled voice, with the weight of recent grief and firm political authority, Margaret says once, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" She puts particular weight on \"Stockholm\" and lets the final threat land without raising her voice. Hold her clear speaking face and then her silent resolve. Soft cloth movement, a single bench creak and quiet room air beneath her complete speech. No other speaker, repeated words, music or captions.",
-        "shot_id": "5f3ef924-62d7-593d-ab90-1e46b0f4e8dd",
+        "prompt": "Margaret plants her palm on the declaration and faces the lords across the oak table. In a mature, low voice with quiet authority she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" The room falls still under her gaze. Cloth, a bench creak and room air beneath her speech; no music.",
+        "shot_id": "b9970fbf-d725-5542-88c8-c5f9131a6228",
         "asset": null,
         "x": 280,
         "y": 1920
       },
       {
-        "id": "b02ff02b-1d69-599c-8136-bc032e032f65",
+        "id": "052a318e-b98e-526a-9196-ecb03c815d04",
         "kind": "Video",
         "title": "03 wismar beaker",
-        "prompt": "Klaus in @scene takes the last gulp from the enormous stoneware stein, supporting its handle and base with both hands. He lowers its weight onto the oak table with a heavy knock. The sailors around him erupt in laughter and pound the table; he wipes his mouth with his wrist and catches a friend's eye with a satisfied grin. Hold a lively medium shot without changing his face or the vessel's scale. Warm tavern clatter and cheering, no intelligible dialogue or music.",
-        "shot_id": "60bd8745-afbd-5583-b2af-a19605793b63",
+        "prompt": "Klaus in @scene takes the last gulp from his heavy four-litre stoneware stein, supporting the handle and base with both hands. He sets it on the oak table with a thud. Sailors laugh and pound the table; he wipes his mouth and grins at a friend. Tavern clatter and cheers; no music.",
+        "shot_id": "7d6603c9-239e-563c-b6e6-e0d89fa513d1",
         "asset": null,
         "x": 280,
         "y": 2160
       },
       {
-        "id": "c30f7737-3606-51fd-a8a8-891059c5a5c5",
+        "id": "81cdc0aa-aa65-56b3-ba15-59c9398ecfad",
         "kind": "Video",
         "title": "Cog climbs storm wave - favorite",
-        "prompt": "Sea-level wide shot: a medieval merchant cog climbs a huge black-green wave, then its bow plunges through white spray. Eight sailors cling to the working deck. Dark thunderstorm, heavy rain, one lightning flash and rolling thunder. The camera tracks beside the hull. The mast stays fixed to the ship. Use @cog for the vessel design. No speech or music.",
-        "shot_id": "8bf98c46-7c82-50f6-8cef-05041139acc3",
+        "prompt": "The medieval merchant ship from @cog climbs a black-green wave and plunges through white spray. Eight sailors brace against the deck's pitch, gripping rails and rigging. Heavy rain, a lightning flash, rolling thunder and straining timber; no speech or music.",
+        "shot_id": "27f8544a-8617-5052-a757-0c2f55a2a2a3",
         "asset": null,
         "x": 280,
         "y": 2400
       },
       {
-        "id": "6fe6e7f7-0737-5561-9836-75cae54e5565",
+        "id": "a8bb845e-17c3-5c62-a19e-c130ff632fbb",
         "kind": "Video",
         "title": "ALT 04 - Anna - quiet grain agreement",
-        "prompt": "At the grain table in this opening frame, Anna and Klaus speak at close conversational distance. Anna relaxes her shoulders and rests a hand beside the ledger. In a soft, warm, familiar adult voice she asks, \"Stockholm needs this grain. Can you get it through?\" Klaus meets her eye and answers easily, \"I can.\" Anna gives a small satisfied smile and says, \"Then bring me the tally.\" She closes the ledger as the camera settles closer on their faces. The exchange is a calm practical agreement between equals, with ordinary volume and a hint of shared humour. Soft water, quiet cloth movement and timber creaks beneath the complete words. No pet names, yelling, repeated dialogue, other voices, music or captions.",
-        "shot_id": "dfcbd3f6-7326-5a8b-a880-8d3c7bcd633e",
+        "prompt": "Anna rests a hand beside the grain ledger and asks Klaus warmly, \"Stockholm needs this grain. Can you get it through?\" He meets her eye: \"I can.\" She smiles: \"Then bring me the tally.\" She closes the ledger. Quiet harbour water, cloth and timber beneath their ordinary conversation; no music.",
+        "shot_id": "1f7fe266-6468-5a9c-8447-70791c3fd96b",
         "asset": null,
         "x": 280,
         "y": 2640
       },
       {
-        "id": "da404abc-8316-5798-ae1d-4d0eb647746e",
+        "id": "a31ed6f1-d4eb-51c1-aa63-f0ff9faf2198",
         "kind": "Video",
         "title": "Anna and Klaus - sunset kiss - favorite",
-        "prompt": "At @scene's sunset quay, @anna draws @klaus into a lingering kiss. He holds her waist; she laughs softly against his cheek as they part, then rests her forehead against his. Slow intimate camera move, warm harbour light, water and seabirds. No dialogue or music.",
-        "shot_id": "cd110cb7-380f-5745-a451-3ab650d99ca0",
+        "prompt": "At the sunset quay in @scene, @anna draws @klaus into a lingering kiss. His hand settles at her waist. They part with a soft laugh and rest their foreheads together. Warm harbour light, water and seabirds; no dialogue or music.",
+        "shot_id": "08fcd134-6eb3-5f35-90b3-adb7fd05d35a",
         "asset": null,
         "x": 280,
         "y": 2880
       },
       {
-        "id": "b340816a-b54a-5be4-b931-751ab8dc2451",
+        "id": "3c41b414-74c4-5c98-8737-4f0a9decd3ce",
         "kind": "Video",
         "title": "05 gese crew stakes",
-        "prompt": "Gese braces her palm against the wet cog rail in @scene, turns toward Klaus and calls across a working deck. Follow the complete words, turns and timing in @dialogue. Her first line comes from the effort of being heard over the wind: \"You promised Anna her grain. What did you promise us?\" Her look demands a practical answer. Hard cut to a chest-up Klaus across the same rail; he grips the timber and calls back, \"A share!\" Hard cut back to Gese's close view. She lets his quick answer land, then her dry humor cuts through the wind as she shouts, \"Then keep us alive to spend it!\" Her hand stays braced while she resumes watching the sea. Gese looks screen right, Klaus looks screen left. The camera gently rides the ship; keep the visible speaker's face large and focused while the listener is soft or off screen. Water strikes the hull and rigging snaps around projected but intelligible speech. No music or captions.",
-        "shot_id": "a495f167-dcdb-5c21-a75e-61bab999be39",
+        "prompt": "At @scene's wet rail, @gese braces against the rolling deck and shouts to @klaus, \"You promised Anna her grain. What did you promise us?\" He grips the rail: \"A share!\" She answers with dry anger, \"Then keep us alive to spend it!\" Dialogue voices and timing from @dialogue. Wind, waves and snapping rigging surround their projected speech; no music.",
+        "shot_id": "137d898b-d335-5df4-b020-e063b492c1e1",
         "asset": null,
         "x": 280,
         "y": 3120
       },
       {
-        "id": "1a17a307-1330-59f6-9048-27b92741e384",
+        "id": "3c6137da-1679-5bb9-a260-cf86fbe9e2aa",
         "kind": "Video",
         "title": "05b cord rescue",
-        "prompt": "A heavy wave washes the young sailor toward the dark cog's rail in @scene. Klaus in wet red wool catches his wrist and drops his weight backward. The blue-clad sailor braces Klaus at the shoulder; together they pull the young man clear of the rail and onto the flooded deck. Keep all three bodies and the water's direction readable in one low wide shot. Their boots slide, grip and stop; the young man finds his knees as the wave drains away. Forceful sea, breath, timber and effort sounds, no intelligible dialogue or music.",
-        "shot_id": "7e9cedb1-4f3a-5ecb-bfdc-a49f1ffc8e2b",
+        "prompt": "A wave sweeps the young sailor toward @scene's cog rail. Klaus in red catches his wrist and drops his weight backward. The sailor in blue braces Klaus's shoulder; together they pull the young man onto the flooded deck. He scrambles to his knees as the water drains. Crashing sea, breath and effort; no dialogue or music.",
+        "shot_id": "c2f09cb1-c7db-5e27-b391-2b37d3661d85",
         "asset": null,
         "x": 280,
         "y": 3360
       },
       {
-        "id": "8087ac3d-18d5-5738-8151-cddea1126e1b",
+        "id": "fbcb8c84-322a-507f-b67d-0c677fefd5bc",
         "kind": "Video",
         "title": "Hinrik Cord Klaus - bread sharing - favorite",
-        "prompt": "@hinrik and @klaus rest against @scene's cog rail. Hinrik breaks coarse bread and passes half to @cord, then offers Klaus the last piece. Klaus breaks it again and gives half back. A tired grin passes between the men. Other sailors repair rigging behind them. Warm unforced companionship, sea and creaking timber, no dialogue or music.",
-        "shot_id": "85d1f1bc-972d-59f6-ba64-2b4f2c4b9fb9",
+        "prompt": "At @scene's cog rail, @hinrik breaks coarse bread and passes half to @cord. He offers the last piece to @klaus, who breaks it again and gives half back. They share a tired grin while sailors mend rigging behind them. Sea and creaking timber; no dialogue or music.",
+        "shot_id": "dace4ff5-bfa3-5da7-965c-82fedea9f4e5",
         "asset": null,
         "x": 280,
         "y": 3600
       },
       {
-        "id": "d7aa1cf3-47bf-5776-806d-d831bccc64ca",
+        "id": "6d9f7a4d-6e5b-5c36-b08f-63fc4ee3e98d",
         "kind": "Video",
         "title": "Maren close - favorite",
-        "prompt": "A tight over-the-shoulder shot holds Maren's large, readable face in @scene at the cog's stern during a violent Baltic storm. She braces the steering tiller, plants her feet and leans into a gust. Follow the words, speaker turns and timing in @dialogue. Maren projects over the waves: \"The deep channel is watched! We take the shoals!\" Klaus calls from just off camera, \"With Anna's grain?\" She takes a breath against the wind and shouts back, \"I know this water! You promised to deliver. Let me get us there!\" Her effort serves the urgent navigation; her eyes return to the water as she steers. Keep the camera gently riding the deck, her face in focus and Klaus's foreground shoulder soft. Forceful wind, waves hitting the hull and snapping rigging remain around the intelligible shouted words. No music or captions.",
-        "shot_id": "e98e98a6-8d8c-597f-ad72-70f524903d9a",
+        "prompt": "@maren braces the stern tiller at @scene and shouts over the storm, \"The deep channel is watched! We take the shoals!\" Klaus calls from off camera, \"With Anna's grain?\" She draws breath against a gust: \"I know this water! You promised to deliver. Let me get us there!\" Dialogue voices and timing from @dialogue. Waves hit the hull and rigging snaps around her forceful speech; no music.",
+        "shot_id": "a4e3d1f0-39b0-5abd-8e97-743c89bc4616",
         "asset": null,
         "x": 280,
         "y": 3840
       },
       {
-        "id": "d0082291-c5c5-57d0-9ab7-16d9ba281931",
+        "id": "81b54641-541e-58cb-89f4-8e17c5097117",
         "kind": "Video",
         "title": "07 stockholm siege",
-        "prompt": "An aerial tracking shot advances from the cold harbour toward the besieged medieval Stockholm island in @stockholm. Low provisioning boats row hard between the larger anchored cogs; every oar stroke drives a visible splash. Follow the impact and activity timing of @battle_audio. The camera passes above the boats toward the castle side, where guards duck behind stone cover. A single stone gun on the castle side fires one heavy report and a compact grey smoke cloud. Civilians shelter beneath wet timber awnings while sailors haul the small boats clear of the exposed water. Rain streaks the sea and wind tears the smoke sideways. Keep the island, narrow water channels, crowded town and castle in the geographic relationship of the reference. The sound comes from oars, harbour shouts, waves, rigging and that one castle report; the town streets remain a place of shelter. No music, narration or captions.",
-        "shot_id": "af1fa318-1ee9-5b39-9406-26bd5f246351",
+        "prompt": "Provisioning boats row through the narrow harbour channels of @stockholm toward the besieged castle. Guards duck behind stone cover as one castle gun fires, throwing grey smoke across the rain. Civilians huddle beneath timber awnings. Oars, shouts, waves and the single report follow @battle_audio; no narration or music.",
+        "shot_id": "e51a40b3-ae76-511c-b741-738ab5be8f0a",
         "asset": null,
         "x": 280,
         "y": 4080
       },
       {
-        "id": "ba375bfc-180e-5448-a28c-95e7991448d0",
+        "id": "80d351e5-53dd-592c-be12-3c958a57fd4b",
         "kind": "Video",
         "title": "09 cord waiting",
-        "prompt": "Cord waits on the bollard in @scene after the cargo is unloaded. He hears footsteps at the warehouse door and looks up hopefully, then sees the adults continue past without him. He looks down at his clean hands and rubs a thumb over his knuckles. The camera holds close enough to read the small change in his expression. Water moves below the quay; distant cart wheels and adult voices stay indistinct. No featured speech or music.",
-        "shot_id": "ae2a9997-6e15-50ba-84e7-39e2c8f4e5fa",
+        "prompt": "Cord waits on the bollard at @scene after unloading the cargo. Footsteps make him look up hopefully. The adults pass him by; he lowers his eyes and rubs a thumb over his clean knuckles. Harbour water, distant carts and indistinct voices; no featured speech or music.",
+        "shot_id": "5b895c61-3b17-5dcf-b1ea-e274b5c12b73",
         "asset": null,
         "x": 280,
         "y": 4320
       },
       {
-        "id": "6b28735f-64a8-5ec1-868f-f4d63274f66d",
+        "id": "a829a7b4-de6f-5ebd-ace1-8d6a44257866",
         "kind": "Video",
         "title": "NEW HD - Johan - raiding Margarets ships under my protection",
-        "prompt": "A continuous steady close view holds only Johan's face and upper body at the Wismar quay table in this opening frame. He looks toward Klaus off camera to the left and speaks in a low, confidential, practical older voice: \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" The offer begins casually. He lets a short pause reveal the risk before \"raiding\", rests his palm on the parchment at \"under my protection\", and finishes with a quiet direct challenge. His small facial reactions and breathing carry the scene while the camera stays settled on him. No other face enters; the off-camera listener stays outside the view. Quiet harbour water, cloth and parchment underneath the full speech once. No other voices, repeated words, music or captions.",
-        "shot_id": "dc8fbfe2-85f8-5be4-8164-e67d4b0759ff",
+        "prompt": "At the Wismar quay table, Johan looks toward Klaus off camera. In a low confidential older voice he says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" His palm settles on the parchment as the offer turns into a challenge. Quiet harbour water and cloth beneath his speech; no music.",
+        "shot_id": "b85badc5-85c7-5d13-aa4e-5b90960441f0",
         "asset": null,
         "x": 280,
         "y": 4560
       },
       {
-        "id": "0d4318dd-05fb-5494-9c5d-c5f1bf08b827",
+        "id": "63167af3-a541-52f9-8f77-6ae96dc44342",
         "kind": "Video",
         "title": "Visby harbour alternate - favorite",
-        "prompt": "One slow unbroken aerial approach over the old harbour toward Visby's wall. Cogs rock gently at the timber quays; small crews unload sacks, sails flutter and gulls cross the cold morning sky. Hold the coast, harbour and rising town in a single legible view. Natural wind and harbour sound, no speech or music.",
-        "shot_id": "40342229-0e53-5186-a420-6d4028b2b97b",
+        "prompt": "Cogs rock at Visby's timber quays. Small crews unload sacks beneath the town wall; sails flutter and gulls cross the cold morning sky. Wind, water and harbour sounds; no speech or music.",
+        "shot_id": "56d54d22-e2c4-54fa-a674-75ab63f48686",
         "asset": null,
         "x": 280,
         "y": 4800
       },
       {
-        "id": "6a28d57d-b373-5124-b8b2-81da88c9211c",
+        "id": "db66f3a3-0c8e-5baa-9796-4254f78ce879",
         "kind": "Video",
         "title": "Klaus gold parchment burn - favorite",
-        "prompt": "an animation of the logo that burns and looks realistic parchment dissolving , but leaving Klaus text in gold paper and the seal melted, the sea appears behind it",
-        "shot_id": "ad023687-f4fd-5122-91ed-9aba9adda95f",
+        "prompt": "The parchment from @klaus-parchment-preview burns away around the gold word \"Klaus\". The wax seal melts. Dark sea emerges through the charred edges while the gold lettering remains.",
+        "shot_id": "d3c0fc36-36e3-5b52-b8a4-d3bf3c0bee77",
         "asset": null,
         "x": 280,
         "y": 5040
@@ -1074,6 +1095,6 @@
     "jobs": [],
     "design_categories": [],
     "sessions": [],
-    "notes": "Frame-accurate multilayer edit and mix: Klaus.fcproj. Typed input recipes: generation.json."
+    "notes": "Unrendered reviewed prompts: reviewed-prompts.json. Any linked selected footage was generated with historical generation.json, not these drafts. Bind exact character sheets in Storycraft before preparing new production shots. FilmCraft owns the edit and mix."
   }
 }

@@ -1,6 +1,7 @@
-"""Prepare the selected edit locally and resolve inputs for the BFL Studio MCP."""
+"""Export reviewed shot drafts or explicitly inspect historical selected-take inputs."""
 
 import argparse
+import copy
 import hashlib
 import json
 import uuid
@@ -17,12 +18,28 @@ def identifier(name):
     return str(uuid.uuid5(uuid.NAMESPACE_URL, "urn:klaus:selected-cut:" + name))
 
 
-def write_project(output, media_root=None, edit=None):
-    edit, generation = edit or load("edit.json"), load("generation.json")
+def recipes(historical=False):
+    generation = load("generation.json")
+    if historical:
+        return generation
+    reviewed = load("reviewed-prompts.json")
+    digest = hashlib.sha256((ROOT / "generation.json").read_bytes()).hexdigest()
+    if reviewed["historical_sha256"] != digest:
+        raise ValueError("Historical recipes changed; review the prompt overlay before reuse")
+    if reviewed["shots"].keys() != generation["shots"].keys():
+        raise ValueError("Reviewed prompts must cover every historical shot exactly once")
+    for key, authoring in reviewed["shots"].items():
+        generation["shots"][key]["input"]["prompt"] = authoring["prompt"]
+        generation["shots"][key]["camera"] = authoring["camera"]
+    return generation
+
+
+def write_project(output, media_root=None, edit=None, historical=False):
+    edit, generation = edit or load("edit.json"), recipes(historical)
     scene = identifier("scene")
     project = dict(
-        name="Klaus - Selected moving shots",
-        id=identifier("project"),
+        name=("Klaus - Selected moving shots" if historical else "Klaus - Reviewed shot drafts"),
+        id=identifier("project" if historical else "reviewed-project-v1"),
         scenes=[
             dict(
                 id=scene,
@@ -40,7 +57,14 @@ def write_project(output, media_root=None, edit=None):
         jobs=[],
         design_categories=[],
         sessions=[],
-        notes="Frame-accurate multilayer edit and mix: Klaus.fcproj. Typed input recipes: generation.json.",
+        notes=(
+            "Historical selected takes: generation.json. FilmCraft owns the edit and mix."
+            if historical else
+            "Unrendered reviewed prompts: reviewed-prompts.json. Any linked selected "
+            "footage was generated with historical generation.json, not these drafts. "
+            "Bind exact character sheets in Storycraft before preparing new production "
+            "shots. FilmCraft owns the edit and mix."
+        ),
     )
     ordered = sorted(edit["clips"], key=lambda clip: clip["start"])
     done = set()
@@ -53,7 +77,9 @@ def write_project(output, media_root=None, edit=None):
         inputs = recipe["input"]
         prompt = inputs["prompt"]
         title = edit["assets"][key]["name"]
-        shot_id, prompt_id = identifier("shot/" + key), identifier("prompt/" + key)
+        prefix = "" if historical else "reviewed-v1/"
+        shot_id = identifier(prefix + "shot/" + key)
+        prompt_id = identifier(prefix + "prompt/" + key)
         settings = dict(
             model=recipe["model"],
             aspect_ratio=inputs.get("aspect_ratio", "16:9"),
@@ -84,7 +110,10 @@ def write_project(output, media_root=None, edit=None):
                 category="Selected video prompts",
                 kind="Video",
                 text=prompt,
-                sources=["generation.json#" + key],
+                sources=[
+                    ("generation.json#" if historical else "reviewed-prompts.json#/shots/")
+                    + key
+                ],
                 generation=settings,
                 needs_references=True,
             )
@@ -97,11 +126,15 @@ def write_project(output, media_root=None, edit=None):
                 unit=key,
                 duration=inputs["duration"],
                 description=prompt,
+                camera=recipe.get("camera", ""),
                 anchor_prompt="",
                 use_anchor=False,
                 prompt_ids=[prompt_id],
                 generation=settings,
-                source_status="See typed MCP recipe " + key,
+                source_status=(
+                    "Historical recipe " if historical else
+                    "Unrendered reviewed draft; selected media uses historical recipe "
+                ) + key,
                 video_asset=video_id,
                 asset=video_id,
                 anchor_asset=None,
@@ -109,7 +142,7 @@ def write_project(output, media_root=None, edit=None):
         )
         project["nodes"].append(
             dict(
-                id=identifier("node/" + key),
+                id=identifier(prefix + "node/" + key),
                 kind="Video",
                 title=title,
                 prompt=prompt,
@@ -234,8 +267,8 @@ def verify(root, edit=None):
     print(f"Verified {len(catalog)} source and reference files")
 
 
-def request(shot, bindings, quality):
-    recipe = load("generation.json")["shots"][shot]
+def build_request(shot, bindings, quality=False, historical=False):
+    recipe = recipes(historical)["shots"][shot]
 
     def resolve(value):
         if isinstance(value, list):
@@ -249,22 +282,19 @@ def request(shot, bindings, quality):
             return "asset:" + str(uuid.UUID(bindings[key].removeprefix("asset:")))
         return value
 
-    inputs = resolve(recipe["input"])
+    inputs = resolve(copy.deepcopy(recipe["input"]))
+    if recipe.get("camera"):
+        inputs["prompt"] += "\n\nCamera: " + recipe["camera"]
     if quality:
         inputs["resolution"] = "fhd"
         if recipe["model"] == "flux-3-omni":
             inputs["generation_mode"] = "quality"
-    print(
-        json.dumps(
-            dict(
-                task="video",
-                model=recipe["model"],
-                input=inputs,
-                waitSeconds=0,
-                operationId=str(uuid.uuid4()),
-            ),
-            indent=2,
-        )
+    return dict(
+        task="video",
+        model=recipe["model"],
+        input=inputs,
+        waitSeconds=0,
+        operationId=str(uuid.uuid4()),
     )
 
 
@@ -277,11 +307,19 @@ if __name__ == "__main__":
     p.add_argument("output", type=Path)
     p.add_argument("--media", type=Path)
     p.add_argument("--conform", action="store_true")
+    p.add_argument(
+        "--historical", action="store_true",
+        help="Use the exact selected-take prompts instead of reviewed drafts",
+    )
     p.add_argument("--edit", type=Path, default=ROOT / "edit.json")
     p = commands.add_parser("request")
     p.add_argument("shot", choices=load("generation.json")["shots"])
     p.add_argument("bindings", type=Path)
     p.add_argument("--quality", action="store_true")
+    p.add_argument(
+        "--historical", action="store_true",
+        help="Use the exact selected-take prompt; never rewrites its receipt",
+    )
     args = parser.parse_args()
     if args.cmd == "verify":
         verify(args.directory)
@@ -292,6 +330,8 @@ if __name__ == "__main__":
         if args.conform:
             write_conform(args.output, edit, args.media)
         else:
-            write_project(args.output, args.media, edit)
+            write_project(args.output, args.media, edit, args.historical)
     else:
-        request(args.shot, json.loads(args.bindings.read_text()), args.quality)
+        print(json.dumps(build_request(
+            args.shot, json.loads(args.bindings.read_text()), args.quality, args.historical,
+        ), indent=2))
