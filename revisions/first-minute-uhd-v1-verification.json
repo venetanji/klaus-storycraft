@@ -1,0 +1,68 @@
+{
+  "path": "exports/Klaus-First-Minute-UHD-v1.mp4",
+  "bytes": 452385589,
+  "sha256": "cd91ea2dc0a89769ac9f57c7462891c42397febe508f385c25e8a5f90af1b827",
+  "width": 3840,
+  "height": 2160,
+  "fps": "24/1",
+  "frames": 1440,
+  "duration_seconds": 60.01,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "full_decode_exit": 0,
+  "filmcraft": {
+    "job": 1,
+    "offlineMedia": [],
+    "path": "exports/Klaus-First-Minute-UHD-v1.mp4",
+    "preset": "High Quality 2160p 4K",
+    "result": {
+      "bytes": 452385589,
+      "encoder": "software",
+      "frames": 1440,
+      "path": "exports/Klaus-First-Minute-UHD-v1.mp4",
+      "render_fps": 8.252752817432492,
+      "seconds": 174.487232546
+    },
+    "warnings": []
+  },
+  "video_duration_seconds": 60,
+  "audio_loudness": {
+    "input_i": "-18.46",
+    "input_tp": "-3.24",
+    "input_lra": "6.90",
+    "input_thresh": "-28.93"
+  },
+  "portable_media_hashes_verified": 20,
+  "notes": [
+    "Picture is exactly 1440 frames / 60 seconds; MP4 container is 60.01 seconds due to AAC tail.",
+    "Sampled final frames checked; full movie decode passed. Direct listening/lip-sync/physics review remains for the viewer."
+  ],
+  "native_storycraft": {
+    "source_commit": "6a40bf87ff6dc232dd7b16807cf077939bcb8abe",
+    "binary_sha256": "c9406e37f18e50181c5bf08c0593c280305a9f0b51a9f35e4ee50180a949248c",
+    "project_id": "6da654cd-f175-44db-a136-8f27fcfc9a53",
+    "completed_jobs": 12,
+    "image_jobs": 2,
+    "video_jobs": 10,
+    "successful_imports": 12,
+    "imported_file_hashes_verified": 12
+  },
+  "source_validation": {
+    "command": "STORYCRAFT_CHECKER=<qualified-native-binary> python -m unittest discover -s tests -v",
+    "tests": 26,
+    "passed": 25,
+    "skipped": 1,
+    "skip_reason": "Historical root-recovery check requires KLAUS_PRODUCTION_ROOT; not part of this new audition.",
+    "cards_replayed_byte_identically": 5,
+    "portable_filmcraft_equals_exported_project": true
+  },
+  "documentation_source": "Context7 connector unavailable; official FilmCraft v0.21.0 release, CLI help and source were consulted.",
+  "sources": {
+    "first-minute-uhd-v1.fcproj": "e4aa7a736a737dec1ea5c06efb5c8f4533f5ba2658d2b13c0e0284914aea5479",
+    "first-minute-uhd-v1-edit.json": "3b6fc69645233389eac85bac0bf8c358890612bc6da47f7ce94c0647cf429c9a",
+    "first-minute-uhd-v1-finishing.json": "04d84836db7a166ac0f332d71c13e059fb730d8f30b077a554446a313ac3760b",
+    "first-minute-uhd-v1-receipts.json": "1f0067c58cb7c387de94ed81e47a60c3333d14a7e8c43418faba6ca592633e88"
+  }
+}

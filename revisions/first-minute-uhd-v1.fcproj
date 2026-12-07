@@ -1,0 +1,4727 @@
+{
+  "format": "filmcraft.project",
+  "schema_version": 19,
+  "generator": "FilmCraft 0.21.0",
+  "project": {
+    "name": "Klaus - UHD first minute - crewed opening",
+    "settings": {
+      "renderer": "FilmCraft GPU Acceleration (wgpu)",
+      "video_display": "Timecode",
+      "audio_display_samples": true,
+      "default_still_duration": 1270080000000,
+      "default_transition_duration_frames": 24,
+      "default_audio_transition_duration": 254016000000,
+      "ingest": {
+        "enabled": false,
+        "action": "createProxies",
+        "destination": null,
+        "preset": ""
+      },
+      "title_safe": [
+        20.0,
+        20.0
+      ],
+      "action_safe": [
+        10.0,
+        10.0
+      ],
+      "capture_format": "DV",
+      "scratch": {
+        "captured": null,
+        "videoPreviews": null,
+        "audioPreviews": null,
+        "autoSave": null
+      }
+    },
+    "root": {
+      "id": 0,
+      "name": "Klaus - Selected cut",
+      "children": [
+        {
+          "Item": 116
+        },
+        {
+          "Item": 121
+        },
+        {
+          "Item": 123
+        },
+        {
+          "Item": 140
+        },
+        {
+          "Item": 158
+        },
+        {
+          "Item": 274
+        },
+        {
+          "Item": 354
+        },
+        {
+          "Item": 356
+        },
+        {
+          "Item": 357
+        },
+        {
+          "Item": 399
+        },
+        {
+          "Item": 402
+        },
+        {
+          "Item": 403
+        },
+        {
+          "Item": 404
+        },
+        {
+          "Item": 405
+        },
+        {
+          "Item": 406
+        },
+        {
+          "Item": 407
+        },
+        {
+          "Item": 408
+        },
+        {
+          "Item": 409
+        },
+        {
+          "Item": 511
+        },
+        {
+          "Item": 524
+        },
+        {
+          "Item": 558
+        }
+      ]
+    },
+    "items": {
+      "116": {
+        "id": 116,
+        "name": "Klaus - UHD first minute - crewed opening",
+        "label": "Forest",
+        "kind": {
+          "Sequence": {
+            "settings": {
+              "width": 3840,
+              "height": 2160,
+              "frame_rate": {
+                "num": 24,
+                "den": 1
+              },
+              "par": [
+                1,
+                1
+              ],
+              "sample_rate": 48000,
+              "drop_frame": false,
+              "display": "Timecode",
+              "preset": "3840x2160 24",
+              "audio_master": "Stereo",
+              "preview_codec": "ProRes 422",
+              "max_bit_depth": false,
+              "max_render_quality": true,
+              "working_space": "Rec. 709",
+              "color": {
+                "working": "Rec709",
+                "wide_gamut": false,
+                "auto_tone_map": true
+              }
+            },
+            "video_tracks": [
+              {
+                "id": 106,
+                "kind": "Video",
+                "name": "Picture",
+                "items": [
+                  {
+                    "id": 618,
+                    "item": 356,
+                    "name": "Ships collide and grapple - favorite",
+                    "label": "Iris",
+                    "start": 95256000000,
+                    "duration": 3566808000000,
+                    "source_in": 254016000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 99.99999999999999
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 630,
+                    "item": 524,
+                    "name": "FLASH - Five years earlier",
+                    "label": "Lavender",
+                    "start": 4985064000000,
+                    "duration": 508032000000,
+                    "source_in": -433944000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 369,
+                    "item": 121,
+                    "name": "01 asle battle",
+                    "label": "Iris",
+                    "start": 6424488000000,
+                    "duration": 412776000000,
+                    "source_in": 994896000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 370,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 427,
+                    "item": 354,
+                    "name": "Cavalry charge - favorite",
+                    "label": "Iris",
+                    "start": 6837264000000,
+                    "duration": 762048000000,
+                    "source_in": 508032000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 426,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 99.99999999999999
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 661,
+                    "item": 511,
+                    "name": "ALT 01 - Albrecht and Erik call for Johan",
+                    "label": "Iris",
+                    "start": 7599312000000,
+                    "duration": 1132488000000,
+                    "source_in": 603288000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 660,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 663,
+                    "item": 402,
+                    "name": "king.png",
+                    "label": "Lavender",
+                    "start": 8731800000000,
+                    "duration": 381024000000,
+                    "source_in": 158760000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 560,
+                    "item": 558,
+                    "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+                    "label": "Iris",
+                    "start": 9112824000000,
+                    "duration": 984312000000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 559,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 99.99999999999999
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 418,
+                    "item": 404,
+                    "name": "queen.png",
+                    "label": "Lavender",
+                    "start": 10097136000000,
+                    "duration": 370440000000,
+                    "source_in": 190512000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 424,
+                    "item": 399,
+                    "name": "Margaret - Swedish claim and Stockholm resolve",
+                    "label": "Iris",
+                    "start": 10467576000000,
+                    "duration": 2063880000000,
+                    "source_in": 402192000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 423,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 429,
+                    "item": 406,
+                    "name": "klaus.png",
+                    "label": "Lavender",
+                    "start": 12531456000000,
+                    "duration": 476280000000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 168,
+                    "item": 123,
+                    "name": "03 wismar beaker",
+                    "label": "Iris",
+                    "start": 13007736000000,
+                    "duration": 1534680000000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 167,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 540,
+                    "item": 408,
+                    "name": "drinker.png",
+                    "label": "Lavender",
+                    "start": 14542416000000,
+                    "duration": 402192000000,
+                    "source_in": 158760000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 448,
+                    "item": 357,
+                    "name": "Cog climbs storm wave - favorite",
+                    "label": "Iris",
+                    "start": 14944608000000,
+                    "duration": 296352000000,
+                    "source_in": 762048000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 447,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 99.99999999999999
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  }
+                ],
+                "transitions": [
+                  {
+                    "id": 636,
+                    "effect": {
+                      "effect": "cross_dissolve",
+                      "enabled": true,
+                      "params": {}
+                    },
+                    "start": 95256000000,
+                    "duration": 423360000000,
+                    "from": null,
+                    "to": 618,
+                    "align": "StartAtCut",
+                    "reverse": false
+                  },
+                  {
+                    "id": 641,
+                    "effect": {
+                      "effect": "additive_dissolve",
+                      "enabled": true,
+                      "params": {}
+                    },
+                    "start": 3344544000000,
+                    "duration": 317520000000,
+                    "from": 618,
+                    "to": null,
+                    "align": "EndAtCut",
+                    "reverse": false
+                  },
+                  {
+                    "id": 705,
+                    "effect": {
+                      "effect": "cross_dissolve",
+                      "enabled": true,
+                      "params": {}
+                    },
+                    "start": 4985064000000,
+                    "duration": 52920000000,
+                    "from": null,
+                    "to": 630,
+                    "align": "StartAtCut",
+                    "reverse": false
+                  },
+                  {
+                    "id": 642,
+                    "effect": {
+                      "effect": "blur_dissolve",
+                      "enabled": true,
+                      "params": {
+                        "blur": {
+                          "value": {
+                            "Float": 40.0
+                          }
+                        }
+                      }
+                    },
+                    "start": 5366088000000,
+                    "duration": 127008000000,
+                    "from": 630,
+                    "to": null,
+                    "align": "EndAtCut",
+                    "reverse": false
+                  },
+                  {
+                    "id": 697,
+                    "effect": {
+                      "effect": "cross_dissolve",
+                      "enabled": true,
+                      "params": {}
+                    },
+                    "start": 14542416000000,
+                    "duration": 42336000000,
+                    "from": 168,
+                    "to": 540,
+                    "align": "StartAtCut",
+                    "reverse": false
+                  },
+                  {
+                    "id": 698,
+                    "effect": {
+                      "effect": "cross_dissolve",
+                      "enabled": true,
+                      "params": {}
+                    },
+                    "start": 15018696000000,
+                    "duration": 52920000000,
+                    "from": 540,
+                    "to": 448,
+                    "align": "EndAtCut",
+                    "reverse": false
+                  }
+                ],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 107,
+                "kind": "Video",
+                "name": "Place / Date",
+                "items": [
+                  {
+                    "id": 276,
+                    "item": 274,
+                    "name": "02b albrecht keys",
+                    "label": "Iris",
+                    "start": 5493096000000,
+                    "duration": 931392000000,
+                    "source_in": 1545264000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 275,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 99.99999999999999
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  }
+                ],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 108,
+                "kind": "Video",
+                "name": "Title FX / Overlays",
+                "items": [
+                  {
+                    "id": 547,
+                    "item": 140,
+                    "name": "17 klaus decision",
+                    "label": "Iris",
+                    "start": 3662064000000,
+                    "duration": 1248912000000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "motion",
+                        "enabled": true,
+                        "params": {
+                          "anchor": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1088.0
+                              }
+                            }
+                          },
+                          "anti_flicker": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "position": {
+                            "value": {
+                              "Vec2": {
+                                "x": 1920.0,
+                                "y": 1080.0
+                              }
+                            }
+                          },
+                          "rotation": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "scale": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "scale_width": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          },
+                          "uniform_scale": {
+                            "value": {
+                              "Bool": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "opacity",
+                        "enabled": true,
+                        "params": {
+                          "blend": {
+                            "value": {
+                              "Choice": 0
+                            }
+                          },
+                          "opacity": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "time_remap",
+                        "enabled": true,
+                        "params": {
+                          "speed": {
+                            "value": {
+                              "Float": 100.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  }
+                ],
+                "transitions": [
+                  {
+                    "id": 622,
+                    "effect": {
+                      "effect": "additive_dissolve",
+                      "enabled": true,
+                      "params": {}
+                    },
+                    "start": 3662064000000,
+                    "duration": 317520000000,
+                    "from": null,
+                    "to": 547,
+                    "align": "StartAtCut",
+                    "reverse": false
+                  },
+                  {
+                    "id": 637,
+                    "effect": {
+                      "effect": "additive_dissolve",
+                      "enabled": true,
+                      "params": {}
+                    },
+                    "start": 4773384000000,
+                    "duration": 137592000000,
+                    "from": 547,
+                    "to": null,
+                    "align": "EndAtCut",
+                    "reverse": false
+                  }
+                ],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              }
+            ],
+            "audio_tracks": [
+              {
+                "id": 109,
+                "kind": "Audio",
+                "name": "Dialogue - dry voices",
+                "items": [
+                  {
+                    "id": 662,
+                    "item": 511,
+                    "name": "ALT 01 - Albrecht and Erik call for Johan",
+                    "label": "Iris",
+                    "start": 7599312000000,
+                    "duration": 1132488000000,
+                    "source_in": 603288000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 660,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 561,
+                    "item": 558,
+                    "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+                    "label": "Iris",
+                    "start": 9112824000000,
+                    "duration": 984312000000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 559,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 562,
+                    "item": 399,
+                    "name": "Margaret - Swedish claim and Stockholm resolve",
+                    "label": "Iris",
+                    "start": 10467576000000,
+                    "duration": 2063880000000,
+                    "source_in": 402192000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 563,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": -1.4705897569656372
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  }
+                ],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 110,
+                "kind": "Audio",
+                "name": "Native scenes / practical sound",
+                "items": [
+                  {
+                    "id": 620,
+                    "item": 356,
+                    "name": "Ships collide and grapple - favorite",
+                    "label": "Iris",
+                    "start": 0,
+                    "duration": 4265352000000,
+                    "source_in": 158760000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 629,
+                    "item": 140,
+                    "name": "17 klaus decision",
+                    "label": "Iris",
+                    "start": 4815720000000,
+                    "duration": 444528000000,
+                    "source_in": 1090152000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 627,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 371,
+                    "item": 121,
+                    "name": "01 asle battle",
+                    "label": "Iris",
+                    "start": 6424488000000,
+                    "duration": 412776000000,
+                    "source_in": 994896000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 370,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 428,
+                    "item": 354,
+                    "name": "Cavalry charge - favorite",
+                    "label": "Iris",
+                    "start": 6837264000000,
+                    "duration": 762048000000,
+                    "source_in": 508032000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 426,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 169,
+                    "item": 123,
+                    "name": "03 wismar beaker",
+                    "label": "Iris",
+                    "start": 13007736000000,
+                    "duration": 1534680000000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 167,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 449,
+                    "item": 357,
+                    "name": "Cog climbs storm wave - favorite",
+                    "label": "Iris",
+                    "start": 14944608000000,
+                    "duration": 296352000000,
+                    "source_in": 762048000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 447,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  }
+                ],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": -3.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 111,
+                "kind": "Audio",
+                "name": "Scene ambience / FX",
+                "items": [
+                  {
+                    "id": 549,
+                    "item": 140,
+                    "name": "17 klaus decision",
+                    "label": "Iris",
+                    "start": 3662064000000,
+                    "duration": 1248912000000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 277,
+                    "item": 274,
+                    "name": "02b albrecht keys",
+                    "label": "Iris",
+                    "start": 5493096000000,
+                    "duration": 931392000000,
+                    "source_in": 1545264000000,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": 275,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 4.647058010101318
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  }
+                ],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 112,
+                "kind": "Audio",
+                "name": "Music - Then Carry Theirs A",
+                "items": [
+                  {
+                    "id": 640,
+                    "item": 158,
+                    "name": "Then-Carry-Theirs-Take-A-118s.wav",
+                    "label": "Caribbean",
+                    "start": 4074840000000,
+                    "duration": 11166120000000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  }
+                ],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": -13.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 113,
+                "kind": "Audio",
+                "name": "Narrator - third person",
+                "items": [
+                  {
+                    "id": 417,
+                    "item": 403,
+                    "name": "narrator-card-king-20261207.wav",
+                    "label": "Caribbean",
+                    "start": 8731800000000,
+                    "duration": 528353280000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 419,
+                    "item": 405,
+                    "name": "narrator-card-queen-20261207.wav",
+                    "label": "Caribbean",
+                    "start": 9906624000000,
+                    "duration": 457228800000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": -4.411765694618225
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 430,
+                    "item": 407,
+                    "name": "narrator-card-klaus-20261207.wav",
+                    "label": "Caribbean",
+                    "start": 12531456000000,
+                    "duration": 599477760000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  },
+                  {
+                    "id": 432,
+                    "item": 409,
+                    "name": "narrator-card-drinker-20261207.wav",
+                    "label": "Caribbean",
+                    "start": 14383656000000,
+                    "duration": 528353280000,
+                    "source_in": 0,
+                    "speed": 1.0,
+                    "reverse": false,
+                    "enabled": true,
+                    "link": null,
+                    "group": null,
+                    "effects": [
+                      {
+                        "effect": "volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "level": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "channel_volume",
+                        "enabled": true,
+                        "params": {
+                          "bypass": {
+                            "value": {
+                              "Bool": false
+                            }
+                          },
+                          "left": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          },
+                          "right": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "effect": "panner",
+                        "enabled": true,
+                        "params": {
+                          "balance": {
+                            "value": {
+                              "Float": 0.0
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "markers": [],
+                    "gain_db": 0.0,
+                    "frame_hold": null,
+                    "scale_to_frame": false
+                  }
+                ],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 114,
+                "kind": "Audio",
+                "name": "Native dialogue alternatives (muted)",
+                "items": [],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": true,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 115,
+                "kind": "Audio",
+                "name": "Thor dialogue alternatives (muted)",
+                "items": [],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": true,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 507,
+                "kind": "Audio",
+                "name": "Audio 8",
+                "items": [],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": true,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              },
+              {
+                "id": 723,
+                "kind": "Audio",
+                "name": "Wismar quay - water, rope and parchment",
+                "items": [],
+                "transitions": [],
+                "locked": false,
+                "sync_lock": true,
+                "enabled": true,
+                "muted": false,
+                "solo": false,
+                "channels": "Stereo",
+                "volume_db": 0.0,
+                "pan": 0.0,
+                "effects": [],
+                "mixer": {
+                  "mode": "Read",
+                  "output": null,
+                  "record_arm": false,
+                  "solo_safe": false,
+                  "input_map": "Stereo"
+                }
+              }
+            ],
+            "markers": [
+              {
+                "id": 474,
+                "start": 0,
+                "duration": 539784000000,
+                "name": "card king",
+                "comment": "User narrator cue and exact Gothic black card; editable on A5.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 475,
+                "start": 539784000000,
+                "duration": 508032000000,
+                "name": "captives",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 476,
+                "start": 1047816000000,
+                "duration": 1005480000000,
+                "name": "letter",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 477,
+                "start": 2053296000000,
+                "duration": 560952000000,
+                "name": "card queen",
+                "comment": "User narrator cue and exact Gothic black card; editable on A5.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 478,
+                "start": 2614248000000,
+                "duration": 2540160000000,
+                "name": "grief",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 479,
+                "start": 5154408000000,
+                "duration": 2540160000000,
+                "name": "claim",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 480,
+                "start": 7694568000000,
+                "duration": 412776000000,
+                "name": "battle",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 481,
+                "start": 8107344000000,
+                "duration": 762048000000,
+                "name": "cavalry",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 482,
+                "start": 8869392000000,
+                "duration": 476280000000,
+                "name": "card klaus",
+                "comment": "User narrator cue and exact Gothic black card; editable on A5.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 483,
+                "start": 9345672000000,
+                "duration": 687960000000,
+                "name": "card drinker",
+                "comment": "User narrator cue and exact Gothic black card; editable on A5.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 484,
+                "start": 10033632000000,
+                "duration": 1534680000000,
+                "name": "wismar",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 485,
+                "start": 11568312000000,
+                "duration": 402192000000,
+                "name": "card captain",
+                "comment": "User narrator cue and exact Gothic black card; editable on A5.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 486,
+                "start": 11970504000000,
+                "duration": 1524096000000,
+                "name": "anna",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 487,
+                "start": 13494600000000,
+                "duration": 762048000000,
+                "name": "kiss",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 488,
+                "start": 14256648000000,
+                "duration": 1735776000000,
+                "name": "gese",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 489,
+                "start": 15992424000000,
+                "duration": 1016064000000,
+                "name": "bread",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 490,
+                "start": 17008488000000,
+                "duration": 1704024000000,
+                "name": "rescue",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 491,
+                "start": 18712512000000,
+                "duration": 3048192000000,
+                "name": "maren",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 492,
+                "start": 21760704000000,
+                "duration": 2032128000000,
+                "name": "siege",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 493,
+                "start": 23792832000000,
+                "duration": 603288000000,
+                "name": "card freedom",
+                "comment": "User narrator cue and exact Gothic black card; editable on A5.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 494,
+                "start": 24396120000000,
+                "duration": 1270080000000,
+                "name": "storm",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 495,
+                "start": 25666200000000,
+                "duration": 762048000000,
+                "name": "cord",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 496,
+                "start": 26428248000000,
+                "duration": 2540160000000,
+                "name": "johan",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 497,
+                "start": 28968408000000,
+                "duration": 1270080000000,
+                "name": "visby",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 498,
+                "start": 30238488000000,
+                "duration": 762048000000,
+                "name": "visby alt",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 499,
+                "start": 31000536000000,
+                "duration": 645624000000,
+                "name": "card consequences",
+                "comment": "User narrator cue and exact Gothic black card; editable on A5.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 500,
+                "start": 31646160000000,
+                "duration": 1524096000000,
+                "name": "approach",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 501,
+                "start": 33170256000000,
+                "duration": 762048000000,
+                "name": "impact",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 502,
+                "start": 33932304000000,
+                "duration": 762048000000,
+                "name": "decision",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 503,
+                "start": 34694352000000,
+                "duration": 1016064000000,
+                "name": "boarding",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 504,
+                "start": 35710416000000,
+                "duration": 1270080000000,
+                "name": "parchment",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 505,
+                "start": 36980496000000,
+                "duration": 508032000000,
+                "name": "name remains",
+                "comment": "Assembly placement; user will adjust to the music.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 515,
+                "start": 37488528000000,
+                "duration": 2032128000000,
+                "name": "ALT 01 - Albrecht and Erik call for Johan",
+                "comment": "Appended at user request as editable alternate coverage; native speech and sound retained.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 670,
+                "start": 37784880000000,
+                "duration": 433944000000,
+                "name": "NEW ENDING - A promise",
+                "comment": "User-requested Gothic black card with George narration. Move and trim to the final music edit.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 676,
+                "start": 38218824000000,
+                "duration": 381024000000,
+                "name": "NEW ENDING - A journey",
+                "comment": "User-requested Gothic black card with George narration. Move and trim to the final music edit.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 682,
+                "start": 38599848000000,
+                "duration": 412776000000,
+                "name": "NEW ENDING - A choice",
+                "comment": "User-requested Gothic black card with George narration. Move and trim to the final music edit.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 520,
+                "start": 39520656000000,
+                "duration": 1778112000000,
+                "name": "ALT 02 - Johan asks Anna for grain",
+                "comment": "Appended at user request as editable alternate coverage; native speech and sound retained.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 532,
+                "start": 42664104000000,
+                "duration": 1778112000000,
+                "name": "ALT 03 - Anna introduces Captain Klaus to Johan",
+                "comment": "User-requested tail selects. Keep complete native speech and sound; user edits final placement.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 554,
+                "start": 42664104000000,
+                "duration": 1270080000000,
+                "name": "ALT 06 - Klaus - raid order suspended",
+                "comment": "User-requested tail selects. Keep complete native speech and sound; user edits final placement.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 556,
+                "start": 43934184000000,
+                "duration": 381024000000,
+                "name": "FLASH - Five years earlier",
+                "comment": "Cut from the suspended raid order to the chronological flashback.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 567,
+                "start": 44315208000000,
+                "duration": 5080320000000,
+                "name": "NEW - Oluf dies and Margaret grieves - full 20 seconds",
+                "comment": "Re-added in full at user request; new sheet-derived retakes are separate alternatives.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 537,
+                "start": 44442216000000,
+                "duration": 2540160000000,
+                "name": "ALT 04 - Anna - quiet grain agreement",
+                "comment": "User-requested tail selects. Keep complete native speech and sound; user edits final placement.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 572,
+                "start": 49395528000000,
+                "duration": 1778112000000,
+                "name": "ALT 03B - Anna introduces Klaus - period corrected",
+                "comment": "User-requested tail selects. Keep complete native speech and sound; user edits final placement.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 599,
+                "start": 51173640000000,
+                "duration": 2540160000000,
+                "name": "NEW HD - Anna - soft grain agreement from original sheet",
+                "comment": "User-requested tail selects. Keep complete native speech and sound; user edits final placement.",
+                "kind": "Comment",
+                "color": "Green"
+              },
+              {
+                "id": 604,
+                "start": 53713800000000,
+                "duration": 3048192000000,
+                "name": "NEW HD - Johan - raiding Margarets ships under my protection",
+                "comment": "User-requested tail selects. Keep complete native speech and sound; user edits final placement.",
+                "kind": "Comment",
+                "color": "Green"
+              }
+            ],
+            "mark_in": 0,
+            "mark_out": 15230376000000,
+            "work_area": {
+              "start": 0,
+              "duration": 15240960000000
+            },
+            "start_timecode": 0,
+            "master_volume_db": -1.8,
+            "master_effects": [],
+            "master_mixer": {
+              "mode": "Read",
+              "output": null,
+              "record_arm": false,
+              "solo_safe": false,
+              "input_map": "Stereo"
+            },
+            "submix_tracks": [],
+            "caption_tracks": []
+          }
+        },
+        "metadata": {},
+        "created": 116
+      },
+      "121": {
+        "id": 121,
+        "name": "01 asle battle",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-7de4da635c4e1d25.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 2042712000000,
+              "file_size": 112802354,
+              "kind": "Movie",
+              "name": "e03bbffe-14c1-4537-89c7-6957dfb5c7fc.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 112011487,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 121
+      },
+      "123": {
+        "id": 123,
+        "name": "03 wismar beaker",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-6b102b5703f8a350.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 2042712000000,
+              "file_size": 81901266,
+              "kind": "Movie",
+              "name": "5c49d809-98a0-410b-bfc6-b09f7b58ce35.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 81289472,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 123
+      },
+      "140": {
+        "id": 140,
+        "name": "17 klaus decision",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-86b15187803b011d.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 1534680000000,
+              "file_size": 61293567,
+              "kind": "Movie",
+              "name": "69414392-45d2-482f-875e-685a1a0c1a3d.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 80958093,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": 1090152000000,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 140
+      },
+      "158": {
+        "id": 158,
+        "name": "Then-Carry-Theirs-Take-A-118s.wav",
+        "label": "Caribbean",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-476de41ceb458725.wav"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": 24,
+                  "channels": 2,
+                  "codec": "PCM",
+                  "sample_rate": 48000
+                }
+              ],
+              "container": "WAV",
+              "duration": 29972236896000,
+              "file_size": 33982230,
+              "kind": "AudioOnly",
+              "name": "Then-Carry-Theirs-Take-A-118s.wav",
+              "start_timecode": null,
+              "video": null
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 158
+      },
+      "274": {
+        "id": 274,
+        "name": "02b albrecht keys",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-102ab28ad968c33a.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 4328856000000,
+              "file_size": 192922649,
+              "kind": "Movie",
+              "name": "aae62c41-0c1b-404f-8da8-05e73706c57f.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 90401971,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 274
+      },
+      "354": {
+        "id": 354,
+        "name": "Cavalry charge - favorite",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-567d538a2aa74755.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 2042712000000,
+              "file_size": 117655046,
+              "kind": "Movie",
+              "name": "19ae9c27-8f43-4417-b1a5-0b7ca07ee526.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 116856522,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 354
+      },
+      "356": {
+        "id": 356,
+        "name": "Ships collide and grapple - favorite",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-ef754d5294cc7936.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 5090904000000,
+              "file_size": 266877058,
+              "kind": "Movie",
+              "name": "f084d0cd-322d-4b78-88d3-b0209005c12b.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 106375402,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 356
+      },
+      "357": {
+        "id": 357,
+        "name": "Cog climbs storm wave - favorite",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-9cf1c737fc871458.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 2042712000000,
+              "file_size": 96437962,
+              "kind": "Movie",
+              "name": "53f299aa-990e-4cb7-8337-af2d9f65709a.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 95759206,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 357
+      },
+      "399": {
+        "id": 399,
+        "name": "Margaret - Swedish claim and Stockholm resolve",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-359ab866e3bef830.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 2550744000000,
+              "file_size": 94168956,
+              "kind": "Movie",
+              "name": "21e2d42c-e503-473b-a459-da27c04da359.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 74846073,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 399
+      },
+      "402": {
+        "id": 402,
+        "name": "king.png",
+        "label": "Lavender",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-07e1b2b222859ad6.png"
+              }
+            },
+            "info": {
+              "audio_streams": [],
+              "container": "Image",
+              "duration": 1270080000000,
+              "file_size": 181425,
+              "kind": "Still",
+              "name": "file-6.png",
+              "start_timecode": null,
+              "video": {
+                "bitrate": null,
+                "codec": "PNG",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Full",
+                  "transfer": "Srgb"
+                },
+                "frame_rate": {
+                  "den": 1001,
+                  "num": 30000
+                },
+                "has_alpha": false,
+                "height": 2160,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "RGB 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 402
+      },
+      "403": {
+        "id": 403,
+        "name": "narrator-card-king-20261207.wav",
+        "label": "Caribbean",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-b53ba0a25426438c.wav"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": 24,
+                  "channels": 2,
+                  "codec": "PCM",
+                  "sample_rate": 48000
+                }
+              ],
+              "container": "WAV",
+              "duration": 528353280000,
+              "file_size": 599142,
+              "kind": "AudioOnly",
+              "name": "file-36.wav",
+              "start_timecode": null,
+              "video": null
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 403
+      },
+      "404": {
+        "id": 404,
+        "name": "queen.png",
+        "label": "Lavender",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-11265cef5c1843e0.png"
+              }
+            },
+            "info": {
+              "audio_streams": [],
+              "container": "Image",
+              "duration": 1270080000000,
+              "file_size": 187820,
+              "kind": "Still",
+              "name": "file-8.png",
+              "start_timecode": null,
+              "video": {
+                "bitrate": null,
+                "codec": "PNG",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Full",
+                  "transfer": "Srgb"
+                },
+                "frame_rate": {
+                  "den": 1001,
+                  "num": 30000
+                },
+                "has_alpha": false,
+                "height": 2160,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "RGB 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 404
+      },
+      "405": {
+        "id": 405,
+        "name": "narrator-card-queen-20261207.wav",
+        "label": "Caribbean",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-8b2eeced336803a5.wav"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": 24,
+                  "channels": 2,
+                  "codec": "PCM",
+                  "sample_rate": 48000
+                }
+              ],
+              "container": "WAV",
+              "duration": 457228800000,
+              "file_size": 518502,
+              "kind": "AudioOnly",
+              "name": "file-37.wav",
+              "start_timecode": null,
+              "video": null
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 405
+      },
+      "406": {
+        "id": 406,
+        "name": "klaus.png",
+        "label": "Lavender",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-02ab56360d93128f.png"
+              }
+            },
+            "info": {
+              "audio_streams": [],
+              "container": "Image",
+              "duration": 1270080000000,
+              "file_size": 180491,
+              "kind": "Still",
+              "name": "file-10.png",
+              "start_timecode": null,
+              "video": {
+                "bitrate": null,
+                "codec": "PNG",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Full",
+                  "transfer": "Srgb"
+                },
+                "frame_rate": {
+                  "den": 1001,
+                  "num": 30000
+                },
+                "has_alpha": false,
+                "height": 2160,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "RGB 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 406
+      },
+      "407": {
+        "id": 407,
+        "name": "narrator-card-klaus-20261207.wav",
+        "label": "Caribbean",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-6a5b474567fc8f77.wav"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": 24,
+                  "channels": 2,
+                  "codec": "PCM",
+                  "sample_rate": 48000
+                }
+              ],
+              "container": "WAV",
+              "duration": 599477760000,
+              "file_size": 679782,
+              "kind": "AudioOnly",
+              "name": "file-38.wav",
+              "start_timecode": null,
+              "video": null
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 407
+      },
+      "408": {
+        "id": 408,
+        "name": "drinker.png",
+        "label": "Lavender",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-e33c734e08d09616.png"
+              }
+            },
+            "info": {
+              "audio_streams": [],
+              "container": "Image",
+              "duration": 1270080000000,
+              "file_size": 178986,
+              "kind": "Still",
+              "name": "file-12.png",
+              "start_timecode": null,
+              "video": {
+                "bitrate": null,
+                "codec": "PNG",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Full",
+                  "transfer": "Srgb"
+                },
+                "frame_rate": {
+                  "den": 1001,
+                  "num": 30000
+                },
+                "has_alpha": false,
+                "height": 2160,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "RGB 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 408
+      },
+      "409": {
+        "id": 409,
+        "name": "narrator-card-drinker-20261207.wav",
+        "label": "Caribbean",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-2ecc60ed8b8655ae.wav"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": 24,
+                  "channels": 2,
+                  "codec": "PCM",
+                  "sample_rate": 48000
+                }
+              ],
+              "container": "WAV",
+              "duration": 528353280000,
+              "file_size": 599142,
+              "kind": "AudioOnly",
+              "name": "file-39.wav",
+              "start_timecode": null,
+              "video": null
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 409
+      },
+      "511": {
+        "id": 511,
+        "name": "ALT 01 - Albrecht and Erik call for Johan",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-7886f2fa99b6c3b3.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 2042712000000,
+              "file_size": 109859854,
+              "kind": "Movie",
+              "name": "0c2a332b-ec06-46be-86ad-5aba48134055.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 109104095,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": 328104000000,
+            "mark_out": 1323000000000,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 511
+      },
+      "524": {
+        "id": 524,
+        "name": "FLASH - Five years earlier",
+        "label": "Lavender",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-04e8603cf0fca2c3.png"
+              }
+            },
+            "info": {
+              "audio_streams": [],
+              "container": "Image",
+              "duration": 1270080000000,
+              "file_size": 176016,
+              "kind": "Still",
+              "name": "file-2.png",
+              "start_timecode": null,
+              "video": {
+                "bitrate": null,
+                "codec": "PNG",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Full",
+                  "transfer": "Srgb"
+                },
+                "frame_rate": {
+                  "den": 1001,
+                  "num": 30000
+                },
+                "has_alpha": false,
+                "height": 2160,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "RGB 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 524
+      },
+      "558": {
+        "id": 558,
+        "name": "flux-67498da8-c7c1-420d-bfb9-8367a7430ae5.mp4",
+        "label": "Iris",
+        "kind": {
+          "Media": {
+            "media": {
+              "File": {
+                "path": "media/take-98c883cd3e4bedc5.mp4"
+              }
+            },
+            "info": {
+              "audio_streams": [
+                {
+                  "bits_per_sample": null,
+                  "channels": 1,
+                  "codec": "AAC",
+                  "sample_rate": 44100
+                }
+              ],
+              "container": "MPEG-4",
+              "duration": 2550744000000,
+              "file_size": 114347042,
+              "kind": "Movie",
+              "name": "d36fc1a9-56be-42a9-9e09-e1446d0afa02.mp4",
+              "start_timecode": null,
+              "video": {
+                "bitrate": 90928896,
+                "codec": "H.264 (High)",
+                "color": {
+                  "matrix": "Bt709",
+                  "primaries": "Bt709",
+                  "range": "Limited",
+                  "transfer": "Bt709"
+                },
+                "color_assumed": {
+                  "matrix": true,
+                  "primaries": true,
+                  "transfer": true
+                },
+                "frame_rate": {
+                  "den": 1,
+                  "num": 24
+                },
+                "has_alpha": false,
+                "height": 2176,
+                "par": [
+                  1,
+                  1
+                ],
+                "pixel_format": "YUV 4:2:0 8-bit",
+                "width": 3840
+              }
+            },
+            "interpret": {
+              "frame_rate": null,
+              "par": null,
+              "ignore_alpha": false,
+              "invert_alpha": false
+            },
+            "mark_in": null,
+            "mark_out": null,
+            "markers": [],
+            "offline": false,
+            "proxy": null,
+            "identity": null
+          }
+        },
+        "metadata": {},
+        "created": 558
+      }
+    },
+    "next_id": 743,
+    "notes": "New native UHD Storycraft takes; 14s crewed opening; consistent single-voice narrator and newly rendered UHD cards. Complete dialogue selected using measured word timings. FilmCraft retains transitions and track mixer. Source footage is 3840x2176 and fills the 3840x2160 sequence by center crop. Original selected cut remains unchanged."
+  },
+  "view": {
+    "open_sequences": [
+      116
+    ],
+    "active_sequence": 116,
+    "sequences": {
+      "116": {
+        "pps": 2.1488710660245878,
+        "scroll": 0.0,
+        "v_scroll": 0.0,
+        "a_scroll": 31.015625,
+        "video_track_h": 60.0,
+        "audio_track_h": 56.0
+      }
+    },
+    "playheads": {
+      "116": 0
+    }
+  }
+}
