@@ -87,11 +87,12 @@ cast sheets returned another exterior view, with ambiguous target placement
 after the hull's screen direction reversed. It remains an unselected study.
 Do not attach an unsuitable extra image merely because it was generated.
 
-Both opening videos therefore attach the five exact cast sheets and the
-selected large-cog exterior: six image references in FLUX 3.1 reference mode.
-The ship image is an ordinary reference, not a pinned first frame. A later
-matching deck can be added after review; a scene image's cast provenance never
-replaces direct sheets on the video request.
+Each opening video attaches the five exact cast sheets and one reviewed ship
+image: six image references in FLUX 3.1 reference mode. The light-wind version
+uses the large-cog exterior; the strong-wind version uses its reviewed
+shortened-sail derivative. The ship image is an ordinary reference, not a
+pinned first frame. A later matching deck can be added after review; a scene
+image's cast provenance never replaces direct sheets on the video request.
 
 ## Review before extending
 
