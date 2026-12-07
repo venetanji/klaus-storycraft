@@ -297,7 +297,7 @@
     "recovery_required": false
   },
   "mcp_adapter_source": "9dd699c716434212147cf0b8ac5659a7aba878a4",
-  "mcp_adapter_pr": "https://github.com/venetanji/storycraft/pull/26",
+  "mcp_adapter_pr": "venetanji/storycraft#26",
   "updated_local_date": "2026-12-08",
   "storm_batch": {
     "project_id": "2afe4a3f-b536-4776-b74d-a7c6099cdd39",
