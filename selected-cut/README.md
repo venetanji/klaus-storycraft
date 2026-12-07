@@ -38,6 +38,62 @@ For the linked command also place the existing `inputs/` folder in the new revie
 
 ## Regenerate a take at higher quality
 
+### Generate Through Storycraft
+
+The checked-in take catalog lists the selected shots; it does not yet attach
+their reference inputs. `storycraft_recreate.py` builds a separate generation
+project with all 21 shots, 33 typed input assets and 28 named-reference edges.
+First-frame-only recipes use the native shot anchor field. It preserves the
+authored prompts, reference aliases/order/kinds, and saved generation controls;
+it carries no selected historical outputs or jobs.
+
+Use Storycraft commit `6a40bf87ff6dc232dd7b16807cf077939bcb8abe` or a later
+reviewed build supporting typed Omni scene guides and saved
+`generation.studio_options`. In a fresh native data directory, with the
+selected-media bundle extracted:
+
+```sh
+python3 storycraft_recreate.py /tmp/Klaus-regenerate.storycraft.json \
+  --media /path/to/selected-media --workspace /path/to/new-storycraft-data
+STORYCRAFT_DATA_DIR=/path/to/new-storycraft-data storycraft \
+  --import-project /tmp/Klaus-regenerate.storycraft.json
+STORYCRAFT_DATA_DIR=/path/to/new-storycraft-data storycraft
+```
+
+The builder verifies every reference's bytes and SHA-256 before copying into
+the native workspace. It needs only `inputs/`, not all 41 editorial sources.
+Without `--media`/`--workspace`, it writes an inspectable template whose missing
+files cannot pass native preparation. It never submits a provider request.
+Recipes omitting a resolution become explicit HD, and a single keyframe is
+represented as a one-item array. Those are declared normalizations, rather
+than a claim of identical request bytes or deterministic rendered results.
+
+Use native `generation.prepare`/`generation.status` to review each shot, then
+`generation.submit` with confirmation. The external Studio MCP agent reads
+`generation.mcp_pending`, verifies exact Library bytes, and calls
+`generation.mcp_bind` with the complete local ID/hash/remote ID set. Send only
+the returned provider call, preserving its operation ID; record receipts and
+import outputs through the native lifecycle. Missing references block the
+shot. Audio remains actual `type:"audio"`, and video `type:"video"`.
+Do not substitute prompt mentions or a first frame for required appearance
+references. Keep the resulting new takes in Storycraft; conform chosen takes
+back into FilmCraft, which remains the master for titles, transitions and mix.
+
+Thor qualification on 7 December restored 32 of the 33 exact inputs and used
+the compiled native owner to prepare, queue locally and bind 20 shots to
+byte-verified Library sources. Every bound input matched its recipe after the
+two normalizations above. A real owner restart and replay retained identical
+operation IDs and calls. No provider generation was submitted by this check.
+The remaining `file-9` Margaret shot correctly blocked before preparation on
+missing `inputs/input-13.png` (26,368,130 bytes); recover that exact file from
+the selected-media bundle before claiming a complete 21-shot recreation.
+
+### Direct MCP Inspection
+
+The following historical helper constructs a standalone request. It is useful
+for inspection, but bypasses Storycraft's preparation/receipt lifecycle; use
+the native route above for the recreation workflow.
+
 1. Use the external agent’s authenticated BFL Studio MCP. Check `list_models` for the current model and input contract.
 2. Read the recipe for the desired source ID. Bind each `local:input-NN` to the matching verified file under `inputs/`. Upload through Studio MCP or reuse an exact Library match. Keep named reference types (including MP3 dialogue and video), order, and start-frame roles intact. Save a local bindings JSON such as `{"input-01":"asset:<Studio UUID>"}` with the IDs the connection returned.
 3. Prepare a request. This command prints the arguments locally:
