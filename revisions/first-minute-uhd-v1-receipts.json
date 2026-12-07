@@ -1,0 +1,51 @@
+{
+  "owner": "Thor",
+  "purpose": "Historical acceptance/recovery identities, not a new submission queue",
+  "updated": "2026-12-07",
+  "renders": [
+    {
+      "unit": "opening-anchor",
+      "operation_id": "7032a1ce-4fe0-4c93-8eec-fe28c2ef984d",
+      "request_id": "f85a7186-22b9-4d77-b42f-c743d41773fd",
+      "state": "ready",
+      "output_ids": [
+        "8c2469d9-baf2-4c4b-be9b-0b4681983837"
+      ],
+      "model": "flux-3-1-image"
+    },
+    {
+      "unit": "queen-anchor",
+      "operation_id": "d2d46073-c674-4b42-9ba1-be06e3dba2da",
+      "request_id": "c6d56285-83f1-4144-9025-0cba68f9f564",
+      "state": "ready",
+      "output_ids": [
+        "313a28ad-b662-4174-9431-704cfe9e80f2"
+      ],
+      "model": "flux-3-1-image"
+    },
+    {
+      "unit": "file-23",
+      "operation_id": "69414392-45d2-482f-875e-685a1a0c1a3d",
+      "request_id": "e3a23b32-d1ca-445e-90ff-f61ddb8cdf62",
+      "state": "accepted",
+      "output_ids": [],
+      "model": "flux-3-omni"
+    },
+    {
+      "unit": "file-25",
+      "operation_id": "aae62c41-0c1b-404f-8da8-05e73706c57f",
+      "request_id": "7f0e9cca-89c7-47fb-b334-68bfb8dedbfd",
+      "state": "accepted",
+      "output_ids": [],
+      "model": "flux-3-video"
+    },
+    {
+      "unit": "file-3",
+      "operation_id": "e03bbffe-14c1-4537-89c7-6957dfb5c7fc",
+      "request_id": "a2418db5-c749-40fc-b71d-81d191841d76",
+      "state": "accepted",
+      "output_ids": [],
+      "model": "flux-3-omni"
+    }
+  ]
+}
