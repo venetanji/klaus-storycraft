@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "status": "saved_canvas_authoring_not_rendered",
+  "date": "2026-12-07",
+  "baseline_commit": "7a91add421f2fe5542bd7765cc432c6ef3023396",
+  "canvas": {
+    "original_project_id": "11ae97d1-70eb-464d-b4ac-6ecef54c8f37",
+    "original_observed_revision": 51,
+    "audition_project_id": "d653dc7a-a29a-439a-ac35-833004cdfc9a",
+    "audition_saved_revision": 12
+  },
+  "media": {
+    "klaus-sheet": {
+      "node_id": "8c1af001-884f-884e-a635-68acd5981359",
+      "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+      "kind": "image",
+      "role": "character_sheet"
+    },
+    "anna-sheet": {
+      "node_id": "ef05d7b0-71ae-8529-993a-d8b0cc809f16",
+      "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+      "kind": "image",
+      "role": "character_sheet"
+    },
+    "gese-sheet": {
+      "node_id": "dcdbbb1e-01a3-8273-9444-6e118e03282f",
+      "asset_id": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61",
+      "kind": "image",
+      "role": "character_sheet"
+    },
+    "hinrik-sheet": {
+      "node_id": "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+      "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+      "kind": "image",
+      "role": "character_sheet"
+    },
+    "cord-sheet": {
+      "node_id": "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+      "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+      "kind": "image",
+      "role": "character_sheet"
+    },
+    "bread-deck": {
+      "node_id": "c2696f08-c678-812b-8565-a79fbd8c6da8",
+      "asset_id": "24e57b6a-0767-40f6-ad01-9375ab315c6a",
+      "kind": "image",
+      "role": "scene_reference"
+    },
+    "gese-deck": {
+      "node_id": "3c10db4c-182e-840a-8f46-b4ef84a507d7",
+      "asset_id": "20b3c7ac-705c-4b08-9fe1-bfd5b5c6d77f",
+      "kind": "image",
+      "role": "scene_reference"
+    },
+    "gese-dialogue": {
+      "node_id": "af334364-99ae-81be-8eb1-2d4abe2735a7",
+      "asset_id": "25c7183e-94fe-420c-85cd-6954dfbbd5e2",
+      "kind": "audio",
+      "role": "dialogue_guide"
+    },
+    "anna-grain": {
+      "node_id": "add723ed-e9d9-8e55-a1c1-b63a169d13e5",
+      "asset_id": "5a8cd3a5-2c83-43c8-ba63-80c489e92b3f",
+      "kind": "image",
+      "role": "scene_reference"
+    }
+  },
+  "shots": [
+    {
+      "node_id": "1e9f0315-6cba-4281-b96d-393765fa5d5e",
+      "alias": "test-hinrik-sheets",
+      "title": "Hinrik shares bread",
+      "references": [
+        "hinrik-sheet",
+        "cord-sheet",
+        "klaus-sheet",
+        "bread-deck"
+      ],
+      "camera": "Eye-level medium three-shot. Slow lateral drift; keep all three faces and the passing bread visible.",
+      "prompt": "Aboard @bread-deck's cog, @hinrik-sheet breaks coarse bread and passes half to @cord-sheet, then offers @klaus-sheet the last piece. Klaus breaks it again and gives half back. A tired grin passes between the men. Other sailors repair rigging behind them. Warm companionship, small practical actions, sea and creaking timber. No dialogue, narrator or music.",
+      "videoSettings": {
+        "model": "flux-3-omni",
+        "duration": 8,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "inputs": [
+        "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+        "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "c2696f08-c678-812b-8565-a79fbd8c6da8"
+      ]
+    },
+    {
+      "node_id": "a1903199-921e-4125-8385-c0ed1cec16cb",
+      "alias": "test-gese-sheets",
+      "title": "Gese's crew share",
+      "references": [
+        "gese-sheet",
+        "klaus-sheet",
+        "gese-deck",
+        "gese-dialogue"
+      ],
+      "camera": "Tight shot/reverse-shot on each speaker. Gentle movement with the deck; hold the speaking face through every line.",
+      "prompt": "On @gese-deck, @gese-sheet grips the wet rail. Follow @gese-dialogue exactly. She calls over the wind, \"You promised Anna her grain. What did you promise us?\" Cut to @klaus-sheet answering, \"A share!\" Back to Gese: \"Then keep us alive to spend it!\" Projected voices, physical effort, waves and rigging. Clear speaking faces; no narrator, music or captions.",
+      "videoSettings": {
+        "model": "flux-3-omni",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "inputs": [
+        "dcdbbb1e-01a3-8273-9444-6e118e03282f",
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "3c10db4c-182e-840a-8f46-b4ef84a507d7",
+        "af334364-99ae-81be-8eb1-2d4abe2735a7"
+      ]
+    },
+    {
+      "node_id": "99ccad5a-3390-4a7f-a9d5-c063717472c7",
+      "alias": "test-anna-sheets",
+      "title": "Anna's grain commission",
+      "references": [
+        "anna-sheet",
+        "klaus-sheet",
+        "anna-grain"
+      ],
+      "camera": "Intimate eye-level medium two-shot. Restrained push toward their faces, with the ledger between them.",
+      "prompt": "At @anna-grain, @anna-sheet and @klaus-sheet speak quietly over the ledger. Anna says, \"Stockholm needs this grain. Can you get it through?\" Klaus answers, \"I can.\" Anna replies, \"Then bring me the tally.\" Warm familiarity, a practical agreement between equals. Hold each speaker's face and let every line finish. Soft water and timber creaks; no narrator or music.",
+      "videoSettings": {
+        "model": "flux-3-omni",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "inputs": [
+        "ef05d7b0-71ae-8529-993a-d8b0cc809f16",
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "add723ed-e9d9-8e55-a1c1-b63a169d13e5"
+      ]
+    }
+  ],
+  "model_migration": {
+    "audition_node_id": "68891208-7eda-5cbe-b833-04855a021cc9",
+    "previous_model": "flux-3-video",
+    "model": "flux-3-omni",
+    "mode": "start",
+    "inputs": [
+      "e99b3195-8fb3-8451-a69a-a1addf698291"
+    ],
+    "preserved": [
+      "selection",
+      "prompt",
+      "camera",
+      "other_settings"
+    ],
+    "original_generators_at_observed_revision": 24,
+    "original_generators_all_omni": true
+  },
+  "limits": {
+    "no_current_test_generation_submitted": true,
+    "camera_visual_obedience": "unverified",
+    "original_selected_take_provenance": "unchanged",
+    "source_video_nodes": "retain original model provenance; no generation model inferred"
+  }
+}

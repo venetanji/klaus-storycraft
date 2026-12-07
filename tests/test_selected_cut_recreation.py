@@ -15,7 +15,7 @@ import storycraft_recreate as recreate
 class NativeRecreationTests(unittest.TestCase):
     def setUp(self):
         self.catalog = replay.load("Klaus-selected.storycraft.json")
-        self.generation = replay.load("generation.json")
+        self.generation = replay.recipes()
 
     def test_all_selected_recipes_have_exact_native_edges_and_no_historical_jobs(self):
         project = recreate.build_project(self.catalog, self.generation)["project"]
@@ -33,12 +33,26 @@ class NativeRecreationTests(unittest.TestCase):
                 self.assertEqual([(n["reference_name"], n["kind"].lower()) for n in attached],
                                  [(r["name"], r["type"]) for r in original.get("references", [])])
                 self.assertEqual(shot["description"], original["prompt"])
+                self.assertEqual(shot["camera"], self.generation["shots"][shot["unit"]]["camera"])
                 self.assertEqual(shot["generation"]["studio_options"],
                                  {k: original[k] for k in ("generation_mode", "prompt_upsampling", "generate_audio") if k in original})
                 self.assertEqual(shot["use_anchor"], "start_frame" in original or "keyframes" in original)
                 self.assertIsNone(shot["video_asset"])
                 self.assertIsNone(target["asset"])
         self.assertEqual(self.catalog, replay.load("Klaus-selected.storycraft.json"))
+
+    def test_historical_recreation_is_explicit_and_mixed_authoring_cannot_be_mislabeled(self):
+        historical = replay.recipes(historical=True)
+        with self.assertRaisesRegex(ValueError, "prompt mismatch"):
+            recreate.build_project(self.catalog, historical)
+        old = recreate.build_project(replay.project_document(historical=True), historical, historical=True)["project"]
+        new = recreate.build_project(self.catalog, self.generation)["project"]
+        self.assertNotEqual(old["id"], new["id"])
+        self.assertIn("Historical", old["name"])
+        changed = copy.deepcopy(self.generation)
+        changed["shots"]["file-1"]["camera"] = "New camera."
+        with self.assertRaisesRegex(ValueError, "camera mismatch"):
+            recreate.build_project(self.catalog, changed)
 
     def test_reference_verification_is_complete_before_workspace_materialization(self):
         with tempfile.TemporaryDirectory() as directory:

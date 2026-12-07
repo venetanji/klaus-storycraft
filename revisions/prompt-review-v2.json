@@ -1,0 +1,3469 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "status": "unrendered_reviewed_drafts_generation_paused",
+  "guide": "docs/prompt-authoring.md",
+  "base_commit": "82419709f5bc2333bda82e25a9d45b92cb6d8363",
+  "provenance": "Existing takes and submitted requests retain v1 prompts. These are future authoring drafts, not claims about rendered quality.",
+  "canvas_nodes": [
+    {
+      "project_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+      "node_id": "f2c9e610-f065-5a50-a13f-0cf6f63f9d13",
+      "alias": "opening-1",
+      "kind": "video",
+      "title": "O1 - Fog silhouette - long lens",
+      "source_prompt_sha256": "1ce4615827074ec8df57c4f5556eb75406229e7340cbf075e5013b2c1395dfcf",
+      "source_camera_sha256": "6aaad0b52c58ad74f8a492c382e773bf990148952e02e3e400bcc78b41c1e8e7",
+      "protected_fields_sha256": "00b5eb2cf80d277837a5cfa20d87c5dc8d6d0de9ee8b851005e0400722e476d2",
+      "spoken_lines": [],
+      "input_ids": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "098cdcff-7f40-5d05-acbb-7a37435038cf",
+        "6b6eec4f-7839-5f42-a869-1d27487716e8",
+        "95cdf86e-4f4f-5c5f-97d2-003c64781cfe"
+      ],
+      "reference_inputs": [
+        {
+          "id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "098cdcff-7f40-5d05-acbb-7a37435038cf",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "6b6eec4f-7839-5f42-a869-1d27487716e8",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "95cdf86e-4f4f-5c5f-97d2-003c64781cfe",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "The @cog emerges through @fog, following @target far ahead. @klaus watches from the bow while @hinrik folds canvas over his axe and @cord hides his blade. @maren holds the tiller; @gese stills a rope. They wait silently. Quiet water and timber; no music.",
+      "camera": "Long-lens sea-level track alongside the cog, the distant ship softened by fog."
+    },
+    {
+      "project_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+      "node_id": "bd347315-2dcf-5b7f-bbf1-74a1cf636526",
+      "alias": "opening-2",
+      "kind": "video",
+      "title": "O2 - Crane reveal - quiet resolve",
+      "source_prompt_sha256": "10437d88b179d5b71678f9de3866948bf9d8113f524ebb6f6387b23761ed20ce",
+      "source_camera_sha256": "d2c171a4c45e5443c5201321d439316c798574b2a92abb55f9fa83d6e2633311",
+      "protected_fields_sha256": "4c1292ec84514324e5312112367df96fa04ee10ad7b6de172bc5633b56a7fe6a",
+      "spoken_lines": [],
+      "input_ids": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "098cdcff-7f40-5d05-acbb-7a37435038cf",
+        "6b6eec4f-7839-5f42-a869-1d27487716e8",
+        "95cdf86e-4f4f-5c5f-97d2-003c64781cfe"
+      ],
+      "reference_inputs": [
+        {
+          "id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "098cdcff-7f40-5d05-acbb-7a37435038cf",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "6b6eec4f-7839-5f42-a869-1d27487716e8",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "95cdf86e-4f4f-5c5f-97d2-003c64781cfe",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@klaus watches the crew aboard @cog in @fog. @hinrik and @cord crouch over covered weapons; @maren holds the tiller and @gese stills the rigging. The @target sails far ahead. Klaus takes a breath and waits. Water and timber beneath the silence; no music.",
+      "camera": "Slow crane from grey water above the rail to reveal Klaus and the four waiting crew."
+    },
+    {
+      "project_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+      "node_id": "3bec4270-43a8-54bb-b531-c062c949cb60",
+      "alias": "opening-3",
+      "kind": "video",
+      "title": "O3 - Hidden steel - deck tracking",
+      "source_prompt_sha256": "fcb07202a7cedd3485fecd5e6b53e438b906a482745042942186211be9fc9bda",
+      "source_camera_sha256": "e3af22666e90b9e9b8281f0d4195a7b77db19620f270d5ab3216773072bac3c3",
+      "protected_fields_sha256": "05cf282cef7d2dc3dbfb4179d17292a181a6b4168814ca44e6bb19bf5079c921",
+      "spoken_lines": [],
+      "input_ids": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "098cdcff-7f40-5d05-acbb-7a37435038cf",
+        "6b6eec4f-7839-5f42-a869-1d27487716e8",
+        "95cdf86e-4f4f-5c5f-97d2-003c64781cfe"
+      ],
+      "reference_inputs": [
+        {
+          "id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "098cdcff-7f40-5d05-acbb-7a37435038cf",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "6b6eec4f-7839-5f42-a869-1d27487716e8",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "95cdf86e-4f4f-5c5f-97d2-003c64781cfe",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "Aboard @cog in @fog, @hinrik folds canvas over an axe beside @cord's hidden blade. @maren grips the tiller; @gese stills a loose rope. @klaus watches @target far ahead. Soft canvas and water; the crew waits silently, no music.",
+      "camera": "Waist-height lateral track along the concealed weapons, ending on Klaus."
+    },
+    {
+      "project_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+      "node_id": "4b228f8f-90a2-5126-bab5-37e05491e5a3",
+      "alias": "opening-4",
+      "kind": "video",
+      "title": "O4 - The withheld order - locked close-up",
+      "source_prompt_sha256": "7a9add3b042b240e1784aae308febbebac548892bc6932a427eddf470bbcd9bf",
+      "source_camera_sha256": "207f5cfa7264e3bb35ecc5d7c5ff48b026cae6a31daf59c59e58fea6a40f15af",
+      "protected_fields_sha256": "d3bdf1bfe3c88a2d2ad90eca79ef60afcc58cc8bd6eed3d26ac54629bd22a143",
+      "spoken_lines": [],
+      "input_ids": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "098cdcff-7f40-5d05-acbb-7a37435038cf",
+        "6b6eec4f-7839-5f42-a869-1d27487716e8",
+        "95cdf86e-4f4f-5c5f-97d2-003c64781cfe"
+      ],
+      "reference_inputs": [
+        {
+          "id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "098cdcff-7f40-5d05-acbb-7a37435038cf",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "6b6eec4f-7839-5f42-a869-1d27487716e8",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "95cdf86e-4f4f-5c5f-97d2-003c64781cfe",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@klaus grips @cog's bow rail in @fog. He glances back at @hinrik, @cord, @maren and @gese, then toward @target far away. His fingers tighten and he swallows. Quiet water beneath the silent wait; no music.",
+      "camera": "Locked close-up on Klaus, a level horizon behind him."
+    },
+    {
+      "project_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+      "node_id": "b02ea7d9-fbd6-5601-b052-79d076b65d7a",
+      "alias": "opening-5",
+      "kind": "video",
+      "title": "O5 - Hinrik steadies Cord - rack focus",
+      "source_prompt_sha256": "ceb538ed7daa20cf6636c53c57b521b0ddd3cdb909e8cea61be9435a22531ac0",
+      "source_camera_sha256": "5b04f78a1dd1a083cf2f9dd0a78796e63a1ba9d46375ab765f54802cf28ea68f",
+      "protected_fields_sha256": "585264ed8f80ed2feef8cc1243c2345ff94df1ff4987ac672b87e727c42d967b",
+      "spoken_lines": [],
+      "input_ids": [
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "75303d48-db10-5b76-a79c-5e3ab36092f6",
+        "098cdcff-7f40-5d05-acbb-7a37435038cf"
+      ],
+      "reference_inputs": [
+        {
+          "id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "75303d48-db10-5b76-a79c-5e3ab36092f6",
+          "kind": "image",
+          "alias": "crew",
+          "selected": "4c5d8492-c250-4eb3-81c0-d64a7b29fcaf"
+        },
+        {
+          "id": "098cdcff-7f40-5d05-acbb-7a37435038cf",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        }
+      ],
+      "prompt": "Aboard @cog in @crew's pale mist, @cord fumbles with the coat hiding his blade. @hinrik steadies his wrist. They look toward @klaus and wait. Damp wool, canvas and water beneath the silence; no music.",
+      "camera": "Close on the trembling hand, then rack focus to Hinrik and Cord. Klaus is soft behind them."
+    },
+    {
+      "project_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+      "node_id": "2e838da0-7495-5a55-b519-1c59369c0b5c",
+      "alias": "opening-6",
+      "kind": "video",
+      "title": "O6 - Heavy hull - waterline reveal",
+      "source_prompt_sha256": "56067f9aefeb3e89916a41e221d5184f62a5012d5ef5dfb36dd9e07f4ab49052",
+      "source_camera_sha256": "dd6241ebd75178aa22c84c7c8f8bbd5b2544d4af0816ea18db7ed69b0c1b50be",
+      "protected_fields_sha256": "83b876eb4065868922af7bdeb9eb6278d1f554a9c3618162b0e227a63f4bf687",
+      "spoken_lines": [],
+      "input_ids": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "098cdcff-7f40-5d05-acbb-7a37435038cf",
+        "6b6eec4f-7839-5f42-a869-1d27487716e8",
+        "95cdf86e-4f4f-5c5f-97d2-003c64781cfe"
+      ],
+      "reference_inputs": [
+        {
+          "id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "098cdcff-7f40-5d05-acbb-7a37435038cf",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "6b6eec4f-7839-5f42-a869-1d27487716e8",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "95cdf86e-4f4f-5c5f-97d2-003c64781cfe",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@cog glides through @fog behind distant @target, leaving a small bow wave. @klaus watches ahead; @hinrik and @cord crouch over covered weapons, @maren steers and @gese stills the rigging. Soft water and wood; silent crew, no music.",
+      "camera": "Low waterline track rising just above the rail to reveal the occupied deck."
+    },
+    {
+      "project_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+      "node_id": "b896e75c-926e-5fbe-8730-1f83836a54cf",
+      "alias": "opening-7",
+      "kind": "video",
+      "title": "O7 - Over Klaus shoulder - target in mist",
+      "source_prompt_sha256": "df6a376118f1aa749b17f14d0deb9af40894e6ca207795d583bee9f6af3f3695",
+      "source_camera_sha256": "30f0bce73d1d73aa933414174e1ad68f1c015c2358d4ed3fdf5028555d57a2d6",
+      "protected_fields_sha256": "e948c9744e3ab1b83d22fa7a53d78c09a72728026e7a089f6ef189059a9a4fd4",
+      "spoken_lines": [],
+      "input_ids": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "098cdcff-7f40-5d05-acbb-7a37435038cf",
+        "6b6eec4f-7839-5f42-a869-1d27487716e8",
+        "95cdf86e-4f4f-5c5f-97d2-003c64781cfe"
+      ],
+      "reference_inputs": [
+        {
+          "id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "098cdcff-7f40-5d05-acbb-7a37435038cf",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "6b6eec4f-7839-5f42-a869-1d27487716e8",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "95cdf86e-4f4f-5c5f-97d2-003c64781cfe",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@klaus studies @target across open water from @cog in @fog. Behind him, @hinrik and @cord cover their weapons while @maren steers and @gese stills a rope. They wait in silence. Water and rigging creaks; no music.",
+      "camera": "Over Klaus's shoulder toward the distant ship, slowly closing on his profile."
+    },
+    {
+      "project_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+      "node_id": "6bfd8e73-ff64-531a-8250-d1f0e4b43e23",
+      "alias": "opening-8",
+      "kind": "video",
+      "title": "O8 - Almost a signal - breath held",
+      "source_prompt_sha256": "8ccaaff4fbef8d6fb4ca137ca905b19cf56ab537e03fd16e303bacb83a347327",
+      "source_camera_sha256": "be54fe6dc7f2743261ba070ef6c7ab48ba47746f601fc185cf49671f1c18d74a",
+      "protected_fields_sha256": "2970693979849a4de48eb375f7dd99ba4893eeda2e582407664f3239e5576df5",
+      "spoken_lines": [],
+      "input_ids": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "098cdcff-7f40-5d05-acbb-7a37435038cf",
+        "6b6eec4f-7839-5f42-a869-1d27487716e8",
+        "95cdf86e-4f4f-5c5f-97d2-003c64781cfe"
+      ],
+      "reference_inputs": [
+        {
+          "id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "098cdcff-7f40-5d05-acbb-7a37435038cf",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "6b6eec4f-7839-5f42-a869-1d27487716e8",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "95cdf86e-4f4f-5c5f-97d2-003c64781cfe",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "On @cog in @fog, @hinrik, @cord, @maren and @gese watch @klaus. He starts to lift his hand toward distant @target, meets Cord's anxious eyes and lowers it again. Water laps against the hull beneath their silence; no music.",
+      "camera": "Medium view with Klaus foreground and the crew behind, a slow thirty-degree arc."
+    },
+    {
+      "project_id": "b7506fb0-c717-405d-9c53-3bcff410e9b3",
+      "node_id": "0708dd9c-6024-58b7-b83a-535dde359e85",
+      "alias": "physics-1",
+      "kind": "video",
+      "title": "P1 - Locked horizon - coherent heave",
+      "source_prompt_sha256": "ff56b20180f509ce4aee83a470ba4a0310ceb060c41938d0cb02e07aee089018",
+      "source_camera_sha256": "2f98ebb3b49dee41603de14331f5c32d52c94efbf39cb5676d407da611049196",
+      "protected_fields_sha256": "f08945a594168fc2fd9173960fdcf2842b269b87a5fec01db1f4491d51b7423f",
+      "spoken_lines": [],
+      "input_ids": [
+        "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+        "f666d373-5c86-5c22-ab23-a83fa481437d",
+        "fc92587f-ead7-5632-94c5-8d898de633a9",
+        "b8027848-4de9-51c2-a2aa-434337e20541",
+        "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+        "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+        "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+        "0e8aa837-75ca-5077-8f0f-5896463289f3"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "f666d373-5c86-5c22-ab23-a83fa481437d",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "fc92587f-ead7-5632-94c5-8d898de633a9",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "b8027848-4de9-51c2-a2aa-434337e20541",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "0e8aa837-75ca-5077-8f0f-5896463289f3",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@cog glides through @fog behind distant @target. A low swell lifts the bow, passes beneath the hull and raises the stern. @klaus, @hinrik, @cord, @maren and @gese bend their knees with the deck. Quiet waves; silent crew, no music.",
+      "camera": "Fixed sea-level wide view with a level horizon."
+    },
+    {
+      "project_id": "b7506fb0-c717-405d-9c53-3bcff410e9b3",
+      "node_id": "623f2080-f585-5ce8-870f-19a0e66004bd",
+      "alias": "physics-2",
+      "kind": "video",
+      "title": "P2 - Deck-mounted camera - horizon rolls",
+      "source_prompt_sha256": "f66c76d59a113e6e553e1ca4896a01e97b04aa5e33eb31a63b7d0a6f80678bb3",
+      "source_camera_sha256": "9a5c39c5db2c2c74986d48dfc41d8ead0ada76f34331b450e35a762d1287f635",
+      "protected_fields_sha256": "2f512c5c0fa2d0a365b3aecde6da9e49528b0df74414f594495cb99c1454db57",
+      "spoken_lines": [],
+      "input_ids": [
+        "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+        "f666d373-5c86-5c22-ab23-a83fa481437d",
+        "fc92587f-ead7-5632-94c5-8d898de633a9",
+        "b8027848-4de9-51c2-a2aa-434337e20541",
+        "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+        "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+        "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+        "0e8aa837-75ca-5077-8f0f-5896463289f3"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "f666d373-5c86-5c22-ab23-a83fa481437d",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "fc92587f-ead7-5632-94c5-8d898de633a9",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "b8027848-4de9-51c2-a2aa-434337e20541",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "0e8aa837-75ca-5077-8f0f-5896463289f3",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "Aboard @cog in @fog, @hinrik and @cord cover their weapons beside @klaus. @maren steers and @gese holds the rigging. A low swell rolls the ship; their hands grip the rail as they lean with it. @target remains distant. Gentle water; no speech or music.",
+      "camera": "Deck-mounted wide view: rail fixed in frame, horizon rolling gently behind it."
+    },
+    {
+      "project_id": "b7506fb0-c717-405d-9c53-3bcff410e9b3",
+      "node_id": "d3043f8a-7b80-5bee-b2a9-547c29c192ec",
+      "alias": "physics-3",
+      "kind": "video",
+      "title": "P3 - Broadside tracking - forward wake",
+      "source_prompt_sha256": "4c03f843dfc3822db40c3f462644f775bb319e87375d5d87f93f9f46585234d3",
+      "source_camera_sha256": "306d0c6afd92d22d6ef3da952c32f73fb64c4aa8a5a59d0aaaf5ab2c16ae7ed3",
+      "protected_fields_sha256": "c77d7326adbecc02af87e1fae161c6d8eb08b93e37c03815c7c34bf4932166b4",
+      "spoken_lines": [],
+      "input_ids": [
+        "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+        "f666d373-5c86-5c22-ab23-a83fa481437d",
+        "fc92587f-ead7-5632-94c5-8d898de633a9",
+        "b8027848-4de9-51c2-a2aa-434337e20541",
+        "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+        "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+        "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+        "0e8aa837-75ca-5077-8f0f-5896463289f3"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "f666d373-5c86-5c22-ab23-a83fa481437d",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "fc92587f-ead7-5632-94c5-8d898de633a9",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "b8027848-4de9-51c2-a2aa-434337e20541",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "0e8aa837-75ca-5077-8f0f-5896463289f3",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@cog sails steadily through @fog toward distant @target. Water streams aft along its oak hull into a narrow wake. @klaus, @hinrik, @cord, @maren and @gese wait low on deck. Quiet waves and timber; no speech or music.",
+      "camera": "Broadside track at rail height, matching the ship's forward speed."
+    },
+    {
+      "project_id": "b7506fb0-c717-405d-9c53-3bcff410e9b3",
+      "node_id": "b7ff9fbf-00aa-5dd6-8269-54c0b60916b5",
+      "alias": "physics-4",
+      "kind": "video",
+      "title": "P4 - Stern follow - loaded ship inertia",
+      "source_prompt_sha256": "90474c18823f8638a87ff7724ce363dc9c32cc3e60d4689732ff7bc4f4838e5e",
+      "source_camera_sha256": "7891ffa2070348e2651d373183cf04f280d1a97484f970176a4ce8c590aa0df4",
+      "protected_fields_sha256": "54ce32b568aa662ccddb543366561a174795262691898d8d72d0b0eec336c91f",
+      "spoken_lines": [],
+      "input_ids": [
+        "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+        "f666d373-5c86-5c22-ab23-a83fa481437d",
+        "fc92587f-ead7-5632-94c5-8d898de633a9",
+        "b8027848-4de9-51c2-a2aa-434337e20541",
+        "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+        "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+        "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+        "0e8aa837-75ca-5077-8f0f-5896463289f3"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "f666d373-5c86-5c22-ab23-a83fa481437d",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "fc92587f-ead7-5632-94c5-8d898de633a9",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "b8027848-4de9-51c2-a2aa-434337e20541",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "0e8aa837-75ca-5077-8f0f-5896463289f3",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "The loaded @cog passes over a swell in @fog. Its heavy stern settles into the water, leaving a narrow wake toward the camera. @klaus, @hinrik, @cord, @maren and @gese crouch aboard, @target far ahead. Water and timber; no speech or music.",
+      "camera": "Slow stern-follow view just above the water."
+    },
+    {
+      "project_id": "b7506fb0-c717-405d-9c53-3bcff410e9b3",
+      "node_id": "4b70d35a-c048-568d-9b0e-963a508e7714",
+      "alias": "physics-5",
+      "kind": "video",
+      "title": "P5 - Two ships - stable separation",
+      "source_prompt_sha256": "7cb3bd4e1aa1cbcc6f3f1f1fb67a39294210aba76c81136e35aca33cc0664718",
+      "source_camera_sha256": "6c9e2031a1fc8a60756c40d60a3d8b38e4a608199047c2f82e7a461fd089298f",
+      "protected_fields_sha256": "1307800accc6382404ff7c552d2b519834a4eb478272dd07d3351364ec22be94",
+      "spoken_lines": [],
+      "input_ids": [
+        "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+        "f666d373-5c86-5c22-ab23-a83fa481437d",
+        "fc92587f-ead7-5632-94c5-8d898de633a9",
+        "b8027848-4de9-51c2-a2aa-434337e20541",
+        "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+        "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+        "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+        "0e8aa837-75ca-5077-8f0f-5896463289f3"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "f666d373-5c86-5c22-ab23-a83fa481437d",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "fc92587f-ead7-5632-94c5-8d898de633a9",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "b8027848-4de9-51c2-a2aa-434337e20541",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "0e8aa837-75ca-5077-8f0f-5896463289f3",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@cog follows @target through @fog on the same heading, a broad band of open water between their wakes. @klaus, @hinrik, @cord, @maren and @gese wait silently aboard the cog. Quiet sea and rigging; no music.",
+      "camera": "High oblique track showing both hulls and the water between them."
+    },
+    {
+      "project_id": "b7506fb0-c717-405d-9c53-3bcff410e9b3",
+      "node_id": "825243b4-7daf-596d-a3ea-6037008d1611",
+      "alias": "physics-6",
+      "kind": "video",
+      "title": "P6 - One large swell - storm control",
+      "source_prompt_sha256": "bc346ff2f88255e9637f74acf6dd43352e25cc8cfcd4df215d63ae8accf8efe5",
+      "source_camera_sha256": "0a14322e2ebcbae5324de73a8eef23cb3b3e52ddf28036d3cdb4b9ca14bef8b0",
+      "protected_fields_sha256": "75f4981ac633c179994a647a6c1388501d557f2abc10576eac429719c6fc4ea7",
+      "spoken_lines": [],
+      "input_ids": [
+        "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+        "f666d373-5c86-5c22-ab23-a83fa481437d",
+        "fc92587f-ead7-5632-94c5-8d898de633a9",
+        "b8027848-4de9-51c2-a2aa-434337e20541",
+        "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+        "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+        "e8f8edde-f305-5396-ba5f-28249cb4cd37"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "f666d373-5c86-5c22-ab23-a83fa481437d",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "fc92587f-ead7-5632-94c5-8d898de633a9",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "b8027848-4de9-51c2-a2aa-434337e20541",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "e8f8edde-f305-5396-ba5f-28249cb4cd37",
+          "kind": "image",
+          "alias": "storm",
+          "selected": "7efd8584-e25d-4e34-ac95-d40d0e11a26f"
+        }
+      ],
+      "prompt": "At @storm, @maren holds @cog's tiller while @klaus, @hinrik, @cord and @gese brace. A large wave lifts the bow, rolls beneath the hull and raises the stern. The sailors lean back and then forward with the deck, gripping rails and rigging. Spray and straining timber; no speech or music.",
+      "camera": "Broadside three-quarter wide shot with a level horizon."
+    },
+    {
+      "project_id": "b7506fb0-c717-405d-9c53-3bcff410e9b3",
+      "node_id": "10a90e47-ebfd-5c4e-a35b-ab9b0476f0c8",
+      "alias": "physics-7",
+      "kind": "video",
+      "title": "P7 - Contact test - feet hands and rail",
+      "source_prompt_sha256": "9c2ffd4107bc36019c166e09f6ff9f910dad419e0d2620899dbddb6f61cf3a7e",
+      "source_camera_sha256": "a4fb95ebd620593af69c0f53c616a1e9b2e4005aa10e833a254cc8edd93fd172",
+      "protected_fields_sha256": "4892e0163dd8fe9d6e16e4a4f9cc37674f0eaa38acd8bfce24caa1287dedd2ba",
+      "spoken_lines": [],
+      "input_ids": [
+        "f666d373-5c86-5c22-ab23-a83fa481437d",
+        "fc92587f-ead7-5632-94c5-8d898de633a9",
+        "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+        "4de8268e-ea99-536e-8a67-16cf6873128b",
+        "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac"
+      ],
+      "reference_inputs": [
+        {
+          "id": "f666d373-5c86-5c22-ab23-a83fa481437d",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "fc92587f-ead7-5632-94c5-8d898de633a9",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "4de8268e-ea99-536e-8a67-16cf6873128b",
+          "kind": "image",
+          "alias": "crew",
+          "selected": "4c5d8492-c250-4eb3-81c0-d64a7b29fcaf"
+        },
+        {
+          "id": "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        }
+      ],
+      "prompt": "Aboard @cog at @crew, @hinrik and @cord tuck their weapons under canvas beside @klaus. As the deck rolls, they widen their stance and grip the rail. Water slaps the hull; canvas rustles beneath their silent wait. No music.",
+      "camera": "Close-medium lateral move with hands, boots and the rail in view."
+    },
+    {
+      "project_id": "b7506fb0-c717-405d-9c53-3bcff410e9b3",
+      "node_id": "c7c63614-7c73-5aaa-bbb8-ff59063076f9",
+      "alias": "physics-8",
+      "kind": "video",
+      "title": "P8 - Slow orbit - consistent layout",
+      "source_prompt_sha256": "c296a3dc7dfdfe7bd5817fddc1dd690b007cd02de57e18c914088f51a7f67d78",
+      "source_camera_sha256": "074c8a2d9abf847208f2d2e20fc4a5d5c18674f0ae5fd74b8115e92489e1d259",
+      "protected_fields_sha256": "8d4ff98782969b00907bbb2214dd076036a066d2fc5f63e7c982582ca71bbb7e",
+      "spoken_lines": [],
+      "input_ids": [
+        "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+        "f666d373-5c86-5c22-ab23-a83fa481437d",
+        "fc92587f-ead7-5632-94c5-8d898de633a9",
+        "b8027848-4de9-51c2-a2aa-434337e20541",
+        "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+        "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+        "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+        "0e8aa837-75ca-5077-8f0f-5896463289f3"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4194ea12-6933-54bf-96c2-5d8d753e9a23",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "f666d373-5c86-5c22-ab23-a83fa481437d",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "fc92587f-ead7-5632-94c5-8d898de633a9",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "b8027848-4de9-51c2-a2aa-434337e20541",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "eda9297c-2212-5d65-b4cb-e1c5d36f67ca",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "ff2ccb9b-560c-5a7b-9859-ede34d68f4ac",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "77e1ab3c-632f-59c5-80b0-1d532270f08c",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "0e8aa837-75ca-5077-8f0f-5896463289f3",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@cog glides through @fog toward distant @target. @klaus, @hinrik, @cord, @maren and @gese wait beside its mast and taut rigging as a low swell lifts the hull. Gentle water and timber; no speech or music.",
+      "camera": "Slow ninety-degree arc from broadside toward the bow at rail height."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "cf681c9e-ceac-53f2-85b9-0f32f598d178",
+      "alias": "voices-1",
+      "kind": "video",
+      "title": "V01 - Anna - fixed short MP3 voices",
+      "source_prompt_sha256": "5712331d7dcf87dd8c5b58a24445f52cd60a924eafcaa1752aef462b4fac2b7f",
+      "source_camera_sha256": "2691ea80bf9f08fc72df222798eeec9f60e5658b3c4719a9281812fa65dc9671",
+      "protected_fields_sha256": "83867faf2619c48e3df6a2f3d61921460fc9eedf5f8ca3651ec60e7840ba5e83",
+      "spoken_lines": [
+        "Grain for Stockholm. You deliver to the buyers I name.",
+        "I can get it there."
+      ],
+      "input_ids": [
+        "841f5ca4-b8e7-568a-b08a-11538fe748db",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "8cf7a892-81cb-58dc-b3fa-235490daad3e",
+        "37060a08-cc3d-5fbf-a2b8-d8282a5c7873"
+      ],
+      "reference_inputs": [
+        {
+          "id": "841f5ca4-b8e7-568a-b08a-11538fe748db",
+          "kind": "image",
+          "alias": "anna",
+          "selected": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "8cf7a892-81cb-58dc-b3fa-235490daad3e",
+          "kind": "image",
+          "alias": "anna-deck",
+          "selected": "5a8cd3a5-2c83-43c8-ba63-80c489e92b3f"
+        },
+        {
+          "id": "37060a08-cc3d-5fbf-a2b8-d8282a5c7873",
+          "kind": "audio",
+          "alias": "anna-short",
+          "selected": "0908e637-98a6-4e36-88ae-38b198aa3631"
+        }
+      ],
+      "prompt": "At @anna-deck, @anna asks @klaus, \"Grain for Stockholm. You deliver to the buyers I name.\" He answers, \"I can get it there.\" Warm practical confidence. Dialogue voices and timing from @anna-short. Quiet harbour; no narrator or music.",
+      "camera": "Eye-level medium two-shot, a subtle push across the ledger."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "6f0028e4-73c2-50ac-848d-03a98e98ea47",
+      "alias": "voices-2",
+      "kind": "video",
+      "title": "V02 - Anna - longer MP3 commission",
+      "source_prompt_sha256": "e68eaf903f476f143db71ae34a76a4a46b3662e5474f158b67f3788512f2c510",
+      "source_camera_sha256": "1759c4baf914de61bb71c015e2c7603b7f44b6391f38b4c64537d7df40221023",
+      "protected_fields_sha256": "155bfbd3dbfed0e7d68086333bc8f128b02d0e3234529a1bac0e4797a69a66c7",
+      "spoken_lines": [],
+      "input_ids": [
+        "841f5ca4-b8e7-568a-b08a-11538fe748db",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "8cf7a892-81cb-58dc-b3fa-235490daad3e",
+        "43dff5a3-1c09-526a-90ee-19a422e34c35"
+      ],
+      "reference_inputs": [
+        {
+          "id": "841f5ca4-b8e7-568a-b08a-11538fe748db",
+          "kind": "image",
+          "alias": "anna",
+          "selected": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "8cf7a892-81cb-58dc-b3fa-235490daad3e",
+          "kind": "image",
+          "alias": "anna-deck",
+          "selected": "5a8cd3a5-2c83-43c8-ba63-80c489e92b3f"
+        },
+        {
+          "id": "43dff5a3-1c09-526a-90ee-19a422e34c35",
+          "kind": "audio",
+          "alias": "anna-long",
+          "selected": "4b729e67-fbc8-454d-8a0f-9ed87fa52fa7"
+        }
+      ],
+      "prompt": "At @anna-deck, @anna negotiates with @klaus over the grain ledger. Her warmth gives way to a serious look as he answers. Dialogue words, voices and timing from @anna-long. Quiet water and cloth; no narrator or music.",
+      "camera": "Eye-level shot/reverse-shot, changing angle between lines."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "ca86e392-da52-5c2f-bb44-c75397071aeb",
+      "alias": "voices-3",
+      "kind": "video",
+      "title": "V03 - Anna - natural low authority",
+      "source_prompt_sha256": "57dee416b6ff05f44c0861866685804fa223fa867f4d840249afb331db30a224",
+      "source_camera_sha256": "702457a259e5a02ddddf263f7a309851b05cf92e1af54c07963130e1ffcfa44f",
+      "protected_fields_sha256": "761c0cba5d3c3726fa5c2692f0ca5ee332ce16013bdae2e3a0bd5c9d6151fbdc",
+      "spoken_lines": [
+        "Stockholm needs this grain. Can you get it through?",
+        "I can.",
+        "Then bring me the tally."
+      ],
+      "input_ids": [
+        "841f5ca4-b8e7-568a-b08a-11538fe748db",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "8cf7a892-81cb-58dc-b3fa-235490daad3e"
+      ],
+      "reference_inputs": [
+        {
+          "id": "841f5ca4-b8e7-568a-b08a-11538fe748db",
+          "kind": "image",
+          "alias": "anna",
+          "selected": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "8cf7a892-81cb-58dc-b3fa-235490daad3e",
+          "kind": "image",
+          "alias": "anna-deck",
+          "selected": "5a8cd3a5-2c83-43c8-ba63-80c489e92b3f"
+        }
+      ],
+      "prompt": "At @anna-deck, @anna asks @klaus, \"Stockholm needs this grain. Can you get it through?\" He answers, \"I can.\" She smiles: \"Then bring me the tally.\" Her voice is warm, low and assured; his a quiet rough baritone. Quiet harbour; no narrator or music.",
+      "camera": "Intimate medium two-shot, gently pushing closer across the ledger."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "dede705c-0f0f-5a11-85c8-009ebea63aa4",
+      "alias": "voices-4",
+      "kind": "video",
+      "title": "V04 - Anna - dry affection",
+      "source_prompt_sha256": "004c9613f522c81a21d7bdbaa572238dcfecacb906eed709099d380a98558f32",
+      "source_camera_sha256": "aa97c5684debc096bd9965d7e9243de4b98371e4a45cedd95b01c4a4867f4519",
+      "protected_fields_sha256": "d6cecfc72ffa2cc2f0d37d9fd49c3d4fa053c925bcbd7eef1882aef11280d70f",
+      "spoken_lines": [
+        "You promised me grain, Klaus.",
+        "And you shall have it.",
+        "Then come back to count it with me."
+      ],
+      "input_ids": [
+        "841f5ca4-b8e7-568a-b08a-11538fe748db",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "8cf7a892-81cb-58dc-b3fa-235490daad3e"
+      ],
+      "reference_inputs": [
+        {
+          "id": "841f5ca4-b8e7-568a-b08a-11538fe748db",
+          "kind": "image",
+          "alias": "anna",
+          "selected": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "8cf7a892-81cb-58dc-b3fa-235490daad3e",
+          "kind": "image",
+          "alias": "anna-deck",
+          "selected": "5a8cd3a5-2c83-43c8-ba63-80c489e92b3f"
+        }
+      ],
+      "prompt": "At @anna-deck, @anna smiles at @klaus: \"You promised me grain, Klaus.\" He answers softly, \"And you shall have it.\" She replies, \"Then come back to count it with me.\" Her low voice carries dry affection; his is a warm rough baritone. Quiet harbour; no narrator or music.",
+      "camera": "Close two-shot with a small arc around the ledger."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "0420d049-38f7-5d03-87bd-bfce846f3a56",
+      "alias": "voices-5",
+      "kind": "video",
+      "title": "V05 - Maren - true MP3 storm performance",
+      "source_prompt_sha256": "ad4764afbdaadb297bc77067e7913dc93df9aa997818e2a1761a2a50c2288206",
+      "source_camera_sha256": "0cc70582de7b1a3f4267d0956a5dbd588ec13cda80c1c7514eaf18d632d3173a",
+      "protected_fields_sha256": "954b817959f2213799f35ef4ad31d8de6125ea5720a8a8eafc59c6f18e9c5059",
+      "spoken_lines": [],
+      "input_ids": [
+        "84f85808-0f29-5810-9a78-e93080d7005b",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "0049d92c-3386-55b2-be9f-db6ff2cfd910",
+        "42f442ea-a2e9-57b5-8214-9fd7c98b6a77"
+      ],
+      "reference_inputs": [
+        {
+          "id": "84f85808-0f29-5810-9a78-e93080d7005b",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "0049d92c-3386-55b2-be9f-db6ff2cfd910",
+          "kind": "image",
+          "alias": "storm",
+          "selected": "7efd8584-e25d-4e34-ac95-d40d0e11a26f"
+        },
+        {
+          "id": "42f442ea-a2e9-57b5-8214-9fd7c98b6a77",
+          "kind": "audio",
+          "alias": "maren-guide",
+          "selected": "283b7fbd-7891-433d-830c-fe38b35862ee"
+        }
+      ],
+      "prompt": "@maren braces the tiller at @storm as @klaus leans into a gust beside her. They shout over crashing waves, drawing breath between lines. Dialogue words, voices and timing from @maren-guide. Wind and snapping rigging; no narrator or music.",
+      "camera": "Deck-height medium two-shot with both faces and the tiller visible."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "d4cb83f9-617d-5f5a-a861-b4370216ce8d",
+      "alias": "voices-6",
+      "kind": "video",
+      "title": "V06 - Maren - MP3 with multi-angle coverage",
+      "source_prompt_sha256": "e24d475849855e327024007b00f44a78c5c6a86f54ce8d0b98f291fdc93b6d30",
+      "source_camera_sha256": "85c2756c1d3de0eecc00995b02b8b917bc48383d6e9c3e1556a9f89d72116aa6",
+      "protected_fields_sha256": "844569cfbe6168450932b6b3ac6eda10c71a414a0c13fb2bff34f907f23f0c01",
+      "spoken_lines": [],
+      "input_ids": [
+        "84f85808-0f29-5810-9a78-e93080d7005b",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "0049d92c-3386-55b2-be9f-db6ff2cfd910",
+        "42f442ea-a2e9-57b5-8214-9fd7c98b6a77"
+      ],
+      "reference_inputs": [
+        {
+          "id": "84f85808-0f29-5810-9a78-e93080d7005b",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "0049d92c-3386-55b2-be9f-db6ff2cfd910",
+          "kind": "image",
+          "alias": "storm",
+          "selected": "7efd8584-e25d-4e34-ac95-d40d0e11a26f"
+        },
+        {
+          "id": "42f442ea-a2e9-57b5-8214-9fd7c98b6a77",
+          "kind": "audio",
+          "alias": "maren-guide",
+          "selected": "283b7fbd-7891-433d-830c-fe38b35862ee"
+        }
+      ],
+      "prompt": "@maren grips the tiller at @storm and shouts to @klaus. He braces against the rail to answer as wind strikes their faces. Dialogue words, voices and timing from @maren-guide. Waves and rigging surround their effort; no narrator or music.",
+      "camera": "Medium two-shot, then close reverse angles on Maren and Klaus between lines."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "a1fe7412-51b0-5f9f-b5de-b84d50986126",
+      "alias": "voices-7",
+      "kind": "video",
+      "title": "V07 - Maren - native forceful shout",
+      "source_prompt_sha256": "1989fa51c6fec11caa54bcd01298e30ec1c101bb9fc0a0defce95f0bf1039745",
+      "source_camera_sha256": "068f8b8f3208d7e59651b8847b8056d2461397ab0e86d82f8ed841ee708b06dc",
+      "protected_fields_sha256": "868b9640a10243595d6c33ad50b959c8eec11b89c14bcb715ec4083bcbd11356",
+      "spoken_lines": [
+        "The deep channel is watched! Take the shoals!",
+        "With Anna's grain?",
+        "If you want to deliver it, trust me!"
+      ],
+      "input_ids": [
+        "84f85808-0f29-5810-9a78-e93080d7005b",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "0049d92c-3386-55b2-be9f-db6ff2cfd910"
+      ],
+      "reference_inputs": [
+        {
+          "id": "84f85808-0f29-5810-9a78-e93080d7005b",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "0049d92c-3386-55b2-be9f-db6ff2cfd910",
+          "kind": "image",
+          "alias": "storm",
+          "selected": "7efd8584-e25d-4e34-ac95-d40d0e11a26f"
+        }
+      ],
+      "prompt": "At @storm, @maren grips the tiller and shouts, \"The deep channel is watched! Take the shoals!\" @klaus shouts back, \"With Anna's grain?\" She answers, \"If you want to deliver it, trust me!\" Her clear lower voice and his rough baritone strain over the waves. Breath and snapping rigging; no narrator or music.",
+      "camera": "Close-medium two-shot, moving with the deck."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "e566302b-d4f2-5793-b46b-ea1912772127",
+      "alias": "voices-8",
+      "kind": "video",
+      "title": "V08 - Gese - fixed MP3 voices",
+      "source_prompt_sha256": "3dba6fda3b9cca84a3c8d9d40c8689e95d240e3a6de7f45244edbd5ef57b259e",
+      "source_camera_sha256": "a6fb9f2467ead85e897f25f67d7282f667282a37007e9a415797f56dfeaaa1db",
+      "protected_fields_sha256": "43aad142ed527f4a6b5af6e8fce87ea72d23c3411ee7b6dc0367d6ad770f14ad",
+      "spoken_lines": [],
+      "input_ids": [
+        "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "1309ee94-877a-564b-b2de-e74dabdc628a",
+        "10f94e3d-5815-567a-8040-cfefe3644a25"
+      ],
+      "reference_inputs": [
+        {
+          "id": "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "1309ee94-877a-564b-b2de-e74dabdc628a",
+          "kind": "image",
+          "alias": "gese-deck",
+          "selected": "20b3c7ac-705c-4b08-9fe1-bfd5b5c6d77f"
+        },
+        {
+          "id": "10f94e3d-5815-567a-8040-cfefe3644a25",
+          "kind": "audio",
+          "alias": "gese-short",
+          "selected": "06ab72e8-38cc-4777-8d07-86b372f3d4f3"
+        }
+      ],
+      "prompt": "At @gese-deck, @gese grips the wet rail and challenges @klaus over the wind. He braces to answer. Dialogue words, distinct voices and pauses from @gese-short. Waves and straining timber; no narrator or music.",
+      "camera": "Eye-level shot/reverse-shot, changing angle between lines."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "b29c1253-ae53-5166-b139-96d5b4345f97",
+      "alias": "voices-9",
+      "kind": "video",
+      "title": "V09 - Gese - longer MP3 stakes",
+      "source_prompt_sha256": "e6ade907cefa34ccab31293b741f361ecf29690e3663b313eb02732c088dae6d",
+      "source_camera_sha256": "e3c533a1456fa8ce6b9bae6277a80094a043f894158d258e79418ed78065a7b9",
+      "protected_fields_sha256": "275b44a2fe8fa0af5baa37d72292fcc26641d0d14aa1c7f917bf215039e371b0",
+      "spoken_lines": [],
+      "input_ids": [
+        "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "1309ee94-877a-564b-b2de-e74dabdc628a",
+        "920df17e-3fed-5550-983f-dcf6d747bd8b"
+      ],
+      "reference_inputs": [
+        {
+          "id": "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "1309ee94-877a-564b-b2de-e74dabdc628a",
+          "kind": "image",
+          "alias": "gese-deck",
+          "selected": "20b3c7ac-705c-4b08-9fe1-bfd5b5c6d77f"
+        },
+        {
+          "id": "920df17e-3fed-5550-983f-dcf6d747bd8b",
+          "kind": "audio",
+          "alias": "gese-long",
+          "selected": "25c7183e-94fe-420c-85cd-6954dfbbd5e2"
+        }
+      ],
+      "prompt": "At @gese-deck, @gese leans into the rail and demands an answer from @klaus. He hesitates, then replies as the ship rolls beneath them. Dialogue words, voices and timing from @gese-long. Wind and waves; no narrator or music.",
+      "camera": "Slow lateral move from Gese toward Klaus, ending on his reaction."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "2f83b49b-18c8-55dd-831c-63f974ca1a6d",
+      "alias": "voices-10",
+      "kind": "video",
+      "title": "V10 - Gese - native gravel and urgency",
+      "source_prompt_sha256": "7aed952564dd90cedca703dff08f2b9bdb99ee04046689f30f4b9e94dde2c45e",
+      "source_camera_sha256": "c2a31d2243a4bc81f4a274f01e61289e11c22adffe3c8174ebadd83ec130a95e",
+      "protected_fields_sha256": "9a2263a796c702efce35476b7cbd84fa99587e6ba3c03d38d8ecaa959e08727f",
+      "spoken_lines": [
+        "You promised Anna her grain. What did you promise us?",
+        "A share!",
+        "Then keep us alive to spend it!"
+      ],
+      "input_ids": [
+        "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "1309ee94-877a-564b-b2de-e74dabdc628a"
+      ],
+      "reference_inputs": [
+        {
+          "id": "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "1309ee94-877a-564b-b2de-e74dabdc628a",
+          "kind": "image",
+          "alias": "gese-deck",
+          "selected": "20b3c7ac-705c-4b08-9fe1-bfd5b5c6d77f"
+        }
+      ],
+      "prompt": "At @gese-deck, @gese calls to @klaus, \"You promised Anna her grain. What did you promise us?\" He answers, \"A share!\" She snaps, \"Then keep us alive to spend it!\" Her forceful low contralto and his rough baritone project over the wind. They brace against the rail; no narrator or music.",
+      "camera": "Medium two-shot, then close reverse angles between lines."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "891ea435-c8ed-575b-8d39-bc84f24265d9",
+      "alias": "voices-11",
+      "kind": "video",
+      "title": "V11 - Hinrik and Cord - whispered nerves",
+      "source_prompt_sha256": "0d651dde968dff397609249c684bcdd97d57ba47e6b53150ac923ef25ef1e9ea",
+      "source_camera_sha256": "c05df03810f7d557b9ec44b6070f6dfa6a47c3eb2f7787ffd8d8edf21c84772b",
+      "protected_fields_sha256": "4d0e01ff7d348aef094e461dac05cf62a8b01b98b0dbe535234d09c22b245311",
+      "spoken_lines": [
+        "Keep it covered, lad.",
+        "My hands won't stop.",
+        "Then look at me. Breathe."
+      ],
+      "input_ids": [
+        "9bdc4a12-c516-58fc-a9c6-06fa889d9d28",
+        "cb38888a-e76f-5ca3-90b1-37de6a29241b",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "b308a56f-709d-5390-a822-ec6be4c182ee",
+        "075d3d5a-f335-59bf-bc49-90a9cb39175a"
+      ],
+      "reference_inputs": [
+        {
+          "id": "9bdc4a12-c516-58fc-a9c6-06fa889d9d28",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cb38888a-e76f-5ca3-90b1-37de6a29241b",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "b308a56f-709d-5390-a822-ec6be4c182ee",
+          "kind": "image",
+          "alias": "crew",
+          "selected": "4c5d8492-c250-4eb3-81c0-d64a7b29fcaf"
+        },
+        {
+          "id": "075d3d5a-f335-59bf-bc49-90a9cb39175a",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        }
+      ],
+      "prompt": "Aboard @cog in @crew's mist, @hinrik covers an axe and whispers to @cord, \"Keep it covered, lad.\" Cord answers, \"My hands won't stop.\" Hinrik steadies his wrist: \"Then look at me. Breathe.\" @klaus waits behind them. An older gravelly bass and anxious young tenor over quiet water; no narrator or music.",
+      "camera": "Tight two-shot of hands and faces, slowly closing on Cord's final breath."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "9078033a-99f8-5c74-bfe0-583597becfc3",
+      "alias": "voices-12",
+      "kind": "video",
+      "title": "V12 - Klaus - low command without attack",
+      "source_prompt_sha256": "f1580d0e11a0455524a1835894657322e11da4aeaaf4dc5a3ac176a5d0f32eff",
+      "source_camera_sha256": "24ff4bb5061cfa0ef55667d18c88f546ce2de193e2e35c959d27aa1167b8d83e",
+      "protected_fields_sha256": "fea643bb9b5963ea386eb6cff59f09f9b6fdcef6b6d0043794a6c40f6d99938b",
+      "spoken_lines": [
+        "Now?",
+        "Not yet."
+      ],
+      "input_ids": [
+        "9bdc4a12-c516-58fc-a9c6-06fa889d9d28",
+        "cb38888a-e76f-5ca3-90b1-37de6a29241b",
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "b308a56f-709d-5390-a822-ec6be4c182ee",
+        "075d3d5a-f335-59bf-bc49-90a9cb39175a"
+      ],
+      "reference_inputs": [
+        {
+          "id": "9bdc4a12-c516-58fc-a9c6-06fa889d9d28",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cb38888a-e76f-5ca3-90b1-37de6a29241b",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "b308a56f-709d-5390-a822-ec6be4c182ee",
+          "kind": "image",
+          "alias": "crew",
+          "selected": "4c5d8492-c250-4eb3-81c0-d64a7b29fcaf"
+        },
+        {
+          "id": "075d3d5a-f335-59bf-bc49-90a9cb39175a",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        }
+      ],
+      "prompt": "On @cog in @crew's mist, @cord whispers to @klaus, \"Now?\" Klaus answers in a low rough baritone, \"Not yet.\" @hinrik draws canvas over the weapons. They wait as water laps against the hull; no narrator or music.",
+      "camera": "Close on Cord, then on Klaus, holding the final pause."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "4544eebe-f078-5e28-be58-ab508dd1de6f",
+      "alias": "voices-13",
+      "kind": "video",
+      "title": "V13 - Narrator trial A - close rough baritone",
+      "source_prompt_sha256": "7a6a2f04125f655ca7ef660b3e5547cef03ec5c596da08c94cfa8cac17084d29",
+      "source_camera_sha256": "6393cac4592c4b7f395a91c57bf47d1e2a6bfaf021918648e9d8d3128224424a",
+      "protected_fields_sha256": "f3a47411923ccc1a18054bb0376c83b23a325c285111dcbc5ef6f75bdff667cf",
+      "spoken_lines": [
+        "Kings made war. Klaus made promises."
+      ],
+      "input_ids": [
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "9bdc4a12-c516-58fc-a9c6-06fa889d9d28",
+        "cb38888a-e76f-5ca3-90b1-37de6a29241b",
+        "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+        "84f85808-0f29-5810-9a78-e93080d7005b",
+        "075d3d5a-f335-59bf-bc49-90a9cb39175a",
+        "a53d5bf6-72b4-51d0-9c65-e05c0c43103d",
+        "08cb7206-262a-52ca-ae60-4c7d42af9f8f"
+      ],
+      "reference_inputs": [
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "9bdc4a12-c516-58fc-a9c6-06fa889d9d28",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cb38888a-e76f-5ca3-90b1-37de6a29241b",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "84f85808-0f29-5810-9a78-e93080d7005b",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "075d3d5a-f335-59bf-bc49-90a9cb39175a",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "a53d5bf6-72b4-51d0-9c65-e05c0c43103d",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "08cb7206-262a-52ca-ae60-4c7d42af9f8f",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@cog moves through @fog toward distant @target. @klaus, @hinrik, @cord, @maren and @gese wait silently. An off-screen man with a close, dry, warm rough baritone says, \"Kings made war. Klaus made promises.\" Quiet water beneath the narration; no music.",
+      "camera": "Slow rise from the waterline to reveal the silent crew."
+    },
+    {
+      "project_id": "1a7d3cd3-cfd1-4fcd-95c8-22e4d2e2055a",
+      "node_id": "28a5763a-48e0-5f05-88a1-e80aa356eb11",
+      "alias": "voices-14",
+      "kind": "video",
+      "title": "V14 - Narrator trial B - older restrained bass",
+      "source_prompt_sha256": "2705c841ea88e57886825f9ff29a355cd814608c3fb53649d2e43fa274fdde22",
+      "source_camera_sha256": "6393cac4592c4b7f395a91c57bf47d1e2a6bfaf021918648e9d8d3128224424a",
+      "protected_fields_sha256": "6db71546fa1199b985831a9a6979f0a076b37a1c886c3a8d5850cf2585385c91",
+      "spoken_lines": [
+        "Kings made war. Klaus made promises."
+      ],
+      "input_ids": [
+        "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+        "9bdc4a12-c516-58fc-a9c6-06fa889d9d28",
+        "cb38888a-e76f-5ca3-90b1-37de6a29241b",
+        "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+        "84f85808-0f29-5810-9a78-e93080d7005b",
+        "075d3d5a-f335-59bf-bc49-90a9cb39175a",
+        "a53d5bf6-72b4-51d0-9c65-e05c0c43103d",
+        "08cb7206-262a-52ca-ae60-4c7d42af9f8f"
+      ],
+      "reference_inputs": [
+        {
+          "id": "f4f3efd0-19e0-595e-918e-5da48f1e38fe",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "9bdc4a12-c516-58fc-a9c6-06fa889d9d28",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cb38888a-e76f-5ca3-90b1-37de6a29241b",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "8ec594ac-0d91-50bc-bb70-01e3d24e4f83",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "84f85808-0f29-5810-9a78-e93080d7005b",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "075d3d5a-f335-59bf-bc49-90a9cb39175a",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "a53d5bf6-72b4-51d0-9c65-e05c0c43103d",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "08cb7206-262a-52ca-ae60-4c7d42af9f8f",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "@cog moves through @fog toward distant @target. @klaus, @hinrik, @cord, @maren and @gese wait silently. An off-screen older man with a restrained low resonant bass says, \"Kings made war. Klaus made promises.\" Quiet water beneath the narration; no music.",
+      "camera": "Slow rise from the waterline to reveal the silent crew."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "dc3749ea-d0dd-56c6-9a86-36565f3d758c",
+      "alias": "guide-test-1",
+      "kind": "video",
+      "title": "G01 - Wide motion guide - Quality",
+      "source_prompt_sha256": "5d7b49d4ff42d905e6664853997cf58080ba2281d98fae94f54d32a958fcd569",
+      "source_camera_sha256": "5a292447886902f44832bc3f9660395c74fd6d045a1cae871481d41d224ac7fc",
+      "protected_fields_sha256": "474b949c93f57c35b158a8a9030ac52eb42d14c63357b064f176c77e350b003c",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "ab9724f7-e3ba-52c9-8315-a24df20326bc"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "ab9724f7-e3ba-52c9-8315-a24df20326bc",
+          "kind": "video",
+          "alias": "guide-wide",
+          "selected": "74d1a70a-6e65-45e3-8de4-e3c61974b858"
+        }
+      ],
+      "prompt": "The oak @cog glides through cold fog behind distant @target. @klaus watches ahead; @hinrik and @cord cover their weapons, @maren steers and @gese stills a rope. Boat motion from @guide-wide; the sheets establish the people and ships. Water and timber beneath the silent wait; no music.",
+      "camera": "Camera path from @guide-wide."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "1dbd7b7a-6b5a-566f-b4ba-79c697e8f78e",
+      "alias": "guide-test-2",
+      "kind": "video",
+      "title": "G02 - Wide motion guide - Fast",
+      "source_prompt_sha256": "5d7b49d4ff42d905e6664853997cf58080ba2281d98fae94f54d32a958fcd569",
+      "source_camera_sha256": "5a292447886902f44832bc3f9660395c74fd6d045a1cae871481d41d224ac7fc",
+      "protected_fields_sha256": "2b01a351309c4b92b447544eacf39048c7424ee2799430760ab65d2ee0b5efc6",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "ab9724f7-e3ba-52c9-8315-a24df20326bc"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "ab9724f7-e3ba-52c9-8315-a24df20326bc",
+          "kind": "video",
+          "alias": "guide-wide",
+          "selected": "74d1a70a-6e65-45e3-8de4-e3c61974b858"
+        }
+      ],
+      "prompt": "The oak @cog glides through cold fog behind distant @target. @klaus watches ahead; @hinrik and @cord cover their weapons, @maren steers and @gese stills a rope. Boat motion from @guide-wide; the sheets establish the people and ships. Water and timber beneath the silent wait; no music.",
+      "camera": "Camera path from @guide-wide."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "5f775a6d-020f-5e69-9b7c-44f9a43852a3",
+      "alias": "guide-test-3",
+      "kind": "video",
+      "title": "G03 - Deck camera guide - Quality",
+      "source_prompt_sha256": "1eddb4bd8733631005fa5c0aa494b8e2f9b7b9eeab0a49a67e726565564414b6",
+      "source_camera_sha256": "5a292447886902f44832bc3f9660395c74fd6d045a1cae871481d41d224ac7fc",
+      "protected_fields_sha256": "8e95005f86ddbbedc398f58c08212ac72296b4bed10e30ca2f3d664cdda45ce2",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "4f0c9afe-b167-5c7c-b654-62ff7422567b"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "4f0c9afe-b167-5c7c-b654-62ff7422567b",
+          "kind": "video",
+          "alias": "guide-deck",
+          "selected": "930d1c0e-3a61-4978-8f0a-94e252f81733"
+        }
+      ],
+      "prompt": "The oak @cog glides through cold fog behind distant @target. @klaus watches ahead; @hinrik and @cord cover their weapons, @maren steers and @gese stills a rope. Boat motion from @guide-deck; the sheets establish the people and ships. Water and timber beneath the silent wait; no music.",
+      "camera": "Camera path from @guide-deck."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "6e88e829-41f1-544c-b9d1-2effee5afefe",
+      "alias": "guide-test-4",
+      "kind": "video",
+      "title": "G04 - Waterline guide - Quality",
+      "source_prompt_sha256": "680b67d0c9b4ac6039debc28797a9bb1099fe8d2d5aa5ff9e194b95ed2254304",
+      "source_camera_sha256": "5a292447886902f44832bc3f9660395c74fd6d045a1cae871481d41d224ac7fc",
+      "protected_fields_sha256": "b92f6dd803e4be859adf2d94987cbca4918bf930051a9815c3f5e5bc8bb19231",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "27f63f94-8cac-56f6-b340-dfdfd0016cea"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "27f63f94-8cac-56f6-b340-dfdfd0016cea",
+          "kind": "video",
+          "alias": "guide-waterline",
+          "selected": "6df15e9a-986d-4575-b532-5f5c4ab71ac2"
+        }
+      ],
+      "prompt": "The oak @cog glides through cold fog behind distant @target. @klaus watches ahead; @hinrik and @cord cover their weapons, @maren steers and @gese stills a rope. Boat motion from @guide-waterline; the sheets establish the people and ships. Water and timber beneath the silent wait; no music.",
+      "camera": "Camera path from @guide-waterline."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "1216d3f9-22b4-593c-beaa-065f04575fc6",
+      "alias": "guide-test-5",
+      "kind": "video",
+      "title": "G05 - Waterline guide - Fast",
+      "source_prompt_sha256": "680b67d0c9b4ac6039debc28797a9bb1099fe8d2d5aa5ff9e194b95ed2254304",
+      "source_camera_sha256": "5a292447886902f44832bc3f9660395c74fd6d045a1cae871481d41d224ac7fc",
+      "protected_fields_sha256": "1aeb791a25ba020f05c73fe8bc74e2a3e9252d2da7ea15ef19a2cf477a9b4860",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "27f63f94-8cac-56f6-b340-dfdfd0016cea"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "27f63f94-8cac-56f6-b340-dfdfd0016cea",
+          "kind": "video",
+          "alias": "guide-waterline",
+          "selected": "6df15e9a-986d-4575-b532-5f5c4ab71ac2"
+        }
+      ],
+      "prompt": "The oak @cog glides through cold fog behind distant @target. @klaus watches ahead; @hinrik and @cord cover their weapons, @maren steers and @gese stills a rope. Boat motion from @guide-waterline; the sheets establish the people and ships. Water and timber beneath the silent wait; no music.",
+      "camera": "Camera path from @guide-waterline."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "268031b0-6ebb-58ef-b74f-7e6cda67e7a8",
+      "alias": "guide-test-6",
+      "kind": "video",
+      "title": "G06 - No motion guide - matched text control",
+      "source_prompt_sha256": "403ea54d04c8ac05667d91cdc8e1d0e5ed9d1b91e254c85f03c9d55b52040b7c",
+      "source_camera_sha256": "dbd18adcd0b42e85e2c5a646d89c37ac41a061c30aea434b26d376e3a1b4e301",
+      "protected_fields_sha256": "4fc93447ebf2fca53b8de72560d8f8f8053dbc3bf4c623cbf7659eb4c3ad784d",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "705ef74d-d7d8-5488-905f-66101a392da1"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "705ef74d-d7d8-5488-905f-66101a392da1",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "The oak @cog glides through @fog behind distant @target, a small wake streaming aft. @klaus watches ahead; @hinrik and @cord cover their weapons, @maren steers and @gese stills a rope. Water and timber beneath the silent wait; no music.",
+      "camera": "Slow wide tracking view with a level horizon."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "187d6aa7-dcb5-5c1a-898f-ff96a22bcf3b",
+      "alias": "guide-test-7",
+      "kind": "video",
+      "title": "T01 - Fresh narrator - intimate",
+      "source_prompt_sha256": "0839f9967efdcc06f2d70c8a2d878f809fe08a31ad9a1ea09f20f1d2b376b3c1",
+      "source_camera_sha256": "5f17824ee5ad235a860a1d5b69c73ac5f9b8468909eb3de7681ffb365e495595",
+      "protected_fields_sha256": "f48d5169300e9dda9526f095d68fefaf4bc425ae8e2de0f9e3100f68afe0415d",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "c9851d1b-34ff-5783-b424-e9bf724f2dc7"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "c9851d1b-34ff-5783-b424-e9bf724f2dc7",
+          "kind": "audio",
+          "alias": "narrator-intimate",
+          "selected": "4eef07af-4881-4f16-955c-03c3c1c210ea"
+        }
+      ],
+      "prompt": "@cog moves through fog behind distant @target. @klaus, @hinrik, @cord, @maren and @gese wait silently. Off-screen third-person narration uses @narrator-intimate for words, voice and timing. Quiet water beneath the narration; no music.",
+      "camera": "Slow rise from waterline to the occupied deck."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "99fb47b5-88b9-5ec7-8097-afd3a8ef78ae",
+      "alias": "guide-test-8",
+      "kind": "video",
+      "title": "T02 - Fresh narrator - resolute",
+      "source_prompt_sha256": "84e7ef51b2054e3fe82b8235e77b93f8ea2c73ba13832540e50e4bcca1edafe9",
+      "source_camera_sha256": "5f17824ee5ad235a860a1d5b69c73ac5f9b8468909eb3de7681ffb365e495595",
+      "protected_fields_sha256": "b13ced3f14778e0c6ed06cc3c5979a668fd7a3b2b730c671ee3ec96104b56f12",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "937696a5-90d0-56f2-9eef-7810c294686b"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "937696a5-90d0-56f2-9eef-7810c294686b",
+          "kind": "audio",
+          "alias": "narrator-resolute",
+          "selected": "32469b0c-6705-427c-9177-4e2255fcf8e4"
+        }
+      ],
+      "prompt": "@cog moves through fog behind distant @target. @klaus, @hinrik, @cord, @maren and @gese wait silently. Off-screen third-person narration uses @narrator-resolute for words, voice and timing. Quiet water beneath the narration; no music.",
+      "camera": "Slow rise from waterline to the occupied deck."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "19668919-eb79-5668-99c0-4b8fe360dfaf",
+      "alias": "guide-test-9",
+      "kind": "video",
+      "title": "T03 - Fresh Hinrik and Klaus - whispered guide",
+      "source_prompt_sha256": "0635420dde6823c7702d87d663f5c55d9cc376d6ea8ba0672cf6d85fd8eff8e3",
+      "source_camera_sha256": "29249cc2a66610a7f33776696a532ea28b61cd82094995ac8463006c33c1ad9f",
+      "protected_fields_sha256": "7600f87f396113e01320064821b3361ad9462b71c8cdb9a0598346326c041775",
+      "spoken_lines": [
+        "Keep it covered, lad.",
+        "They are still too far away.",
+        "Then we wait."
+      ],
+      "input_ids": [
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "bc477443-4682-56c1-8ceb-faa0178c8de6",
+        "edd02489-838d-5f5b-ae52-20b9413ccaa3"
+      ],
+      "reference_inputs": [
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "bc477443-4682-56c1-8ceb-faa0178c8de6",
+          "kind": "image",
+          "alias": "crew",
+          "selected": "4c5d8492-c250-4eb3-81c0-d64a7b29fcaf"
+        },
+        {
+          "id": "edd02489-838d-5f5b-ae52-20b9413ccaa3",
+          "kind": "audio",
+          "alias": "hinrik-klaus-whisper",
+          "selected": "b9f10ca7-0bcb-42fb-a849-7abe684acc6f"
+        }
+      ],
+      "prompt": "Aboard @cog in @crew's mist, @hinrik whispers to @klaus, \"Keep it covered, lad.\" Klaus answers, \"They are still too far away.\" Hinrik replies, \"Then we wait.\" @cord listens beside the covered weapons. Dialogue voices and timing from @hinrik-klaus-whisper. Quiet water; no narrator or music.",
+      "camera": "Close-medium three-shot with hands and faces visible."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "7c87d238-b45e-5379-91ea-fcc3f744eded",
+      "alias": "guide-test-10",
+      "kind": "video",
+      "title": "T04 - Fresh Maren and Klaus - forceful storm guide",
+      "source_prompt_sha256": "7241a6ded16c127faa21dd3ee85d6c826eef7ed3cc852425546a148d14841285",
+      "source_camera_sha256": "3952a57d98a472440c175a3018beffe950514133484ac14480e82a11808aa980",
+      "protected_fields_sha256": "ccd18fee79b38bb24ba3ccd69cfd184751a0ad55cea03f3de1f3a8d975d1a810",
+      "spoken_lines": [],
+      "input_ids": [
+        "62210474-ec93-5860-b221-e3828555da04",
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "4a59a121-c305-510c-ab46-81c051dbcd32",
+        "b5b5fd3a-8abf-59e6-a66b-e098b5efe41a"
+      ],
+      "reference_inputs": [
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "4a59a121-c305-510c-ab46-81c051dbcd32",
+          "kind": "image",
+          "alias": "storm",
+          "selected": "7efd8584-e25d-4e34-ac95-d40d0e11a26f"
+        },
+        {
+          "id": "b5b5fd3a-8abf-59e6-a66b-e098b5efe41a",
+          "kind": "audio",
+          "alias": "maren-storm-forceful",
+          "selected": "761f2b8c-645d-475a-b6ea-2156e798e2af"
+        }
+      ],
+      "prompt": "At @storm, @maren grips the tiller and shouts to @klaus. He braces beside her as a gust hits them; both draw breath between lines. Dialogue words, voices and timing from @maren-storm-forceful. Crashing waves and snapping rigging; no narrator or music.",
+      "camera": "Medium two-shot, then close reverse angles between lines."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "6740bf06-811e-58ec-9252-86177ba381be",
+      "alias": "guide-test-11",
+      "kind": "image",
+      "title": "I01 - Blockout to real fog approach",
+      "source_prompt_sha256": "727ac8c88f730f194a10d8ec1a144ea3779aa5d025f454a1ca2b486270af8fa1",
+      "source_camera_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "protected_fields_sha256": "81b7549f43969415323e54a806c1ce9df4d7f1325155d0c33805df20c0d2434b",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "c53f59a6-e220-5d95-bdf0-8a81753423d8"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "c53f59a6-e220-5d95-bdf0-8a81753423d8",
+          "kind": "image",
+          "alias": "block-wide",
+          "selected": "2a035629-5c93-405f-810a-483332437263"
+        }
+      ],
+      "prompt": "Period film still of the oak @cog in pale dawn fog, @target far ahead. @klaus watches from the bow; @hinrik and @cord crouch over covered weapons, @maren holds the tiller and @gese grips the rigging. Wet timber and muted wool. Two-ship composition and deck layout from @block-wide."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "715c7df9-4ab6-596d-b642-54a9238094ce",
+      "alias": "guide-test-12",
+      "kind": "image",
+      "title": "I02 - Blockout to real deck suspense",
+      "source_prompt_sha256": "cbb8f013c67adb7e58734330d9abc8f7a025b830d3adeefe55149d2d49f5d4d0",
+      "source_camera_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "protected_fields_sha256": "b735ea2b1bd23c0f83cf5f43160d3c04366449841a3c404b11190e3d347282bc",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "02d09651-75d1-505e-aa90-136c96f44206"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "02d09651-75d1-505e-aa90-136c96f44206",
+          "kind": "image",
+          "alias": "block-deck",
+          "selected": "24b4ae7e-cca8-4368-9033-cb4042c6eea1"
+        }
+      ],
+      "prompt": "Deck-level period film still aboard @cog in grey fog. @klaus, @hinrik and @cord crouch beside weapons concealed under canvas; @maren steers and @gese waits by the rigging. The distant @target is barely visible ahead. Framing from @block-deck."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "e8ffaa48-c9e9-5c32-b492-4960c1cc1bd9",
+      "alias": "guide-test-13",
+      "kind": "image",
+      "title": "I03 - Blockout to real waterline",
+      "source_prompt_sha256": "7fd33566e173333ac16230b4223a0cfc0f1b74cc21b3b5f23fb1d267ca412d9b",
+      "source_camera_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "protected_fields_sha256": "f6ee8256e9476660e305e7e03afa9e85b083926e301202ba323f7f022c8dfeff",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "1eba4b4e-a57f-508c-b637-334a45b51928"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "1eba4b4e-a57f-508c-b637-334a45b51928",
+          "kind": "image",
+          "alias": "block-waterline",
+          "selected": "08c1f075-929e-4338-ae02-52ce8df47966"
+        }
+      ],
+      "prompt": "Low waterline film still of @cog in dense cold fog, a small bow wave spreading from its oak hull. @klaus, @hinrik, @cord, @maren and @gese crouch behind the rail; @target is far ahead. Low composition from @block-waterline."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "7223f129-f313-51a8-986f-df6090eb8707",
+      "alias": "guide-test-14",
+      "kind": "image",
+      "title": "I04 - Men before the signal",
+      "source_prompt_sha256": "30849fe86a4a2e5b135ee28d2109099e99b83644a73fbefcd207f3739bc73e55",
+      "source_camera_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "protected_fields_sha256": "3b61497cfde604744d5306f6faf9fb06e1e660d9733e86ed313f1e38e44dedb5",
+      "spoken_lines": [],
+      "input_ids": [
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "02d09651-75d1-505e-aa90-136c96f44206"
+      ],
+      "reference_inputs": [
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "02d09651-75d1-505e-aa90-136c96f44206",
+          "kind": "image",
+          "alias": "block-deck",
+          "selected": "24b4ae7e-cca8-4368-9033-cb4042c6eea1"
+        }
+      ],
+      "prompt": "Aboard @cog, @hinrik steadies @cord's wrist over a blade concealed beneath wool. @klaus watches ahead behind them. Tight medium three-shot, pale fog, wet oak and muted clothing. Boat perspective from @block-deck; the sheets establish the three sailors."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "c04631e9-8f9b-537f-9aa2-237e8d52c478",
+      "alias": "guide-test-15",
+      "kind": "image",
+      "title": "I05 - Maren stern acting frame",
+      "source_prompt_sha256": "7ea5636182b0b3eb43157cb1b8ca98b89f58aabb306f9d3325f59a9fa9a0416b",
+      "source_camera_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "protected_fields_sha256": "fa3b540b88e4310e691479f8fb0eb1a6e917130417b221d4a30cb935247f09a8",
+      "spoken_lines": [],
+      "input_ids": [
+        "62210474-ec93-5860-b221-e3828555da04",
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "4a59a121-c305-510c-ab46-81c051dbcd32",
+        "02d09651-75d1-505e-aa90-136c96f44206"
+      ],
+      "reference_inputs": [
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "4a59a121-c305-510c-ab46-81c051dbcd32",
+          "kind": "image",
+          "alias": "storm",
+          "selected": "7efd8584-e25d-4e34-ac95-d40d0e11a26f"
+        },
+        {
+          "id": "02d09651-75d1-505e-aa90-136c96f44206",
+          "kind": "image",
+          "alias": "block-deck",
+          "selected": "24b4ae7e-cca8-4368-9033-cb4042c6eea1"
+        }
+      ],
+      "prompt": "@maren grips @cog's stern tiller at @storm. @klaus braces beside her, both mid-shout with wind striking their faces. Dark waves and spray behind them. Medium two-shot; deck perspective from @block-deck, character appearance from the sheets."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "4c688cfb-d121-5ec7-943a-eb25e13cd941",
+      "alias": "guide-test-16",
+      "kind": "image",
+      "title": "I06 - Anna commission new framing",
+      "source_prompt_sha256": "dab25b70091fe367ea07c0bbb4be5fd545c1bb85f3593ff0dea58cf82486cc3e",
+      "source_camera_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "protected_fields_sha256": "2d3cef2326db5401eced2ad187a711bb0cda1a3be36e879c5a9d8b53cde51fab",
+      "spoken_lines": [],
+      "input_ids": [
+        "5855dde7-6b9d-5d4a-999f-847817794ab5",
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "0f6302c7-2b88-5f4c-9250-aa8484bd41c7"
+      ],
+      "reference_inputs": [
+        {
+          "id": "5855dde7-6b9d-5d4a-999f-847817794ab5",
+          "kind": "image",
+          "alias": "anna",
+          "selected": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "0f6302c7-2b88-5f4c-9250-aa8484bd41c7",
+          "kind": "image",
+          "alias": "anna-deck",
+          "selected": "5a8cd3a5-2c83-43c8-ba63-80c489e92b3f"
+        }
+      ],
+      "prompt": "At the grain ledger in @anna-deck, @anna rests a hand beside the tally and meets @klaus's eyes. Intimate eye-level two-shot, ledger between them, soft harbour light and worn late-medieval wool."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "f9b63b64-1b8e-5faa-82d7-2be991557bbb",
+      "alias": "photo-cog-1",
+      "kind": "image",
+      "title": "I07 - Photo-led deep cog hull",
+      "source_prompt_sha256": "d57d0a0b2364f044abfbb13142e4a379b8013064f82c25808a512e59b0f35e92",
+      "source_camera_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "protected_fields_sha256": "f361eac516dbc9461ecf8e1deded816c9f57e3053c0507a69fc794b8c3d5819f",
+      "spoken_lines": [],
+      "input_ids": [
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "705ef74d-d7d8-5488-905f-66101a392da1"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "705ef74d-d7d8-5488-905f-66101a392da1",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "Low three-quarter film still of the high-sided oak cog from image 1, the ship from image 2 far ahead. Klaus from image 3 watches the fog; Hinrik from image 4 covers an axe beside Cord from image 5. Maren from image 6 steers and Gese from image 7 grips a rope. Cold mist and light from image 8. The laden hull sits deep in the water."
+    },
+    {
+      "project_id": "239e79fb-9e36-4442-927b-3ebe5f462d1a",
+      "node_id": "1e65e16e-bc3a-5b67-add2-4ba464fb17aa",
+      "alias": "photo-cog-2",
+      "kind": "image",
+      "title": "I08 - Photo-led deck depth and concealment",
+      "source_prompt_sha256": "768e5db6aa30ade6b8925352b13a64902873b1e289937688b91a351122beea35",
+      "source_camera_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "protected_fields_sha256": "8d9a5b2932f9f9dbb6741a7220bcbc84d42740192e70139781ccd4e48c8d0d88",
+      "spoken_lines": [],
+      "input_ids": [
+        "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+        "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+        "de168502-0dda-560e-95da-8238c319db9a",
+        "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+        "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+        "62210474-ec93-5860-b221-e3828555da04",
+        "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+        "705ef74d-d7d8-5488-905f-66101a392da1"
+      ],
+      "reference_inputs": [
+        {
+          "id": "4d6c84c9-4999-54e8-af2f-2c3e536b2849",
+          "kind": "image",
+          "alias": "cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "62b4ebe3-e01d-5707-927c-2213c6a75d16",
+          "kind": "image",
+          "alias": "target",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "de168502-0dda-560e-95da-8238c319db9a",
+          "kind": "image",
+          "alias": "klaus",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "605be69f-4eb6-51a6-97fd-d8c5c8b7d68f",
+          "kind": "image",
+          "alias": "hinrik",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "cd1dbaf0-85da-5cf6-a0f5-0c107f64f019",
+          "kind": "image",
+          "alias": "cord",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "62210474-ec93-5860-b221-e3828555da04",
+          "kind": "image",
+          "alias": "maren",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "57afaeb8-408f-57cf-b150-16d7e329fbdb",
+          "kind": "image",
+          "alias": "gese",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "705ef74d-d7d8-5488-905f-66101a392da1",
+          "kind": "image",
+          "alias": "fog",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "Oblique deck-level film still aboard the high-sided oak cog from image 1. Klaus from image 3 watches the distant ship from image 2. Hinrik from image 4 folds canvas over an axe beside Cord from image 5; Maren from image 6 holds the tiller and Gese from image 7 stills a rope. Cold fog and light from image 8. Cargo lashed below the rail."
+    },
+    {
+      "project_id": "d653dc7a-a29a-439a-ac35-833004cdfc9a",
+      "node_id": "1e9f0315-6cba-4281-b96d-393765fa5d5e",
+      "alias": "test-hinrik-sheets",
+      "kind": "video",
+      "title": "TEST A - Hinrik shares bread - three character sheets",
+      "source_prompt_sha256": "950cf0fc54f6d10101ca0d6eeb80690ded7da27a9bce5b9f202e5d8e80099447",
+      "source_camera_sha256": "47cce03a181c7fb636cf35e7e4932b4c3d50b7a84b2659c4345b6c4a64435781",
+      "protected_fields_sha256": "727fddfc80e336cc3a5b37a3b676599754d4bdb909ec666786ee60fcfb8b20b5",
+      "spoken_lines": [],
+      "input_ids": [
+        "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+        "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "c2696f08-c678-812b-8565-a79fbd8c6da8"
+      ],
+      "reference_inputs": [
+        {
+          "id": "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+          "kind": "sheet",
+          "alias": "hinrik-sheet",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+          "kind": "sheet",
+          "alias": "cord-sheet",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "8c1af001-884f-884e-a635-68acd5981359",
+          "kind": "sheet",
+          "alias": "klaus-sheet",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "c2696f08-c678-812b-8565-a79fbd8c6da8",
+          "kind": "image",
+          "alias": "bread-deck",
+          "selected": "24e57b6a-0767-40f6-ad01-9375ab315c6a"
+        }
+      ],
+      "prompt": "At @bread-deck's rail, @hinrik-sheet breaks coarse bread and passes half to @cord-sheet. He offers the last piece to @klaus-sheet, who breaks it again and gives half back. They share a tired grin as sailors mend rigging behind them. Sea and timber; no speech or music.",
+      "camera": "Eye-level medium three-shot, slowly drifting alongside the passing bread."
+    },
+    {
+      "project_id": "d653dc7a-a29a-439a-ac35-833004cdfc9a",
+      "node_id": "a1903199-921e-4125-8385-c0ed1cec16cb",
+      "alias": "test-gese-sheets",
+      "kind": "video",
+      "title": "TEST B - Gese's crew share - sheets and audio",
+      "source_prompt_sha256": "824f9d561d8fb89c998427a50e578d5829277517562994f3847144e8d69f7786",
+      "source_camera_sha256": "7a19e8de7b6255e3e9fedd40d39140d520df1031b332f63911e71356fbc79746",
+      "protected_fields_sha256": "8ae8e23837f239add5e1e5244c245c288f3d00a5a155c25a453f5553cff33024",
+      "spoken_lines": [
+        "You promised Anna her grain. What did you promise us?",
+        "A share!",
+        "Then keep us alive to spend it!"
+      ],
+      "input_ids": [
+        "dcdbbb1e-01a3-8273-9444-6e118e03282f",
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "3c10db4c-182e-840a-8f46-b4ef84a507d7",
+        "af334364-99ae-81be-8eb1-2d4abe2735a7"
+      ],
+      "reference_inputs": [
+        {
+          "id": "dcdbbb1e-01a3-8273-9444-6e118e03282f",
+          "kind": "sheet",
+          "alias": "gese-sheet",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "8c1af001-884f-884e-a635-68acd5981359",
+          "kind": "sheet",
+          "alias": "klaus-sheet",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "3c10db4c-182e-840a-8f46-b4ef84a507d7",
+          "kind": "image",
+          "alias": "gese-deck",
+          "selected": "aa1a491b-4bf9-442d-b1ea-1cb0b064a96a"
+        },
+        {
+          "id": "af334364-99ae-81be-8eb1-2d4abe2735a7",
+          "kind": "audio",
+          "alias": "gese-dialogue",
+          "selected": "25c7183e-94fe-420c-85cd-6954dfbbd5e2"
+        }
+      ],
+      "prompt": "At @gese-deck, @gese-sheet braces against the wet rail and calls to @klaus-sheet, \"You promised Anna her grain. What did you promise us?\" He answers, \"A share!\" She snaps, \"Then keep us alive to spend it!\" Dialogue voices and timing from @gese-dialogue. Wind, waves and rigging; no narrator or music.",
+      "camera": "Chest-up shot/reverse-shot, changing angle between lines."
+    },
+    {
+      "project_id": "d653dc7a-a29a-439a-ac35-833004cdfc9a",
+      "node_id": "99ccad5a-3390-4a7f-a9d5-c063717472c7",
+      "alias": "test-anna-sheets",
+      "kind": "video",
+      "title": "TEST C - Anna's grain commission - two character sheets",
+      "source_prompt_sha256": "6f43537092b6f592ccc859e3226a0ab3905921e8f36e6cfa0cac7a210c746a08",
+      "source_camera_sha256": "03dfa059c08eb89f840cee3835d31c8fcee254fec216ecb1be9823f7e21addf8",
+      "protected_fields_sha256": "71257008a187e415c485f556523382e3b90dfb02f44b468b3c33b7d2741122f7",
+      "spoken_lines": [
+        "Stockholm needs this grain. Can you get it through?",
+        "I can.",
+        "Then bring me the tally."
+      ],
+      "input_ids": [
+        "ef05d7b0-71ae-8529-993a-d8b0cc809f16",
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "add723ed-e9d9-8e55-a1c1-b63a169d13e5"
+      ],
+      "reference_inputs": [
+        {
+          "id": "ef05d7b0-71ae-8529-993a-d8b0cc809f16",
+          "kind": "sheet",
+          "alias": "anna-sheet",
+          "selected": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "id": "8c1af001-884f-884e-a635-68acd5981359",
+          "kind": "sheet",
+          "alias": "klaus-sheet",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "add723ed-e9d9-8e55-a1c1-b63a169d13e5",
+          "kind": "image",
+          "alias": "anna-grain",
+          "selected": "5a8cd3a5-2c83-43c8-ba63-80c489e92b3f"
+        }
+      ],
+      "prompt": "At @anna-grain, @anna-sheet asks @klaus-sheet warmly, \"Stockholm needs this grain. Can you get it through?\" He answers, \"I can.\" She smiles: \"Then bring me the tally.\" Quiet harbour water and timber beneath their conversation; no narrator or music.",
+      "camera": "Intimate eye-level two-shot, slowly closing across the ledger."
+    },
+    {
+      "project_id": "d653dc7a-a29a-439a-ac35-833004cdfc9a",
+      "node_id": "73561ad8-4c8b-4235-a3cb-af6a60934e11",
+      "alias": "thor-opening-wide",
+      "kind": "video",
+      "title": "OPEN A - Silent crew and hidden steel",
+      "source_prompt_sha256": "d6d2dd5f241e50b1885eef825dcdf7b747beb94f33f43df3af6f0da35cb6b82b",
+      "source_camera_sha256": "850c8ed00eaf0aff0794db31befa1613a76ec9adc26829d89644f196c79f8642",
+      "protected_fields_sha256": "2282b01fd21c5dda6808bd1ee3bbc3fbf65cdd928cd75e4ec2b9848d575fffcb",
+      "spoken_lines": [],
+      "input_ids": [
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+        "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+        "dcdbbb1e-01a3-8273-9444-6e118e03282f",
+        "2ae83a47-8418-5ccf-8fc2-77d538af628d",
+        "7cabdb60-7225-8d91-9ba6-402949700c5d",
+        "ba7f4e78-f6f1-834d-9e53-6ba8bfbf0b07",
+        "fe42ebe9-6afd-40be-9626-cc9720cbbb8f"
+      ],
+      "reference_inputs": [
+        {
+          "id": "8c1af001-884f-884e-a635-68acd5981359",
+          "kind": "sheet",
+          "alias": "klaus-sheet",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+          "kind": "sheet",
+          "alias": "hinrik-sheet",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+          "kind": "sheet",
+          "alias": "cord-sheet",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "dcdbbb1e-01a3-8273-9444-6e118e03282f",
+          "kind": "sheet",
+          "alias": "gese-sheet",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "2ae83a47-8418-5ccf-8fc2-77d538af628d",
+          "kind": "sheet",
+          "alias": "maren-expressions",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "7cabdb60-7225-8d91-9ba6-402949700c5d",
+          "kind": "image",
+          "alias": "merchant-cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "ba7f4e78-f6f1-834d-9e53-6ba8bfbf0b07",
+          "kind": "image",
+          "alias": "danish-coaster",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        },
+        {
+          "id": "fe42ebe9-6afd-40be-9626-cc9720cbbb8f",
+          "kind": "image",
+          "alias": "fog-deck",
+          "selected": "cc76f8ea-daa6-499c-88ae-b431842c667b"
+        }
+      ],
+      "prompt": "In @fog-deck's cold mist, @merchant-cog follows @danish-coaster far ahead. @klaus-sheet watches while @hinrik-sheet covers his axe and @cord-sheet hides a blade. @maren-expressions steers and @gese-sheet stills a rope. Soft water and timber beneath their silent wait; no music.",
+      "camera": "Slow deck-level track past the covered weapons, ending on Klaus."
+    },
+    {
+      "project_id": "d653dc7a-a29a-439a-ac35-833004cdfc9a",
+      "node_id": "36b0858f-6dcc-45eb-bd18-d878a3830fa7",
+      "alias": "thor-opening-crew",
+      "kind": "video",
+      "title": "OPEN B - Hinrik steadies Cord",
+      "source_prompt_sha256": "af302d90cfc9697d06ef35ff8c7b3cd29ff210183183d45e77f1e9220bf3a282",
+      "source_camera_sha256": "db7d739c0c48c0589e6245fce9967bc310c22796be6e26490523a3e8be90625d",
+      "protected_fields_sha256": "dd87b351cae2033038071e8014aef37c5483488c6e13d00d96c925b9dd7ff4ba",
+      "spoken_lines": [],
+      "input_ids": [
+        "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+        "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "7cabdb60-7225-8d91-9ba6-402949700c5d",
+        "bf5501cb-e9d2-41c8-9258-0b95574af8a9"
+      ],
+      "reference_inputs": [
+        {
+          "id": "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+          "kind": "sheet",
+          "alias": "hinrik-sheet",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+          "kind": "sheet",
+          "alias": "cord-sheet",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "8c1af001-884f-884e-a635-68acd5981359",
+          "kind": "sheet",
+          "alias": "klaus-sheet",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "7cabdb60-7225-8d91-9ba6-402949700c5d",
+          "kind": "image",
+          "alias": "merchant-cog",
+          "selected": "cddf49a4-bdc1-43f0-b805-5c739199e5cf"
+        },
+        {
+          "id": "bf5501cb-e9d2-41c8-9258-0b95574af8a9",
+          "kind": "image",
+          "alias": "fog-crew",
+          "selected": "4c5d8492-c250-4eb3-81c0-d64a7b29fcaf"
+        }
+      ],
+      "prompt": "Aboard @merchant-cog in @fog-crew's mist, @hinrik-sheet folds canvas over a hatchet. @cord-sheet fumbles with the coat hiding his blade; Hinrik steadies his wrist. They look to @klaus-sheet and wait. Water, canvas and held breath; no speech or music.",
+      "camera": "Close on their hands, then Hinrik and Cord's faces, moving gently with the deck."
+    },
+    {
+      "project_id": "d653dc7a-a29a-439a-ac35-833004cdfc9a",
+      "node_id": "4ff4eb15-0e04-4e27-9a03-a7b80842c8d0",
+      "alias": "thor-opening-decision",
+      "kind": "video",
+      "title": "OPEN C - Klaus withholds the signal",
+      "source_prompt_sha256": "fc569ee35e737faa65cb6cd219b384c5303557f76e33a60f0e20ecbac89d5059",
+      "source_camera_sha256": "1a415a027d52ac93ed7980a7ff10e76d77d391fb48af7b931c766d19815a0ec1",
+      "protected_fields_sha256": "fe2b09ccc598514cf2a881fe046769947bf7dd3de65deb67494cfadfdad61ed4",
+      "spoken_lines": [],
+      "input_ids": [
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+        "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+        "dcdbbb1e-01a3-8273-9444-6e118e03282f",
+        "2ae83a47-8418-5ccf-8fc2-77d538af628d",
+        "7ac3abd3-f6b0-8c05-8ac1-0d338197d7ca",
+        "fa6eddc5-d43d-4fca-af85-71cf8c6b9c87",
+        "ba7f4e78-f6f1-834d-9e53-6ba8bfbf0b07"
+      ],
+      "reference_inputs": [
+        {
+          "id": "8c1af001-884f-884e-a635-68acd5981359",
+          "kind": "sheet",
+          "alias": "klaus-sheet",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "b337a08b-af7e-83d2-8b98-52f2a28ff742",
+          "kind": "sheet",
+          "alias": "hinrik-sheet",
+          "selected": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "id": "791ed85d-4898-89ae-a5bb-d5c7f85b52aa",
+          "kind": "sheet",
+          "alias": "cord-sheet",
+          "selected": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "id": "dcdbbb1e-01a3-8273-9444-6e118e03282f",
+          "kind": "sheet",
+          "alias": "gese-sheet",
+          "selected": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "id": "2ae83a47-8418-5ccf-8fc2-77d538af628d",
+          "kind": "sheet",
+          "alias": "maren-expressions",
+          "selected": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "id": "7ac3abd3-f6b0-8c05-8ac1-0d338197d7ca",
+          "kind": "image",
+          "alias": "klaus-rail",
+          "selected": "c8f999cd-705a-4b59-ab3d-3536068888d0"
+        },
+        {
+          "id": "fa6eddc5-d43d-4fca-af85-71cf8c6b9c87",
+          "kind": "image",
+          "alias": "fog-decision",
+          "selected": "70c749bd-4a0c-4d67-965e-43e56517ab34"
+        },
+        {
+          "id": "ba7f4e78-f6f1-834d-9e53-6ba8bfbf0b07",
+          "kind": "image",
+          "alias": "danish-coaster",
+          "selected": "e85a3ee1-31cf-4522-96de-174909431d0f"
+        }
+      ],
+      "prompt": "In @fog-decision's pale mist, @klaus-sheet looks back at @hinrik-sheet and @cord-sheet covering their weapons. @maren-expressions waits at the tiller and @gese-sheet holds a rope. Klaus turns toward distant @danish-coaster and tightens his grip on the rail. Quiet water and breath; no speech or music. Close framing from @klaus-rail.",
+      "camera": "Very slow push toward Klaus's eyes."
+    },
+    {
+      "project_id": "d653dc7a-a29a-439a-ac35-833004cdfc9a",
+      "node_id": "796c23ed-e2b8-4d87-9a3b-28f40d17e79a",
+      "alias": "thor-anna-reference",
+      "kind": "video",
+      "title": "REF TEST - Anna grain commission, sheets plus scene",
+      "source_prompt_sha256": "9e15d89238c1b114ebf56435ce6a38f16bb37cc6edeaf7bd41d473b51cea5c29",
+      "source_camera_sha256": "44d860c859c85b3a61b58e1dceee87b4960f98e7cca1147c59a3205a9fd31e71",
+      "protected_fields_sha256": "a3d661712278aa10abe235f8d9095121d76305f04d7c2027f7f748bc288bcce0",
+      "spoken_lines": [
+        "Stockholm needs this grain. Can you get it through?",
+        "I can.",
+        "Then bring me the tally."
+      ],
+      "input_ids": [
+        "ef05d7b0-71ae-8529-993a-d8b0cc809f16",
+        "8c1af001-884f-884e-a635-68acd5981359",
+        "add723ed-e9d9-8e55-a1c1-b63a169d13e5"
+      ],
+      "reference_inputs": [
+        {
+          "id": "ef05d7b0-71ae-8529-993a-d8b0cc809f16",
+          "kind": "sheet",
+          "alias": "anna-sheet",
+          "selected": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "id": "8c1af001-884f-884e-a635-68acd5981359",
+          "kind": "sheet",
+          "alias": "klaus-sheet",
+          "selected": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "id": "add723ed-e9d9-8e55-a1c1-b63a169d13e5",
+          "kind": "image",
+          "alias": "anna-grain",
+          "selected": "5a8cd3a5-2c83-43c8-ba63-80c489e92b3f"
+        }
+      ],
+      "prompt": "At @anna-grain, @anna-sheet rests a hand beside the ledger and asks @klaus-sheet warmly, \"Stockholm needs this grain. Can you get it through?\" He answers, \"I can.\" She smiles: \"Then bring me the tally.\" She closes the ledger. Quiet water and cloth; no narrator or music.",
+      "camera": "Eye-level medium two-shot, gently closing across the ledger."
+    }
+  ],
+  "native_project_id": "8afe5e35-e72c-4012-84c9-208878fb070d",
+  "native_shots": [
+    {
+      "shot_id": "f3b08c11-f14b-40a5-8c69-5ba02fdc3a67",
+      "title": "Silent approach - familiar crew in fog / 4K anchor",
+      "source_fields_sha256": "10c25f996bf63e222b0c39f77d20316cfee7b63c7cee308ab33bb0ccfe3dcb0a",
+      "fields": {
+        "anchor_prompt": "Aboard @cog in pale dawn fog, @klaus watches the distant @coaster. @hinrik and @cord crouch over covered weapons; @maren holds the tiller and @gese grips the rigging. Cold light, damp wool and wet oak. Wide film still across the occupied deck."
+      }
+    },
+    {
+      "shot_id": "4fac1ad1-b8d7-46d6-a2d8-8b666213a1ec",
+      "title": "Silent approach - familiar crew in fog",
+      "source_fields_sha256": "a946678b30d35821a5834b22be19c2913bccdec5e97ce7280e5d5f78f5390135",
+      "fields": {
+        "anchor_prompt": "Aboard @cog in @openingscene's pale fog, @hinrik and @cord cover their weapons while @maren steers and @gese stills a rope. @klaus looks from his crew toward distant @coaster, tightens his grip and waits. Gentle water, timber and breath beneath the silence; no music.",
+        "description": "Aboard @cog in @openingscene's pale fog, @hinrik and @cord cover their weapons while @maren steers and @gese stills a rope. @klaus looks from his crew toward distant @coaster, tightens his grip and waits. Gentle water, timber and breath beneath the silence; no music.",
+        "prompt": "Aboard @cog in @openingscene's pale fog, @hinrik and @cord cover their weapons while @maren steers and @gese stills a rope. @klaus looks from his crew toward distant @coaster, tightens his grip and waits. Gentle water, timber and breath beneath the silence; no music.",
+        "camera": "Slow deck-level track along the crew, ending on Klaus at the bow."
+      }
+    },
+    {
+      "shot_id": "4ec9240b-bad2-410e-8234-bddd9391ea8b",
+      "title": "Hinrik and Cord - before the signal / 4K anchor",
+      "source_fields_sha256": "b824a24d8490edd4a21bf806fe31d42488fe379362b60a34d287b65654ea4b3a",
+      "fields": {
+        "anchor_prompt": "Aboard @cog in cold dawn fog, @hinrik folds canvas over an axe. @cord crouches beside him, tucking a sheathed blade beneath his coat. @klaus watches ahead behind them. Close-medium film still, hands low at the rail, damp wool and anxious eyes."
+      }
+    },
+    {
+      "shot_id": "ab8074d2-3cb8-46a7-a9b5-11295ccdfd68",
+      "title": "Hinrik and Cord - before the signal",
+      "source_fields_sha256": "34763f833b1780dc9142a56d2d42f5cc998abc483c947be72ecb7916caa678be",
+      "fields": {
+        "anchor_prompt": "Aboard @cog in @crewscene's pale fog, @hinrik covers his axe. @cord's hand trembles around his concealed blade; Hinrik steadies his wrist. Cord finishes and looks toward @klaus. Soft canvas, breath and water beneath their silent wait; no music.",
+        "description": "Aboard @cog in @crewscene's pale fog, @hinrik covers his axe. @cord's hand trembles around his concealed blade; Hinrik steadies his wrist. Cord finishes and looks toward @klaus. Soft canvas, breath and water beneath their silent wait; no music.",
+        "prompt": "Aboard @cog in @crewscene's pale fog, @hinrik covers his axe. @cord's hand trembles around his concealed blade; Hinrik steadies his wrist. Cord finishes and looks toward @klaus. Soft canvas, breath and water beneath their silent wait; no music.",
+        "camera": "Close-medium view of Hinrik and Cord, moving gently with the deck."
+      }
+    },
+    {
+      "shot_id": "bc36acac-546f-4ed6-8713-b5b307f988f3",
+      "title": "Klaus - the choice before the order / 4K anchor",
+      "source_fields_sha256": "5a69f8ccc64fbb7fd542d3f6ef98b62532f96c7f5188caee42f89779ad1b21f4",
+      "fields": {
+        "anchor_prompt": "Close film portrait of @klaus at @cog's bow, his hand open on the rail. He looks back toward @maren at the tiller and @gese beside the covered weapons. Damp auburn hair, cold fog and pale water."
+      }
+    },
+    {
+      "shot_id": "cb5b78f7-05b7-4fc7-b811-18ef1b8ac565",
+      "title": "Klaus - the choice before the order",
+      "source_fields_sha256": "5b224a85006355b01b1c28d71f988f8ca57e70507129b29e5c6a27ae71af65e3",
+      "fields": {
+        "anchor_prompt": "At @cog's bow in @decisionscene's fog, @klaus glances back at @maren and @gese, then into the mist. His fingers tighten on the rail; he swallows and waits with his mouth closed. Soft water and rope creaks; no speech or music.",
+        "description": "At @cog's bow in @decisionscene's fog, @klaus glances back at @maren and @gese, then into the mist. His fingers tighten on the rail; he swallows and waits with his mouth closed. Soft water and rope creaks; no speech or music.",
+        "prompt": "At @cog's bow in @decisionscene's fog, @klaus glances back at @maren and @gese, then into the mist. His fingers tighten on the rail; he swallows and waits with his mouth closed. Soft water and rope creaks; no speech or music.",
+        "camera": "Slow push toward Klaus's eyes."
+      }
+    },
+    {
+      "shot_id": "63a8e513-9c73-4b95-aa3f-e2ff89a6808c",
+      "title": "Margaret - an order, not a plea",
+      "source_fields_sha256": "d6f1c920fa5f1bdd4274569960111a0e04272b578c0743376ec953a281b6c9b9",
+      "fields": {
+        "anchor_prompt": "At the council table in @queenscene, @margaret stands upright and fixes the lords with a steady gaze. In a firm low voice she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force if necessary.\" The lords fall still. Cloth and room air beneath her controlled command; no narrator or music.",
+        "description": "At the council table in @queenscene, @margaret stands upright and fixes the lords with a steady gaze. In a firm low voice she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force if necessary.\" The lords fall still. Cloth and room air beneath her controlled command; no narrator or music.",
+        "prompt": "At the council table in @queenscene, @margaret stands upright and fixes the lords with a steady gaze. In a firm low voice she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force if necessary.\" The lords fall still. Cloth and room air beneath her controlled command; no narrator or music.",
+        "camera": "Restrained medium shot, slowly closing on Margaret."
+      }
+    }
+  ]
+}

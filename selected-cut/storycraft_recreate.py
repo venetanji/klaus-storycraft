@@ -32,19 +32,21 @@ def verify_input(path, row):
         raise ValueError(f"Reference SHA-256 mismatch: {path}")
 
 
-def build_project(catalog, generation, media_root=None, workspace=None):
+def build_project(catalog, generation, media_root=None, workspace=None, historical=False):
     project = json.loads(json.dumps(catalog["project"]))
     signature = hashlib.sha256(
-        json.dumps(generation, sort_keys=True).encode()
+        json.dumps({"generation":generation,"authored_catalog":catalog,"historical":historical}, sort_keys=True).encode()
     ).hexdigest()
     project.update(
         id=replay.identifier("native-recreation/" + signature),
-        name="Klaus - Storycraft generation recreation",
+        name="Klaus - Historical generation recreation" if historical else "Klaus - Reviewed generation drafts",
         assets=[],
         jobs=[],
         edges=[],
         notes=(
-            "New generations of selected-cut/generation.json; no historical jobs or takes. "
+            ("Historical prompt reproduction from generation.json. " if historical else
+             "Unrendered reviewed prompts/camera from reviewed-prompts.json. ") +
+            "No historical jobs or takes. "
             "Confirm and bind through native Storycraft Studio MCP. "
             "FilmCraft retains Klaus.fcproj, the edit, titles, transitions and audio mix. "
             "Recipes without resolution use explicit HD; a single keyframe uses a one-item array."
@@ -84,9 +86,15 @@ def build_project(catalog, generation, media_root=None, workspace=None):
         if len(refs) > 8 or (refs and recipe["model"] != "flux-3-omni"):
             raise ValueError("Required named inputs cannot be attached to this model")
         options = {k: settings[k] for k in ("generation_mode", "prompt_upsampling", "generate_audio") if k in settings}
+        if shot["description"] != settings["prompt"]:
+            raise ValueError(f"Catalog/recipe prompt mismatch: {shot['unit']}")
+        camera = recipe.get("camera", "")
+        if shot.get("camera", "") != camera:
+            raise ValueError(f"Catalog/recipe camera mismatch: {shot['unit']}")
         shot["generation"]["studio_options"] = options
         shot.update(asset=None, video_asset=None, anchor_asset=None, use_anchor=False)
-        shot["source_status"] = "Native recreation of generation.json#" + shot["unit"]
+        shot["source_status"] = ("Historical recreation: generation.json#" if historical else
+                                 "Unrendered reviewed draft: reviewed-prompts.json#/shots/") + shot["unit"]
         node = nodes[shot["id"]]
         node["asset"] = None
         names = set()
@@ -105,7 +113,7 @@ def build_project(catalog, generation, media_root=None, workspace=None):
                 x=-200, y=node["y"] + index * 45,
             ))
             project["edges"].append([reference_id, node["id"]])
-        for name in re.findall(r"(?<![\w-])@([a-zA-Z0-9_-]+)", settings["prompt"]):
+        for name in re.findall(r"(?<![\w-])@([a-zA-Z0-9_-]+)", settings["prompt"] + " " + camera):
             if name not in names:
                 raise ValueError(f"Prompt @{name} has no frozen reference in {shot['unit']}")
         first = settings.get("start_frame")
@@ -154,9 +162,10 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--media", type=Path, help="Bundle root containing inputs/; verifies all 33 references")
     parser.add_argument("--workspace", type=Path, help="Fresh native data root; copies verified refs into assets/")
+    parser.add_argument("--historical", action="store_true", help="Explicitly reproduce historical prompts instead of reviewed drafts")
     args = parser.parse_args()
-    catalog = replay.load("Klaus-selected.storycraft.json")
-    result = build_project(catalog, replay.load("generation.json"), args.media, args.workspace)
+    catalog = replay.project_document(historical=args.historical)
+    result = build_project(catalog, replay.recipes(args.historical), args.media, args.workspace, args.historical)
     args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
     project = result["project"]
     print(f"{len(project['shots'])} native shots, {len(project['assets'])} typed inputs, {len(project['edges'])} reference edges; no jobs submitted")

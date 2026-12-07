@@ -6,11 +6,12 @@ The FilmCraft project is the editorial master for this trailer. Its selected wor
 
 | To inspect | Open |
 | --- | --- |
-| The 21 distinct moving takes and their prompts | [Storycraft shot catalog](Klaus-selected.storycraft.json) |
+| 21 reviewed shot drafts, with separate camera direction | [Storycraft shot catalog](Klaus-selected.storycraft.json) |
 | The order and length of the visible picture, including cards, cutaways and gaps | [Storycraft picture conform](Klaus-cut.storycraft.json) |
 | The exact edit, framing, transitions, track levels, dialogue and music | [FilmCraft project](Klaus.fcproj) |
 | Source in/out frames and named tracks | [Edit map](edit.json) |
-| FLUX model, prompt, reference role and settings for each moving take | [Generation recipes](generation.json) |
+| New prompt drafts for regeneration | [Reviewed prompts](reviewed-prompts.json) |
+| Exact historical model, prompt, reference role and settings behind each selected take | [Historical generation recipes](generation.json) |
 
 The two checked-in Storycraft projects open as text-only documents. For playback, reviewers can use the accompanying selected-media ZIP (41 editorial source files and 33 reference inputs). Extract its `media/` and `inputs/` directories beside `Klaus.fcproj`. The ZIP is supplied by review link. The public repository contains the workflow and manifests.
 
@@ -36,19 +37,30 @@ python3 replay.py storycraft /tmp/klaus-next/Klaus-picture-linked.json \
 
 For the linked command also place the existing `inputs/` folder in the new review folder for verification. The refresh reads the active sequence and zero-based work area. It preserves the FilmCraft layers and mixer, identifies source media by SHA-256 and rebuilds the shot catalog and picture sequence. Newly used media receive content-based IDs and appear in the conform. Add the actual Studio receipt and its named inputs to `generation.json` before including a new take in generation replay. A retimed or reversed picture clip requires a separate conform review. A revision with a changed picture map gets a new Storycraft project ID; existing imports are snapshots.
 
+After changing the historical recipe catalog, review the corresponding entries
+in `reviewed-prompts.json` and update its historical source digest. Reviewed
+exports reject a stale digest or incomplete shot coverage. The historical
+picture conform remains available independently.
+
 ## Regenerate a take at higher quality
+
+First read the [mandatory authoring guide](../docs/prompt-authoring.md). The
+default request/catalog export now uses the reviewed, unrendered prompts and
+separate camera directions. Selected footage and the picture conform still
+have their historical provenance. To inspect the exact old prompt instead,
+add `--historical` to `request` or the non-conform `storycraft` command.
 
 ### Generate Through Storycraft
 
 The checked-in take catalog lists the selected shots; it does not yet attach
 their reference inputs. `storycraft_recreate.py` builds a separate generation
 project with all 21 shots, 33 typed input assets and 28 named-reference edges.
-First-frame-only recipes use the native shot anchor field. It preserves the
-authored prompts, reference aliases/order/kinds, and saved generation controls;
+First-frame-only recipes use the native shot anchor field. It defaults to the reviewed prompt/camera overlay, preserving
+reference aliases/order/kinds and saved generation controls;
 it carries no selected historical outputs or jobs.
 
-Use Storycraft commit `6a40bf87ff6dc232dd7b16807cf077939bcb8abe` or a later
-reviewed build supporting typed Omni scene guides and saved
+Current integrated Storycraft is `b0420f81a7282bb638d22a9b6d007c99fa499ba7`.
+Use a reviewed build supporting typed Omni scene guides and saved
 `generation.studio_options`. In a fresh native data directory, with the
 selected-media bundle extracted:
 
@@ -59,6 +71,10 @@ STORYCRAFT_DATA_DIR=/path/to/new-storycraft-data storycraft \
   --import-project /tmp/Klaus-regenerate.storycraft.json
 STORYCRAFT_DATA_DIR=/path/to/new-storycraft-data storycraft
 ```
+
+Use `--historical` only for explicit historical-prompt reproduction. Mixing
+reviewed catalog text with historical recipe text fails before materialization.
+Changed prompts/camera receive a new project identity.
 
 The builder verifies every reference's bytes and SHA-256 before copying into
 the native workspace. It needs only `inputs/`, not all 41 editorial sources.
@@ -90,7 +106,7 @@ the selected-media bundle before claiming a complete 21-shot recreation.
 
 ### Direct MCP Inspection
 
-The following historical helper constructs a standalone request. It is useful
+The following offline helper defaults to reviewed prose; `--historical` restores the old prompt. It constructs a standalone request. It is useful
 for inspection, but bypasses Storycraft's preparation/receipt lifecycle; use
 the native route above for the recreation workflow.
 
@@ -102,7 +118,12 @@ the native route above for the recreation workflow.
 python3 replay.py request file-22 bindings.json --quality > johan-request.json
 ```
 
-4. Review the request and pass it once to Studio MCP `generate`. Keep that saved operation ID for recovery. The quality preset requests FHD and, for Omni, quality mode. Compare the returned acting, handles and framing to the selected shot. A new generation is a new take.
+4. Treat this printed request as an offline inspection aid. Bind the exact selected character sheets and required scene/prop/audio references in Storycraft, then review its frozen provider call and use its generation/receipt lifecycle. The inherited recipes do not all contain the currently mandatory direct sheets; the text-only catalog is not a complete production graph. The quality preset requests FHD and, for Omni, quality mode. Preserve the actual submitted operation ID for recovery. A new generation is a new take.
 5. Import the chosen take in FilmCraft. For a picture-only change, unlink picture and sound first, keep the intended audio and check the source trim, frame fill and sync. Refresh the handoff after saving the cut.
 
-The original and quality request shapes for all 21 shots were checked against the Studio MCP model schemas. Paid higher-quality renders and an end-to-end comparison of their performances remain a separate production step. [Application MCP contract](https://github.com/venetanji/storycraft/blob/main/docs/STUDIO-MCP.md)
+The original request shapes were checked against the Studio MCP model schemas.
+The reviewed prose is an unrendered authoring revision, not a demonstrated
+quality improvement. Models, durations, settings and inherited reference arrays
+are unchanged by the overlay. The historical FilmCraft conform keeps the
+original prompts. Paid comparison remains a separate production step.
+[Application MCP contract](https://github.com/venetanji/storycraft/blob/main/docs/STUDIO-MCP.md)

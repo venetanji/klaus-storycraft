@@ -70,6 +70,16 @@ class PortableProjectTests(unittest.TestCase):
         with self.assertRaises(AssertionError):
             PORTABLE.validate(self.root)
 
+    def test_first_minute_edit_is_validated_as_json_instead_of_allowing_arbitrary_media(self):
+        path = self.root / "revisions/first-minute-uhd-v1.fcproj"
+        path.parent.mkdir()
+        source = ROOT / "revisions/first-minute-uhd-v1.fcproj"
+        shutil.copy2(source, path)
+        PORTABLE.validate(self.root)
+        path.write_text('{"format":"filmcraft.project","image":"data:image/png;base64,AAAA"}')
+        with self.assertRaises(AssertionError):
+            PORTABLE.validate(self.root)
+
     def test_rejects_changed_authored_prompt(self):
         self.change_project(lambda p: p["prompts"][0].update(text="Changed words."))
         with self.assertRaisesRegex(AssertionError, "prompt integrity"):
