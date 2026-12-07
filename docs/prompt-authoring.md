@@ -10,6 +10,10 @@ image edits, video action and the different reference contracts. Check the
 connected Studio model schema for the actual surface being used. The legacy
 Flux2/LTX guide is not the default for FLUX 3.1.
 
+For boat scenes, also read [boat references and motion](boat-references.md).
+Exterior and deck inputs must agree on ship scale, crew and sail state; the
+prompt alone cannot correct a conflicting small-boat or gathered-sail image.
+
 ## Write what the audience will see and hear
 
 Start with the subject doing something concrete. Give a short clip one main
