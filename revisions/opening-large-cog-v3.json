@@ -1,0 +1,215 @@
+{
+  "version": 3,
+  "date": "2026-12-07",
+  "status": "two UHD/Quality opening auditions ready; unselected; video motion/quality unreviewed",
+  "guide": "docs/prompt-authoring.md",
+  "boat_notes": "docs/boat-references.md",
+  "base_commit": "bb22a6be52a2782d8ff4df7c4af3aa94fbff4216",
+  "canvas_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+  "scene_id": "f6c8f4c7-5529-4227-8168-6e23828176a4",
+  "design": {
+    "ship": "large high-sided late-14th-century Hanseatic merchant cog",
+    "nominal_length_metres": 28,
+    "nominal_beam_metres": 8,
+    "crew_approximate": 20,
+    "propulsion": "single unfurled square sail drawing in a light following breeze",
+    "action": "quiet fog approach before the raid; target ship distant",
+    "dimensions_are": "art direction, not a calibrated reconstruction"
+  },
+  "rejected_opening_asset": "83f69144-526b-4408-8f2d-b88b8da27ad2",
+  "excluded_prior_reference_assets": [
+    "cddf49a4-bdc1-43f0-b805-5c739199e5cf",
+    "cc76f8ea-daa6-499c-88ae-b431842c667b",
+    "e85a3ee1-31cf-4522-96de-174909431d0f"
+  ],
+  "cast": [
+    {
+      "node_id": "5b503b88-5ae9-568f-a62e-67a4010637ba",
+      "alias": "klaus",
+      "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+    },
+    {
+      "node_id": "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+      "alias": "hinrik",
+      "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359"
+    },
+    {
+      "node_id": "cde316f6-8927-52ae-8e71-57d0884576b7",
+      "alias": "cord",
+      "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a"
+    },
+    {
+      "node_id": "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+      "alias": "gese",
+      "asset_id": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+    },
+    {
+      "node_id": "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+      "alias": "maren",
+      "asset_id": "3e4473ad-6188-40b9-9e60-2288cb9a0296"
+    }
+  ],
+  "exterior": {
+    "node_id": "d81a5247-d685-4229-bbe4-71854ef133dd",
+    "prompt": "A large 28-metre Hanseatic merchant cog, circa 1390, with a broad eight-metre beam, deep oak hull, high sides and raised sterncastle. Its single square sail is fully spread and gently bellied by a following breeze. Around twenty sailors occupy the long deck. A second merchant ship sails far ahead in pale Baltic fog. Three-quarter broadside film still, entire hull and sail visible.",
+    "model": "flux-3-1-image",
+    "resolution": "4k",
+    "quality": "quality",
+    "selected_asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+    "request_id": "0876601e-a82f-426e-9a85-e394bc7a7b76",
+    "run_id": "b0284a91-7bd9-48ff-a6e8-737d55e24b03",
+    "review": "Inline still reviewed: high sides, raised sterncastle, open bellied sail, distributed small crew figures, distant second ship. Selected for deck-reference creation; motion untested.",
+    "seed": "unexposed"
+  },
+  "deck": {
+    "node_id": "9a720f3d-e412-49df-ab44-cb3f257c2eb1",
+    "prompt": "The broad deck of @cog-large beneath its open, wind-filled square sail. @klaus watches ahead from the fore rail. @hinrik and @cord cover their weapons; @gese tends a line. @maren holds the tiller at the raised stern. Fifteen other sailors wait low beside the bulwarks and cargo hatch. Long stretches of wet oak separate the crew. Pale dawn fog, a wide film still.",
+    "model": "flux-3-1-image",
+    "resolution": "4k",
+    "quality": "quality",
+    "inputs": [
+      "d81a5247-d685-4229-bbe4-71854ef133dd",
+      "5b503b88-5ae9-568f-a62e-67a4010637ba",
+      "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+      "cde316f6-8927-52ae-8e71-57d0884576b7",
+      "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+      "f0615877-a9f0-5521-9cb0-0b8c6039fac7"
+    ],
+    "candidate_asset_id": "ad444937-a259-4e6e-b46a-6260a9f689eb",
+    "request_id": "3505de7d-4a46-439a-9525-e3088bb6e5d0",
+    "run_id": "78a7ae5f-0bab-42c5-934b-bb7654e475da",
+    "selected_for_video": false,
+    "review": "Larger occupied hull and open sail, but this is another exterior oblique view, not a deck-level view. The bow/stern framing reverses while the distant vessel remains on the same side, so its target placement is ambiguous against the accepted exterior.",
+    "seed": "unexposed"
+  },
+  "videos": [
+    {
+      "node_id": "4ae4b7a6-623c-4773-9887-96218d851c7b",
+      "local_shot_id": "fe22bdfe-3508-4926-baf4-3dc117c3cd0a",
+      "prompt": "@cog-large makes slow headway through pale fog, its broad square sail open and drawing in a light breeze. Twenty crew wait along the long deck. @hinrik and @cord cover weapons; @gese holds a line, @maren steers, and @klaus watches the distant ship. A low swell lifts the heavy hull; a narrow wake trails astern. Quiet water and taut canvas; no speech or music.",
+      "camera": "Sea-level lateral track, keeping the full hull, wind-filled sail and small crew figures in frame.",
+      "model": "flux-3-omni",
+      "mode": "references",
+      "resolution": "uhd",
+      "speed": "quality",
+      "duration": 14,
+      "sound": true,
+      "inputs": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "d81a5247-d685-4229-bbe4-71854ef133dd"
+      ],
+      "provider_operation_id": "7076b885-7f62-42d2-a2d3-bb1fe4d86a4c",
+      "run_id": "e52d6fb5-4010-477f-96e2-0add63537b46",
+      "status": "ready",
+      "output_asset_ids": [
+        "60767c5c-a1a2-45ed-8f1e-ab0fe512af83"
+      ],
+      "approved_canvas_revision": 6,
+      "approved_content_hash": "fb1ce790d058c74a3b52ab5658be8d9a282670cb621455f3c47681d55dccaee7",
+      "library_references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "request_id": "807e516f-f426-41d4-ac39-b365501b6532"
+    },
+    {
+      "node_id": "afaa267e-ea2f-470f-8cf1-87f86afe54f4",
+      "local_shot_id": "a0c899f0-34c5-4381-aba7-9f5f6d6073f3",
+      "prompt": "@cog-large makes slow headway through pale fog, its broad square sail open and drawing in a light breeze. Twenty crew wait along the long deck. @hinrik and @cord cover weapons; @gese holds a line, @maren steers, and @klaus watches the distant ship. A low swell lifts the heavy hull; a narrow wake trails astern. Quiet water and taut canvas; no speech or music.",
+      "camera": "Slow deck-level track past Hinrik and Cord toward Klaus; the broad occupied deck, raised stern and open sail remain visible.",
+      "model": "flux-3-omni",
+      "mode": "references",
+      "resolution": "uhd",
+      "speed": "quality",
+      "duration": 14,
+      "sound": true,
+      "inputs": [
+        "5b503b88-5ae9-568f-a62e-67a4010637ba",
+        "bff29968-af9e-58c8-9bde-c9ebf9d1b209",
+        "cde316f6-8927-52ae-8e71-57d0884576b7",
+        "c8b8e784-1cb0-54aa-8f44-a1765c830f13",
+        "f0615877-a9f0-5521-9cb0-0b8c6039fac7",
+        "d81a5247-d685-4229-bbe4-71854ef133dd"
+      ],
+      "provider_operation_id": "65314279-99c4-47bf-bd54-4277eec5e2a9",
+      "run_id": "8a81d309-1c87-4236-9a23-400450f3184b",
+      "status": "ready",
+      "output_asset_ids": [
+        "ad059912-ebd5-4515-99fe-a37ba11861a5"
+      ],
+      "approved_canvas_revision": 6,
+      "approved_content_hash": "1d0eaabcc6c9535ae50c9649a8af05993065c696e0ce20573441bab9c885751e",
+      "library_references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "request_id": "6113d01c-ae91-4e26-a70c-9a5f2229bdad"
+    }
+  ],
+  "storycraft_source": "1bcf90268ccf5b3a600689f5409d0c41cf57e813",
+  "native_project_id": "2afe4a3f-b536-4776-b74d-a7c6099cdd39",
+  "batch_id": "f1e037b1-c612-4087-87a0-5a9c9b9877c3",
+  "reference_verification": "Exact selected Library asset IDs, media kinds, prompts, camera and quote revision checked through Storycraft MCP. Unavailable local Library copies are not claimed hash-verified.",
+  "editing": "Unselected auditions. Accepted FilmCraft edit/mix and prior takes unchanged.",
+  "completed_status_checked_at": "2026-12-07T15:06:16.247093+00:00"
+}

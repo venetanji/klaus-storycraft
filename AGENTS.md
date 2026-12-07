@@ -4,6 +4,9 @@ Before writing or changing image/video prompts, read
 [the mandatory authoring guide](docs/prompt-authoring.md), including its linked
 model-specific FLUX guide. This applies to scripts that construct prompts too.
 
+For boat shots and ship-reference selection, also read
+[boat references and motion](docs/boat-references.md).
+
 - Describe the shot's visible action and sound. Keep production checklists,
   source recovery, acceptance criteria and API instructions outside the prompt.
 - Attach each visible named character's exact selected sheet directly. Inspect
