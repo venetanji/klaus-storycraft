@@ -1,0 +1,2634 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "status": "paced campaign started; individual outcomes belong to saved Storycraft batch receipts, not this authoring pack",
+  "canvas_id": "636f3de7-f405-4a05-8587-2dfbcdd53aa4",
+  "authoring_guide": "docs/prompt-authoring.md",
+  "boat_notes": "docs/boat-references.md",
+  "storycraft_native_source": "1bcf90268ccf5b3a600689f5409d0c41cf57e813",
+  "storycraft_adapter_source": "9dd699c716434212147cf0b8ac5659a7aba878a4",
+  "bulk_limit_fix_source": "ce046709a7e82a40d819aa3d92519d30578def08",
+  "campaign_plan_sha256": "2a61783c747f7fd324b82ea1ae3438d725cf4f4aadd2d505379a3dbc6904a10a",
+  "counts": {
+    "video_uhd_quality": 50,
+    "image_4k_quality": 4
+  },
+  "schedule": {
+    "minimum_seconds_between_waves": 900,
+    "max_active_jobs": 2,
+    "dispatch_concurrency": 1,
+    "max_jobs": 54,
+    "max_hours": 8.5,
+    "full_media_downloads": false,
+    "order": [
+      "O01",
+      "C01",
+      "S01",
+      "R01",
+      "D01",
+      "G03",
+      "T01",
+      "O02",
+      "C02",
+      "S02",
+      "R02",
+      "D02",
+      "G04",
+      "T02",
+      "O03",
+      "C03",
+      "S03",
+      "R03",
+      "D03",
+      "G07",
+      "T03",
+      "O04",
+      "C04",
+      "S04",
+      "R04",
+      "D05",
+      "G08",
+      "T04",
+      "O05",
+      "C05",
+      "S05",
+      "R05",
+      "D06",
+      "G09",
+      "T05",
+      "O06",
+      "C06",
+      "S06",
+      "R06",
+      "D07",
+      "G10",
+      "T06",
+      "O07",
+      "C07",
+      "S07",
+      "R07",
+      "D08",
+      "T07",
+      "O08",
+      "C08",
+      "S08",
+      "R08",
+      "O09",
+      "O10"
+    ]
+  },
+  "tests": [
+    {
+      "key": "O01",
+      "group": "Opening and tension",
+      "label": "Fog - long reveal",
+      "node_id": "2ddead7e-3add-5ef8-a565-4e895a53d9da",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus watches a distant ship emerge from thinning fog; @hinrik covers an axe, @cord hides a knife, @gese coils a line and @maren holds the tiller. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Slow lateral tracking from the water, revealing the whole hull, occupied deck and working sail.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O02",
+      "group": "Opening and tension",
+      "label": "Fog - shoulder to target",
+      "node_id": "017c2e5c-f001-5c84-bc58-a82529477e4f",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus lowers his hand as the distant ship becomes visible. @hinrik and @cord settle behind the rail; @gese and @maren watch him. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Over Klaus's shoulder, slow push toward the distant ship through fog.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O03",
+      "group": "Opening and tension",
+      "label": "Fog - low hull mass",
+      "node_id": "7e97a3e6-21b2-5fcf-94bb-45499ea12473",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @hinrik and @cord exchange a silent glance while @gese secures a line. @maren steers and @klaus waits at the bow. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Low parallel track at the waterline; the broad hull fills the near foreground.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O04",
+      "group": "Opening and tension",
+      "label": "Fog - telephoto compression",
+      "node_id": "356459e3-31ed-55bc-8462-c0763d486cee",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus watches ahead. @hinrik, @cord and @gese crouch among covered weapons; @maren eases the tiller. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Steady long-lens view from ahead, slowly tightening on the crowded deck.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O05",
+      "group": "Opening and tension",
+      "label": "Fog - crane into crew",
+      "node_id": "3243630a-3d0c-536a-8ae0-cf236ac8918d",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus stands among @hinrik, @cord and @gese. @maren keeps the ship's slow course. A covered blade shifts under a coat. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Start above the filled square sail; descend slowly to the occupied deck.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O06",
+      "group": "Opening and tension",
+      "label": "Fog - breathing close-up",
+      "node_id": "58f2352c-f458-552b-ba78-051d6f86d030",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus presses his thumb into the rail, swallows and looks toward the other ship. @hinrik and @cord sit behind him; @gese and @maren work quietly. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Close on Klaus, with one slow rack focus to the men behind him; gentle deck movement.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O07",
+      "group": "Opening and tension",
+      "label": "Fog - silence before signal",
+      "node_id": "4457ff19-0695-5cf8-80da-d70388d0d0be",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @hinrik starts to rise. @klaus touches his sleeve and he sits back. @cord conceals his blade; @gese tends a line while @maren steers. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Locked medium-wide deck view, bodies and rigging moving with the hull.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O08",
+      "group": "Opening and tension",
+      "label": "Fog - mast parallax",
+      "node_id": "a5247b08-3d15-5439-a17f-94ebc99ebb13",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus scans the other ship. @hinrik and @cord cover their weapons; @gese secures the sail line and @maren steers. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Slow lateral move behind foreground rigging, revealing each crew member through parallax.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O09",
+      "group": "Opening and tension",
+      "label": "Fog - wake versus guide",
+      "node_id": "c0c7183f-8584-5154-8275-0787c9da2354",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus waits at the bow. @hinrik and @cord sit behind the rail; @gese handles a line and @maren steers. Broad low swell rolls beneath the rigid hull. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Wide three-quarter tracking view of the entire ship and its small wake.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "guide-wide",
+          "type": "video",
+          "source": "asset:74d1a70a-6e65-45e3-8de4-e3c61974b858"
+        }
+      ],
+      "variable": "extra 3D video reference",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "O10",
+      "group": "Opening and tension",
+      "label": "Fog - stern-quarter reveal",
+      "node_id": "339d5505-6828-5567-b65b-6a760c2a3aa2",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @maren steers toward the distant ship. @klaus watches the bow; @hinrik, @cord and @gese remain low around the cargo. Water, soft canvas and creaking oak; no speech or music.",
+      "camera": "Slow stern-quarter arc, keeping the full drawing sail and both waterlines in view.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "camera / restrained action",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "C01",
+      "group": "Male crew and sound",
+      "label": "Men - true MP3 whisper",
+      "node_id": "42070c53-9a29-5d77-b652-d392d7cd2cb5",
+      "kind": "video",
+      "prompt": "On the broad occupied deck of @cog-large in a light following breeze, @hinrik folds canvas over his axe beside @klaus; @cord holds his knife beneath his coat. Dialogue and timing from @hinrik-klaus-whisper. No music.",
+      "camera": "Medium two-shot with Cord at the edge; slow push toward the hands and faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "hinrik-klaus-whisper",
+          "type": "audio",
+          "source": "asset:b9f10ca7-0bcb-42fb-a849-7abe684acc6f"
+        }
+      ],
+      "variable": "genuine audio / native voice / effects",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "C02",
+      "group": "Male crew and sound",
+      "label": "Men - native gravelly whisper",
+      "node_id": "ad940518-ecd3-5123-96c5-a41f0702056f",
+      "kind": "video",
+      "prompt": "On the broad occupied deck of @cog-large in a light following breeze, @hinrik hides an axe. In a low gravelly whisper he asks @klaus, \"Once we cross, there is no going back.\" Klaus answers quietly, \"I know.\" @cord watches their hands. No music.",
+      "camera": "Medium two-shot with Cord at the edge; slow push toward the hands and faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "genuine audio / native voice / effects",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "C03",
+      "group": "Male crew and sound",
+      "label": "Men - native younger voice",
+      "node_id": "1dca8ae0-1930-5438-ba49-4b6171e16e63",
+      "kind": "video",
+      "prompt": "On the broad occupied deck of @cog-large in a light following breeze, @cord grips a covered blade and whispers to @hinrik, \"What if they see us?\" Hinrik answers in a calm, weathered baritone, \"Then look like a sailor.\" @klaus listens. No music.",
+      "camera": "Medium two-shot with Cord at the edge; slow push toward the hands and faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "genuine audio / native voice / effects",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "C04",
+      "group": "Male crew and sound",
+      "label": "Men - brittle humour",
+      "node_id": "885b945d-33ec-5f72-bcaa-54e379e93f21",
+      "kind": "video",
+      "prompt": "On the broad occupied deck of @cog-large in a light following breeze, @cord whispers, \"I was promised an honest voyage.\" @hinrik smiles without showing his teeth. \"You chose the wrong captain.\" @klaus keeps looking ahead. No music.",
+      "camera": "Medium two-shot with Cord at the edge; slow push toward the hands and faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "genuine audio / native voice / effects",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "C05",
+      "group": "Male crew and sound",
+      "label": "Men - promise and fear",
+      "node_id": "85821cdc-224d-50d3-9915-957dd2465600",
+      "kind": "video",
+      "prompt": "On the broad occupied deck of @cog-large in a light following breeze, @hinrik asks @klaus in a hushed rough voice, \"Anna trusted you with that grain.\" Klaus says, \"She still can.\" @cord pulls a coat over his blade. No music.",
+      "camera": "Medium two-shot with Cord at the edge; slow push toward the hands and faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "genuine audio / native voice / effects",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "C06",
+      "group": "Male crew and sound",
+      "label": "Men - dry foreground sound",
+      "node_id": "5e35864b-ce66-5158-b449-385731e5de10",
+      "kind": "video",
+      "prompt": "On the broad occupied deck of @cog-large in a light following breeze, @hinrik pulls canvas over an axe beside @klaus; @cord slides a knife into his sleeve. Nearby rope fibres scrape against oak; quiet breathing and a single boot creak. No music.",
+      "camera": "Medium two-shot with Cord at the edge; slow push toward the hands and faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "genuine audio / native voice / effects",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "C07",
+      "group": "Male crew and sound",
+      "label": "Men - sail heard at distance",
+      "node_id": "cb9c7dd1-fe3f-56b8-8646-95e70413943b",
+      "kind": "video",
+      "prompt": "On the broad occupied deck of @cog-large in a light following breeze, @hinrik pulls canvas over an axe beside @klaus; @cord slides a knife into his sleeve. Distant sail flutter and soft water surround their breathing. No music.",
+      "camera": "Medium two-shot with Cord at the edge; slow push toward the hands and faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "genuine audio / native voice / effects",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "C08",
+      "group": "Male crew and sound",
+      "label": "Men - four-litre stein prop",
+      "node_id": "f830b109-6957-56f2-a69c-e38944f452ed",
+      "kind": "video",
+      "prompt": "On the broad occupied deck of @cog-large in a light following breeze, @klaus sets an enormous four-litre pewter stein beside @hinrik. It lands heavily between both men's hands. @cord whispers, \"You call that a cup?\" Hinrik answers, \"A promise.\" No music.",
+      "camera": "Medium two-shot with Cord at the edge; slow push toward the hands and faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "genuine audio / native voice / effects",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "S01",
+      "group": "Storm acting and voices",
+      "label": "Storm - shouted master A",
+      "node_id": "8011fa91-be70-5740-84bc-8183b4c978e5",
+      "kind": "video",
+      "prompt": "Aboard @cog-reefed, quartering wind fills the shortened square sail; rough following seas lift the heavy stern. @maren holds the tiller against a following sea while @klaus braces beside her. Dialogue voices and timing from @maren-guide, projected over wind and breaking water. Wind and water, no music.",
+      "camera": "Braced medium two-shot at the tiller; the camera moves with the ship.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-reefed",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8"
+        },
+        {
+          "name": "maren-guide",
+          "type": "audio",
+          "source": "asset:283b7fbd-7891-433d-830c-fe38b35862ee"
+        }
+      ],
+      "variable": "voice timbre / dialogue guide / physical effort",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "S02",
+      "group": "Storm acting and voices",
+      "label": "Storm - forceful master B",
+      "node_id": "dc596fed-75ad-5f67-9f72-a74054a30233",
+      "kind": "video",
+      "prompt": "Aboard @cog-reefed, quartering wind fills the shortened square sail; rough following seas lift the heavy stern. @maren leans into the tiller and shouts over spray; @klaus grips the rail beside her. Dialogue voices and timing from @maren-storm-forceful. A gust interrupts her breath before her reply. Wind and water, no music.",
+      "camera": "Braced medium two-shot at the tiller; the camera moves with the ship.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-reefed",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8"
+        },
+        {
+          "name": "maren-storm-forceful",
+          "type": "audio",
+          "source": "asset:761f2b8c-645d-475a-b6ea-2156e798e2af"
+        }
+      ],
+      "variable": "voice timbre / dialogue guide / physical effort",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "S03",
+      "group": "Storm acting and voices",
+      "label": "Storm - native low alto",
+      "node_id": "6a8bcd26-c2b1-5494-afd6-09a8fa20a4cc",
+      "kind": "video",
+      "prompt": "Aboard @cog-reefed, quartering wind fills the shortened square sail; rough following seas lift the heavy stern. @maren shouts in a low, rough alto, \"The deep channel is watched! We take the shoals!\" @klaus yells back, \"With Anna's grain?\" She braces harder. \"You promised to deliver! Let me get us there!\" Wind and water, no music.",
+      "camera": "Braced medium two-shot at the tiller; the camera moves with the ship.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 20,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-reefed",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8"
+        }
+      ],
+      "variable": "voice timbre / dialogue guide / physical effort",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "S04",
+      "group": "Storm acting and voices",
+      "label": "Storm - native clear contralto",
+      "node_id": "18d2e110-1a8f-5059-84c4-fd15d1eeef6e",
+      "kind": "video",
+      "prompt": "Aboard @cog-reefed, quartering wind fills the shortened square sail; rough following seas lift the heavy stern. @maren shouts in a clear, ringing contralto, \"The deep channel is watched! We take the shoals!\" @klaus yells back, \"With Anna's grain?\" She braces harder. \"You promised to deliver! Let me get us there!\" Wind and water, no music.",
+      "camera": "Braced medium two-shot at the tiller; the camera moves with the ship.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 20,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-reefed",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8"
+        }
+      ],
+      "variable": "voice timbre / dialogue guide / physical effort",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "S05",
+      "group": "Storm acting and voices",
+      "label": "Storm - short command",
+      "node_id": "79b7ddc2-c066-50df-9595-ebd65a3afb4e",
+      "kind": "video",
+      "prompt": "Aboard @cog-reefed, quartering wind fills the shortened square sail; rough following seas lift the heavy stern. @maren shouts, \"Hold that line!\" A wave lifts the stern. @klaus hauls the line taut and yells, \"Holding!\" Her feet stay planted as she works the tiller. Wind and water, no music.",
+      "camera": "Braced medium two-shot at the tiller; the camera moves with the ship.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-reefed",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8"
+        }
+      ],
+      "variable": "voice timbre / dialogue guide / physical effort",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "S06",
+      "group": "Storm acting and voices",
+      "label": "Storm - trust under pressure",
+      "node_id": "c29a2d76-03b0-556c-8cef-96089a7c1a72",
+      "kind": "video",
+      "prompt": "Aboard @cog-reefed, quartering wind fills the shortened square sail; rough following seas lift the heavy stern. @klaus shouts, \"You said you knew these waters!\" @maren forces the tiller across. \"I do! That is why you should listen!\" Spray breaks across their shoulders. Wind and water, no music.",
+      "camera": "Braced medium two-shot at the tiller; the camera moves with the ship.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-reefed",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8"
+        }
+      ],
+      "variable": "voice timbre / dialogue guide / physical effort",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "S07",
+      "group": "Storm acting and voices",
+      "label": "Storm - work before speech",
+      "node_id": "38c385f8-ae25-5acc-9989-af2f1d20131a",
+      "kind": "video",
+      "prompt": "Aboard @cog-reefed, quartering wind fills the shortened square sail; rough following seas lift the heavy stern. @maren and @klaus force the tiller over together as a following crest rolls beneath the hull. Dialogue voices and timing from @maren-guide. Their speech breaks around their physical effort. Wind and water, no music.",
+      "camera": "Braced medium two-shot at the tiller; the camera moves with the ship.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-reefed",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8"
+        },
+        {
+          "name": "maren-guide",
+          "type": "audio",
+          "source": "asset:283b7fbd-7891-433d-830c-fe38b35862ee"
+        }
+      ],
+      "variable": "voice timbre / dialogue guide / physical effort",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "S08",
+      "group": "Storm acting and voices",
+      "label": "Storm - braced wide view",
+      "node_id": "84e50be0-7f4d-5a4e-84f9-85802eeac732",
+      "kind": "video",
+      "prompt": "Aboard @cog-reefed, quartering wind fills the shortened square sail; rough following seas lift the heavy stern. @maren steers while @klaus braces at her shoulder. Dialogue voices and timing from @maren-storm-forceful. Sail lines strain above them and spray blows aft. Wind and water, no music.",
+      "camera": "Wide stern view holding both actors, the drawing sail and the sea behind them.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-reefed",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8"
+        },
+        {
+          "name": "maren-storm-forceful",
+          "type": "audio",
+          "source": "asset:761f2b8c-645d-475a-b6ea-2156e798e2af"
+        }
+      ],
+      "variable": "voice timbre / dialogue guide / physical effort",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "R01",
+      "group": "Danish raid action",
+      "label": "Raid - first grappling hook",
+      "node_id": "8a618222-5cb9-5937-be3b-0d58632a7d45",
+      "kind": "video",
+      "prompt": "@cog-large draws alongside a Danish merchant cog under working sails. @hinrik throws a grappling hook over the other ship's rail. It catches; @cord hauls the rope taut while @klaus signals them forward. Sailors brace against the moving hulls. Oak, iron and shouted effort; no music.",
+      "camera": "Low close view along the taut rope toward the other rail.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "boarding action / acoustic distance / motion guide",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "R02",
+      "group": "Danish raid action",
+      "label": "Raid - cross the gap",
+      "node_id": "37e65760-726a-5fb4-8abc-37d9ad28c363",
+      "kind": "video",
+      "prompt": "@cog-large draws alongside a Danish merchant cog under working sails. @hinrik steps onto the other ship as a swell closes the gap. @cord catches his forearm from behind; @klaus follows over the rail. Defenders rush toward them with shields raised. Oak, iron and shouted effort; no music.",
+      "camera": "Handheld medium-wide tracking beside the boarding men.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "boarding action / acoustic distance / motion guide",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "R03",
+      "group": "Danish raid action",
+      "label": "Raid - shields collide",
+      "node_id": "7aa0e6c8-1761-5023-92eb-137d0f3c1d64",
+      "kind": "video",
+      "prompt": "@cog-large draws alongside a Danish merchant cog under working sails. @hinrik drives his shield into a defender's shield. Both men stumble back and brace again; @cord pulls a second defender off balance while @klaus climbs over the rail. Oak, iron and shouted effort; no music.",
+      "camera": "Shoulder-height tracking into the collision, staying with the shield contact.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "boarding action / acoustic distance / motion guide",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "R04",
+      "group": "Danish raid action",
+      "label": "Raid - bridge of planks",
+      "node_id": "164207e1-f154-5a9f-9dd0-9187009d75ca",
+      "kind": "video",
+      "prompt": "@cog-large draws alongside a Danish merchant cog under working sails. @cord braces a plank between the two moving decks. @hinrik crosses it low with his shield ahead; @klaus holds the rope as the gap rises and falls. Oak, iron and shouted effort; no music.",
+      "camera": "Wide side view showing both heavy hulls, the plank and the moving water.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "boarding action / acoustic distance / motion guide",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "R05",
+      "group": "Danish raid action",
+      "label": "Raid - cargo has a purpose",
+      "node_id": "1c3562e1-a430-5cff-9233-a5c3203f5ef4",
+      "kind": "video",
+      "prompt": "@cog-large draws alongside a Danish merchant cog under working sails. @hinrik and @cord pass grain sacks back over the rail to their crew. @klaus shields the crossing from approaching defenders. Men heave each sack through the gap as the hulls roll. Oak, iron and shouted effort; no music.",
+      "camera": "Lateral deck track following one grain sack from hand to hand.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "boarding action / acoustic distance / motion guide",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "R06",
+      "group": "Danish raid action",
+      "label": "Raid - violent close sound",
+      "node_id": "5f92fd2e-c006-52f3-ad9d-7f8af812cac9",
+      "kind": "video",
+      "prompt": "@cog-large draws alongside a Danish merchant cog under working sails. @hinrik drives a defender's shield aside and steps through the opening. @cord ducks under a swung oar while @klaus pushes toward them. Sharp wood impacts, boots and breath close to the camera. Oak, iron and shouted effort; no music.",
+      "camera": "Tight handheld action view with one clear shield collision.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "boarding action / acoustic distance / motion guide",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "R07",
+      "group": "Danish raid action",
+      "label": "Raid - distant battle sound",
+      "node_id": "6aceef65-38c9-5aa9-baba-e7998bba2e87",
+      "kind": "video",
+      "prompt": "@cog-large draws alongside a Danish merchant cog under working sails. @hinrik drives a defender's shield aside and steps through the opening. @cord ducks under a swung oar while @klaus pushes toward them. Broad wind and overlapping distant battle cries surround the impacts. Oak, iron and shouted effort; no music.",
+      "camera": "Tight handheld action view with one clear shield collision.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "boarding action / acoustic distance / motion guide",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "R08",
+      "group": "Danish raid action",
+      "label": "Raid - rigid hull motion guide",
+      "node_id": "07ad5db2-aac1-5739-aec5-5a166243a9e2",
+      "kind": "video",
+      "prompt": "@cog-large draws alongside a Danish merchant cog under working sails. @hinrik throws a grappling hook across the gap. @cord heaves the line taut beside @klaus as the two broad hulls roll through a swell. Ship motion and camera rhythm from @guide-waterline. Oak, iron and shouted effort; no music.",
+      "camera": "Low waterline tracking beside the two hulls, then rising to the boarding rail.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "guide-waterline",
+          "type": "video",
+          "source": "asset:6df15e9a-986d-4575-b532-5f5c4ab71ac2"
+        }
+      ],
+      "variable": "boarding action / acoustic distance / motion guide",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "D01",
+      "group": "Promises and affection",
+      "label": "Anna - longer exact MP3",
+      "node_id": "5cb8472a-1bb2-5664-8a8b-23aa36e84fcc",
+      "kind": "video",
+      "prompt": "On the broad deck of @cog-large, @anna rests her palm on a grain sack and studies @klaus before letting him answer. Dialogue voices and timing from @anna-long. Soft water and canvas; no music.",
+      "camera": "Held medium two-shot, slowly tightening on Anna.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "anna",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "anna",
+          "type": "image",
+          "source": "asset:d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "anna-long",
+          "type": "audio",
+          "source": "asset:4b729e67-fbc8-454d-8a0f-9ed87fa52fa7"
+        }
+      ],
+      "variable": "dialogue length / genuine guide / native performance",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "D02",
+      "group": "Promises and affection",
+      "label": "Anna - new firm performance",
+      "node_id": "0219a113-10fc-582b-9866-3a17a01fb2fe",
+      "kind": "video",
+      "prompt": "On the broad deck of @cog-large, @anna says in a firm, low voice, \"This grain belongs to families, Klaus. Not soldiers. Not a king.\" @klaus answers, \"Then I will put it in their hands.\" She holds his gaze. \"I will hold you to that.\" Soft water and canvas; no music.",
+      "camera": "Held medium two-shot, slowly tightening on Anna.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 20,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "anna",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "anna",
+          "type": "image",
+          "source": "asset:d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "dialogue length / genuine guide / native performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "D03",
+      "group": "Promises and affection",
+      "label": "Anna - quiet steel",
+      "node_id": "2052a4d3-54a0-5d22-9a63-31d2fac44db6",
+      "kind": "video",
+      "prompt": "On the broad deck of @cog-large, @anna says quietly, \"If you sell it, do not come back.\" @klaus replies, \"I gave you my word.\" She answers, \"Then make it worth something.\" Soft water and canvas; no music.",
+      "camera": "Close two-shot with a soft harbour background; one slow push.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "anna",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "anna",
+          "type": "image",
+          "source": "asset:d9a24ef6-a0cf-45ec-b40a-fadfaff3877b"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "dialogue length / genuine guide / native performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "D05",
+      "group": "Promises and affection",
+      "label": "Gese - longer exact MP3",
+      "node_id": "c23e9701-9e73-57e7-a35d-fc5482eab192",
+      "kind": "video",
+      "prompt": "On the broad deck of @cog-large, @gese studies @klaus over a coil of rope. Dialogue voices and timing from @gese-long; she keeps working as she challenges him. Soft water and canvas; no music.",
+      "camera": "Medium two-shot moving gently with the occupied deck.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "gese",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "gese-long",
+          "type": "audio",
+          "source": "asset:25c7183e-94fe-420c-85cd-6954dfbbd5e2"
+        }
+      ],
+      "variable": "dialogue length / genuine guide / native performance",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "D06",
+      "group": "Promises and affection",
+      "label": "Gese - dry native voice",
+      "node_id": "785a8363-a19f-57d1-8528-1c5e1fcca47c",
+      "kind": "video",
+      "prompt": "On the broad deck of @cog-large, @gese asks in a dry, warm alto, \"You promised Anna her grain. What did you promise us?\" @klaus says, \"A share.\" She pulls the rope tight. \"Then keep us alive to spend it.\" Soft water and canvas; no music.",
+      "camera": "Medium two-shot moving gently with the occupied deck.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 18,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "gese",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "dialogue length / genuine guide / native performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "D07",
+      "group": "Promises and affection",
+      "label": "Maren - sunset restraint",
+      "node_id": "14830b7b-0da6-54c9-b90a-0dc6997af4e4",
+      "kind": "video",
+      "prompt": "On the broad deck of @cog-large, @maren rests her hand over @klaus's on the rail. She says softly, \"You always look at the horizon when you are afraid.\" He turns to her. \"Only when I want to stay.\" Their foreheads touch. Soft water and canvas; no music.",
+      "camera": "Slow close two-shot against low sunset light, the filled sail soft behind them.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 18,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "dialogue length / genuine guide / native performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "D08",
+      "group": "Promises and affection",
+      "label": "Maren and Cord - sunset possibility",
+      "node_id": "6b64c53d-c89a-5567-a428-85341f648413",
+      "kind": "video",
+      "prompt": "On the broad deck of @cog-large, @maren steadies @cord's hand on a line. He says, \"I thought you only trusted the sea.\" She smiles. \"The sea never asks.\" They hold each other's gaze as the deck settles beneath them. Soft water and canvas; no music.",
+      "camera": "Close two-shot at the rail, warm sunset on their faces.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 18,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "maren",
+        "cord"
+      ],
+      "references": [
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "dialogue length / genuine guide / native performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "G03",
+      "group": "3D camera and narration",
+      "label": "Deck - 3D still composition",
+      "node_id": "ea3fefc0-9dc0-521d-a355-3d8058cadb73",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @hinrik and @cord hide their weapons beside @klaus while @gese and @maren work. Deck layout and framing from @block-deck. Water, canvas and oak; no music.",
+      "camera": "Slow deck-height lateral track past rigging.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "block-deck",
+          "type": "image",
+          "source": "asset:24b4ae7e-cca8-4368-9033-cb4042c6eea1"
+        }
+      ],
+      "variable": "reference modality / narrator performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "G04",
+      "group": "3D camera and narration",
+      "label": "Deck - 3D clip motion",
+      "node_id": "4e829f32-95b4-5f60-a208-c7ebfea933b2",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @hinrik and @cord hide their weapons beside @klaus while @gese and @maren work. Deck movement and framing from @guide-deck. Water, canvas and oak; no music.",
+      "camera": "Slow deck-height lateral track past rigging.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "guide-deck",
+          "type": "video",
+          "source": "asset:930d1c0e-3a61-4978-8f0a-94e252f81733"
+        }
+      ],
+      "variable": "reference modality / narrator performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "G07",
+      "group": "3D camera and narration",
+      "label": "Narrator - intimate real MP3",
+      "node_id": "5113f8bc-319d-554b-a569-2e88b6ec2036",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus watches ahead, @hinrik and @cord crouch behind the rail, @gese tends a line and @maren steers. Off-screen narration from @narrator-intimate. The crew stays silent. Water, canvas and oak; no music.",
+      "camera": "Wide stern-quarter view moving slowly toward the bow.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "narrator-intimate",
+          "type": "audio",
+          "source": "asset:4eef07af-4881-4f16-955c-03c3c1c210ea"
+        }
+      ],
+      "variable": "reference modality / narrator performance",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "G08",
+      "group": "3D camera and narration",
+      "label": "Narrator - resolute real MP3",
+      "node_id": "db5412c3-5d1d-5faa-ae91-9e7380b13242",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus watches ahead, @hinrik and @cord crouch behind the rail, @gese tends a line and @maren steers. Off-screen narration from @narrator-resolute. The crew stays silent. Water, canvas and oak; no music.",
+      "camera": "Wide stern-quarter view moving slowly toward the bow.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        },
+        {
+          "name": "narrator-resolute",
+          "type": "audio",
+          "source": "asset:32469b0c-6705-427c-9177-4e2255fcf8e4"
+        }
+      ],
+      "variable": "reference modality / narrator performance",
+      "audio_mode": "genuine Library audio reference"
+    },
+    {
+      "key": "G09",
+      "group": "3D camera and narration",
+      "label": "Narrator - native weathered bass",
+      "node_id": "9cd1231f-99ed-5483-9f85-ece049cb00d9",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus watches ahead, @hinrik and @cord crouch behind the rail, @gese tends a line and @maren steers. Off-screen, a restrained weathered bass says, \"Kings made war. Klaus made promises.\" The crew stays silent. Water, canvas and oak; no music.",
+      "camera": "Wide stern-quarter view moving slowly toward the bow.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "reference modality / narrator performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "G10",
+      "group": "3D camera and narration",
+      "label": "Narrator - native intimate tenor",
+      "node_id": "19a9d31a-6bcf-5d4d-b433-daf0d09afd4c",
+      "kind": "video",
+      "prompt": "@cog-large advances slowly under a gently filled square sail. Low swells pass beneath the broad heavy hull; a thin wake trails behind. Twenty sailors wait low on deck. @klaus watches ahead, @hinrik and @cord crouch behind the rail, @gese tends a line and @maren steers. Off-screen, an intimate low tenor says, \"Kings made war. Klaus made promises.\" The crew stays silent. Water, canvas and oak; no music.",
+      "camera": "Wide stern-quarter view moving slowly toward the bow.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord",
+        "gese",
+        "maren"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a"
+        },
+        {
+          "name": "gese",
+          "type": "image",
+          "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61"
+        },
+        {
+          "name": "maren",
+          "type": "image",
+          "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "reference modality / narrator performance",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "T01",
+      "group": "Titles logos and transitions",
+      "label": "Title - carved oak",
+      "node_id": "946fb0d2-8e91-570c-bc81-1a23951f1994",
+      "kind": "image",
+      "prompt": "A dark cinematic title card. The exact word \"KLAUS\" is carved deep into weathered black oak, pale salt lodged in the cuts. One narrow beam of cold dawn light reveals the letters. Wide 16:9 composition.",
+      "camera": "",
+      "settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "required_cast": [],
+      "references": [],
+      "variable": "title material / typography",
+      "audio_mode": "silent still"
+    },
+    {
+      "key": "T02",
+      "group": "Titles logos and transitions",
+      "label": "Title - forged iron",
+      "node_id": "3f1d7c1a-681c-5355-ae09-da8807cc65c5",
+      "kind": "image",
+      "prompt": "A restrained title treatment: the exact word \"KLAUS\" in broad forged-iron letters over near-black sailcloth. A thin warm edge catches each hammered letter. Wide cinematic composition.",
+      "camera": "",
+      "settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "required_cast": [],
+      "references": [],
+      "variable": "title material / typography",
+      "audio_mode": "silent still"
+    },
+    {
+      "key": "T03",
+      "group": "Titles logos and transitions",
+      "label": "Title - seal and grain",
+      "node_id": "b30ef932-58f8-5784-8a73-a3d339822773",
+      "kind": "image",
+      "prompt": "The exact word \"KLAUS\" stamped in large ink-black letters across coarse parchment. A broken red wax seal and a few grains of wheat sit below the lettering. Sparse, dramatic 16:9 title composition.",
+      "camera": "",
+      "settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "required_cast": [],
+      "references": [],
+      "variable": "title material / typography",
+      "audio_mode": "silent still"
+    },
+    {
+      "key": "T04",
+      "group": "Titles logos and transitions",
+      "label": "Tagline - promise",
+      "node_id": "be4b7dda-0cac-5295-b804-3529a2c99500",
+      "kind": "image",
+      "prompt": "A cinematic black title card with the exact phrase \"EVERY PROMISE HAS A PRICE\" in small, widely spaced ivory serif letters. Salt haze catches a low streak of dawn light. Generous dark space around the words.",
+      "camera": "",
+      "settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "required_cast": [],
+      "references": [],
+      "variable": "title material / typography",
+      "audio_mode": "silent still"
+    },
+    {
+      "key": "T05",
+      "group": "Titles logos and transitions",
+      "label": "Transition - grain to rain",
+      "node_id": "9643a3d6-07b4-5a87-b44a-0f9cf9e1b9b2",
+      "kind": "video",
+      "prompt": "A close view of grain spilling from a coarse sack into an open palm. The falling grains cut to rain striking the broad deck of @cog-large. The sail draws above a braced working crew. Grain hiss becomes rain and creaking oak; no speech or music.",
+      "camera": "Macro close-up, then a hard match cut to a low rain-swept deck view.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [],
+      "references": [
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "editorial transition / generated typography",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "T06",
+      "group": "Titles logos and transitions",
+      "label": "Transition - sail to black",
+      "node_id": "97545c76-df80-5ec7-9e73-a23da39f4b8f",
+      "kind": "video",
+      "prompt": "The filled square sail of @cog-large sweeps close across the lens as the ship rolls. Its dark cloth covers the entire frame, then the exact word KLAUS appears in pale serif letters on black. Wind drops into silence.",
+      "camera": "Slow upward tilt until the drawing sail wipes across the lens.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [],
+      "references": [
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "editorial transition / generated typography",
+      "audio_mode": "native generated audio audition"
+    },
+    {
+      "key": "T07",
+      "group": "Titles logos and transitions",
+      "label": "Transition - decision and title",
+      "node_id": "7f47e838-bfc0-5f21-8325-421457a9a8c5",
+      "kind": "video",
+      "prompt": "@klaus closes his hand around the wet rail of @cog-large. He looks up and says quietly, \"Then we carry theirs.\" Cut to black with the exact word KLAUS. Wind and a final oak creak; no narrator or music.",
+      "camera": "Close on the hand, rack focus to Klaus's eyes, then a hard cut to black.",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_cast": [
+        "klaus"
+      ],
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528"
+        },
+        {
+          "name": "cog-large",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
+        }
+      ],
+      "variable": "editorial transition / generated typography",
+      "audio_mode": "native generated audio audition"
+    }
+  ],
+  "limits": [
+    "UHD/4k is the request setting, not an independently decoded raster guarantee.",
+    "Every visible named actor has a direct selected sheet; unavailable local Library sheets are not claimed hash-verified.",
+    "Genuine MP3 guides retain type audio. Native timbre variants do not promise exact voice identity or lip sync.",
+    "3D motion assets are retained crude rigid-hull kinematics, not calibrated buoyancy, depth control or a historical rigging solve.",
+    "Studio can select a first result on each fresh lab node; none is accepted into the production cut.",
+    "Uncertain submissions keep their original operation identity and consume capacity. No paid retry buys a receipt.",
+    "Studio currently allows 30 edits per proposal and 100 cards per canvas. The final pack removes six redundant drafts to preserve all older cards."
+  ]
+}
