@@ -1,7 +1,7 @@
 {
   "version": 3,
   "date": "2026-12-07",
-  "status": "two UHD/Quality opening auditions submitted; video quality unreviewed",
+  "status": "two UHD/Quality opening auditions ready; unselected; video motion/quality unreviewed",
   "guide": "docs/prompt-authoring.md",
   "boat_notes": "docs/boat-references.md",
   "base_commit": "bb22a6be52a2782d8ff4df7c4af3aa94fbff4216",
@@ -104,8 +104,10 @@
       ],
       "provider_operation_id": "7076b885-7f62-42d2-a2d3-bb1fe4d86a4c",
       "run_id": "e52d6fb5-4010-477f-96e2-0add63537b46",
-      "status": "submitted",
-      "output_asset_ids": [],
+      "status": "ready",
+      "output_asset_ids": [
+        "60767c5c-a1a2-45ed-8f1e-ab0fe512af83"
+      ],
       "approved_canvas_revision": 6,
       "approved_content_hash": "fb1ce790d058c74a3b52ab5658be8d9a282670cb621455f3c47681d55dccaee7",
       "library_references": [
@@ -139,7 +141,8 @@
           "type": "image",
           "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
         }
-      ]
+      ],
+      "request_id": "807e516f-f426-41d4-ac39-b365501b6532"
     },
     {
       "node_id": "afaa267e-ea2f-470f-8cf1-87f86afe54f4",
@@ -162,8 +165,10 @@
       ],
       "provider_operation_id": "65314279-99c4-47bf-bd54-4277eec5e2a9",
       "run_id": "8a81d309-1c87-4236-9a23-400450f3184b",
-      "status": "submitted",
-      "output_asset_ids": [],
+      "status": "ready",
+      "output_asset_ids": [
+        "ad059912-ebd5-4515-99fe-a37ba11861a5"
+      ],
       "approved_canvas_revision": 6,
       "approved_content_hash": "1d0eaabcc6c9535ae50c9649a8af05993065c696e0ce20573441bab9c885751e",
       "library_references": [
@@ -197,12 +202,14 @@
           "type": "image",
           "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6"
         }
-      ]
+      ],
+      "request_id": "6113d01c-ae91-4e26-a70c-9a5f2229bdad"
     }
   ],
   "storycraft_source": "1bcf90268ccf5b3a600689f5409d0c41cf57e813",
   "native_project_id": "2afe4a3f-b536-4776-b74d-a7c6099cdd39",
   "batch_id": "f1e037b1-c612-4087-87a0-5a9c9b9877c3",
   "reference_verification": "Exact selected Library asset IDs, media kinds, prompts, camera and quote revision checked through Storycraft MCP. Unavailable local Library copies are not claimed hash-verified.",
-  "editing": "Unselected auditions. Accepted FilmCraft edit/mix and prior takes unchanged."
+  "editing": "Unselected auditions. Accepted FilmCraft edit/mix and prior takes unchanged.",
+  "completed_status_checked_at": "2026-12-07T15:06:16.247093+00:00"
 }
