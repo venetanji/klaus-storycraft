@@ -18688,5 +18688,6 @@
     "No first frame is combined with named references. Genuine audio references remain audio.",
     "Temporary read failures back off without purchasing replacements. Exact input mismatches hold the affected tests.",
     "UHD/4k is requested, and full outputs stay in Studio for the user to review and download."
-  ]
+  ],
+  "runtime_inspection_adapter_source": "58953c99875078811e9397f6443222c132bad0f0"
 }

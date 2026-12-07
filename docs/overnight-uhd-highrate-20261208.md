@@ -40,9 +40,11 @@ never removed to accommodate a first-frame option.
 Storycraft MCP creates and caches the eight canvases, authors their reference
 graphs in reviewed chunks and freezes each quoted batch. The compatible native
 owner remains at `1bcf90268ccf5b3a600689f5409d0c41cf57e813`; the task's isolated
-adapter is `74cb706915c1aabb31315b7b54333d123469d13d`, published in Storycraft
-PR28. Its creation method and the current 30-edit/100-card guards pass 94
-Node/MCP tests. Current main's selected-concept binding and unchanged-canvas
+creation adapter is `74cb706915c1aabb31315b7b54333d123469d13d`. Its runtime
+inspection adapter is `58953c99875078811e9397f6443222c132bad0f0`, also in
+Storycraft PR28. Cross-canvas inspection reuses one Studio client and one native
+project snapshot for a whole wave. The creation, inspection and current
+30-edit/100-card guards pass 95 Node/MCP tests. Current main's selected-concept binding and unchanged-canvas
 cache improvements are retained. No native app, browser or auth restart is
 required by the expansion.
 
