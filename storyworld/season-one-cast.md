@@ -46,7 +46,7 @@ Companion to the [eight episode treatments](../writing/season-one.md), [existing
 
 ### person.anna-wismar | Anna · Merchant and Klaus's lover
 
-**Before Klaus:** After she was widowed, a regular buyer began addressing his terms to her messenger. She kept trading by remembering what each debtor actually owed and whom she could make answer for it. She has savings and information, not unlimited cash. The first deal works because she sees the market for the grain and knows what risk she can afford.
+**Before Klaus:** After she was widowed, a regular buyer began addressing his terms to her messenger. She kept trading by remembering what each debtor actually owed and whom she could make answer for it. She has savings and information, not unlimited cash. The first deal works because she already has a buyer for the beer and knows what risk she can afford.
 
 **Choices:** She won't pay Klaus for a berth he hasn't booked and later hires him because he did book it. Her refusal to put prize goods into a legitimate account costs her profit, and possibly a captain she likes. She can miss him and stand by the refusal. Let their relationship work for stretches. Her scenes with Elin, if used, should be about grain, buyers or evidence, not about possession of Klaus. Name here is a writing cross-reference; preserve the existing Anna concept and face.
 
