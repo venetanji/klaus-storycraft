@@ -1,0 +1,421 @@
+{
+  "schema": "klaus.production-campaign-record.v1",
+  "date": "2026-12-08",
+  "status": "in_progress_not_finished_movies",
+  "knowledge_base_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+  "screenplay": {
+    "file": "writing/scripts/s01e01.fountain",
+    "sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "draft": "D03",
+    "turns": 216,
+    "words": 1294
+  },
+  "software": {
+    "published_storycraft_rc3": "6b3fd79461a9f70f83269206b5720932962b0cee",
+    "reviewed_storycraft_main": "18ce5b57af3029908bd5dd97336e133696bd60fe",
+    "task_native_source": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+    "task_adapter_source": "4ddd34285616b46e8310737794bd663cf4a88e18",
+    "node_checks": 138,
+    "native_checks": 399,
+    "native_suite_note": "Full suite passed serially; initial parallel fixture hit an existing socket-ownership collision."
+  },
+  "production_canvases": [
+    {
+      "name": "The Price of a Promise",
+      "project_id": "0b83a14b-4dcf-46f3-ac6c-cb411548fbc0",
+      "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+      "revision_at_review": 6,
+      "planned_frames": 2880,
+      "fps": 24
+    },
+    {
+      "name": "The Two Ledgers",
+      "project_id": "02c0270c-b7d8-45d6-9e34-216cccc60918",
+      "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+      "revision_at_review": 6,
+      "planned_frames": 2880,
+      "fps": 24
+    },
+    {
+      "name": "Hold Fast",
+      "project_id": "f377577e-3eda-4a4d-9488-f02759a8b086",
+      "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+      "revision_at_review": 6,
+      "planned_frames": 2880,
+      "fps": 24
+    }
+  ],
+  "episode": {
+    "project_id": "51ed6614-8df2-4565-b5ce-36bbb306909f",
+    "original_act_canvas_ids": [
+      "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "6fd059b0-3cbf-4b00-859a-ffb1a369d532",
+      "91200f02-731d-4eda-b901-3e9c7c8c6674"
+    ],
+    "take_requests": 107,
+    "dialogue_guides": 80,
+    "silent_action_guides": 27,
+    "sum_request_seconds": 690,
+    "decoded_dry_dialogue_seconds": 420.72,
+    "retained_runtime_seconds": null,
+    "act_iii_audio_partition": "Two new boards planned; the retained source board cannot hold 37 new audio cards below the 100-card limit."
+  },
+  "audio_review_mixes": {
+    "a": {
+      "sha256": "13445d9f2e049359db6e7fbebf10b8a94569f638196352221c6eb3d4a2f855e8",
+      "seconds": 120,
+      "sample_rate": 48000,
+      "integrated_lufs": -16,
+      "true_peak_dbtp": -1.2,
+      "speech_lanes": "Whole dialogue and narration intervals disjoint",
+      "review": "Decode/AAC/ASR verified; subjective listening and picture sync pending"
+    },
+    "b": {
+      "sha256": "316d4b4be51cfff7e641d49d6af37ac88aa0883def65c3ff2db54533ead50064",
+      "seconds": 120,
+      "sample_rate": 48000,
+      "integrated_lufs": -16,
+      "true_peak_dbtp": -1.2,
+      "speech_lanes": "Whole dialogue and narration intervals disjoint",
+      "review": "Decode/AAC/ASR verified; subjective listening and picture sync pending"
+    },
+    "c": {
+      "sha256": "7333c5e820acf0cd8403895ab59ab53fd08e2dc0df53f3461d81793f29e3bc7b",
+      "seconds": 120,
+      "sample_rate": 48000,
+      "integrated_lufs": -16,
+      "true_peak_dbtp": -1.2,
+      "speech_lanes": "Whole dialogue and narration intervals disjoint",
+      "review": "Decode/AAC/ASR verified; subjective listening and picture sync pending"
+    }
+  },
+  "sound_materials": {
+    "retained_foley": 24,
+    "new_foley": 3,
+    "new_cues": [
+      "linen wrapping an intact loaf",
+      "bread crust tearing",
+      "grain kernels hitting a scale pan"
+    ],
+    "provider": "ElevenLabs dedicated Text to Sound v3; dry masters and separate stems retained privately"
+  },
+  "guide": {
+    "script": "guides/cog_guide.py",
+    "script_sha256": "d29ab5ce7e7a5b6165adb9b2460eea08c321a90b573cdcd16b790ce825a59ecd",
+    "method": "CPU Cycles primitive geometry and analytic following-wave kinematics",
+    "nominal_metres": {
+      "length": 28,
+      "beam": 8,
+      "freeboard": 2.4,
+      "person_height": 1.75
+    },
+    "anonymous_scale_figures": 20,
+    "rendered_video": {
+      "fps": 12,
+      "frames": 120,
+      "width": 960,
+      "height": 540,
+      "seconds": 10,
+      "audio": false
+    },
+    "limitations": [
+      "Boxy hull and simplified second vessel",
+      "Fixed crew and sail; no computed wake",
+      "No solved buoyancy, cloth, rigging tension or crew contact",
+      "Final visuals use FLUX; procedural guides are inputs only"
+    ],
+    "local_guide_sha256": {
+      "wide": "7fcb61e72b9692b3252d76795a6218e1034291bc8a3cf2b9fa0269b553e0ba88",
+      "waterline": "a9a2a8de0603bf362d637811e79b0eb0d0d3c6e26525ec3ec29d9516358cce27"
+    }
+  },
+  "video_receipts": [
+    {
+      "batch_id": "0fb407d5-5f78-482e-b9a1-2743334be907",
+      "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+      "node_id": "db092991-c94a-56c5-aabb-f4f3632128eb",
+      "provider_operation_id": "d32259fa-baaf-493c-8362-91583383e34a",
+      "run_id": "15df24ff-ad39-4302-a894-ca5b8eae43dc",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "3502dd66-7029-4b7d-a934-abb3b1135ff7",
+          "kind": "video",
+          "nodeId": "db092991-c94a-56c5-aabb-f4f3632128eb",
+          "requestId": "72402592-5e9e-4475-a4c6-4b4da9e12596"
+        }
+      ],
+      "receipt_sha256": "24f24b92b6b32c895b98c25f9f2920c62e067ecfb5bf214e42f12ed8e53f0f2d",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "294c8466-ed85-4a05-848e-f3aa3feebb71",
+      "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+      "node_id": "1f7838f4-ef97-57f5-a96f-9e4506d426c6",
+      "provider_operation_id": "e0f410c3-3441-43f3-8065-e3049b9d344e",
+      "run_id": "2ee35c71-b374-4b6a-826d-6c118a694f97",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "e3ce94e4-8f22-476d-abfa-8a17b268bf5f",
+          "kind": "video",
+          "nodeId": "1f7838f4-ef97-57f5-a96f-9e4506d426c6",
+          "requestId": "97687a20-fdcf-4c3c-89de-614e4a3bae73"
+        }
+      ],
+      "receipt_sha256": "81566ec7970851b30a74eee94f62604178a8ec34b2ebc2ad27f12e787e0aa6c3",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "2a60275b-4835-440d-8b54-e480a5ee6c38",
+      "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+      "node_id": "77d2360b-f17a-5e31-a697-458b6027d10e",
+      "provider_operation_id": "621c11f9-7931-4144-a62d-455f0fab5b96",
+      "run_id": null,
+      "status": "submission_unknown",
+      "outputs": [],
+      "receipt_sha256": "1c8882d9e61e36e1d7b21a282bf7a2160aedbcec62bdb8e77ea1ab6f4b0b4d6c",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "2a60275b-4835-440d-8b54-e480a5ee6c38",
+      "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+      "node_id": "0b47ad37-0393-5d4e-ae6a-78c252202c02",
+      "provider_operation_id": "96fde96e-d974-4540-9965-9913bb56de7b",
+      "run_id": "42621fa2-bee5-43a6-bd4a-8b2998a51c58",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "4994dc8d-0b4c-4692-a488-a31e49177761",
+          "kind": "video",
+          "nodeId": "0b47ad37-0393-5d4e-ae6a-78c252202c02",
+          "requestId": "12121baf-1626-42cd-b922-8b0d47debb0a"
+        }
+      ],
+      "receipt_sha256": "1c8882d9e61e36e1d7b21a282bf7a2160aedbcec62bdb8e77ea1ab6f4b0b4d6c",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "ea33aedf-f2a1-4626-92d6-c7768d996516",
+      "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+      "node_id": "3c6ac03e-e445-59dc-a808-cadab3ca096a",
+      "provider_operation_id": "c36bc79b-aff0-47f4-8c39-ebd3d3ee5a33",
+      "run_id": "8ebcc45f-875b-4f7f-9d6f-b2ea021c6df3",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "0d2684e2-756f-4b9f-93f3-292f381d9e7f",
+          "kind": "video",
+          "nodeId": "3c6ac03e-e445-59dc-a808-cadab3ca096a",
+          "requestId": "50a47df8-151a-4142-912f-ab8b7dbe2b26"
+        }
+      ],
+      "receipt_sha256": "ae1e6a6e0ff61d984ae2885cfef48a1a32ced48e8d1ab2ec0348bec51d82363e",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "ea33aedf-f2a1-4626-92d6-c7768d996516",
+      "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+      "node_id": "ea27bcf6-7fca-54a8-ab29-5191a722abd2",
+      "provider_operation_id": "4ab68fdd-a255-4bcc-889d-673c2a057db0",
+      "run_id": null,
+      "status": "submission_unknown",
+      "outputs": [],
+      "receipt_sha256": "ae1e6a6e0ff61d984ae2885cfef48a1a32ced48e8d1ab2ec0348bec51d82363e",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "9c9f8fdc-11ed-4711-a6c7-04a489ce0cba",
+      "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+      "node_id": "05132ef2-4f9d-56bd-a3e5-bf9505fca7d0",
+      "provider_operation_id": "78d783a8-e475-478a-a6a5-f8934438b9ef",
+      "run_id": "bf9b67fe-b615-4800-a00f-b66192ce7703",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "91d5e64f-3840-4c3b-9256-9b7e0a0fe3e8",
+          "kind": "video",
+          "nodeId": "05132ef2-4f9d-56bd-a3e5-bf9505fca7d0",
+          "requestId": "f1615e03-9e1b-42db-acf9-fee44c123ed8"
+        }
+      ],
+      "receipt_sha256": "d84435b98045254ab8b3cf44c00c752cf43f53e138252ab311b433f516e2aae8",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "9c9f8fdc-11ed-4711-a6c7-04a489ce0cba",
+      "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+      "node_id": "3903b585-22f3-5569-ade2-a4cf124a946e",
+      "provider_operation_id": "daaa6f6d-c5db-4d5b-af5c-c6e0afb30b30",
+      "run_id": "e402e471-edbc-42fe-8548-b253a2f5e013",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "a2379615-eb76-4459-b1b3-edfebb4d33b0",
+          "kind": "video",
+          "nodeId": "3903b585-22f3-5569-ade2-a4cf124a946e",
+          "requestId": "856ff6ba-0474-4c1a-a2b5-52326fc1d440"
+        }
+      ],
+      "receipt_sha256": "d84435b98045254ab8b3cf44c00c752cf43f53e138252ab311b433f516e2aae8",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "57200d9a-d7c2-41f8-8f69-8dfc115daec5",
+      "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+      "node_id": "785e170a-fb11-5f07-a19d-76e9ff8a881e",
+      "provider_operation_id": "b932de61-b450-4eda-bdbe-91ac91ddb755",
+      "run_id": "b5c39957-f8bf-4794-96f7-8d7add3820d8",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "978dfecb-7125-4c83-be9a-922f5759c5b0",
+          "kind": "video",
+          "nodeId": "785e170a-fb11-5f07-a19d-76e9ff8a881e",
+          "requestId": "c7f1c175-6d44-4d67-96ce-ddaad3ab854f"
+        }
+      ],
+      "receipt_sha256": "530cc77c78aff75b58ce9ebdf761deff3b7eaa5b5fe769ae08ab84fe6f563852",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "4697a6da-0861-445a-b6ce-189d015267fb",
+      "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+      "node_id": "d2291739-05eb-5ad8-abe7-749d65d44bbc",
+      "provider_operation_id": "cd140aeb-c6d2-44df-8ffc-1325e44e788b",
+      "run_id": "0d87a786-bca5-4096-894b-7c0e2deab9e8",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "57cfb52e-00db-4f69-b711-ddbca3887386",
+          "kind": "video",
+          "nodeId": "d2291739-05eb-5ad8-abe7-749d65d44bbc",
+          "requestId": "93fddebf-d749-4557-9cfe-505b14335ef5"
+        }
+      ],
+      "receipt_sha256": "d54728e96ddc4c0defd8627fe47acc34b6ac8a7b798b194798d348180a6d3b72",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "4697a6da-0861-445a-b6ce-189d015267fb",
+      "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+      "node_id": "81357ab1-c97a-4b73-9985-ad594fb668af",
+      "provider_operation_id": "a4bf7467-e266-4c1c-ac8b-037b48ff2b28",
+      "run_id": "c58cc879-313a-4ae8-8c47-ac23da472bd9",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "bffa9107-5c28-4d20-83d1-8717acf84f4a",
+          "kind": "video",
+          "nodeId": "81357ab1-c97a-4b73-9985-ad594fb668af",
+          "requestId": "bb2796e0-701b-48e0-9b8c-ca5eb7cd5675"
+        }
+      ],
+      "receipt_sha256": "d54728e96ddc4c0defd8627fe47acc34b6ac8a7b798b194798d348180a6d3b72",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "8e1f204f-f56a-4b81-b2a6-17b6a64e866a",
+      "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+      "node_id": "e314dbcd-6a67-50cc-a469-253a6f8f3be8",
+      "provider_operation_id": "906f9f94-e5fd-49d6-a6ff-633c9107b93d",
+      "run_id": "f5eb25c6-7ddf-4592-80bd-d183009fbe38",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "af61d111-e145-41df-81fa-b5ba861b3366",
+          "kind": "video",
+          "nodeId": "e314dbcd-6a67-50cc-a469-253a6f8f3be8",
+          "requestId": "b8831001-a0b6-4fee-b329-9b954d43ce6e"
+        }
+      ],
+      "receipt_sha256": "fb8c3355b2472b84c3756199ca552fb7f7bc6f77633af5fbbfd6326989e501d7",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "030c37a7-770f-4048-9aea-7ba0811dee36",
+      "canvas_id": "68f6f911-7eee-43a0-a16f-9e87d8ac2034",
+      "node_id": "99d80cc2-80de-445f-a66e-434150d07288",
+      "provider_operation_id": "47f08d9a-b3f5-48c7-920f-542227c5a675",
+      "run_id": "c10e4d08-4f73-4b50-99e9-fa80037b426f",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "6c2914a7-9d82-4cea-8d7b-8e767bb20ff2",
+          "kind": "video",
+          "nodeId": "99d80cc2-80de-445f-a66e-434150d07288",
+          "requestId": "2c297fb6-4cde-48b9-96b6-9dbc048a78e4"
+        }
+      ],
+      "receipt_sha256": "44bea4b544494acc370d6255b538aece3d95b530ac317e7fb1230824ae26adcd",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "batch_id": "030c37a7-770f-4048-9aea-7ba0811dee36",
+      "canvas_id": "68f6f911-7eee-43a0-a16f-9e87d8ac2034",
+      "node_id": "b11c9b7a-d46c-4855-958d-0c3d09594634",
+      "provider_operation_id": "7c22922b-9d8a-4d7c-9efe-db6314474c09",
+      "run_id": "abb57161-6b96-45c9-bdc0-fe8c71fd3afd",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "0f65f57b-50be-4db2-94ea-cf57df812e98",
+          "kind": "video",
+          "nodeId": "b11c9b7a-d46c-4855-958d-0c3d09594634",
+          "requestId": "2164bad8-c26b-4dfe-822a-ad8016c1fc05"
+        }
+      ],
+      "receipt_sha256": "44bea4b544494acc370d6255b538aece3d95b530ac317e7fb1230824ae26adcd",
+      "quality_review": "unreviewed moving output; originals unavailable to this connection"
+    },
+    {
+      "dispatch": "external_studio_canvas_exception",
+      "canvas_id": "a5fed8b7-3ff2-43a6-b9c1-d5d7f53aaae8",
+      "node_id": "195f233c-c335-52db-9b67-1919f228beeb",
+      "run_id": "a3c895bc-35d6-4e82-8df5-471eefdcff32",
+      "request_id": "4a481b5f-b4aa-4b0d-8a6b-fe97e15b06b4",
+      "status": "ready",
+      "output_ids": [
+        "b5549ab4-4172-4c13-901f-014eb71264ae"
+      ],
+      "quality_review": "unreviewed; no native preparation invented"
+    },
+    {
+      "dispatch": "external_studio_canvas_exception",
+      "canvas_id": "a5fed8b7-3ff2-43a6-b9c1-d5d7f53aaae8",
+      "node_id": "205eefca-ac35-5420-9c91-4e96c74a07ba",
+      "run_id": "a3c895bc-35d6-4e82-8df5-471eefdcff32",
+      "request_id": "1289afa8-2c25-42b2-aa84-b47f4321863d",
+      "status": "ready",
+      "output_ids": [
+        "6ef1734c-4cc6-4f7f-847c-b602cc9a5aa4"
+      ],
+      "quality_review": "unreviewed; no native preparation invented"
+    },
+    {
+      "dispatch": "external_studio_canvas_exception",
+      "canvas_id": "a5fed8b7-3ff2-43a6-b9c1-d5d7f53aaae8",
+      "node_id": "8944e352-3321-504e-a496-687d5635e5b7",
+      "run_id": "a3c895bc-35d6-4e82-8df5-471eefdcff32",
+      "request_id": "933b2dd0-c5bb-4b86-9a96-8d8ea7645cda",
+      "status": "ready",
+      "output_ids": [
+        "4cb9b63d-7c5f-4252-b38a-157af673de04"
+      ],
+      "quality_review": "unreviewed; no native preparation invented"
+    }
+  ],
+  "open_dependencies": [
+    "Current selected crew-sheet original hashes remain unavailable; their new video submissions stay held.",
+    "Studio media:download scope is missing. No alternate URL or authentication bypass is used.",
+    "Downloaded selected videos, motion/lip-sync review, picture trims and final assembly are pending.",
+    "Prometheus project bridge was unreachable during a retained-source lookup; no remote message or transfer occurred."
+  ],
+  "preservation": {
+    "prior_cuts_and_takes": "retained",
+    "existing_services_accounts_profiles": "retained",
+    "task_restart_fix": "193 task-owned blank anchor fields restored through documented native API; complete document equality verified through a real fixed restart",
+    "bulk_media_committed": false,
+    "credentials_committed": false
+  }
+}
