@@ -68,6 +68,24 @@ complete speech intervals, Foley transforms, gain automation and stem checks.
 Provision the identified masters separately; this source repository contains
 text only.
 
+The [R9 picture-conform correction](recipes/episode-1-picture-conform-r9.json)
+preserves those frozen recipes and the R7 sound master. It accounts for all
+107 native sources, including six inserts nested inside the 101 primary picture
+events. It also resolves a stale nested final-black field: the top-level R8
+hold and rendered R7 sound edit agree on sample 31,064,000, frame 15,532.
+Keep black through frame 15,603 and the full external master tail. Frame
+selection still requires measured original video and action review; guide
+sample positions alone do not establish source picture ranges.
+
+[The selected court-paper references](recipes/episode-court-paper-closeups-r1.json)
+record the distinct notification/executors list and later reply packet, with
+their exact image edits, receipts and original hashes. D03 supplies no literal
+names, dates or figures for these close-ups. Large invented lettering was
+rejected; the selected references use faint marks and blank acknowledgment
+rows. They establish ordinary prop layout, with unfolding, writing and final
+video text stability still to review. Direct actor sheets and real scene-audio
+guides remain required on each video.
+
 For new authorized submissions, exact selected Library IDs, variants and typed
 roles are mandatory. Downloaded original hashes are recorded when available;
 missing download access is not a reason to idle generation when those exact
