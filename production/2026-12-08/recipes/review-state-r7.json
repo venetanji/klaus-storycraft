@@ -1,0 +1,345 @@
+{
+  "schema": "klaus.production-review-state.v1",
+  "source": {
+    "knowledge_base_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+    "screenplay": "writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "prompt_guide_commit": "fc7b55667c74d0844373dd5d08d8b0337e1d97a1",
+    "storycraft_main": "a6725eb9fe49853b362b6ce04b55277e5dc4a8dc",
+    "tested_adapter": "5713d5b78f4a241664f44d35b94ec11639348e66",
+    "task_native": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+    "rc3_tag": "6b3fd79461a9f70f83269206b5720932962b0cee",
+    "opt_in_assembly_commit": "c1bbacd57be94aa4c50e5f55e04bff40d8f23bd0",
+    "opt_in_assembly_published_main": "1463e9381a98cacde1ae28ed585e963ef9948be8"
+  },
+  "finished_movies": 0,
+  "provisional_episode_audio_seconds": 650.125,
+  "episode_source_turns": 216,
+  "episode_audio": {
+    "dialogue-dry": {
+      "path": "dialogue-dry.wav",
+      "sha256": "82237d63e6536642cab7d0e407672a4fee3f95e13e99d7eae86cae2dfd7df03b",
+      "bytes": 93618102,
+      "rate": 48000,
+      "channels": 1,
+      "decoded_samples": 31206000,
+      "integrated_lufs": -20.8,
+      "loudness_range_lu": 7.6,
+      "true_peak_dbtp": -1.0
+    },
+    "ambience": {
+      "path": "ambience.wav",
+      "sha256": "829f713d34d476b80d62dbb0df82085c8353b40a4872c028205e2f0839ff99a7",
+      "bytes": 187236102,
+      "rate": 48000,
+      "channels": 2,
+      "decoded_samples": 31206000,
+      "integrated_lufs": -38.1,
+      "loudness_range_lu": 10.4,
+      "true_peak_dbtp": -10.4
+    },
+    "foley": {
+      "path": "foley.wav",
+      "sha256": "1cb99acc40cdb06708177bfafc8ab26e8d1f71e8736185c2ec1b06d4db053131",
+      "bytes": 187236102,
+      "rate": 48000,
+      "channels": 2,
+      "decoded_samples": 31206000,
+      "integrated_lufs": -43.7,
+      "loudness_range_lu": 17.4,
+      "true_peak_dbtp": -18.0
+    },
+    "review-mix": {
+      "path": "review-mix.wav",
+      "sha256": "cb94b653c590b579224bb1fbd02a1e24fecc6fd16531fef014a4f93c99de3d48",
+      "bytes": 187236102,
+      "rate": 48000,
+      "channels": 2,
+      "decoded_samples": 31206000,
+      "integrated_lufs": -18.0,
+      "loudness_range_lu": 14.5,
+      "true_peak_dbtp": -1.2
+    }
+  },
+  "original_guides_uploaded": 80,
+  "revised_conditioning_guides": 3,
+  "current_conditioning_guides": 80,
+  "current_guides_match_exact_local_bytes": true,
+  "episode_graph": {
+    "active_canvases": 5,
+    "videos": 107,
+    "direct_actor_inputs": 236,
+    "direct_location_prop_inputs": 288,
+    "direct_audio_inputs": 80,
+    "image_selections_pending": true,
+    "live_audit_sha256": "a1b5233a80c37a4cbb361eb271866929873060d6f3b719f4e9d49069c1d17386"
+  },
+  "trailer_audio": {
+    "a": {
+      "review": {
+        "path": "local-evidence/audio/mix-sol/r3/a/review-mix.wav",
+        "sha256": "13445d9f2e049359db6e7fbebf10b8a94569f638196352221c6eb3d4a2f855e8",
+        "bytes": 34560102,
+        "sample_rate": 48000,
+        "channels": 2,
+        "decoded_samples_per_channel": 5760000,
+        "duration_seconds": 120.0,
+        "strict_full_decode_passed": true,
+        "integrated_lufs": -16.0,
+        "loudness_range_lu": 13.8,
+        "true_peak_dbtp": -1.2
+      },
+      "stems": {
+        "dialogue": {
+          "path": "local-evidence/audio/mix-sol/r3/a/dialogue-dry.wav",
+          "sha256": "de5ca57ccf28d5d8e37b37f601975a409b0cff1acde760ae02a525e5495e6e2d",
+          "bytes": 11520044,
+          "sample_rate": 48000,
+          "channels": 1,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -19.9,
+          "loudness_range_lu": 8.8,
+          "true_peak_dbtp": -2.0
+        },
+        "narration": {
+          "path": "local-evidence/audio/mix-sol/r3/a/narration-dry.wav",
+          "sha256": "08733ab5b187d06fa8adf50b50986d27978de5b1d4f66928989abe1f54bbcb85",
+          "bytes": 11520044,
+          "sample_rate": 48000,
+          "channels": 1,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -17.5,
+          "loudness_range_lu": 10.8,
+          "true_peak_dbtp": -0.8
+        },
+        "ambience-foley": {
+          "path": "local-evidence/audio/mix-sol/r3/a/ambience-foley.wav",
+          "sha256": "2af483d11742bb9406b1aa2501f5e48f1222ab3d711528223f59af478ae25b58",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -30.5,
+          "loudness_range_lu": 19.2,
+          "true_peak_dbtp": -8.3
+        },
+        "score": {
+          "path": "local-evidence/audio/mix-sol/r3/a/score.wav",
+          "sha256": "11c264eddf02c1c9f93b581b1bd1e004d871854f80bdee2ea29c5e8b0b7828b2",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -22.1,
+          "loudness_range_lu": 18.6,
+          "true_peak_dbtp": -6.7
+        },
+        "review": {
+          "path": "local-evidence/audio/mix-sol/r3/a/review-mix.wav",
+          "sha256": "13445d9f2e049359db6e7fbebf10b8a94569f638196352221c6eb3d4a2f855e8",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -16.0,
+          "loudness_range_lu": 13.8,
+          "true_peak_dbtp": -1.2
+        }
+      }
+    },
+    "b": {
+      "review": {
+        "path": "local-evidence/audio/mix-sol/r3/b/review-mix.wav",
+        "sha256": "316d4b4be51cfff7e641d49d6af37ac88aa0883def65c3ff2db54533ead50064",
+        "bytes": 34560102,
+        "sample_rate": 48000,
+        "channels": 2,
+        "decoded_samples_per_channel": 5760000,
+        "duration_seconds": 120.0,
+        "strict_full_decode_passed": true,
+        "integrated_lufs": -16.0,
+        "loudness_range_lu": 15.8,
+        "true_peak_dbtp": -1.2
+      },
+      "stems": {
+        "dialogue": {
+          "path": "local-evidence/audio/mix-sol/r3/b/dialogue-dry.wav",
+          "sha256": "4f748d261835b8ec534062531a3864b676f6e31e8117bdb9a0b6aef1923d1721",
+          "bytes": 11520044,
+          "sample_rate": 48000,
+          "channels": 1,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -19.8,
+          "loudness_range_lu": 10.3,
+          "true_peak_dbtp": -2.8
+        },
+        "narration": {
+          "path": "local-evidence/audio/mix-sol/r3/b/narration-dry.wav",
+          "sha256": "41108635ce3c897a283ef8124b3538d3142dd08b3a7a3323505a9d159644d611",
+          "bytes": 11520044,
+          "sample_rate": 48000,
+          "channels": 1,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -15.7,
+          "loudness_range_lu": 8.7,
+          "true_peak_dbtp": -0.5
+        },
+        "ambience-foley": {
+          "path": "local-evidence/audio/mix-sol/r3/b/ambience-foley.wav",
+          "sha256": "40ae174efc89c8827dd74488d22c6018c60524ecf0d63c5d6a0dde1b5de64490",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -32.7,
+          "loudness_range_lu": 21.2,
+          "true_peak_dbtp": -8.9
+        },
+        "score": {
+          "path": "local-evidence/audio/mix-sol/r3/b/score.wav",
+          "sha256": "d5aa16cd58cdd6a11a757cfc08c16844cfb8770507d122089910dc9447ee1466",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -23.9,
+          "loudness_range_lu": 20.2,
+          "true_peak_dbtp": -8.0
+        },
+        "review": {
+          "path": "local-evidence/audio/mix-sol/r3/b/review-mix.wav",
+          "sha256": "316d4b4be51cfff7e641d49d6af37ac88aa0883def65c3ff2db54533ead50064",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -16.0,
+          "loudness_range_lu": 15.8,
+          "true_peak_dbtp": -1.2
+        }
+      }
+    },
+    "c": {
+      "review": {
+        "path": "local-evidence/audio/mix-sol/r3/c/review-mix.wav",
+        "sha256": "7333c5e820acf0cd8403895ab59ab53fd08e2dc0df53f3461d81793f29e3bc7b",
+        "bytes": 34560102,
+        "sample_rate": 48000,
+        "channels": 2,
+        "decoded_samples_per_channel": 5760000,
+        "duration_seconds": 120.0,
+        "strict_full_decode_passed": true,
+        "integrated_lufs": -16.0,
+        "loudness_range_lu": 13.9,
+        "true_peak_dbtp": -1.2
+      },
+      "stems": {
+        "dialogue": {
+          "path": "local-evidence/audio/mix-sol/r3/c/dialogue-dry.wav",
+          "sha256": "e31ca0a7a3c4dfedae9d35693cdda66fb88413953777580761501c56e2e57bdb",
+          "bytes": 11520044,
+          "sample_rate": 48000,
+          "channels": 1,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -18.8,
+          "loudness_range_lu": 10.0,
+          "true_peak_dbtp": -2.2
+        },
+        "narration": {
+          "path": "local-evidence/audio/mix-sol/r3/c/narration-dry.wav",
+          "sha256": "f6f8b77bd20d5ab604694422b014eb6d9702724c0450ad1ec1b027ea152cc553",
+          "bytes": 11520044,
+          "sample_rate": 48000,
+          "channels": 1,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -20.5,
+          "loudness_range_lu": 10.9,
+          "true_peak_dbtp": -1.1
+        },
+        "ambience-foley": {
+          "path": "local-evidence/audio/mix-sol/r3/c/ambience-foley.wav",
+          "sha256": "9ed74d0e858da32ee97b72d5687aee975d02027ccca260e52ee37a85922e3724",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -31.0,
+          "loudness_range_lu": 15.8,
+          "true_peak_dbtp": -8.3
+        },
+        "score": {
+          "path": "local-evidence/audio/mix-sol/r3/c/score.wav",
+          "sha256": "913835ac78ce81f2c86711b195293b2242ef45d91264daee78559be9c05a2f5a",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -22.9,
+          "loudness_range_lu": 16.1,
+          "true_peak_dbtp": -6.8
+        },
+        "review": {
+          "path": "local-evidence/audio/mix-sol/r3/c/review-mix.wav",
+          "sha256": "7333c5e820acf0cd8403895ab59ab53fd08e2dc0df53f3461d81793f29e3bc7b",
+          "bytes": 34560102,
+          "sample_rate": 48000,
+          "channels": 2,
+          "decoded_samples_per_channel": 5760000,
+          "duration_seconds": 120.0,
+          "strict_full_decode_passed": true,
+          "integrated_lufs": -16.0,
+          "loudness_range_lu": 13.9,
+          "true_peak_dbtp": -1.2
+        }
+      }
+    }
+  },
+  "missing_capability": "configured Studio connection lacks media:download for originals",
+  "pending": [
+    "exact selected-sheet full originals and hashes",
+    "dated cast selection and full-size costume/identity review",
+    "selected video download, motion and lip-sync review",
+    "real picture trims and final four-movie assembly"
+  ],
+  "preserved": [
+    "accepted cuts and takes",
+    "original runtime and authentication",
+    "original guides, mixes and receipts"
+  ],
+  "qualification": {
+    "storycraft_node_tests": 162,
+    "hosted_checks": "all five pass",
+    "klaus_source_tests_run": 36,
+    "klaus_source_tests_skipped": 2,
+    "cpu_guide_wave_check": "pass",
+    "live_original_download": "insufficient_scope"
+  }
+}

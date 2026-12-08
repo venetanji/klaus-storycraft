@@ -1,0 +1,65 @@
+{
+  "schema": "klaus.production-source-checksums.v1",
+  "files": [
+    {
+      "path": "trailers-r3.json",
+      "sha256": "a36c9b59994504afdda71b0579e813ea84eba61c7521c901bed6a4eceba625fa",
+      "bytes": 185568
+    },
+    {
+      "path": "episode-1-r8.json",
+      "sha256": "b0f65536002061c19d6438d67beb1accb94a2d55dcb78a40c9350b4040446f3b",
+      "bytes": 426019
+    },
+    {
+      "path": "episode-1-provisional-edl-r7.json",
+      "sha256": "25196ec33fa1d0f56cb90d03dde5a13ede63567c5ba4c77e457eba38e065376a",
+      "bytes": 267214
+    },
+    {
+      "path": "review-state-r7.json",
+      "sha256": "74b14bbf8b11a33cfa5af1115a876cfd6b23dda987b23211ea033b9cb14ec977",
+      "bytes": 12801
+    },
+    {
+      "path": "episode-1-sound-edl-r7.json",
+      "sha256": "dd2e91f2b5d41f84a25283ea8488889791cd257993575fa0dee965aefc6c7b9b",
+      "bytes": 191165
+    },
+    {
+      "path": "trailer-a-sound-edl-r3.json",
+      "sha256": "4a7dc146e2265f7c6cc884a3f68c1266d5c9d8e4b184e6d2a07529e0681f00f2",
+      "bytes": 37359
+    },
+    {
+      "path": "trailer-b-sound-edl-r3.json",
+      "sha256": "9d7b209d480d0077d94bb25c42998127796f11476dac06a8f56c145e17e89026",
+      "bytes": 41988
+    },
+    {
+      "path": "trailer-c-sound-edl-r3.json",
+      "sha256": "bfa5bf58ac168f4c254e6d37bb79316c3e25911dbd1316163a8dbc0e506de8e9",
+      "bytes": 36123
+    },
+    {
+      "path": "episode-1-prop-continuity-r8.json",
+      "sha256": "22eb1a91222a5f4072703379550d22608eb3fb1778b70e675735b1f57d527bf2",
+      "bytes": 82869
+    },
+    {
+      "path": "lund-camera-trials-r1.json",
+      "sha256": "2d7e079787fa3cbc007151b41ae86ef85917250b3b3b6b8a1fc4c8f633eedc26",
+      "bytes": 9021
+    },
+    {
+      "path": "episode-prop-studies-r3.json",
+      "sha256": "ca428f94588c41e005e3ce1bb8a0467cfc562d299ee0adc78fc616e3c0b037c4",
+      "bytes": 15622
+    },
+    {
+      "path": "bounded-assembly-qualification.json",
+      "sha256": "67d7288d56cae9159052cc4e02067281d1e371943bdb247ada3bf18b4783aa3a",
+      "bytes": 1764
+    }
+  ]
+}

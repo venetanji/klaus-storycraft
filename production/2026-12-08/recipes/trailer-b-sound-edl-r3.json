@@ -1,0 +1,1688 @@
+{
+  "title": "The Two Ledgers",
+  "variant": "b",
+  "runtime_frames": 2880,
+  "fps": 24,
+  "picture_revision": 2,
+  "picture_key_replacements": {
+    "F06": "F06-caught-held-r2",
+    "F16": "F16-competing-claims-r2"
+  },
+  "rate": 48000,
+  "runtime_samples": 5760000,
+  "picture": [
+    {
+      "shot": "F01",
+      "frames": [
+        0,
+        168
+      ],
+      "samples": [
+        0,
+        336000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F02",
+      "frames": [
+        168,
+        288
+      ],
+      "samples": [
+        336000,
+        576000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F11",
+      "frames": [
+        288,
+        378
+      ],
+      "samples": [
+        576000,
+        756000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F22",
+      "frames": [
+        378,
+        576
+      ],
+      "samples": [
+        756000,
+        1152000
+      ],
+      "speech_alignment": {
+        "guide_id": "f22-albrecht-clerk-keys",
+        "timeline_spoken_samples": [
+          762000,
+          915600
+        ],
+        "guide_lead_samples": 12000,
+        "guide_to_picture_error_samples": 0
+      }
+    },
+    {
+      "shot": "F03-ledger",
+      "frames": [
+        576,
+        624
+      ],
+      "samples": [
+        1152000,
+        1248000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F03",
+      "frames": [
+        624,
+        804
+      ],
+      "samples": [
+        1248000,
+        1608000
+      ],
+      "speech_alignment": {
+        "guide_id": "f03",
+        "timeline_spoken_samples": [
+          1254000,
+          1538160
+        ],
+        "guide_lead_samples": 13440,
+        "guide_to_picture_error_samples": -560
+      }
+    },
+    {
+      "shot": "F04",
+      "frames": [
+        804,
+        864
+      ],
+      "samples": [
+        1608000,
+        1728000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F05",
+      "frames": [
+        864,
+        924
+      ],
+      "samples": [
+        1728000,
+        1848000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F06-caught-held-r2",
+      "frames": [
+        924,
+        984
+      ],
+      "samples": [
+        1848000,
+        1968000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F07",
+      "frames": [
+        984,
+        1152
+      ],
+      "samples": [
+        1968000,
+        2304000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F08",
+      "frames": [
+        1152,
+        1410
+      ],
+      "samples": [
+        2304000,
+        2820000
+      ],
+      "speech_alignment": {
+        "guide_id": "f08-johan-full-offer",
+        "timeline_spoken_samples": [
+          2316000,
+          2792160
+        ],
+        "guide_lead_samples": 12000,
+        "guide_to_picture_error_samples": 0
+      }
+    },
+    {
+      "shot": "F09",
+      "frames": [
+        1410,
+        1536
+      ],
+      "samples": [
+        2820000,
+        3072000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F10",
+      "frames": [
+        1536,
+        1656
+      ],
+      "samples": [
+        3072000,
+        3312000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F12",
+      "frames": [
+        1656,
+        1776
+      ],
+      "samples": [
+        3312000,
+        3552000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F13",
+      "frames": [
+        1776,
+        1920
+      ],
+      "samples": [
+        3552000,
+        3840000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F14",
+      "frames": [
+        1920,
+        2028
+      ],
+      "samples": [
+        3840000,
+        4056000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F15",
+      "frames": [
+        2028,
+        2208
+      ],
+      "samples": [
+        4056000,
+        4416000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F16-competing-claims-r2",
+      "frames": [
+        2208,
+        2388
+      ],
+      "samples": [
+        4416000,
+        4776000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F17",
+      "frames": [
+        2388,
+        2436
+      ],
+      "samples": [
+        4776000,
+        4872000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F18",
+      "frames": [
+        2436,
+        2496
+      ],
+      "samples": [
+        4872000,
+        4992000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F19",
+      "frames": [
+        2496,
+        2736
+      ],
+      "samples": [
+        4992000,
+        5472000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F20",
+      "frames": [
+        2736,
+        2814
+      ],
+      "samples": [
+        5472000,
+        5628000
+      ],
+      "speech_alignment": null
+    },
+    {
+      "shot": "F21",
+      "frames": [
+        2814,
+        2880
+      ],
+      "samples": [
+        5628000,
+        5760000
+      ],
+      "speech_alignment": null
+    }
+  ],
+  "speech": [
+    {
+      "lane": "dialogue",
+      "source": "local-evidence/audio/audio-sol/pilot-104-full-r1/master.mp3",
+      "source_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2",
+      "inputs": [
+        3,
+        4
+      ],
+      "source_half_open_samples": [
+        284160,
+        437760
+      ],
+      "reserve_half_open_samples": [
+        756000,
+        936000
+      ],
+      "timeline_half_open_samples": [
+        762000,
+        915600
+      ],
+      "timeline_seconds": [
+        15.875,
+        19.075
+      ],
+      "copy": [
+        {
+          "id": "104-04",
+          "speaker": "albrecht",
+          "text": "Who has the keys?"
+        },
+        {
+          "id": "104-05",
+          "speaker": "court_clerk",
+          "text": "The castles have their keepers."
+        }
+      ],
+      "review_mix_clip_gain_db": 2.707,
+      "dry_clip_rms_dbfs": -24.087
+    },
+    {
+      "lane": "narration",
+      "source": "local-evidence/audio/narration-sol/trailer-b-narrator-urgent-r1/master.mp3",
+      "source_sha256": "62321caff3837f24ea115bac27b8d727e8f8a19696725b086fd281ff841e2be7",
+      "inputs": [
+        0
+      ],
+      "source_half_open_samples": [
+        0,
+        120960
+      ],
+      "reserve_half_open_samples": [
+        960000,
+        1152000
+      ],
+      "timeline_half_open_samples": [
+        966000,
+        1086960
+      ],
+      "timeline_seconds": [
+        20.125,
+        22.645
+      ],
+      "copy": [
+        {
+          "speaker": "narrator",
+          "text": "The men with the keys could keep a king waiting."
+        }
+      ],
+      "review_mix_clip_gain_db": -4.367,
+      "dry_clip_rms_dbfs": -15.333
+    },
+    {
+      "lane": "dialogue",
+      "source": "local-evidence/audio/audio-sol/trailer-f03-salt-and-provisions-r1/master.mp3",
+      "source_sha256": "c86a4424b1f47f83cddb97bae9dcf45b07075fbd1617b653cf9ed6826eb683a4",
+      "inputs": [
+        0,
+        1
+      ],
+      "source_half_open_samples": [
+        0,
+        284160
+      ],
+      "reserve_half_open_samples": [
+        1248000,
+        1632000
+      ],
+      "timeline_half_open_samples": [
+        1254000,
+        1538160
+      ],
+      "timeline_seconds": [
+        26.125,
+        32.045
+      ],
+      "copy": [
+        {
+          "speaker": "anna",
+          "text": "Salt and provisions for Stockholm. You deliver to the buyers I name."
+        },
+        {
+          "speaker": "klaus",
+          "text": "I can get it there."
+        }
+      ],
+      "review_mix_clip_gain_db": 0.844,
+      "dry_clip_rms_dbfs": -21.52
+    },
+    {
+      "lane": "narration",
+      "source": "local-evidence/audio/narration-sol/trailer-b-narrator-urgent-r1/master.mp3",
+      "source_sha256": "62321caff3837f24ea115bac27b8d727e8f8a19696725b086fd281ff841e2be7",
+      "inputs": [
+        1
+      ],
+      "source_half_open_samples": [
+        120960,
+        387840
+      ],
+      "reserve_half_open_samples": [
+        1992000,
+        2292000
+      ],
+      "timeline_half_open_samples": [
+        1998000,
+        2264880
+      ],
+      "timeline_seconds": [
+        41.625,
+        47.185
+      ],
+      "copy": [
+        {
+          "speaker": "narrator",
+          "text": "Stockholm counted Anna's cargo in. Back in Wismar, Johan wanted the same ship."
+        }
+      ],
+      "review_mix_clip_gain_db": -3.531,
+      "dry_clip_rms_dbfs": -16.169
+    },
+    {
+      "lane": "dialogue",
+      "source": "local-evidence/audio/narration-sol/trailer-f08-johan-offer-r1/master.mp3",
+      "source_sha256": "edd04b23ccdfcebffdd32f646c2c89d5a2c4d9997803a35803aded068a090b40",
+      "inputs": [
+        0
+      ],
+      "source_half_open_samples": [
+        0,
+        476160
+      ],
+      "reserve_half_open_samples": [
+        2310000,
+        2814000
+      ],
+      "timeline_half_open_samples": [
+        2316000,
+        2792160
+      ],
+      "timeline_seconds": [
+        48.25,
+        58.17
+      ],
+      "copy": [
+        {
+          "speaker": "johan",
+          "text": "I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?"
+        }
+      ],
+      "review_mix_clip_gain_db": -1.195,
+      "dry_clip_rms_dbfs": -18.505
+    },
+    {
+      "lane": "narration",
+      "source": "local-evidence/audio/narration-sol/trailer-b-narrator-urgent-r1/master.mp3",
+      "source_sha256": "62321caff3837f24ea115bac27b8d727e8f8a19696725b086fd281ff841e2be7",
+      "inputs": [
+        2
+      ],
+      "source_half_open_samples": [
+        387840,
+        587520
+      ],
+      "reserve_half_open_samples": [
+        3912000,
+        4176000
+      ],
+      "timeline_half_open_samples": [
+        3918000,
+        4117680
+      ],
+      "timeline_seconds": [
+        81.625,
+        85.785
+      ],
+      "copy": [
+        {
+          "speaker": "narrator",
+          "text": "Margaret held the king. His supporters still held Stockholm."
+        }
+      ],
+      "review_mix_clip_gain_db": -3.114,
+      "dry_clip_rms_dbfs": -16.586
+    },
+    {
+      "lane": "narration",
+      "source": "local-evidence/audio/narration-sol/trailer-b-narrator-urgent-r1/master.mp3",
+      "source_sha256": "62321caff3837f24ea115bac27b8d727e8f8a19696725b086fd281ff841e2be7",
+      "inputs": [
+        3
+      ],
+      "source_half_open_samples": [
+        587520,
+        775680
+      ],
+      "reserve_half_open_samples": [
+        4560000,
+        4896000
+      ],
+      "timeline_half_open_samples": [
+        4566000,
+        4754160
+      ],
+      "timeline_seconds": [
+        95.125,
+        99.045
+      ],
+      "copy": [
+        {
+          "speaker": "narrator",
+          "text": "The garrison claimed the hold. Families had paid for their share."
+        }
+      ],
+      "review_mix_clip_gain_db": -2.534,
+      "dry_clip_rms_dbfs": -17.166
+    }
+  ],
+  "foley": [
+    {
+      "shot": "F01",
+      "kind": "bed",
+      "master": "sfx-fog-cog-water-bed-r1",
+      "path": "local-evidence/audio/audio-sol/sfx-fog-cog-water-bed-r1/master.mp3",
+      "sha256": "cb19661789bcbdf2096cbd5df855e42186136cf2bbbd3eae1e3464710ee78f79",
+      "source_half_open_samples": [
+        36000,
+        615840
+      ],
+      "timeline_half_open_samples": [
+        0,
+        579840
+      ],
+      "clip_gain_db": 9,
+      "pan": 0,
+      "lowpass_hz": 4300,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Quiet water below the near oak. Target remains distant."
+    },
+    {
+      "shot": "F02",
+      "kind": "bed",
+      "master": "sfx-cog-light-canvas-bed-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-cog-light-canvas-bed-r1/master.mp3",
+      "sha256": "e0716497f4dbd348ee78057179374c4180d9f900ddb88d740b74b5d9f5f5c151",
+      "source_half_open_samples": [
+        153600,
+        381600
+      ],
+      "timeline_half_open_samples": [
+        339840,
+        567840
+      ],
+      "clip_gain_db": -2,
+      "pan": 0.22,
+      "lowpass_hz": 4400,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Air and light canvas when the camera reaches the deck."
+    },
+    {
+      "shot": "F02",
+      "kind": "spot",
+      "master": "sfx-rigging-load-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-rigging-load-r1/master.mp3",
+      "sha256": "eca27d2d11ffefbfd0cd3ec880a201a1d21700402ccdca7dd5421df60009887f",
+      "source_half_open_samples": [
+        103200,
+        139200
+      ],
+      "timeline_half_open_samples": [
+        386400,
+        422400
+      ],
+      "clip_gain_db": 1,
+      "pan": -0.18,
+      "lowpass_hz": 5700,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "One small line check during the covered weapons preparation."
+    },
+    {
+      "shot": "F22",
+      "kind": "spot",
+      "master": "sfx-court-parchment-seal-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-court-parchment-seal-r1/master.mp3",
+      "sha256": "47f04b2b45188189660a157ff3a21f3255862f37e39924cdf3b600eb4a6f7558",
+      "source_half_open_samples": [
+        3840,
+        32160
+      ],
+      "timeline_half_open_samples": [
+        926400,
+        954720
+      ],
+      "clip_gain_db": -9,
+      "pan": -0.16,
+      "lowpass_hz": 3900,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Dry letter movement in the gap after the clerk; the requested keys never arrive."
+    },
+    {
+      "shot": "F03-ledger",
+      "kind": "spot",
+      "master": "sfx-quill-pen-end-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-quill-pen-end-r1/master.mp3",
+      "sha256": "7166871c78a1077dbb7e20fb966b652f72fea6b820ef3618526544d466247b66",
+      "source_half_open_samples": [
+        14400,
+        54240
+      ],
+      "timeline_half_open_samples": [
+        1188960,
+        1228800
+      ],
+      "clip_gain_db": 4,
+      "pan": -0.14,
+      "lowpass_hz": 5700,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Pen drags over the paper as trade starts answering to written terms."
+    },
+    {
+      "shot": "F04",
+      "kind": "bed",
+      "master": "sfx-wismar-water-bed-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+      "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696",
+      "source_half_open_samples": [
+        96000,
+        216000
+      ],
+      "timeline_half_open_samples": [
+        1608000,
+        1728000
+      ],
+      "clip_gain_db": 3,
+      "pan": -0.25,
+      "lowpass_hz": 6000,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Quay at plank height during loading."
+    },
+    {
+      "shot": "F04",
+      "kind": "spot",
+      "master": "sfx-rigging-load-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-rigging-load-r1/master.mp3",
+      "sha256": "eca27d2d11ffefbfd0cd3ec880a201a1d21700402ccdca7dd5421df60009887f",
+      "source_half_open_samples": [
+        100800,
+        136800
+      ],
+      "timeline_half_open_samples": [
+        1627680,
+        1663680
+      ],
+      "clip_gain_db": 0,
+      "pan": 0.22,
+      "lowpass_hz": 7200,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "The loading line checks under weight."
+    },
+    {
+      "shot": "F05",
+      "kind": "bed",
+      "master": "sfx-cog-storm-water-r1",
+      "path": "local-evidence/audio/audio-sol/sfx-cog-storm-water-r1/master.mp3",
+      "sha256": "28e23ea5a4454d2d9963dd323473a7bc1757297d181209606ae84127dc01ce6e",
+      "source_half_open_samples": [
+        357600,
+        595680
+      ],
+      "timeline_half_open_samples": [
+        1728000,
+        1966080
+      ],
+      "clip_gain_db": 3,
+      "pan": 0.29,
+      "lowpass_hz": 6500,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Two short exposed storm views before the cargo reaches Stockholm."
+    },
+    {
+      "shot": "F05",
+      "kind": "spot",
+      "master": "sfx-canvas-load-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-canvas-load-r1/master.mp3",
+      "sha256": "b8468b9ad367c856089c474d1e8450566d4d72ab138dbe739f3f8e8559d6253b",
+      "source_half_open_samples": [
+        170400,
+        214080
+      ],
+      "timeline_half_open_samples": [
+        1761600,
+        1805280
+      ],
+      "clip_gain_db": -2,
+      "pan": -0.26,
+      "lowpass_hz": 5400,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Short taut cloth overhead, leaving the next grip distinct."
+    },
+    {
+      "shot": "F06-caught-held-r2",
+      "kind": "spot",
+      "master": "sfx-rigging-load-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-rigging-load-r1/master.mp3",
+      "sha256": "eca27d2d11ffefbfd0cd3ec880a201a1d21700402ccdca7dd5421df60009887f",
+      "source_half_open_samples": [
+        101760,
+        135840
+      ],
+      "timeline_half_open_samples": [
+        1882080,
+        1916160
+      ],
+      "clip_gain_db": 4,
+      "pan": -0.13,
+      "lowpass_hz": 7400,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Provisional brief strain at the wrist catch. Let the stable hold play over water."
+    },
+    {
+      "shot": "F07",
+      "kind": "bed",
+      "master": "sfx-wismar-water-bed-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+      "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696",
+      "source_half_open_samples": [
+        288000,
+        621600
+      ],
+      "timeline_half_open_samples": [
+        1970400,
+        2304000
+      ],
+      "clip_gain_db": 5,
+      "pan": -0.16,
+      "lowpass_hz": 5900,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Sheltered commercial Stockholm quay, before Johan."
+    },
+    {
+      "shot": "F07",
+      "kind": "spot",
+      "master": "sfx-covered-footsteps-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-covered-footsteps-r1/master.mp3",
+      "sha256": "aef0993414aad3b44e57eb41491eeece688206ef95e7ad0f567e97f918969aaa",
+      "source_half_open_samples": [
+        168960,
+        236160
+      ],
+      "timeline_half_open_samples": [
+        2013600,
+        2080800
+      ],
+      "clip_gain_db": -9,
+      "pan": 0.3,
+      "lowpass_hz": 3600,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Adults pass Cord, several feet away."
+    },
+    {
+      "shot": "F09",
+      "kind": "bed",
+      "master": "sfx-cog-storm-water-r1",
+      "path": "local-evidence/audio/audio-sol/sfx-cog-storm-water-r1/master.mp3",
+      "sha256": "28e23ea5a4454d2d9963dd323473a7bc1757297d181209606ae84127dc01ce6e",
+      "source_half_open_samples": [
+        590400,
+        841440
+      ],
+      "timeline_half_open_samples": [
+        2820960,
+        3072000
+      ],
+      "clip_gain_db": 2,
+      "pan": 0.27,
+      "lowpass_hz": 6200,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Return to the Danish approach. The near ship's weather replaces Wismar."
+    },
+    {
+      "shot": "F09",
+      "kind": "spot",
+      "master": "sfx-rigging-load-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-rigging-load-r1/master.mp3",
+      "sha256": "eca27d2d11ffefbfd0cd3ec880a201a1d21700402ccdca7dd5421df60009887f",
+      "source_half_open_samples": [
+        97440,
+        158400
+      ],
+      "timeline_half_open_samples": [
+        2851200,
+        2912160
+      ],
+      "clip_gain_db": 8,
+      "pan": -0.34,
+      "lowpass_hz": 7900,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Grappling line draws tight before the contact."
+    },
+    {
+      "shot": "F09",
+      "kind": "spot",
+      "master": "sfx-cog-timber-underdeck-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-cog-timber-underdeck-r1/master.mp3",
+      "sha256": "ff822fb3fcb943832c6d659894c576aa7f4d15ebf9f26f205b599629868fb060",
+      "source_half_open_samples": [
+        100800,
+        163200
+      ],
+      "timeline_half_open_samples": [
+        2906400,
+        2968800
+      ],
+      "clip_gain_db": 4,
+      "pan": 0.27,
+      "lowpass_hz": 4250,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "One low flex where the rails meet, without a barrage."
+    },
+    {
+      "shot": "F10",
+      "kind": "spot",
+      "master": "sfx-cask-sample-r1",
+      "path": "local-evidence/audio/audio-sol/sfx-cask-sample-r1/master.mp3",
+      "sha256": "8ea3a86ad76f73864dba41d962d655135043a2d4a4a1b4458de583783204a4f4",
+      "source_half_open_samples": [
+        16320,
+        39840
+      ],
+      "timeline_half_open_samples": [
+        3082080,
+        3105600
+      ],
+      "clip_gain_db": -16,
+      "pan": -0.27,
+      "lowpass_hz": 3900,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Dry stopper fragment as herring barrel is opened. Ends before the pour."
+    },
+    {
+      "shot": "F12",
+      "kind": "spot",
+      "master": "sfx-court-parchment-seal-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-court-parchment-seal-r1/master.mp3",
+      "sha256": "47f04b2b45188189660a157ff3a21f3255862f37e39924cdf3b600eb4a6f7558",
+      "source_half_open_samples": [
+        7200,
+        48480
+      ],
+      "timeline_half_open_samples": [
+        3335040,
+        3376320
+      ],
+      "clip_gain_db": -2,
+      "pan": -0.13,
+      "lowpass_hz": 4300,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Firmer paper cue heralds the assembly's answer."
+    },
+    {
+      "shot": "F13",
+      "kind": "spot",
+      "master": "sfx-asle-packed-earth-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-asle-packed-earth-r1/master.mp3",
+      "sha256": "2f83b7c89487849712c386d737e59709e0605e85c9654d37ae19062ddf0da590",
+      "source_half_open_samples": [
+        17280,
+        69120
+      ],
+      "timeline_half_open_samples": [
+        3586080,
+        3637920
+      ],
+      "clip_gain_db": -15,
+      "pan": -0.21,
+      "lowpass_hz": 7000,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Short boot passage on wet earth as the formation closes."
+    },
+    {
+      "shot": "F13",
+      "kind": "spot",
+      "master": "sfx-asle-mail-leather-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-asle-mail-leather-r1/master.mp3",
+      "sha256": "eeb370d12898d73ccb7520176b38ba011343293fd2d62a7ca35de6788764c83b",
+      "source_half_open_samples": [
+        30720,
+        85920
+      ],
+      "timeline_half_open_samples": [
+        3643200,
+        3698400
+      ],
+      "clip_gain_db": -5,
+      "pan": 0.28,
+      "lowpass_hz": 5500,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Close mail and strap as bodies pass in the later part of the field beat."
+    },
+    {
+      "shot": "F14",
+      "kind": "bed",
+      "master": "sfx-cog-open-air-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-cog-open-air-r1/master.mp3",
+      "sha256": "d2919ffd228a0dc1921c3548022e99b9469a7e3533d4c7d3adab8ed5b4d40bba",
+      "source_half_open_samples": [
+        146400,
+        359520
+      ],
+      "timeline_half_open_samples": [
+        3842880,
+        4056000
+      ],
+      "clip_gain_db": -15,
+      "pan": 0.2,
+      "lowpass_hz": 3350,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Low field wind in the captive shot behind the quiet mail."
+    },
+    {
+      "shot": "F14",
+      "kind": "spot",
+      "master": "sfx-asle-mail-leather-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-asle-mail-leather-r1/master.mp3",
+      "sha256": "eeb370d12898d73ccb7520176b38ba011343293fd2d62a7ca35de6788764c83b",
+      "source_half_open_samples": [
+        96000,
+        168000
+      ],
+      "timeline_half_open_samples": [
+        3857280,
+        3929280
+      ],
+      "clip_gain_db": -13,
+      "pan": -0.12,
+      "lowpass_hz": 3600,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "One guard movement, then held silence around father and son."
+    },
+    {
+      "shot": "F15",
+      "kind": "bed",
+      "master": "sfx-wismar-water-bed-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+      "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696",
+      "source_half_open_samples": [
+        624000,
+        983040
+      ],
+      "timeline_half_open_samples": [
+        4056960,
+        4416000
+      ],
+      "clip_gain_db": -1,
+      "pan": -0.19,
+      "lowpass_hz": 2350,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Distant water below stone on the winter relief wide."
+    },
+    {
+      "shot": "F15",
+      "kind": "spot",
+      "master": "sfx-wismar-water-bed-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+      "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696",
+      "source_half_open_samples": [
+        86400,
+        149760
+      ],
+      "timeline_half_open_samples": [
+        4083360,
+        4146720
+      ],
+      "clip_gain_db": -4,
+      "pan": 0.15,
+      "lowpass_hz": 2550,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Quiet channel-water accent near a rowboat. Spot to the selected oar movement."
+    },
+    {
+      "shot": "F15",
+      "kind": "spot",
+      "master": "retained-castle-report",
+      "path": "externally-provisioned/castle-fx-carrier-f48891f5-1815-4349-9aba-41de7206f04a.mp4",
+      "sha256": "f222e9c59468f5b79b36ade8c5dbfb1f9c03dcd9df05dd959686068c70bb54e2",
+      "source_half_open_samples": [
+        13728,
+        99840
+      ],
+      "timeline_half_open_samples": [
+        4254000,
+        4340112
+      ],
+      "clip_gain_db": -16,
+      "pan": 0.34,
+      "lowpass_hz": 2700,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Single F15 report excerpt from the historical picture carrier. Retiming follows selected smoke."
+    },
+    {
+      "shot": "F16-competing-claims-r2",
+      "kind": "bed",
+      "master": "sfx-wismar-water-bed-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+      "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696",
+      "source_half_open_samples": [
+        103200,
+        461760
+      ],
+      "timeline_half_open_samples": [
+        4417440,
+        4776000
+      ],
+      "clip_gain_db": -3,
+      "pan": -0.25,
+      "lowpass_hz": 4600,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Under-quay slap below the scale and the public claims."
+    },
+    {
+      "shot": "F16-competing-claims-r2",
+      "kind": "spot",
+      "master": "sfx-canvas-load-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-canvas-load-r1/master.mp3",
+      "sha256": "b8468b9ad367c856089c474d1e8450566d4d72ab138dbe739f3f8e8559d6253b",
+      "source_half_open_samples": [
+        53760,
+        88800
+      ],
+      "timeline_half_open_samples": [
+        4446240,
+        4481280
+      ],
+      "clip_gain_db": 3,
+      "pan": -0.15,
+      "lowpass_hz": 4350,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "One soft cloth pull as the mailed hand draws the marked sack."
+    },
+    {
+      "shot": "F16-competing-claims-r2",
+      "kind": "spot",
+      "master": "sfx-asle-mail-leather-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-asle-mail-leather-r1/master.mp3",
+      "sha256": "eeb370d12898d73ccb7520176b38ba011343293fd2d62a7ca35de6788764c83b",
+      "source_half_open_samples": [
+        86400,
+        111840
+      ],
+      "timeline_half_open_samples": [
+        4482720,
+        4508160
+      ],
+      "clip_gain_db": -4,
+      "pan": 0.12,
+      "lowpass_hz": 5100,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Brief garrison mail and leather movement settles as the buyer steadies the sack."
+    },
+    {
+      "shot": "F16-competing-claims-r2",
+      "kind": "spot",
+      "master": "sfx-slate-chalk-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-slate-chalk-r1/master.mp3",
+      "sha256": "f16ed61b065e64cd6b6341e0dfaabdc7fd7e3a73fc4540e48c65a892f3383f30",
+      "source_half_open_samples": [
+        70560,
+        99840
+      ],
+      "timeline_half_open_samples": [
+        4521600,
+        4550880
+      ],
+      "clip_gain_db": 10,
+      "pan": -0.19,
+      "lowpass_hz": 6300,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Small tally detail as the buyer shows the corresponding mark."
+    },
+    {
+      "shot": "F16-competing-claims-r2",
+      "kind": "spot",
+      "master": "sfx-coin-purse-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-coin-purse-r1/master.mp3",
+      "sha256": "8b52a2e27812342a67ca9979afd60ceb725d664a257b66a7044843838f2a1789",
+      "source_half_open_samples": [
+        89280,
+        116160
+      ],
+      "timeline_half_open_samples": [
+        4552320,
+        4579200
+      ],
+      "clip_gain_db": -13,
+      "pan": 0.16,
+      "lowpass_hz": 4750,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Quiet pooled-coin contact beside the tally. Leave the words above it."
+    },
+    {
+      "shot": "F17",
+      "kind": "bed",
+      "master": "sfx-tavern-hearth-bed-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-tavern-hearth-bed-r1/master.mp3",
+      "sha256": "7550c3aed542f7135a3829e4acd6736dd1f885cec0b72c176b8a35cca346b8c7",
+      "source_half_open_samples": [
+        432000,
+        528000
+      ],
+      "timeline_half_open_samples": [
+        4776000,
+        4872000
+      ],
+      "clip_gain_db": 5,
+      "pan": 0,
+      "lowpass_hz": 4550,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "A brief room behind the cut to townspeople."
+    },
+    {
+      "shot": "F17",
+      "kind": "spot",
+      "master": "sfx-tavern-mug-oak-r1",
+      "path": "local-evidence/audio/audio-sol/sfx-tavern-mug-oak-r1/master.mp3",
+      "sha256": "ca969d91e0823145618027c5229fbcbe7bb1125332ab469775075f5d4b79c3b5",
+      "source_half_open_samples": [
+        0,
+        22560
+      ],
+      "timeline_half_open_samples": [
+        4793280,
+        4815840
+      ],
+      "clip_gain_db": -12,
+      "pan": -0.18,
+      "lowpass_hz": 4650,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Low table-knock as a material counterpoint to the siege."
+    },
+    {
+      "shot": "F19",
+      "kind": "bed",
+      "master": "sfx-wismar-water-bed-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+      "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696",
+      "source_half_open_samples": [
+        422400,
+        902400
+      ],
+      "timeline_half_open_samples": [
+        4992000,
+        5472000
+      ],
+      "clip_gain_db": 0,
+      "pan": -0.15,
+      "lowpass_hz": 4200,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Sheltered water near Anna and Klaus with room for the look."
+    },
+    {
+      "shot": "F20",
+      "kind": "bed",
+      "master": "sfx-cog-open-air-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-cog-open-air-r1/master.mp3",
+      "sha256": "d2919ffd228a0dc1921c3548022e99b9469a7e3533d4c7d3adab8ed5b4d40bba",
+      "source_half_open_samples": [
+        249600,
+        405600
+      ],
+      "timeline_half_open_samples": [
+        5472000,
+        5628000
+      ],
+      "clip_gain_db": -1,
+      "pan": 0.28,
+      "lowpass_hz": 5800,
+      "fade_samples": [
+        11520,
+        16800
+      ],
+      "purpose": "Closing weather grows out of the ship's own air."
+    },
+    {
+      "shot": "F20",
+      "kind": "spot",
+      "master": "sfx-rigging-load-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-rigging-load-r1/master.mp3",
+      "sha256": "eca27d2d11ffefbfd0cd3ec880a201a1d21700402ccdca7dd5421df60009887f",
+      "source_half_open_samples": [
+        97440,
+        157440
+      ],
+      "timeline_half_open_samples": [
+        5498400,
+        5558400
+      ],
+      "clip_gain_db": 2,
+      "pan": -0.27,
+      "lowpass_hz": 6900,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "Taut hemp under Klaus's hand as the gap narrows."
+    },
+    {
+      "shot": "F20",
+      "kind": "spot",
+      "master": "sfx-cog-timber-underdeck-r1",
+      "path": "local-evidence/audio/foley-sol/sfx-cog-timber-underdeck-r1/master.mp3",
+      "sha256": "ff822fb3fcb943832c6d659894c576aa7f4d15ebf9f26f205b599629868fb060",
+      "source_half_open_samples": [
+        100800,
+        152160
+      ],
+      "timeline_half_open_samples": [
+        5568000,
+        5619360
+      ],
+      "clip_gain_db": -4,
+      "pan": 0.19,
+      "lowpass_hz": 3400,
+      "fade_samples": [
+        1680,
+        6240
+      ],
+      "purpose": "A close flex on Klaus's ship. Title interrupts before further contact."
+    }
+  ],
+  "spot_counts": {
+    "F02": 1,
+    "F22": 1,
+    "F03-ledger": 1,
+    "F04": 1,
+    "F05": 1,
+    "F06-caught-held-r2": 1,
+    "F07": 1,
+    "F09": 2,
+    "F10": 1,
+    "F12": 1,
+    "F13": 2,
+    "F14": 1,
+    "F15": 2,
+    "F16-competing-claims-r2": 4,
+    "F17": 1,
+    "F20": 2
+  },
+  "score": [
+    {
+      "timeline_start": 24.0,
+      "source_start": 11.0,
+      "source_end": 55.0,
+      "mix": "Small crossfade in on the match to the cargo ledger. Quiet under contract and offer. Tail into the empty aftermath of the raid.",
+      "source_half_open_samples": [
+        528000,
+        2640000
+      ],
+      "timeline_half_open_samples": [
+        1152000,
+        3264000
+      ],
+      "gain_db": -8.0,
+      "fade_samples": [
+        16800,
+        21600
+      ]
+    },
+    {
+      "timeline_start": 80.0,
+      "source_start": 84.7665,
+      "source_end": 118.7665,
+      "mix": "Low behind the declaration and siege claim, then audible at the private quay pause. Let the last note die before the timber.",
+      "source_half_open_samples": [
+        4068792,
+        5700792
+      ],
+      "timeline_half_open_samples": [
+        3840000,
+        5472000
+      ],
+      "gain_db": -8.0,
+      "fade_samples": [
+        16800,
+        21600
+      ]
+    }
+  ],
+  "score_additional_gain_automation": [
+    {
+      "timeline_half_open_samples": [
+        2289600,
+        2812800
+      ],
+      "gain_db": -13
+    },
+    {
+      "timeline_half_open_samples": [
+        3062400,
+        3264000
+      ],
+      "gain_db": -4
+    },
+    {
+      "timeline_half_open_samples": [
+        4320000,
+        4416000
+      ],
+      "gain_db": -12
+    },
+    {
+      "timeline_half_open_samples": [
+        4848000,
+        5008800
+      ],
+      "gain_db": -5
+    },
+    {
+      "timeline_half_open_samples": [
+        3840000,
+        4056000
+      ],
+      "gain_db": -6
+    },
+    {
+      "timeline_half_open_samples": [
+        4249200,
+        4340112
+      ],
+      "gain_db": -12
+    }
+  ],
+  "speech_ducking": {
+    "score": {
+      "dialogue_db": -8,
+      "narration_db": -7,
+      "attack_samples": 8160,
+      "release_samples": 20160
+    },
+    "foley": {
+      "dialogue_db": -5,
+      "narration_db": -6,
+      "attack_samples": 5760,
+      "release_samples": 15840
+    },
+    "additional_span_protection": {
+      "attack_samples": 7680,
+      "release_samples": 17280,
+      "measurements": [
+        {
+          "lane": "dialogue",
+          "timeline_half_open_samples": [
+            762000,
+            915600
+          ],
+          "speech_above_music_and_foley_rms_db": 215.62,
+          "additional_background_gain_db": 0
+        },
+        {
+          "lane": "narration",
+          "timeline_half_open_samples": [
+            966000,
+            1086960
+          ],
+          "speech_above_music_and_foley_rms_db": 217.3,
+          "additional_background_gain_db": 0
+        },
+        {
+          "lane": "dialogue",
+          "timeline_half_open_samples": [
+            1254000,
+            1538160
+          ],
+          "speech_above_music_and_foley_rms_db": 11.45,
+          "additional_background_gain_db": -1.55
+        },
+        {
+          "lane": "narration",
+          "timeline_half_open_samples": [
+            1998000,
+            2264880
+          ],
+          "speech_above_music_and_foley_rms_db": 9.28,
+          "additional_background_gain_db": -3.72
+        },
+        {
+          "lane": "dialogue",
+          "timeline_half_open_samples": [
+            2316000,
+            2792160
+          ],
+          "speech_above_music_and_foley_rms_db": 22.89,
+          "additional_background_gain_db": 0
+        },
+        {
+          "lane": "narration",
+          "timeline_half_open_samples": [
+            3918000,
+            4117680
+          ],
+          "speech_above_music_and_foley_rms_db": 10.32,
+          "additional_background_gain_db": -2.68
+        },
+        {
+          "lane": "narration",
+          "timeline_half_open_samples": [
+            4566000,
+            4754160
+          ],
+          "speech_above_music_and_foley_rms_db": 8.67,
+          "additional_background_gain_db": -4.33
+        }
+      ]
+    },
+    "curve": "Linear amplitude ramps, minimum envelope in overlaps. The score multiplies independent scene automation."
+  },
+  "dialogue_and_narration_overlap_count": 0,
+  "whole_speech_fits_picture": true,
+  "speech_to_background": [
+    {
+      "lane": "dialogue",
+      "timeline_half_open_samples": [
+        762000,
+        915600
+      ],
+      "speech_above_music_and_foley_rms_db": 215.62
+    },
+    {
+      "lane": "narration",
+      "timeline_half_open_samples": [
+        966000,
+        1086960
+      ],
+      "speech_above_music_and_foley_rms_db": 217.3
+    },
+    {
+      "lane": "dialogue",
+      "timeline_half_open_samples": [
+        1254000,
+        1538160
+      ],
+      "speech_above_music_and_foley_rms_db": 13.0
+    },
+    {
+      "lane": "narration",
+      "timeline_half_open_samples": [
+        1998000,
+        2264880
+      ],
+      "speech_above_music_and_foley_rms_db": 13.0
+    },
+    {
+      "lane": "dialogue",
+      "timeline_half_open_samples": [
+        2316000,
+        2792160
+      ],
+      "speech_above_music_and_foley_rms_db": 22.89
+    },
+    {
+      "lane": "narration",
+      "timeline_half_open_samples": [
+        3918000,
+        4117680
+      ],
+      "speech_above_music_and_foley_rms_db": 13.0
+    },
+    {
+      "lane": "narration",
+      "timeline_half_open_samples": [
+        4566000,
+        4754160
+      ],
+      "speech_above_music_and_foley_rms_db": 13.0
+    }
+  ],
+  "mix": {
+    "speech_mono_to_stereo_db_each_channel": -3,
+    "premaster": {
+      "integrated_lufs": -21.2,
+      "loudness_range_lu": 15.8,
+      "true_peak_dbtp": -5.1
+    },
+    "global_gain_db": 5.199999999999999,
+    "final_filter": "volume=5.199999999999999dB,aresample=192000,alimiter=limit=0.87:attack=4:release=80:level=0:latency=1,aresample=48000",
+    "stems": {
+      "dialogue": {
+        "path": "local-evidence/audio/mix-sol/r3/b/dialogue-dry.wav",
+        "sha256": "4f748d261835b8ec534062531a3864b676f6e31e8117bdb9a0b6aef1923d1721",
+        "bytes": 11520044,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_samples_per_channel": 5760000,
+        "duration_seconds": 120.0,
+        "strict_full_decode_passed": true,
+        "integrated_lufs": -19.8,
+        "loudness_range_lu": 10.3,
+        "true_peak_dbtp": -2.8
+      },
+      "narration": {
+        "path": "local-evidence/audio/mix-sol/r3/b/narration-dry.wav",
+        "sha256": "41108635ce3c897a283ef8124b3538d3142dd08b3a7a3323505a9d159644d611",
+        "bytes": 11520044,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_samples_per_channel": 5760000,
+        "duration_seconds": 120.0,
+        "strict_full_decode_passed": true,
+        "integrated_lufs": -15.7,
+        "loudness_range_lu": 8.7,
+        "true_peak_dbtp": -0.5
+      },
+      "ambience-foley": {
+        "path": "local-evidence/audio/mix-sol/r3/b/ambience-foley.wav",
+        "sha256": "40ae174efc89c8827dd74488d22c6018c60524ecf0d63c5d6a0dde1b5de64490",
+        "bytes": 34560102,
+        "sample_rate": 48000,
+        "channels": 2,
+        "decoded_samples_per_channel": 5760000,
+        "duration_seconds": 120.0,
+        "strict_full_decode_passed": true,
+        "integrated_lufs": -32.7,
+        "loudness_range_lu": 21.2,
+        "true_peak_dbtp": -8.9
+      },
+      "score": {
+        "path": "local-evidence/audio/mix-sol/r3/b/score.wav",
+        "sha256": "d5aa16cd58cdd6a11a757cfc08c16844cfb8770507d122089910dc9447ee1466",
+        "bytes": 34560102,
+        "sample_rate": 48000,
+        "channels": 2,
+        "decoded_samples_per_channel": 5760000,
+        "duration_seconds": 120.0,
+        "strict_full_decode_passed": true,
+        "integrated_lufs": -23.9,
+        "loudness_range_lu": 20.2,
+        "true_peak_dbtp": -8.0
+      },
+      "review": {
+        "path": "local-evidence/audio/mix-sol/r3/b/review-mix.wav",
+        "sha256": "316d4b4be51cfff7e641d49d6af37ac88aa0883def65c3ff2db54533ead50064",
+        "bytes": 34560102,
+        "sample_rate": 48000,
+        "channels": 2,
+        "decoded_samples_per_channel": 5760000,
+        "duration_seconds": 120.0,
+        "strict_full_decode_passed": true,
+        "integrated_lufs": -16.0,
+        "loudness_range_lu": 15.8,
+        "true_peak_dbtp": -1.2
+      }
+    }
+  },
+  "limits": [
+    "No subjective listening path available. Measurements establish only playback structure and levels.",
+    "Foley action anchors use the staged edit clock. Retiming to selected picture contacts is separate review.",
+    "The report excerpt from the prior retained F15 carrier passed no-speech VAD/ASR. Confirm a single apparent report and smoke sync against selected picture."
+  ]
+}

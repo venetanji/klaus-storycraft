@@ -1,0 +1,4296 @@
+{
+  "schema": "klaus.reviewed-trailer-recipes.v1",
+  "source": {
+    "knowledge_base_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+    "screenplay": "writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "prompt_guide_commit": "fc7b55667c74d0844373dd5d08d8b0337e1d97a1",
+    "storycraft_main": "a6725eb9fe49853b362b6ce04b55277e5dc4a8dc",
+    "tested_adapter": "5713d5b78f4a241664f44d35b94ec11639348e66",
+    "task_native": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+    "rc3_tag": "6b3fd79461a9f70f83269206b5720932962b0cee",
+    "opt_in_assembly_commit": "c1bbacd57be94aa4c50e5f55e04bff40d8f23bd0",
+    "opt_in_assembly_published_main": "1463e9381a98cacde1ae28ed585e963ef9948be8"
+  },
+  "status": "authored production recipes; final picture and full-original checks pending",
+  "production_owner": "Storycraft MCP",
+  "edit_and_mix_owner": "FilmCraft/shared assembly",
+  "ready_to_submit": false,
+  "model": "flux-3-omni",
+  "mode": "references",
+  "resolution": "uhd",
+  "generation_mode": "quality",
+  "explicit_start_frame": false,
+  "cuts": {
+    "a": {
+      "title": "The Price of a Promise",
+      "project_id": "0b83a14b-4dcf-46f3-ac6c-cb411548fbc0",
+      "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+      "fps": 24,
+      "program_frames": 2880,
+      "clips": [
+        {
+          "key": "F01",
+          "native_shot_id": "a59336e5-d71d-4e7f-a4a0-d8b864a23e4b",
+          "canvas_node_id": "46b76880-05b8-5a7d-abcc-37b5d95a92e8",
+          "prompt": "@cog-large advances in pale fog under its fully spread, softly drawing square sail. @klaus watches a ship far ahead; @maren checks the waiting crew and a working line, @gese tends the sail and @hinrik and @cord cover their weapons with canvas. Small waves lift the heavy hull. Water and rigging, no speech or music.",
+          "camera": "Sea-level wide lateral track. Keep the entire hull and working sail in frame and the far ship ahead at screen right.",
+          "requested_seconds": 8,
+          "program_frames": [
+            0,
+            192
+          ],
+          "proposed_source_frames": [
+            0,
+            192
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik",
+            "cord",
+            "gese",
+            "maren"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "345adb1a-107c-5e0b-a9a1-719414b3245b",
+            "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+            "341d3a72-0600-55e6-a315-ee134abd33ec",
+            "0e214cb6-0df1-5ef0-a23c-791e5247686c",
+            "8d48b151-cc05-56e6-aa99-a735a96a988b",
+            "8243141a-4821-5296-a0a6-1a4917117142"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "341d3a72-0600-55e6-a315-ee134abd33ec",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "gese",
+              "source_guide_or_reference_id": "gese",
+              "node_id": "0e214cb6-0df1-5ef0-a23c-791e5247686c",
+              "asset_id": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "maren",
+              "source_guide_or_reference_id": "maren",
+              "node_id": "8d48b151-cc05-56e6-aa99-a735a96a988b",
+              "asset_id": "3e4473ad-6188-40b9-9e60-2288cb9a0296",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "8243141a-4821-5296-a0a6-1a4917117142",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F02",
+          "native_shot_id": "b32f4aa4-fecb-4a0a-acc9-ecb93e72731b",
+          "canvas_node_id": "9008cccc-1e30-59be-ab66-777e1472659f",
+          "prompt": "On the long deck of @cog-large in pale fog, @hinrik folds canvas over his axe. @cord slips a blade under the same fold. Hinrik steadies his wrist as the deck rises gently. A line creaks in the quiet. No speech or music.",
+          "camera": "Close on canvas and both wrists, then rack focus to both faces. Keep the far ship diffuse beyond the rail.",
+          "requested_seconds": 7,
+          "program_frames": [
+            192,
+            288
+          ],
+          "proposed_source_frames": [
+            0,
+            96
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "hinrik",
+            "cord"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+            "341d3a72-0600-55e6-a315-ee134abd33ec",
+            "8243141a-4821-5296-a0a6-1a4917117142"
+          ],
+          "references": [
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "341d3a72-0600-55e6-a315-ee134abd33ec",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "8243141a-4821-5296-a0a6-1a4917117142",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F03-ledger",
+          "native_shot_id": "f57a9470-0432-4fc9-8832-bfd0d908a9aa",
+          "canvas_node_id": "f098a12b-45d5-59be-aec3-069b472ea65c",
+          "prompt": "@anna opens a ledger beside @klaus. One finger stops at the first buyer's mark, and Klaus sets his fingertips on the edge of the oak table. Warm light across the paper. No speech or music.",
+          "camera": "Locked high medium insert over the book and both pairs of hands.",
+          "requested_seconds": 5,
+          "program_frames": [
+            288,
+            336
+          ],
+          "proposed_source_frames": [
+            0,
+            48
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "anna",
+            "klaus"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "9818cc6f-542d-51a2-a619-f063f803e3f9",
+            "345adb1a-107c-5e0b-a9a1-719414b3245b"
+          ],
+          "references": [
+            {
+              "alias": "anna",
+              "source_guide_or_reference_id": "anna",
+              "node_id": "9818cc6f-542d-51a2-a619-f063f803e3f9",
+              "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/canvas-camera-v1.json .media.anna-sheet"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Earlier \u2022 Wismar, c. 1391"
+        },
+        {
+          "key": "F03",
+          "native_shot_id": "19c300d7-43e9-4248-9214-be28c2f2e8a5",
+          "canvas_node_id": "e4dd3191-f8a8-5143-ac0e-5b73a381cbe1",
+          "prompt": "@anna points to two entries in her ledger in warm window light. She says, \"Salt and provisions for Stockholm. You deliver to the buyers I name.\" @klaus follows her finger, then says, \"I can get it there.\" Dialogue voices and timing from @f03. A sleeve brushes oak. No music.",
+          "camera": "Held eye-level medium two-shot across the ledger. Keep both speakers in profile three-quarter and their eyelines on the same axis.",
+          "requested_seconds": 8,
+          "program_frames": [
+            336,
+            516
+          ],
+          "proposed_source_frames": [
+            4,
+            184
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "anna",
+            "klaus"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "9818cc6f-542d-51a2-a619-f063f803e3f9",
+            "345adb1a-107c-5e0b-a9a1-719414b3245b",
+            "9c94a240-ad57-5cfa-ab21-0941367f7e8c"
+          ],
+          "references": [
+            {
+              "alias": "anna",
+              "source_guide_or_reference_id": "anna",
+              "node_id": "9818cc6f-542d-51a2-a619-f063f803e3f9",
+              "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/canvas-camera-v1.json .media.anna-sheet"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "f03",
+              "source_guide_or_reference_id": "f03",
+              "node_id": "9c94a240-ad57-5cfa-ab21-0941367f7e8c",
+              "asset_id": "6fa554db-29a4-47c8-85dc-1ae8acf2cdff",
+              "kind": "audio",
+              "binding_state": "bound_bytes_verified",
+              "role": "dialogue_guide",
+              "full_original_sha256": "4dc6cc94b7ccbaaced2ee9374b6f1129584d646c1a6890ede2133f758cc62245",
+              "original_check": "verified uploaded MP3 bytes and typed audio receipt",
+              "provenance": "f03-upload.json"
+            }
+          ],
+          "speech_alignment": {
+            "guide_id": "f03",
+            "timeline_spoken_samples": [
+              678000,
+              962160
+            ],
+            "guide_lead_samples": 13440,
+            "guide_to_picture_error_samples": -560
+          },
+          "caption": null
+        },
+        {
+          "key": "F04",
+          "native_shot_id": "085ee14f-66bc-4244-bf94-304ae69e8f70",
+          "canvas_node_id": "6b6b595f-bcd2-5d4e-a351-69acc92b7ecb",
+          "prompt": "A quay worker slides a salt sack up a timber gangway. @hinrik guides the sling over the rail while @klaus ticks a mark in the tally. Warm sidelight catches the salt dust. Footfalls and hemp. No speech or music.",
+          "camera": "Wide fixed master covering quay, gangway and hold opening.",
+          "requested_seconds": 6,
+          "program_frames": [
+            516,
+            576
+          ],
+          "proposed_source_frames": [
+            0,
+            60
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "345adb1a-107c-5e0b-a9a1-719414b3245b",
+            "53dbd1a1-aa18-5d49-a074-e1a079b3621b"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F05-weather",
+          "native_shot_id": "3fb318a1-408b-40aa-9f3d-01396acaa5d2",
+          "canvas_node_id": "eb3bc50a-7746-5651-a161-ece4cbe4dcfc",
+          "prompt": "@maren braces beside the working line on @cog-storm and signals the wet deck crew to stay low. Its shortened square sail draws hard as a following sea lifts the stern and passes beneath the heavy hull. Grey rain and spray sweep the boards. Wind and rigging. No speech or music.",
+          "camera": "Held low wide from midships toward the stern, with Maren, her planted boots, the working line and the drawing sail in frame.",
+          "requested_seconds": 6,
+          "program_frames": [
+            576,
+            600
+          ],
+          "proposed_source_frames": [
+            0,
+            24
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "maren"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "8d48b151-cc05-56e6-aa99-a735a96a988b",
+            "8aa3b720-2bde-5067-a701-483baee71d5b"
+          ],
+          "references": [
+            {
+              "alias": "maren",
+              "source_guide_or_reference_id": "maren",
+              "node_id": "8d48b151-cc05-56e6-aa99-a735a96a988b",
+              "asset_id": "3e4473ad-6188-40b9-9e60-2288cb9a0296",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "8aa3b720-2bde-5067-a701-483baee71d5b",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F05",
+          "native_shot_id": "8260b279-d852-4484-b3b9-5e9fc7042c9a",
+          "canvas_node_id": "3d2187d1-870f-55d7-a2a5-cfe62b59af72",
+          "prompt": "@gese braces at the hatch of @cog-storm in driving rain and asks @klaus, \"You promised Anna her cargo. What did you promise us?\" Klaus answers, \"A share.\" Gese grips the rail. \"Then keep us alive to spend it.\" Dialogue voices and timing from @f05-gese-klaus-crew-share. Rain and sailcloth. No music.",
+          "camera": "Held deck-height medium two-shot, stem to stern on the sheltered side of the hatch. Hold both faces through the final line.",
+          "requested_seconds": 10,
+          "program_frames": [
+            600,
+            810
+          ],
+          "proposed_source_frames": [
+            3,
+            213
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "gese",
+            "klaus"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "0e214cb6-0df1-5ef0-a23c-791e5247686c",
+            "345adb1a-107c-5e0b-a9a1-719414b3245b",
+            "8aa3b720-2bde-5067-a701-483baee71d5b",
+            "8f581562-d5c8-53e2-a126-88359bb5fdf7"
+          ],
+          "references": [
+            {
+              "alias": "gese",
+              "source_guide_or_reference_id": "gese",
+              "node_id": "0e214cb6-0df1-5ef0-a23c-791e5247686c",
+              "asset_id": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "8aa3b720-2bde-5067-a701-483baee71d5b",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            },
+            {
+              "alias": "f05-gese-klaus-crew-share",
+              "source_guide_or_reference_id": "f05-gese-klaus-crew-share",
+              "node_id": "8f581562-d5c8-53e2-a126-88359bb5fdf7",
+              "asset_id": "041d1730-0e67-495f-87a7-800c839058c3",
+              "kind": "audio",
+              "binding_state": "bound_bytes_verified",
+              "role": "dialogue_guide",
+              "full_original_sha256": "ea700fef20ef9657f820e24f32c59b018c4ac3435899a4f9b0ad5c6388ab6679",
+              "original_check": "verified uploaded MP3 bytes and typed audio receipt",
+              "provenance": "trailer-audio-library-assets.json"
+            }
+          ],
+          "speech_alignment": {
+            "guide_id": "f05-gese-klaus-crew-share",
+            "timeline_spoken_samples": [
+              1206000,
+              1555440
+            ],
+            "guide_lead_samples": 12000,
+            "guide_to_picture_error_samples": 0
+          },
+          "caption": null
+        },
+        {
+          "key": "F06-caught-held-r2",
+          "native_shot_id": "9f787266-1d1b-40ba-a1c3-1d375a81cdd5",
+          "canvas_node_id": "2d41bff0-6778-41b6-81ce-85874a9d184e",
+          "prompt": "@cord's boot slips beside the rail of @cog-storm as the wet deck tilts. @klaus catches his wrist and @hinrik braces Klaus at the shoulder. They hold Cord's weight as rain sweeps across the boards.",
+          "camera": "Fixed rail-height medium in deep focus. Frame Cord's slipping boot, Klaus's grasp and Hinrik's brace along the rail.",
+          "requested_seconds": 5,
+          "program_frames": [
+            810,
+            864
+          ],
+          "proposed_source_frames": [
+            0,
+            54
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik",
+            "cord"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "345adb1a-107c-5e0b-a9a1-719414b3245b",
+            "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+            "341d3a72-0600-55e6-a315-ee134abd33ec",
+            "8aa3b720-2bde-5067-a701-483baee71d5b"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "341d3a72-0600-55e6-a315-ee134abd33ec",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "8aa3b720-2bde-5067-a701-483baee71d5b",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F07",
+          "native_shot_id": "7f50512f-271c-4044-89b1-da84093d7296",
+          "canvas_node_id": "c3fd8773-d929-5c2a-a4ca-373163056665",
+          "prompt": "On Stockholm's timber quay, workers lower the last salt sack into a buyer's hands. @cord checks it against a tally and looks up as the adults pass. Overcast daylight, wet wood, a low thud and footsteps. No speech or music.",
+          "camera": "Fixed eye-level medium-wide, sack enters left and Cord waits in the middle distance.",
+          "requested_seconds": 10,
+          "program_frames": [
+            864,
+            1080
+          ],
+          "proposed_source_frames": [
+            0,
+            216
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "cord"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "341d3a72-0600-55e6-a315-ee134abd33ec"
+          ],
+          "references": [
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "341d3a72-0600-55e6-a315-ee134abd33ec",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Stockholm \u2022 The salt delivery"
+        },
+        {
+          "key": "F08",
+          "native_shot_id": "28fc402b-25ed-4437-9606-cfcf368af61b",
+          "canvas_node_id": "d316b4e7-053b-5888-af87-711524213780",
+          "prompt": "@johan lays one hand on a folded parchment across from @klaus, his face in warm window light. Johan says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" Klaus looks up without speaking. Dialogue voice and timing from @f08-johan-full-offer. No music.",
+          "camera": "Steady eye-level medium close-up past Klaus toward Johan, with Klaus's near profile at frame edge. Hold until the full question lands.",
+          "requested_seconds": 12,
+          "program_frames": [
+            1080,
+            1338
+          ],
+          "proposed_source_frames": [
+            0,
+            258
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "johan",
+            "klaus"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "7c79843c-c76a-5e4b-a624-91dd323bf551",
+            "345adb1a-107c-5e0b-a9a1-719414b3245b",
+            "636494e8-18fe-5fa5-a925-763af72960c3"
+          ],
+          "references": [
+            {
+              "alias": "johan",
+              "source_guide_or_reference_id": "johan",
+              "node_id": "7c79843c-c76a-5e4b-a624-91dd323bf551",
+              "asset_id": "67e71689-1951-46d4-8cb1-34048b677d9b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "f08-johan-full-offer",
+              "source_guide_or_reference_id": "f08-johan-full-offer",
+              "node_id": "636494e8-18fe-5fa5-a925-763af72960c3",
+              "asset_id": "80c0d107-27de-45ea-bfaf-b7c1a6a85769",
+              "kind": "audio",
+              "binding_state": "bound_bytes_verified",
+              "role": "dialogue_guide",
+              "full_original_sha256": "91ec1a60c898eee051676cd52b377a8cf2b384a6a988c5b45bfd6a934f221466",
+              "original_check": "verified uploaded MP3 bytes and typed audio receipt",
+              "provenance": "trailer-audio-library-assets.json"
+            }
+          ],
+          "speech_alignment": {
+            "guide_id": "f08-johan-full-offer",
+            "timeline_spoken_samples": [
+              2172000,
+              2648160
+            ],
+            "guide_lead_samples": 12000,
+            "guide_to_picture_error_samples": 0
+          },
+          "caption": "Back in Wismar"
+        },
+        {
+          "key": "F09",
+          "native_shot_id": "494db15d-e6e8-482a-a334-715062099762",
+          "canvas_node_id": "223c0342-7ec3-58d3-a711-76db99146f4c",
+          "prompt": "@cog-large draws alongside the lighter @danish-cog in thinning pale sea mist. Both ships move in the same direction under drawing square sails. Crew throw a line across. Hemp draws taut as the rails meet. Timber and water. No speech or music.",
+          "camera": "Wide lateral track covering both hulls and the narrowing water gap from approach to contact.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1338,
+            1422
+          ],
+          "proposed_source_frames": [
+            0,
+            84
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "8243141a-4821-5296-a0a6-1a4917117142",
+            "7409459e-a692-5172-ba96-a4c9c65b6088"
+          ],
+          "references": [
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "8243141a-4821-5296-a0a6-1a4917117142",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            },
+            {
+              "alias": "danish-cog",
+              "source_guide_or_reference_id": "danish-cog",
+              "node_id": "7409459e-a692-5172-ba96-a4c9c65b6088",
+              "asset_id": null,
+              "kind": "image",
+              "binding_state": "selection_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "Distinct Danish coaster with light wood and stern repair, same light-breeze sail state"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "The Danish merchant raid"
+        },
+        {
+          "key": "F10",
+          "native_shot_id": "70f2418e-0da8-4561-9a31-3501a6e55750",
+          "canvas_node_id": "3c6ac03e-e445-59dc-a808-cadab3ca096a",
+          "prompt": "Inside the Danish merchant's hold, a sailor lifts a barrel lid. Salted herring glints in a stripe of hatchlight next to folded Flemish cloth. A second hand turns the cargo mark toward the light. Wood and cloth. No speech or music.",
+          "camera": "Held close view on the open barrel, cloth and both hands.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1422,
+            1560
+          ],
+          "proposed_source_frames": [
+            0,
+            138
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F11",
+          "native_shot_id": "65b46973-15e9-4a9f-b29c-ed235d5107ba",
+          "canvas_node_id": "e6e81265-1014-5e23-ad35-d5fbab3cd4a6",
+          "prompt": "In @bedside, @margaret cradles @oluf under the blue wool coverlet. His breathing fades. Margaret draws him closer and presses her cheek to his hair. Cool window light on one sleeve, a soft breath and linen. No speech or music.",
+          "camera": "Quiet medium-wide beside the bed, drifting closer while keeping their joined hands and faces together.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1560,
+            1704
+          ],
+          "proposed_source_frames": [
+            0,
+            144
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "margaret",
+            "oluf"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "5c981e60-8995-53fe-a98a-cf5dabfa8007",
+            "10165f67-331c-540b-a3c8-102f16c59836",
+            "b8eb2aba-b80d-50bd-a33b-a5ef365d4121"
+          ],
+          "references": [
+            {
+              "alias": "margaret",
+              "source_guide_or_reference_id": "margaret",
+              "node_id": "5c981e60-8995-53fe-a98a-cf5dabfa8007",
+              "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "character_sheet",
+              "full_original_sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            },
+            {
+              "alias": "oluf",
+              "source_guide_or_reference_id": "oluf",
+              "node_id": "10165f67-331c-540b-a3c8-102f16c59836",
+              "asset_id": "2a00cdc6-ea1a-4974-9c00-53d7adccfe49",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "bedside",
+              "source_guide_or_reference_id": "bedside",
+              "node_id": "b8eb2aba-b80d-50bd-a33b-a5ef365d4121",
+              "asset_id": "1541bdac-f7ca-465c-a574-912d9ec14e3a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Falsterbo \u2022 1387"
+        },
+        {
+          "key": "F12",
+          "native_shot_id": "dfd3bab4-d506-4f33-87a8-1b5de63e4a16",
+          "canvas_node_id": "763e298d-03d1-530b-a13b-1ae440889d19",
+          "prompt": "In the stone assembly room from @lund-council, @margaret places her palm on a folded declaration and looks across the oak table. The lords quiet and lift their heads. Low candlelight on the wax and a cool high window on her face. One sleeve rustles. No speech or music.",
+          "camera": "Short push from the declaration to Margaret's face without crossing the table axis.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1704,
+            1824
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "margaret"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "5c981e60-8995-53fe-a98a-cf5dabfa8007",
+            "b60f1655-7c6a-554a-a7fd-e5ae8e2090a5"
+          ],
+          "references": [
+            {
+              "alias": "margaret",
+              "source_guide_or_reference_id": "margaret",
+              "node_id": "5c981e60-8995-53fe-a98a-cf5dabfa8007",
+              "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "character_sheet",
+              "full_original_sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            },
+            {
+              "alias": "lund-council",
+              "source_guide_or_reference_id": "lund-council",
+              "node_id": "b60f1655-7c6a-554a-a7fd-e5ae8e2090a5",
+              "asset_id": "5eec512b-abf1-4c81-91bb-f9ec3f89f8d9",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "0d0072fb740e93d79bbb0275d9a0fc54fa647ce8639db347e093e5ff54728235",
+              "original_check": "verified retained full bytes",
+              "provenance": "original CPU Blender layout guide"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Lund \u2022 Later that year",
+          "existing_receipt": {
+            "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+            "node_id": "763e298d-03d1-530b-a13b-1ae440889d19",
+            "operation_id": "9c22a6d3-37a2-4f8c-9d61-d79ff838bfbe",
+            "run_id": "bad57003-4800-4534-a2a3-6bcab94e988c",
+            "status": "ready",
+            "outputs": [
+              {
+                "assetId": "b32b9cc8-6d4f-4bd7-a55a-90c5d0d96714",
+                "kind": "video",
+                "nodeId": "763e298d-03d1-530b-a13b-1ae440889d19",
+                "requestId": "f309c698-8e0e-427b-877f-1baa1ce6fe97"
+              }
+            ],
+            "error": null
+          },
+          "quality_review": "unselected ready receipt; original download, motion and native dimensions review pending"
+        },
+        {
+          "key": "F13",
+          "native_shot_id": "4d1f9550-df99-421e-b0c5-6ca3b15518d0",
+          "canvas_node_id": "fe04e9e2-4ebf-5761-af09-1430c1e6772b",
+          "prompt": "At @battle-wide, cavalry gallops through a break in the muddy shield line. A defender takes a glancing lance strike on his shield and reels aside as two horses drive past. Men and horses keep moving through the gap. Hooves, breath and a shield crack. No speech or music.",
+          "camera": "Wide lateral track just behind the defenders, leaving both formations legible.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1824,
+            1968
+          ],
+          "proposed_source_frames": [
+            0,
+            144
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "273e7096-d266-5c26-a834-52b37d542e4f"
+          ],
+          "references": [
+            {
+              "alias": "battle-wide",
+              "source_guide_or_reference_id": "battle-wide",
+              "node_id": "273e7096-d266-5c26-a834-52b37d542e4f",
+              "asset_id": "94311047-3406-4eaf-ae8e-dac743fe9049",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "\u00c5sle \u2022 1389",
+          "existing_receipt": {
+            "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+            "node_id": "fe04e9e2-4ebf-5761-af09-1430c1e6772b",
+            "operation_id": "21c93263-5e39-4ea8-a9ea-1f508ab85e5e",
+            "run_id": "2fa3bc06-8efa-46be-b32f-2f759064bb9f",
+            "status": "ready",
+            "outputs": [
+              {
+                "assetId": "3d43c6cf-63a1-49c8-b971-55eaf0156c27",
+                "kind": "video",
+                "nodeId": "fe04e9e2-4ebf-5761-af09-1430c1e6772b",
+                "requestId": "cf5a0371-a9a8-48f4-b1c0-fc1b4afe0cdb"
+              }
+            ],
+            "error": null
+          },
+          "quality_review": "unselected ready receipt; original download, motion and native dimensions review pending"
+        },
+        {
+          "key": "F14",
+          "native_shot_id": "deeae4d4-b86d-4471-bf1d-cb9de65ac47f",
+          "canvas_node_id": "31f74c01-5984-5c53-a8ba-3c63086f4eb2",
+          "prompt": "@albrecht stops on the muddy field under guard. His adult son @erik watches him turn toward a distant voice. Their boots settle in the mud; cold daylight catches their wet wool and mail. Wind over the field. No speech or music.",
+          "camera": "Steady medium two-shot from the guard's side, father and adult son on one axis.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1968,
+            2088
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "albrecht",
+            "erik"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "eacd28b0-0935-5e31-ae43-222a823c638b",
+            "48555ca2-0255-52d8-803e-6a4f06487a7a"
+          ],
+          "references": [
+            {
+              "alias": "erik",
+              "source_guide_or_reference_id": "erik",
+              "node_id": "eacd28b0-0935-5e31-ae43-222a823c638b",
+              "asset_id": "510c9e06-3906-4dce-9278-b3117539fd3d",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "albrecht",
+              "source_guide_or_reference_id": "albrecht",
+              "node_id": "48555ca2-0255-52d8-803e-6a4f06487a7a",
+              "asset_id": null,
+              "kind": "image",
+              "binding_state": "selection_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "A reviewed multi-view sheet is required"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F15",
+          "native_shot_id": "fda21df2-7001-40e8-b81d-6754567b11e9",
+          "canvas_node_id": "497196e6-d6ea-5063-a21f-f3d530ae4667",
+          "prompt": "Rowboats carrying winter grain approach the walls of @stockholm. Civilians press into shelter along the quay. A single distant report and puff of smoke come from the castle wall. The rowboats continue through cold daylight and drifting smoke. Oars and water. No speech or music.",
+          "camera": "Elevated coastward wide showing castle, boats and quay in one sustained view.",
+          "requested_seconds": 8,
+          "program_frames": [
+            2088,
+            2220
+          ],
+          "proposed_source_frames": [
+            0,
+            132
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "20454085-9f9a-5fa5-a938-c8dc49c1f713"
+          ],
+          "references": [
+            {
+              "alias": "stockholm",
+              "source_guide_or_reference_id": "stockholm",
+              "node_id": "20454085-9f9a-5fa5-a938-c8dc49c1f713",
+              "asset_id": "e8b78f35-27b5-4094-b015-fc9307a89b0e",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Stockholm \u2022 Winter 1393\u201394"
+        },
+        {
+          "key": "F16",
+          "native_shot_id": "b390837a-3c4c-4f65-853f-e756b60c50c2",
+          "canvas_node_id": "ea27bcf6-7fca-54a8-ab29-5191a722abd2",
+          "prompt": "An unnamed clerk tips winter grain into a public balance at Stockholm. A buyer sets down pooled coins and watches the beam settle. Waiting households gather at the edge of the table in cold daylight. Grain, iron and a quiet quay. No speech or music.",
+          "camera": "Steady eye-level medium with the balance beam, hands and waiting buyers visible.",
+          "requested_seconds": 9,
+          "program_frames": [
+            2220,
+            2400
+          ],
+          "proposed_source_frames": [
+            0,
+            180
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F17",
+          "native_shot_id": "4bca7931-0d1e-4bba-a210-7200db7c587d",
+          "canvas_node_id": "429f8355-36fc-500e-aac9-646730846b3b",
+          "prompt": "In @tavern, @klaus sets a heavy stoneware stein on the oak table. @hinrik laughs and @cord smiles into his sleeve. Firelight catches the rim as the stein settles. A wood knock and the brief laugh. No intelligible speech or music.",
+          "camera": "Lively medium on the stein and the three faces, holding on the settling rim.",
+          "requested_seconds": 6,
+          "program_frames": [
+            2400,
+            2472
+          ],
+          "proposed_source_frames": [
+            0,
+            72
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik",
+            "cord"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "345adb1a-107c-5e0b-a9a1-719414b3245b",
+            "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+            "341d3a72-0600-55e6-a315-ee134abd33ec",
+            "deb6283c-ae1d-5e51-a147-640e728da29d"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "341d3a72-0600-55e6-a315-ee134abd33ec",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "tavern",
+              "source_guide_or_reference_id": "tavern",
+              "node_id": "deb6283c-ae1d-5e51-a147-640e728da29d",
+              "asset_id": "cde3b8f2-290f-4e69-b825-103bd244a352",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F18",
+          "native_shot_id": "ae7e7954-045f-4670-9c5e-05fb39e08b9c",
+          "canvas_node_id": "b4ff8687-843c-5c76-a3b0-06e4b42b3e75",
+          "prompt": "@hinrik breaks bread into two and passes one piece to @cord. @klaus slides his own piece back toward Hinrik. The three stay at the table for a breath in the light from a single window. Crust cracks under their fingers. No speech or music.",
+          "camera": "Warm eye-level three-shot across the table. Keep hands and both pieces of bread in frame.",
+          "requested_seconds": 7,
+          "program_frames": [
+            2472,
+            2568
+          ],
+          "proposed_source_frames": [
+            0,
+            96
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "hinrik",
+            "cord",
+            "klaus"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+            "341d3a72-0600-55e6-a315-ee134abd33ec",
+            "345adb1a-107c-5e0b-a9a1-719414b3245b"
+          ],
+          "references": [
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "53dbd1a1-aa18-5d49-a074-e1a079b3621b",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "341d3a72-0600-55e6-a315-ee134abd33ec",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F19",
+          "native_shot_id": "b18e073e-600e-4d4b-b43e-4b41850ceea7",
+          "canvas_node_id": "e39c0181-4c30-5bcb-a118-032db6c8ca80",
+          "prompt": "@anna draws @klaus close beside a dry Wismar quay in late afternoon. They kiss, part and rest their foreheads together. Soft reflected water light crosses their sleeves. A distant rope rubs against a timber post. No speech or music.",
+          "camera": "A single gentle arc around the held two-shot; stop while their foreheads meet.",
+          "requested_seconds": 11,
+          "program_frames": [
+            2568,
+            2688
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "anna",
+            "klaus"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "9818cc6f-542d-51a2-a619-f063f803e3f9",
+            "345adb1a-107c-5e0b-a9a1-719414b3245b"
+          ],
+          "references": [
+            {
+              "alias": "anna",
+              "source_guide_or_reference_id": "anna",
+              "node_id": "9818cc6f-542d-51a2-a619-f063f803e3f9",
+              "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/canvas-camera-v1.json .media.anna-sheet"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F20",
+          "native_shot_id": "3b636c0b-0627-4a4d-a0af-04b7b5c4082b",
+          "canvas_node_id": "87daf39a-aa1b-51fa-a140-2999f8f20ff0",
+          "prompt": "Later at sea, @klaus grips a working line aboard @cog-storm as a dark high-stern ship emerges off the bow. Spray streams from a quartering wind. Sailors brace while the space between the bows narrows; the ships are still apart when the shot ends. Rigging and water. No speech or music.",
+          "camera": "Deck-height push toward Klaus with the other bow beyond him; end before it reaches frame center.",
+          "requested_seconds": 7,
+          "program_frames": [
+            2688,
+            2796
+          ],
+          "proposed_source_frames": [
+            0,
+            108
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus"
+          ],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [
+            "345adb1a-107c-5e0b-a9a1-719414b3245b",
+            "8aa3b720-2bde-5067-a701-483baee71d5b"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "345adb1a-107c-5e0b-a9a1-719414b3245b",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "8aa3b720-2bde-5067-a701-483baee71d5b",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "At sea \u2022 Later"
+        },
+        {
+          "key": "F21",
+          "native_shot_id": "88b726e0-e2ed-4a35-af15-ab7c43c0af71",
+          "canvas_node_id": "785e170a-fb11-5f07-a19d-76e9ff8a881e",
+          "prompt": "Almost black Baltic water ripples in weak reflected light. A pale line of foam fades into darkness. Faint water. No speech or music.",
+          "camera": "Locked frontal texture plate, level horizon outside the frame.",
+          "requested_seconds": 5,
+          "program_frames": [
+            2796,
+            2880
+          ],
+          "proposed_source_frames": [
+            0,
+            84
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 11,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": "KLAUS ST\u00d6RTEBEKER"
+        }
+      ],
+      "speech": [
+        {
+          "lane": "dialogue",
+          "samples": [
+            678000,
+            962160
+          ],
+          "copy": [
+            {
+              "speaker": "anna",
+              "text": "Salt and provisions for Stockholm. You deliver to the buyers I name."
+            },
+            {
+              "speaker": "klaus",
+              "text": "I can get it there."
+            }
+          ]
+        },
+        {
+          "lane": "dialogue",
+          "samples": [
+            1206000,
+            1555440
+          ],
+          "copy": [
+            {
+              "speaker": "gese",
+              "text": "You promised Anna her cargo. What did you promise us?"
+            },
+            {
+              "speaker": "klaus",
+              "text": "A share."
+            },
+            {
+              "speaker": "gese",
+              "text": "Then keep us alive to spend it."
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            1866000,
+            2132880
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "Anna's buyers had their salt. Back in Wismar, Klaus got a different offer."
+            }
+          ]
+        },
+        {
+          "lane": "dialogue",
+          "samples": [
+            2172000,
+            2648160
+          ],
+          "copy": [
+            {
+              "speaker": "johan",
+              "text": "I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?"
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            2844000,
+            3095520
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "They took salted herring and Flemish cloth. This was Johan's kind of work."
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            4446000,
+            4718640
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "By winter, Stockholm needed grain. Families had pooled their coins to buy it."
+            }
+          ]
+        }
+      ]
+    },
+    "b": {
+      "title": "The Two Ledgers",
+      "project_id": "02c0270c-b7d8-45d6-9e34-216cccc60918",
+      "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+      "fps": 24,
+      "program_frames": 2880,
+      "clips": [
+        {
+          "key": "F01",
+          "native_shot_id": "3eac465b-7bc0-47f1-a554-8187c95368d5",
+          "canvas_node_id": "31d21944-aa35-5dbf-a3d2-4bd889502820",
+          "prompt": "@cog-large advances in pale fog under its fully spread, softly drawing square sail. @klaus watches a ship far ahead; @maren checks the waiting crew and a working line, @gese tends the sail and @hinrik and @cord cover their weapons with canvas. Small waves lift the heavy hull. Water and rigging, no speech or music.",
+          "camera": "Hold a sea-level wide from the bow quarter as the hull passes. Keep the entire hull and working sail in frame and the far ship ahead at screen right.",
+          "requested_seconds": 8,
+          "program_frames": [
+            0,
+            168
+          ],
+          "proposed_source_frames": [
+            0,
+            168
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik",
+            "cord",
+            "gese",
+            "maren"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+            "cb84a9ea-1bda-5456-a072-aab5905b2649",
+            "c102997a-56fc-5556-a2df-31a13c961772",
+            "bab060be-5b9c-5459-aa96-085eb3b6dadc",
+            "8e74072e-57dc-5bec-a378-4f88a0d83a55",
+            "c071ebdd-9347-57fa-ac72-7347a4e4479e"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "cb84a9ea-1bda-5456-a072-aab5905b2649",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "c102997a-56fc-5556-a2df-31a13c961772",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "gese",
+              "source_guide_or_reference_id": "gese",
+              "node_id": "bab060be-5b9c-5459-aa96-085eb3b6dadc",
+              "asset_id": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "maren",
+              "source_guide_or_reference_id": "maren",
+              "node_id": "8e74072e-57dc-5bec-a378-4f88a0d83a55",
+              "asset_id": "3e4473ad-6188-40b9-9e60-2288cb9a0296",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "c071ebdd-9347-57fa-ac72-7347a4e4479e",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F02",
+          "native_shot_id": "f118c788-cb34-410c-b2b4-18b6ea252601",
+          "canvas_node_id": "0cf68220-2310-5845-a980-2afb657c8af7",
+          "prompt": "On the long deck of @cog-large in pale fog, @hinrik folds canvas over his axe. @cord slips a blade under the same fold. Hinrik steadies his wrist as the deck rises gently. A line creaks in the quiet. No speech or music.",
+          "camera": "Fixed medium two-shot from the same deck side. Both wrists stay in frame against the canvas.",
+          "requested_seconds": 7,
+          "program_frames": [
+            168,
+            288
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "hinrik",
+            "cord"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "cb84a9ea-1bda-5456-a072-aab5905b2649",
+            "c102997a-56fc-5556-a2df-31a13c961772",
+            "c071ebdd-9347-57fa-ac72-7347a4e4479e"
+          ],
+          "references": [
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "cb84a9ea-1bda-5456-a072-aab5905b2649",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "c102997a-56fc-5556-a2df-31a13c961772",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "c071ebdd-9347-57fa-ac72-7347a4e4479e",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F11",
+          "native_shot_id": "326615cd-f44d-4381-bc0d-4d30bda43aba",
+          "canvas_node_id": "d3ee5114-0a81-55dc-a62c-f58c3efbaa3f",
+          "prompt": "In @bedside, @margaret cradles @oluf under the blue wool coverlet. His breathing fades. Margaret draws him closer and presses her cheek to his hair. Cool window light on one sleeve, a soft breath and linen. No speech or music.",
+          "camera": "Held intimate two-shot from the same side, room wall and window edge visible.",
+          "requested_seconds": 7,
+          "program_frames": [
+            288,
+            378
+          ],
+          "proposed_source_frames": [
+            0,
+            90
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "margaret",
+            "oluf"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "a962d379-ce09-5de1-a810-a3a6699c4437",
+            "0d90fe91-3139-58bf-a4ec-c3b04d120e72",
+            "ed6aabac-9068-5433-a4f6-d35658f0aa4d"
+          ],
+          "references": [
+            {
+              "alias": "margaret",
+              "source_guide_or_reference_id": "margaret",
+              "node_id": "a962d379-ce09-5de1-a810-a3a6699c4437",
+              "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "character_sheet",
+              "full_original_sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            },
+            {
+              "alias": "oluf",
+              "source_guide_or_reference_id": "oluf",
+              "node_id": "0d90fe91-3139-58bf-a4ec-c3b04d120e72",
+              "asset_id": "2a00cdc6-ea1a-4974-9c00-53d7adccfe49",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "bedside",
+              "source_guide_or_reference_id": "bedside",
+              "node_id": "ed6aabac-9068-5433-a4f6-d35658f0aa4d",
+              "asset_id": "1541bdac-f7ca-465c-a574-912d9ec14e3a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Falsterbo \u2022 1387"
+        },
+        {
+          "key": "F22",
+          "native_shot_id": "1dc13217-846c-446f-9f6f-01cc3b1ef789",
+          "canvas_node_id": "019dc622-3489-5161-af5d-3482bbccc0b1",
+          "prompt": "@albrecht turns the folded letter over on a bare oak desk. He asks, \"Who has the keys?\" A clerk outside the frame replies, \"The castles have their keepers.\" Albrecht looks from the letter to the empty desk beside it. Cold window light and paper. Dialogue voices and timing from @f22-albrecht-clerk-keys. No music.",
+          "camera": "Slow push past the parchment into a held medium on Albrecht. Keep the empty desk corner in the frame.",
+          "requested_seconds": 10,
+          "program_frames": [
+            378,
+            576
+          ],
+          "proposed_source_frames": [
+            3,
+            201
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "albrecht"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "0bfc559e-7ba7-50ea-a6fc-31f9ae8d8013",
+            "5c1ae5e4-9aa1-51de-9ef4-1b3e9f39bbec"
+          ],
+          "references": [
+            {
+              "alias": "f22-albrecht-clerk-keys",
+              "source_guide_or_reference_id": "f22-albrecht-clerk-keys",
+              "node_id": "0bfc559e-7ba7-50ea-a6fc-31f9ae8d8013",
+              "asset_id": "f974ed40-254c-44cd-9709-f990e6f24004",
+              "kind": "audio",
+              "binding_state": "bound_bytes_verified",
+              "role": "dialogue_guide",
+              "full_original_sha256": "ea54935893e8c03f9531bd4a1fa4eb99b22c4691a155020ed6b3a00950c8c7d7",
+              "original_check": "verified uploaded MP3 bytes and typed audio receipt",
+              "provenance": "trailer-audio-library-assets.json"
+            },
+            {
+              "alias": "albrecht",
+              "source_guide_or_reference_id": "albrecht",
+              "node_id": "5c1ae5e4-9aa1-51de-9ef4-1b3e9f39bbec",
+              "asset_id": null,
+              "kind": "image",
+              "binding_state": "selection_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "A reviewed multi-view sheet is required"
+            }
+          ],
+          "speech_alignment": {
+            "guide_id": "f22-albrecht-clerk-keys",
+            "timeline_spoken_samples": [
+              762000,
+              915600
+            ],
+            "guide_lead_samples": 12000,
+            "guide_to_picture_error_samples": 0
+          },
+          "caption": "Sweden \u2022 1386"
+        },
+        {
+          "key": "F03-ledger",
+          "native_shot_id": "012cf5d0-4570-418a-a3ac-aab6cb4f74ca",
+          "canvas_node_id": "29bfffbd-66dc-51ef-a1fb-fef1f4c17186",
+          "prompt": "@anna opens a ledger beside @klaus. One finger stops at the first buyer's mark, and Klaus sets his fingertips on the edge of the oak table. Warm light across the paper. No speech or music.",
+          "camera": "Locked high medium insert over the book and both pairs of hands.",
+          "requested_seconds": 5,
+          "program_frames": [
+            576,
+            624
+          ],
+          "proposed_source_frames": [
+            0,
+            48
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "anna",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "0d3cb7c4-4749-5faf-a760-276516ee8c94",
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33"
+          ],
+          "references": [
+            {
+              "alias": "anna",
+              "source_guide_or_reference_id": "anna",
+              "node_id": "0d3cb7c4-4749-5faf-a760-276516ee8c94",
+              "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/canvas-camera-v1.json .media.anna-sheet"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Wismar \u2022 c. 1391"
+        },
+        {
+          "key": "F03",
+          "native_shot_id": "1b57a7ec-522e-4757-b765-1806d144bba5",
+          "canvas_node_id": "66db5257-53d0-5a5f-a1d5-2531a5169459",
+          "prompt": "@anna points to two entries in her ledger in warm window light. She says, \"Salt and provisions for Stockholm. You deliver to the buyers I name.\" @klaus follows her finger, then says, \"I can get it there.\" Dialogue voices and timing from @f03. A sleeve brushes oak. No music.",
+          "camera": "Eye-level two-shot across the same ledger axis. Very short push begins when Anna names the buyers, then rests on both faces for Klaus's reply.",
+          "requested_seconds": 8,
+          "program_frames": [
+            624,
+            804
+          ],
+          "proposed_source_frames": [
+            4,
+            184
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "anna",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "0d3cb7c4-4749-5faf-a760-276516ee8c94",
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+            "c2d48181-87f2-56db-a7a9-85ac1a2b1ef8"
+          ],
+          "references": [
+            {
+              "alias": "anna",
+              "source_guide_or_reference_id": "anna",
+              "node_id": "0d3cb7c4-4749-5faf-a760-276516ee8c94",
+              "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/canvas-camera-v1.json .media.anna-sheet"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "f03",
+              "source_guide_or_reference_id": "f03",
+              "node_id": "c2d48181-87f2-56db-a7a9-85ac1a2b1ef8",
+              "asset_id": "6fa554db-29a4-47c8-85dc-1ae8acf2cdff",
+              "kind": "audio",
+              "binding_state": "bound_bytes_verified",
+              "role": "dialogue_guide",
+              "full_original_sha256": "4dc6cc94b7ccbaaced2ee9374b6f1129584d646c1a6890ede2133f758cc62245",
+              "original_check": "verified uploaded MP3 bytes and typed audio receipt",
+              "provenance": "f03-upload.json"
+            }
+          ],
+          "speech_alignment": {
+            "guide_id": "f03",
+            "timeline_spoken_samples": [
+              1254000,
+              1538160
+            ],
+            "guide_lead_samples": 13440,
+            "guide_to_picture_error_samples": -560
+          },
+          "caption": null
+        },
+        {
+          "key": "F04",
+          "native_shot_id": "806e43ab-7110-44ee-8cba-19ee1b288b73",
+          "canvas_node_id": "9cc0c9b3-6567-5c97-a907-e1de60de294f",
+          "prompt": "A quay worker slides a salt sack up a timber gangway. @hinrik guides the sling over the rail while @klaus ticks a mark in the tally. Warm sidelight catches the salt dust. Footfalls and hemp. No speech or music.",
+          "camera": "Held low medium on the tally and the bag crossing behind it, faces at shoulder height in background.",
+          "requested_seconds": 6,
+          "program_frames": [
+            804,
+            864
+          ],
+          "proposed_source_frames": [
+            0,
+            60
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+            "cb84a9ea-1bda-5456-a072-aab5905b2649"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "cb84a9ea-1bda-5456-a072-aab5905b2649",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F05",
+          "native_shot_id": "b1a69bc5-2e34-49b3-a81b-8e3d9cfaaa49",
+          "canvas_node_id": "f56c768d-1be3-5473-ab60-7e49c52db3f3",
+          "prompt": "@maren braces beside a loaded line aboard @cog-storm and signals the crew to stay low. A following wave lifts the stern and passes beneath the heavy hull. The shortened square sail draws hard in grey rain. Wind, spray and strained rigging. No speech or music.",
+          "camera": "Held medium from just forward of @maren, looking aft along the loaded line to the rising stern.",
+          "requested_seconds": 6,
+          "program_frames": [
+            864,
+            924
+          ],
+          "proposed_source_frames": [
+            0,
+            60
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "maren"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "8e74072e-57dc-5bec-a378-4f88a0d83a55",
+            "f3c7b41f-decb-5861-a7f1-c7c2d4e86b9f"
+          ],
+          "references": [
+            {
+              "alias": "maren",
+              "source_guide_or_reference_id": "maren",
+              "node_id": "8e74072e-57dc-5bec-a378-4f88a0d83a55",
+              "asset_id": "3e4473ad-6188-40b9-9e60-2288cb9a0296",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "f3c7b41f-decb-5861-a7f1-c7c2d4e86b9f",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F06-caught-held-r2",
+          "native_shot_id": "153f6cf2-668c-41e9-b551-76fd08db8e25",
+          "canvas_node_id": "6fdb5320-dc95-482d-82e8-17e28d8024e0",
+          "prompt": "@cord's boot slips beside the rail of @cog-storm as the wet deck tilts. @klaus catches his wrist and @hinrik braces Klaus at the shoulder. They hold Cord's weight as rain sweeps across the boards.",
+          "camera": "Fixed deck-side medium along the rail. Hold the boot in the near plane, the closed wrist grip and Hinrik's braced shoulder behind it.",
+          "requested_seconds": 5,
+          "program_frames": [
+            924,
+            984
+          ],
+          "proposed_source_frames": [
+            0,
+            60
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik",
+            "cord"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+            "cb84a9ea-1bda-5456-a072-aab5905b2649",
+            "c102997a-56fc-5556-a2df-31a13c961772",
+            "f3c7b41f-decb-5861-a7f1-c7c2d4e86b9f"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "cb84a9ea-1bda-5456-a072-aab5905b2649",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "c102997a-56fc-5556-a2df-31a13c961772",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "f3c7b41f-decb-5861-a7f1-c7c2d4e86b9f",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F07",
+          "native_shot_id": "b451dc40-1f74-42f0-836e-ed67058d7c3c",
+          "canvas_node_id": "2c0bc7cd-daa0-59ba-a952-2a91349a360d",
+          "prompt": "On Stockholm's timber quay, workers lower the last salt sack into a buyer's hands. @cord checks it against a tally and looks up as the adults pass. Overcast daylight, wet wood, a low thud and footsteps. No speech or music.",
+          "camera": "Fixed low medium in the same screen direction. Hold the buyer's hands with Cord clear beyond.",
+          "requested_seconds": 10,
+          "program_frames": [
+            984,
+            1152
+          ],
+          "proposed_source_frames": [
+            0,
+            168
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "cord"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "c102997a-56fc-5556-a2df-31a13c961772"
+          ],
+          "references": [
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "c102997a-56fc-5556-a2df-31a13c961772",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Stockholm \u2022 The salt delivery"
+        },
+        {
+          "key": "F08",
+          "native_shot_id": "e6464f28-8838-41f6-a5dd-406684d3e927",
+          "canvas_node_id": "8e31a0aa-b7f9-5cd0-ab5e-b709a0c37e94",
+          "prompt": "@johan lays one hand on a folded parchment across from @klaus, his face in warm window light. Johan says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" Klaus looks up without speaking. Dialogue voice and timing from @f08-johan-full-offer. No music.",
+          "camera": "Held medium two-shot on the same axis. Keep Johan clear through the line and Klaus legible on the opposite edge all the way to the question.",
+          "requested_seconds": 12,
+          "program_frames": [
+            1152,
+            1410
+          ],
+          "proposed_source_frames": [
+            0,
+            258
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "johan",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "2b47cb48-30d0-5db6-a946-478a0a8dfdfb",
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+            "f7c8dfc2-5c0e-5ce4-a4c9-99fa63c1da98"
+          ],
+          "references": [
+            {
+              "alias": "johan",
+              "source_guide_or_reference_id": "johan",
+              "node_id": "2b47cb48-30d0-5db6-a946-478a0a8dfdfb",
+              "asset_id": "67e71689-1951-46d4-8cb1-34048b677d9b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "f08-johan-full-offer",
+              "source_guide_or_reference_id": "f08-johan-full-offer",
+              "node_id": "f7c8dfc2-5c0e-5ce4-a4c9-99fa63c1da98",
+              "asset_id": "80c0d107-27de-45ea-bfaf-b7c1a6a85769",
+              "kind": "audio",
+              "binding_state": "bound_bytes_verified",
+              "role": "dialogue_guide",
+              "full_original_sha256": "91ec1a60c898eee051676cd52b377a8cf2b384a6a988c5b45bfd6a934f221466",
+              "original_check": "verified uploaded MP3 bytes and typed audio receipt",
+              "provenance": "trailer-audio-library-assets.json"
+            }
+          ],
+          "speech_alignment": {
+            "guide_id": "f08-johan-full-offer",
+            "timeline_spoken_samples": [
+              2316000,
+              2792160
+            ],
+            "guide_lead_samples": 12000,
+            "guide_to_picture_error_samples": 0
+          },
+          "caption": "Back in Wismar"
+        },
+        {
+          "key": "F09",
+          "native_shot_id": "3595bf33-902c-4266-b4ad-b96774e76533",
+          "canvas_node_id": "92baa0c3-5c80-5cb0-af7b-fd6c6978661b",
+          "prompt": "@cog-large draws alongside the lighter @danish-cog in thinning pale sea mist. Both ships move in the same direction under drawing square sails. Crew throw a line across. Hemp draws taut as the rails meet. Timber and water. No speech or music.",
+          "camera": "Held high-oblique wide. Maintain headings on screen and keep the line visible when it crosses the gap.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1410,
+            1536
+          ],
+          "proposed_source_frames": [
+            0,
+            126
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "c071ebdd-9347-57fa-ac72-7347a4e4479e",
+            "69f514a4-4b97-5b87-abb6-aa62b5ce5ef4"
+          ],
+          "references": [
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "c071ebdd-9347-57fa-ac72-7347a4e4479e",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            },
+            {
+              "alias": "danish-cog",
+              "source_guide_or_reference_id": "danish-cog",
+              "node_id": "69f514a4-4b97-5b87-abb6-aa62b5ce5ef4",
+              "asset_id": null,
+              "kind": "image",
+              "binding_state": "selection_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "Distinct Danish coaster with light wood and stern repair, same light-breeze sail state"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "The Danish merchant raid"
+        },
+        {
+          "key": "F10",
+          "native_shot_id": "7d7f3867-7264-4ac6-9582-14377ca67189",
+          "canvas_node_id": "05132ef2-4f9d-56bd-a3e5-bf9505fca7d0",
+          "prompt": "Inside the Danish merchant's hold, a sailor lifts a barrel lid. Salted herring glints in a stripe of hatchlight next to folded Flemish cloth. A second hand turns the cargo mark toward the light. Wood and cloth. No speech or music.",
+          "camera": "Held low insert on the cargo mark with herring and cloth in the same plane.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1536,
+            1656
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F12",
+          "native_shot_id": "7c05cbdd-4b89-43d2-b4d5-5bb5d9be9610",
+          "canvas_node_id": "919190bc-9300-51ff-afb6-c387c258ab09",
+          "prompt": "In the stone assembly room from @lund-council, @margaret places her palm on a folded declaration and looks across the oak table. The lords quiet and lift their heads. Low candlelight on the wax and a cool high window on her face. One sleeve rustles. No speech or music.",
+          "camera": "Low eye-level held medium across the table, declaration and hand at frame bottom.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1656,
+            1776
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "margaret"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "a962d379-ce09-5de1-a810-a3a6699c4437",
+            "d735981c-9e82-538b-85fe-45bc106700c5"
+          ],
+          "references": [
+            {
+              "alias": "margaret",
+              "source_guide_or_reference_id": "margaret",
+              "node_id": "a962d379-ce09-5de1-a810-a3a6699c4437",
+              "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "character_sheet",
+              "full_original_sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            },
+            {
+              "alias": "lund-council",
+              "source_guide_or_reference_id": "lund-council",
+              "node_id": "d735981c-9e82-538b-85fe-45bc106700c5",
+              "asset_id": "7a740709-3304-4193-bc2a-b25c05a61a0e",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "d185ab91d0600aedaea71e7221949368ea98343e5aaf441394a2b0178c8f8e8a",
+              "original_check": "verified retained full bytes",
+              "provenance": "original CPU Blender layout guide"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Lund \u2022 1387",
+          "existing_receipt": {
+            "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+            "node_id": "919190bc-9300-51ff-afb6-c387c258ab09",
+            "operation_id": "0e227c73-a3ad-4c54-8361-2ec15ad71418",
+            "run_id": "76f079f7-84ad-478e-8e13-e9b6cd02f470",
+            "status": "ready",
+            "outputs": [
+              {
+                "assetId": "9652a415-4a19-4013-ac5e-42792ded1d65",
+                "kind": "video",
+                "nodeId": "919190bc-9300-51ff-afb6-c387c258ab09",
+                "requestId": "a96b5d77-354a-4fa8-9d70-51974fe5fbfd"
+              }
+            ],
+            "error": null
+          },
+          "quality_review": "unselected ready receipt; original download, motion and native dimensions review pending"
+        },
+        {
+          "key": "F13",
+          "native_shot_id": "eb1ee4c2-8836-4fc3-895d-82f9e6ba287d",
+          "canvas_node_id": "11c3bf55-2f81-5d6e-a372-2b7a2f51a93e",
+          "prompt": "At @battle-wide, a mounted rider is passing an infantryman, sweeping his sword against the raised shield. The defender pivots with the blow and recovers as a second rider thunders through behind the first. Mud flies from the passing hooves. No speech or music.",
+          "camera": "Low held medium-wide in profile beside the shield line; both riders pass left to right with the defender in the foreground.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1776,
+            1920
+          ],
+          "proposed_source_frames": [
+            0,
+            144
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "7e42ee96-f198-5178-ab2b-641ebb520a8e"
+          ],
+          "references": [
+            {
+              "alias": "battle-wide",
+              "source_guide_or_reference_id": "battle-wide",
+              "node_id": "7e42ee96-f198-5178-ab2b-641ebb520a8e",
+              "asset_id": "94311047-3406-4eaf-ae8e-dac743fe9049",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "\u00c5sle \u2022 1389",
+          "existing_receipt": {
+            "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+            "node_id": "11c3bf55-2f81-5d6e-a372-2b7a2f51a93e",
+            "operation_id": "c549e47c-cde4-46a5-92ad-a311d203990e",
+            "run_id": "4149f81b-98d8-4753-ade3-a8058ce59589",
+            "status": "ready",
+            "outputs": [
+              {
+                "assetId": "90dd11ac-2af6-4f64-8339-06154c5fb808",
+                "kind": "video",
+                "nodeId": "11c3bf55-2f81-5d6e-a372-2b7a2f51a93e",
+                "requestId": "c5ca3686-3bbe-4240-8bbe-93bb182e7a89"
+              }
+            ],
+            "error": null
+          },
+          "quality_review": "unselected ready receipt; original download, motion and native dimensions review pending"
+        },
+        {
+          "key": "F14",
+          "native_shot_id": "85fd0114-4d73-498d-842b-68b651e01996",
+          "canvas_node_id": "991584ae-c0e7-570a-ab33-d9b7ac281332",
+          "prompt": "@albrecht stops on the muddy field under guard. His adult son @erik watches him turn toward a distant voice. Their boots settle in the mud; cold daylight catches their wet wool and mail. Wind over the field. No speech or music.",
+          "camera": "Held oblique two-shot, with the guard's shoulder framing Albrecht and adult Erik in equal focus.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1920,
+            2028
+          ],
+          "proposed_source_frames": [
+            0,
+            108
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "albrecht",
+            "erik"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "45298ca7-dd6f-586c-a374-9fb0bf9cb0fb",
+            "5c1ae5e4-9aa1-51de-9ef4-1b3e9f39bbec"
+          ],
+          "references": [
+            {
+              "alias": "erik",
+              "source_guide_or_reference_id": "erik",
+              "node_id": "45298ca7-dd6f-586c-a374-9fb0bf9cb0fb",
+              "asset_id": "510c9e06-3906-4dce-9278-b3117539fd3d",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "albrecht",
+              "source_guide_or_reference_id": "albrecht",
+              "node_id": "5c1ae5e4-9aa1-51de-9ef4-1b3e9f39bbec",
+              "asset_id": null,
+              "kind": "image",
+              "binding_state": "selection_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "A reviewed multi-view sheet is required"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "\u00c5sle \u2022 1389"
+        },
+        {
+          "key": "F15",
+          "native_shot_id": "ca5f8783-a500-4325-a520-7632a6c646a5",
+          "canvas_node_id": "c79ff128-5cad-5cbc-a205-e5e7b3718141",
+          "prompt": "Rowboats carrying winter grain approach the walls of @stockholm. Civilians press into shelter along the quay. A single distant report and puff of smoke come from the castle wall. The rowboats continue through cold daylight and drifting smoke. Oars and water. No speech or music.",
+          "camera": "Held oblique wide across the channel, castle wall and unloading quay in the same frame.",
+          "requested_seconds": 8,
+          "program_frames": [
+            2028,
+            2208
+          ],
+          "proposed_source_frames": [
+            0,
+            180
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "6596e8d2-cd56-552f-ae63-fcaed931e5de"
+          ],
+          "references": [
+            {
+              "alias": "stockholm",
+              "source_guide_or_reference_id": "stockholm",
+              "node_id": "6596e8d2-cd56-552f-ae63-fcaed931e5de",
+              "asset_id": "e8b78f35-27b5-4094-b015-fc9307a89b0e",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Stockholm \u2022 Winter 1393\u201394"
+        },
+        {
+          "key": "F16-competing-claims-r2",
+          "native_shot_id": "e2f5aa5a-eb96-460d-b976-d8f9370f129c",
+          "canvas_node_id": "81357ab1-c97a-4b73-9985-ad594fb668af",
+          "prompt": "A mailed garrison hand pulls a marked winter grain sack across a Stockholm quay table. A buyer steadies the sack and sets pooled coins beside a wooden tally bearing the same mark. The mailed hand pauses. Cold overcast light falls across the cloth and coins.",
+          "camera": "Held close view of both hands, the sack mark, the pooled coins and the matching tally. Keep the tabletop in deep focus.",
+          "requested_seconds": 9,
+          "program_frames": [
+            2208,
+            2388
+          ],
+          "proposed_source_frames": [
+            0,
+            180
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F17",
+          "native_shot_id": "a3aab091-ec33-450f-8062-a44bbf309e5d",
+          "canvas_node_id": "bd8ddd00-0a66-5003-a3f4-2a4ae0df44d8",
+          "prompt": "In @tavern, @klaus sets a heavy stoneware stein on the oak table. @hinrik laughs and @cord smiles into his sleeve. Firelight catches the rim as the stein settles. A wood knock and the brief laugh. No intelligible speech or music.",
+          "camera": "Held medium across the same table, with the crew reaction sharing the frame.",
+          "requested_seconds": 6,
+          "program_frames": [
+            2388,
+            2436
+          ],
+          "proposed_source_frames": [
+            0,
+            48
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik",
+            "cord"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+            "cb84a9ea-1bda-5456-a072-aab5905b2649",
+            "c102997a-56fc-5556-a2df-31a13c961772",
+            "4d7a6cdb-8bec-512d-ace6-12f765c33c3c"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "cb84a9ea-1bda-5456-a072-aab5905b2649",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "c102997a-56fc-5556-a2df-31a13c961772",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "tavern",
+              "source_guide_or_reference_id": "tavern",
+              "node_id": "4d7a6cdb-8bec-512d-ace6-12f765c33c3c",
+              "asset_id": "cde3b8f2-290f-4e69-b825-103bd244a352",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F18",
+          "native_shot_id": "2486fb31-3ed2-438f-a215-eecdd4f17de6",
+          "canvas_node_id": "81c3dd25-fa19-51b7-ae0d-d433d460f79a",
+          "prompt": "@hinrik breaks bread into two and passes one piece to @cord. @klaus slides his own piece back toward Hinrik. The three stay at the table for a breath in the light from a single window. Crust cracks under their fingers. No speech or music.",
+          "camera": "Held medium side angle; passing hands in front and recipients visible beyond.",
+          "requested_seconds": 7,
+          "program_frames": [
+            2436,
+            2496
+          ],
+          "proposed_source_frames": [
+            0,
+            60
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "hinrik",
+            "cord",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "cb84a9ea-1bda-5456-a072-aab5905b2649",
+            "c102997a-56fc-5556-a2df-31a13c961772",
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33"
+          ],
+          "references": [
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "cb84a9ea-1bda-5456-a072-aab5905b2649",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "c102997a-56fc-5556-a2df-31a13c961772",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F19",
+          "native_shot_id": "83354083-a759-45a8-afd5-e38ea2895c3e",
+          "canvas_node_id": "23c52f8f-5cf6-5e3e-a3e4-4a4645c2fa80",
+          "prompt": "@anna draws @klaus close beside a dry Wismar quay in late afternoon. They kiss, part and rest their foreheads together. Soft reflected water light crosses their sleeves. A distant rope rubs against a timber post. No speech or music.",
+          "camera": "Held intimate two-shot beside the quay, leaving time after the kiss.",
+          "requested_seconds": 11,
+          "program_frames": [
+            2496,
+            2736
+          ],
+          "proposed_source_frames": [
+            0,
+            240
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "anna",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "0d3cb7c4-4749-5faf-a760-276516ee8c94",
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33"
+          ],
+          "references": [
+            {
+              "alias": "anna",
+              "source_guide_or_reference_id": "anna",
+              "node_id": "0d3cb7c4-4749-5faf-a760-276516ee8c94",
+              "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/canvas-camera-v1.json .media.anna-sheet"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F20",
+          "native_shot_id": "d1c7314e-ff89-4684-84fa-853f174cd510",
+          "canvas_node_id": "051c38fe-acf3-576a-aa9d-a7c1429cecc1",
+          "prompt": "Later at sea, @klaus grips a working line aboard @cog-storm as a dark high-stern ship emerges off the bow. Spray streams from a quartering wind. Sailors brace while the space between the bows narrows; the ships are still apart when the shot ends. Rigging and water. No speech or music.",
+          "camera": "Held exterior wide showing both bows and the water gap, with Klaus at the foreground rail.",
+          "requested_seconds": 7,
+          "program_frames": [
+            2736,
+            2814
+          ],
+          "proposed_source_frames": [
+            0,
+            78
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+            "f3c7b41f-decb-5861-a7f1-c7c2d4e86b9f"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "9680f0cb-6f58-578c-a3cd-a02e8ed3ed33",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "f3c7b41f-decb-5861-a7f1-c7c2d4e86b9f",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "At sea \u2022 Later"
+        },
+        {
+          "key": "F21",
+          "native_shot_id": "290ad8a3-8136-4cd7-bf55-f3590ba06b4e",
+          "canvas_node_id": "d2291739-05eb-5ad8-abe7-749d65d44bbc",
+          "prompt": "Almost black Baltic water ripples in weak reflected light. A pale line of foam fades into darkness. Faint water. No speech or music.",
+          "camera": "Locked low texture plate with the foam crossing from upper left.",
+          "requested_seconds": 5,
+          "program_frames": [
+            2814,
+            2880
+          ],
+          "proposed_source_frames": [
+            0,
+            66
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": "KLAUS ST\u00d6RTEBEKER"
+        }
+      ],
+      "speech": [
+        {
+          "lane": "dialogue",
+          "samples": [
+            762000,
+            915600
+          ],
+          "copy": [
+            {
+              "id": "104-04",
+              "speaker": "albrecht",
+              "text": "Who has the keys?"
+            },
+            {
+              "id": "104-05",
+              "speaker": "court_clerk",
+              "text": "The castles have their keepers."
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            966000,
+            1086960
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "The men with the keys could keep a king waiting."
+            }
+          ]
+        },
+        {
+          "lane": "dialogue",
+          "samples": [
+            1254000,
+            1538160
+          ],
+          "copy": [
+            {
+              "speaker": "anna",
+              "text": "Salt and provisions for Stockholm. You deliver to the buyers I name."
+            },
+            {
+              "speaker": "klaus",
+              "text": "I can get it there."
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            1998000,
+            2264880
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "Stockholm counted Anna's cargo in. Back in Wismar, Johan wanted the same ship."
+            }
+          ]
+        },
+        {
+          "lane": "dialogue",
+          "samples": [
+            2316000,
+            2792160
+          ],
+          "copy": [
+            {
+              "speaker": "johan",
+              "text": "I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?"
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            3918000,
+            4117680
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "Margaret held the king. His supporters still held Stockholm."
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            4566000,
+            4754160
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "The garrison claimed the hold. Families had paid for their share."
+            }
+          ]
+        }
+      ]
+    },
+    "c": {
+      "title": "Hold Fast",
+      "project_id": "f377577e-3eda-4a4d-9488-f02759a8b086",
+      "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+      "fps": 24,
+      "program_frames": 2880,
+      "clips": [
+        {
+          "key": "F01",
+          "native_shot_id": "1d649a3b-6e3d-497f-9a89-498940bca620",
+          "canvas_node_id": "ea44f2ae-48b0-578c-adf6-888be4cea8cd",
+          "prompt": "@cog-large advances in pale fog under its fully spread, softly drawing square sail. @klaus watches a ship far ahead; @maren checks the waiting crew and a working line, @gese tends the sail and @hinrik and @cord cover their weapons with canvas. Small waves lift the heavy hull. Water and rigging, no speech or music.",
+          "camera": "Held broad wide from above the port rail line. Keep hull length, faint stern wake, open sail and the distant ship ahead on the same axis.",
+          "requested_seconds": 8,
+          "program_frames": [
+            0,
+            192
+          ],
+          "proposed_source_frames": [
+            0,
+            192
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik",
+            "cord",
+            "gese",
+            "maren"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "783f3ea6-ea27-540f-ac12-b346dec05b69",
+            "415c60ff-ae26-56da-a606-a29ac3a310ac",
+            "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+            "6e73b9c2-398e-5aa0-a9a0-8839c38af27f",
+            "97d80efc-a963-51dc-a169-33c962d350dc",
+            "b3b50850-1584-5335-a737-83d02143aaae"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "415c60ff-ae26-56da-a606-a29ac3a310ac",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "gese",
+              "source_guide_or_reference_id": "gese",
+              "node_id": "6e73b9c2-398e-5aa0-a9a0-8839c38af27f",
+              "asset_id": "7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "maren",
+              "source_guide_or_reference_id": "maren",
+              "node_id": "97d80efc-a963-51dc-a169-33c962d350dc",
+              "asset_id": "3e4473ad-6188-40b9-9e60-2288cb9a0296",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "b3b50850-1584-5335-a737-83d02143aaae",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F02",
+          "native_shot_id": "6356a26d-4e8c-47e9-8955-93466333a7d4",
+          "canvas_node_id": "85b87fe6-eeeb-5b49-adc1-6a2532c1ad22",
+          "prompt": "On the long deck of @cog-large in pale fog, @hinrik folds canvas over his axe. @cord slips a blade under the same fold. Hinrik steadies his wrist as the deck rises gently. A line creaks in the quiet. No speech or music.",
+          "camera": "Low fixed medium along the rail. Hold Cord's hand in the foreground and Hinrik reaching into the same plane.",
+          "requested_seconds": 7,
+          "program_frames": [
+            192,
+            336
+          ],
+          "proposed_source_frames": [
+            0,
+            144
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "hinrik",
+            "cord"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "415c60ff-ae26-56da-a606-a29ac3a310ac",
+            "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+            "b3b50850-1584-5335-a737-83d02143aaae"
+          ],
+          "references": [
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "415c60ff-ae26-56da-a606-a29ac3a310ac",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "b3b50850-1584-5335-a737-83d02143aaae",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F17",
+          "native_shot_id": "9387ad67-a963-4bf8-bbdd-69d9a9df5f34",
+          "canvas_node_id": "e44e6776-6cff-5156-a6e6-c629a75b9125",
+          "prompt": "In @tavern, @klaus sets a heavy stoneware stein on the oak table. @hinrik laughs and @cord smiles into his sleeve. Firelight catches the rim as the stein settles. A wood knock and the brief laugh. No intelligible speech or music.",
+          "camera": "Short table-height drift toward the stein and the releasing hands.",
+          "requested_seconds": 6,
+          "program_frames": [
+            336,
+            432
+          ],
+          "proposed_source_frames": [
+            0,
+            96
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik",
+            "cord"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "783f3ea6-ea27-540f-ac12-b346dec05b69",
+            "415c60ff-ae26-56da-a606-a29ac3a310ac",
+            "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+            "2962c43f-1053-56ac-a112-8ed7be409455"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "415c60ff-ae26-56da-a606-a29ac3a310ac",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "tavern",
+              "source_guide_or_reference_id": "tavern",
+              "node_id": "2962c43f-1053-56ac-a112-8ed7be409455",
+              "asset_id": "cde3b8f2-290f-4e69-b825-103bd244a352",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Earlier \u2022 Wismar, c. 1391"
+        },
+        {
+          "key": "F03",
+          "native_shot_id": "88fcb8fc-e4f2-46e3-8c6a-50c9df395d6a",
+          "canvas_node_id": "bb7a4733-655a-5ccd-a536-1d5127b7aa3c",
+          "prompt": "@anna closes a ledger in front of @klaus, then taps a salt sack mark on the loose tally. Klaus studies the mark while she watches him. Soft window light, paper and a sleeve against oak. No speech or music.",
+          "camera": "Held medium across the ledger from slightly above the hands, both faces in shared depth.",
+          "requested_seconds": 8,
+          "program_frames": [
+            432,
+            600
+          ],
+          "proposed_source_frames": [
+            0,
+            168
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "anna",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "857d1c0d-0918-5094-ad90-2af80e79c7e4",
+            "783f3ea6-ea27-540f-ac12-b346dec05b69"
+          ],
+          "references": [
+            {
+              "alias": "anna",
+              "source_guide_or_reference_id": "anna",
+              "node_id": "857d1c0d-0918-5094-ad90-2af80e79c7e4",
+              "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/canvas-camera-v1.json .media.anna-sheet"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F04",
+          "native_shot_id": "f7dd1cdf-17e8-4325-9318-3940b86ad617",
+          "canvas_node_id": "35cf1b73-4d72-5622-af3d-90e5e5d99d66",
+          "prompt": "A quay worker slides a salt sack up a timber gangway. @hinrik guides the sling over the rail while @klaus ticks a mark in the tally. Warm sidelight catches the salt dust. Footfalls and hemp. No speech or music.",
+          "camera": "Short lateral track along the gangway with the sling. End with Hinrik and Klaus in the same frame.",
+          "requested_seconds": 6,
+          "program_frames": [
+            600,
+            648
+          ],
+          "proposed_source_frames": [
+            0,
+            48
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus",
+            "hinrik"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "783f3ea6-ea27-540f-ac12-b346dec05b69",
+            "415c60ff-ae26-56da-a606-a29ac3a310ac"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "415c60ff-ae26-56da-a606-a29ac3a310ac",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F05",
+          "native_shot_id": "ea5a9936-585e-4dc3-9c64-98fc4d68e9c4",
+          "canvas_node_id": "805d778d-1bca-58c6-add4-e241f2996624",
+          "prompt": "@maren braces beside a loaded line aboard @cog-storm and signals the crew to stay low. A following wave lifts the stern and passes beneath the heavy hull. The shortened square sail draws hard in grey rain. Wind, spray and strained rigging. No speech or music.",
+          "camera": "Fixed low wide from the working hatch. Frame @maren and the drawing sail against the following sea.",
+          "requested_seconds": 6,
+          "program_frames": [
+            648,
+            720
+          ],
+          "proposed_source_frames": [
+            0,
+            72
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "maren"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "97d80efc-a963-51dc-a169-33c962d350dc",
+            "e2afbbb3-7274-5e34-ad1d-a84d4554cbca"
+          ],
+          "references": [
+            {
+              "alias": "maren",
+              "source_guide_or_reference_id": "maren",
+              "node_id": "97d80efc-a963-51dc-a169-33c962d350dc",
+              "asset_id": "3e4473ad-6188-40b9-9e60-2288cb9a0296",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "e2afbbb3-7274-5e34-ad1d-a84d4554cbca",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F06",
+          "native_shot_id": "f2502e48-9f94-4187-9d4c-5795f9d374b4",
+          "canvas_node_id": "48563b9b-15b9-53c8-afa7-54434fbf844e",
+          "prompt": "Stern-quarter wind presses the shortened sail of @cog-storm. @maren braces beside the working line and calls to @klaus, \"Hold the line. Let him get his feet down.\" Klaus and an unnamed deckhand ease a rescued sailor onto the boards; a following sea lifts the stern. Dialogue voice and timing from @f06-maren-hold-line. Rain and strained hemp, no music.",
+          "camera": "Braced low medium-wide along the stern rail. Hold Maren, the line and the sailor's feet in the same frame.",
+          "requested_seconds": 7,
+          "program_frames": [
+            720,
+            876
+          ],
+          "proposed_source_frames": [
+            3,
+            159
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "maren",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "97d80efc-a963-51dc-a169-33c962d350dc",
+            "783f3ea6-ea27-540f-ac12-b346dec05b69",
+            "e2afbbb3-7274-5e34-ad1d-a84d4554cbca",
+            "856b57c5-23bd-565b-afda-59dd79cbbc17"
+          ],
+          "references": [
+            {
+              "alias": "maren",
+              "source_guide_or_reference_id": "maren",
+              "node_id": "97d80efc-a963-51dc-a169-33c962d350dc",
+              "asset_id": "3e4473ad-6188-40b9-9e60-2288cb9a0296",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "e2afbbb3-7274-5e34-ad1d-a84d4554cbca",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            },
+            {
+              "alias": "f06-maren-hold-line",
+              "source_guide_or_reference_id": "f06-maren-hold-line",
+              "node_id": "856b57c5-23bd-565b-afda-59dd79cbbc17",
+              "asset_id": "cdc64d80-dc09-4a6c-bdd2-2267c69596b3",
+              "kind": "audio",
+              "binding_state": "bound_bytes_verified",
+              "role": "dialogue_guide",
+              "full_original_sha256": "6e112ff292423a7c8885475e6d16ebf8c690e9758f6863fb7524edbad1e29837",
+              "original_check": "verified uploaded MP3 bytes and typed audio receipt",
+              "provenance": "trailer-audio-library-assets.json"
+            }
+          ],
+          "speech_alignment": {
+            "guide_id": "f06-maren-hold-line",
+            "timeline_spoken_samples": [
+              1446000,
+              1584240
+            ],
+            "guide_lead_samples": 12000,
+            "guide_to_picture_error_samples": 0
+          },
+          "caption": null
+        },
+        {
+          "key": "F06-landing",
+          "native_shot_id": "ab4b96d4-cc17-4911-bd3b-4f8d9d138b16",
+          "canvas_node_id": "66e4992b-a75d-5bda-aea6-844ddb0002a8",
+          "prompt": "A rescued sailor's waterlogged boots settle onto the boards of @cog-storm. Two pairs of hands ease the working line. Deck wash runs toward the scupper and the shortened sail stays full overhead. Water and hemp. No speech or music.",
+          "camera": "Fixed low insert on boots, supporting hands and slack forming in the line. Anonymous hands and boots only.",
+          "requested_seconds": 5,
+          "program_frames": [
+            876,
+            960
+          ],
+          "proposed_source_frames": [
+            0,
+            84
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "e2afbbb3-7274-5e34-ad1d-a84d4554cbca"
+          ],
+          "references": [
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "e2afbbb3-7274-5e34-ad1d-a84d4554cbca",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F07",
+          "native_shot_id": "409486d8-0230-439b-9df2-a030ddc26541",
+          "canvas_node_id": "d63dac7e-3a79-5c73-ac74-5784d48fb796",
+          "prompt": "On Stockholm's timber quay, workers lower the last salt sack into a buyer's hands. @cord checks it against a tally and looks up as the adults pass. Overcast daylight, wet wood, a low thud and footsteps. No speech or music.",
+          "camera": "Quay-level lateral drift with the last sack, then hold when Cord stops walking.",
+          "requested_seconds": 10,
+          "program_frames": [
+            960,
+            1176
+          ],
+          "proposed_source_frames": [
+            0,
+            216
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "cord"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "a449e9cd-95fc-55ca-a681-3fe6ef6983b9"
+          ],
+          "references": [
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Stockholm \u2022 The salt delivery"
+        },
+        {
+          "key": "F08-lead",
+          "native_shot_id": "fc54cf36-8f50-4d24-9d06-d696fc188ea5",
+          "canvas_node_id": "7fb37e32-2437-5635-ab46-052bd95714d4",
+          "prompt": "@johan turns a folded parchment across the table toward @klaus. Klaus looks from the parchment to Johan. Warm window light, dry paper against oak. No speech or music.",
+          "camera": "Short fixed insert from the dialogue axis, enough height to see their hands and exchanged glance.",
+          "requested_seconds": 5,
+          "program_frames": [
+            1176,
+            1221
+          ],
+          "proposed_source_frames": [
+            0,
+            45
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "johan",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "ca304af6-3f17-5ccc-a556-4c3c87ce6ed3",
+            "783f3ea6-ea27-540f-ac12-b346dec05b69"
+          ],
+          "references": [
+            {
+              "alias": "johan",
+              "source_guide_or_reference_id": "johan",
+              "node_id": "ca304af6-3f17-5ccc-a556-4c3c87ce6ed3",
+              "asset_id": "67e71689-1951-46d4-8cb1-34048b677d9b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Back in Wismar"
+        },
+        {
+          "key": "F08",
+          "native_shot_id": "7f5be15f-b24e-44c6-9de2-37c85d632733",
+          "canvas_node_id": "81e51efb-27cd-5e99-a07f-6ce7ade95861",
+          "prompt": "@klaus looks up at @johan across the folded parchment. He says, \"I carry cargo. I don't fight for kings.\" Johan leaves his palm on the offer and replies, \"Then carry theirs.\" Dialogue voices and timing from @f08-klaus-johan-exchange. Quiet oak room. No music.",
+          "camera": "Held eye-level two-shot along the parchment. Both actors stay legible for the whole exchange.",
+          "requested_seconds": 10,
+          "program_frames": [
+            1221,
+            1416
+          ],
+          "proposed_source_frames": [
+            0,
+            195
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "johan",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "ca304af6-3f17-5ccc-a556-4c3c87ce6ed3",
+            "783f3ea6-ea27-540f-ac12-b346dec05b69",
+            "5b0d7a98-fb43-59d6-afba-30ad8bf2edd9"
+          ],
+          "references": [
+            {
+              "alias": "johan",
+              "source_guide_or_reference_id": "johan",
+              "node_id": "ca304af6-3f17-5ccc-a556-4c3c87ce6ed3",
+              "asset_id": "67e71689-1951-46d4-8cb1-34048b677d9b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "f08-klaus-johan-exchange",
+              "source_guide_or_reference_id": "f08-klaus-johan-then-carry-theirs",
+              "node_id": "5b0d7a98-fb43-59d6-afba-30ad8bf2edd9",
+              "asset_id": "97dd3454-de71-4bfa-bc5d-f1a84735d3d7",
+              "kind": "audio",
+              "binding_state": "bound_bytes_verified",
+              "role": "dialogue_guide",
+              "full_original_sha256": "b8c90886ad3a52d1f9a05059c3d36fbdc8ccbb7cd9931cc82c171e0a536cb9ae",
+              "original_check": "verified uploaded MP3 bytes and typed audio receipt",
+              "provenance": "trailer-audio-library-assets.json"
+            }
+          ],
+          "speech_alignment": {
+            "guide_id": "f08-klaus-johan-then-carry-theirs",
+            "timeline_spoken_samples": [
+              2454000,
+              2692080
+            ],
+            "guide_lead_samples": 12000,
+            "guide_to_picture_error_samples": 0
+          },
+          "caption": null
+        },
+        {
+          "key": "F09",
+          "native_shot_id": "1a48f87a-e872-442a-a250-e61eb7b4a688",
+          "canvas_node_id": "f78fc88d-1ba2-524f-a40c-1d6a7fc9cad0",
+          "prompt": "@cog-large draws alongside the lighter @danish-cog in thinning pale sea mist. Both ships move in the same direction under drawing square sails. Crew throw a line across. Hemp draws taut as the rails meet. Timber and water. No speech or music.",
+          "camera": "Low sustained side wide from just ahead of Klaus's bow. Let both rails enter the same plane at contact.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1416,
+            1560
+          ],
+          "proposed_source_frames": [
+            0,
+            144
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "b3b50850-1584-5335-a737-83d02143aaae",
+            "4667fb11-b42b-5759-a904-8f1621a9932f"
+          ],
+          "references": [
+            {
+              "alias": "cog-large",
+              "source_guide_or_reference_id": "cog-large",
+              "node_id": "b3b50850-1584-5335-a737-83d02143aaae",
+              "asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .exterior"
+            },
+            {
+              "alias": "danish-cog",
+              "source_guide_or_reference_id": "danish-cog",
+              "node_id": "4667fb11-b42b-5759-a904-8f1621a9932f",
+              "asset_id": null,
+              "kind": "image",
+              "binding_state": "selection_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "Distinct Danish coaster with light wood and stern repair, same light-breeze sail state"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "The Danish merchant raid"
+        },
+        {
+          "key": "F10",
+          "native_shot_id": "f6521f57-457b-4693-b2a8-81e077186096",
+          "canvas_node_id": "573da070-51f1-5354-ab48-0092b5836e4c",
+          "prompt": "Inside the Danish merchant's hold, a sailor lifts a barrel lid. Salted herring glints in a stripe of hatchlight next to folded Flemish cloth. A second hand turns the cargo mark toward the light. Wood and cloth. No speech or music.",
+          "camera": "Short advance from dark hold into hatchlight across barrel rim and cloth.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1560,
+            1680
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F11",
+          "native_shot_id": "8bfec9e3-4d30-4720-ba08-6b9068c8bfc7",
+          "canvas_node_id": "929c7957-c4ee-5d28-a337-88019ff2b679",
+          "prompt": "In @bedside, @margaret cradles @oluf under the blue wool coverlet. His breathing fades. Margaret draws him closer and presses her cheek to his hair. Cool window light on one sleeve, a soft breath and linen. No speech or music.",
+          "camera": "Quiet held medium from the foot-side angle, with the room depth behind the bed.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1680,
+            1776
+          ],
+          "proposed_source_frames": [
+            0,
+            96
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "margaret",
+            "oluf"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "85aa39a0-5243-576b-a52a-8cb308b64e96",
+            "9da6a44d-bc6a-5068-adc4-ff901627e48d",
+            "45fdc71a-4804-5fdb-a0e6-6e8b8b21cd75"
+          ],
+          "references": [
+            {
+              "alias": "margaret",
+              "source_guide_or_reference_id": "margaret",
+              "node_id": "85aa39a0-5243-576b-a52a-8cb308b64e96",
+              "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "character_sheet",
+              "full_original_sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            },
+            {
+              "alias": "oluf",
+              "source_guide_or_reference_id": "oluf",
+              "node_id": "9da6a44d-bc6a-5068-adc4-ff901627e48d",
+              "asset_id": "2a00cdc6-ea1a-4974-9c00-53d7adccfe49",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "bedside",
+              "source_guide_or_reference_id": "bedside",
+              "node_id": "45fdc71a-4804-5fdb-a0e6-6e8b8b21cd75",
+              "asset_id": "1541bdac-f7ca-465c-a574-912d9ec14e3a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Falsterbo \u2022 1387"
+        },
+        {
+          "key": "F12",
+          "native_shot_id": "af2a53e0-52b0-4be9-b0e8-07c601913a3e",
+          "canvas_node_id": "cd9ce519-15ca-5f77-a8a3-d4c6e204c9f8",
+          "prompt": "In the stone assembly room from @lund-council, @margaret places her palm on a folded declaration and looks across the oak table. The lords quiet and lift their heads. Low candlelight on the wax and a cool high window on her face. One sleeve rustles. No speech or music.",
+          "camera": "Fixed medium-wide from the table end; the lords settle into silence around Margaret.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1776,
+            1920
+          ],
+          "proposed_source_frames": [
+            0,
+            144
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "margaret"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "85aa39a0-5243-576b-a52a-8cb308b64e96",
+            "b2d9e1ca-eac4-556b-aa50-05f0c071c9ec"
+          ],
+          "references": [
+            {
+              "alias": "margaret",
+              "source_guide_or_reference_id": "margaret",
+              "node_id": "85aa39a0-5243-576b-a52a-8cb308b64e96",
+              "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "character_sheet",
+              "full_original_sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            },
+            {
+              "alias": "lund-council",
+              "source_guide_or_reference_id": "lund-council",
+              "node_id": "b2d9e1ca-eac4-556b-aa50-05f0c071c9ec",
+              "asset_id": "5eec512b-abf1-4c81-91bb-f9ec3f89f8d9",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "0d0072fb740e93d79bbb0275d9a0fc54fa647ce8639db347e093e5ff54728235",
+              "original_check": "verified retained full bytes",
+              "provenance": "original CPU Blender layout guide"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Lund \u2022 Later that year",
+          "existing_receipt": {
+            "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+            "node_id": "cd9ce519-15ca-5f77-a8a3-d4c6e204c9f8",
+            "operation_id": "d32a43a6-753f-4315-9508-68e428afd6d4",
+            "run_id": "557e1a6f-beba-4db7-bde0-b38f52c0407e",
+            "status": "ready",
+            "outputs": [
+              {
+                "assetId": "d0c52af3-5681-426d-8e1e-6a4bbe886beb",
+                "kind": "video",
+                "nodeId": "cd9ce519-15ca-5f77-a8a3-d4c6e204c9f8",
+                "requestId": "282493b9-1506-4728-a1f9-67fe9e079edf"
+              }
+            ],
+            "error": null
+          },
+          "quality_review": "unselected ready receipt; original download, motion and native dimensions review pending"
+        },
+        {
+          "key": "F13",
+          "native_shot_id": "f103ddae-1ab6-497e-821a-c31d4c965a68",
+          "canvas_node_id": "a1de0890-1aea-5e62-a04c-b5604b344bd7",
+          "prompt": "At @battle-wide, a soldier hauls his fallen companion sideways out of a break in the shield line as cavalry rushes through. A horse passes the place where the fallen man lay; both infantrymen tumble into the mud. Hooves pound and armour scrapes. No speech or music.",
+          "camera": "Low near-side medium-wide on the two foot soldiers, keeping the passing horses and the open gap visible behind them.",
+          "requested_seconds": 7,
+          "program_frames": [
+            1920,
+            2040
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "6cfdf26d-72d6-5972-a7e0-82a9305d4e4e"
+          ],
+          "references": [
+            {
+              "alias": "battle-wide",
+              "source_guide_or_reference_id": "battle-wide",
+              "node_id": "6cfdf26d-72d6-5972-a7e0-82a9305d4e4e",
+              "asset_id": "94311047-3406-4eaf-ae8e-dac743fe9049",
+              "kind": "image",
+              "binding_state": "bound_bytes_verified",
+              "role": "scene_reference",
+              "full_original_sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+              "original_check": "verified retained full bytes",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "\u00c5sle \u2022 1389",
+          "existing_receipt": {
+            "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+            "node_id": "a1de0890-1aea-5e62-a04c-b5604b344bd7",
+            "operation_id": "3efcd0b0-dccd-4b8b-853f-77e7ea1ad971",
+            "run_id": "e7cd9f3f-817b-4cc3-870d-71be86620de8",
+            "status": "ready",
+            "outputs": [
+              {
+                "assetId": "107d7140-167a-4347-a0c3-34c1bcbece0e",
+                "kind": "video",
+                "nodeId": "a1de0890-1aea-5e62-a04c-b5604b344bd7",
+                "requestId": "0b7c613c-bbe4-4353-beb1-f963f2597135"
+              }
+            ],
+            "error": null
+          },
+          "quality_review": "unselected ready receipt; original download, motion and native dimensions review pending"
+        },
+        {
+          "key": "F14",
+          "native_shot_id": "d8043ac8-157a-4ca3-8b7e-fc85f5e546f7",
+          "canvas_node_id": "42b64ab9-bf89-5bb9-aabd-d65204ea7f1e",
+          "prompt": "@albrecht stops on the muddy field under guard. His adult son @erik watches him turn toward a distant voice. Their boots settle in the mud; cold daylight catches their wet wool and mail. Wind over the field. No speech or music.",
+          "camera": "Still medium-wide with both captives' feet and the wet field behind them.",
+          "requested_seconds": 7,
+          "program_frames": [
+            2040,
+            2160
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "albrecht",
+            "erik"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "57c63e8f-9973-5034-aca9-1c9e53e1f721",
+            "1c16f3e8-df2d-5cc4-be42-65eabe45c3fb"
+          ],
+          "references": [
+            {
+              "alias": "erik",
+              "source_guide_or_reference_id": "erik",
+              "node_id": "57c63e8f-9973-5034-aca9-1c9e53e1f721",
+              "asset_id": "510c9e06-3906-4dce-9278-b3117539fd3d",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json .new_cast_sheets"
+            },
+            {
+              "alias": "albrecht",
+              "source_guide_or_reference_id": "albrecht",
+              "node_id": "1c16f3e8-df2d-5cc4-be42-65eabe45c3fb",
+              "asset_id": null,
+              "kind": "image",
+              "binding_state": "selection_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "A reviewed multi-view sheet is required"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F15",
+          "native_shot_id": "eccb2a04-3d27-4537-980e-7a7d3be3c4ca",
+          "canvas_node_id": "66c9d457-e152-5d18-a971-c82e19805f34",
+          "prompt": "Rowboats carrying winter grain approach the walls of @stockholm. Civilians press into shelter along the quay. A single distant report and puff of smoke come from the castle wall. The rowboats continue through cold daylight and drifting smoke. Oars and water. No speech or music.",
+          "camera": "Low waterborne wide looking along the approaching rowboats toward the same castle wall.",
+          "requested_seconds": 8,
+          "program_frames": [
+            2160,
+            2280
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "c701b7c6-1ca6-50f3-a155-d97370b8a9ce"
+          ],
+          "references": [
+            {
+              "alias": "stockholm",
+              "source_guide_or_reference_id": "stockholm",
+              "node_id": "c701b7c6-1ca6-50f3-a155-d97370b8a9ce",
+              "asset_id": "e8b78f35-27b5-4094-b015-fc9307a89b0e",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/other-scenes-uhd-20261208.json and camera-sol/set-preview-evidence.json"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "Stockholm \u2022 Winter 1393\u201394"
+        },
+        {
+          "key": "F16",
+          "native_shot_id": "0839a5d0-9eee-4257-8f1a-680ab703b2e9",
+          "canvas_node_id": "687fa60d-bc7a-57a2-ae64-0b9cdc9de572",
+          "prompt": "An unnamed clerk tips winter grain into a public balance at Stockholm. A buyer sets down pooled coins and watches the beam settle. Waiting households gather at the edge of the table in cold daylight. Grain, iron and a quiet quay. No speech or music.",
+          "camera": "Low held medium beside the sack, with the tipped grain and waiting hands in deep focus.",
+          "requested_seconds": 9,
+          "program_frames": [
+            2280,
+            2448
+          ],
+          "proposed_source_frames": [
+            0,
+            168
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F18",
+          "native_shot_id": "ce9641aa-51b3-4f59-8a18-2fb3c4410c3a",
+          "canvas_node_id": "805c027a-fb88-5a27-a229-0954fd70e416",
+          "prompt": "@hinrik breaks bread into two and passes one piece to @cord. @klaus slides his own piece back toward Hinrik. The three stay at the table for a breath in the light from a single window. Crust cracks under their fingers. No speech or music.",
+          "camera": "Fixed low close three-shot with the bread at bottom center and all three faces readable.",
+          "requested_seconds": 7,
+          "program_frames": [
+            2448,
+            2568
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "hinrik",
+            "cord",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "415c60ff-ae26-56da-a606-a29ac3a310ac",
+            "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+            "783f3ea6-ea27-540f-ac12-b346dec05b69"
+          ],
+          "references": [
+            {
+              "alias": "hinrik",
+              "source_guide_or_reference_id": "hinrik",
+              "node_id": "415c60ff-ae26-56da-a606-a29ac3a310ac",
+              "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cord",
+              "source_guide_or_reference_id": "cord",
+              "node_id": "a449e9cd-95fc-55ca-a681-3fe6ef6983b9",
+              "asset_id": "77d43d3a-31d9-4d50-b147-68e928791f2a",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F19",
+          "native_shot_id": "47172db8-8476-470f-901d-5592412242b3",
+          "canvas_node_id": "fb03eece-ebee-5ffa-ac21-190211477b40",
+          "prompt": "@anna draws @klaus close beside a dry Wismar quay in late afternoon. They kiss, part and rest their foreheads together. Soft reflected water light crosses their sleeves. A distant rope rubs against a timber post. No speech or music.",
+          "camera": "Quiet reverse-side two-shot with the quay and water beyond their shoulders.",
+          "requested_seconds": 11,
+          "program_frames": [
+            2568,
+            2688
+          ],
+          "proposed_source_frames": [
+            0,
+            120
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "anna",
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "857d1c0d-0918-5094-ad90-2af80e79c7e4",
+            "783f3ea6-ea27-540f-ac12-b346dec05b69"
+          ],
+          "references": [
+            {
+              "alias": "anna",
+              "source_guide_or_reference_id": "anna",
+              "node_id": "857d1c0d-0918-5094-ad90-2af80e79c7e4",
+              "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/canvas-camera-v1.json .media.anna-sheet"
+            },
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": null
+        },
+        {
+          "key": "F20",
+          "native_shot_id": "a5e48dfb-c6a7-4fdc-912d-b628f2fb1f41",
+          "canvas_node_id": "aa3bf3b5-aae1-51cd-ab0f-2911b1fc2a10",
+          "prompt": "Later at sea, @klaus grips a working line aboard @cog-storm as a dark high-stern ship emerges off the bow. Spray streams from a quartering wind. Sailors brace while the space between the bows narrows; the ships are still apart when the shot ends. Rigging and water. No speech or music.",
+          "camera": "Short braced close-wide on the line and Klaus with the narrowing gap beyond the rail.",
+          "requested_seconds": 7,
+          "program_frames": [
+            2688,
+            2796
+          ],
+          "proposed_source_frames": [
+            0,
+            108
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [
+            "klaus"
+          ],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [
+            "783f3ea6-ea27-540f-ac12-b346dec05b69",
+            "e2afbbb3-7274-5e34-ad1d-a84d4554cbca"
+          ],
+          "references": [
+            {
+              "alias": "klaus",
+              "source_guide_or_reference_id": "klaus",
+              "node_id": "783f3ea6-ea27-540f-ac12-b346dec05b69",
+              "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "character_sheet",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-large-cog-v3.json .cast"
+            },
+            {
+              "alias": "cog-storm",
+              "source_guide_or_reference_id": "cog-storm",
+              "node_id": "e2afbbb3-7274-5e34-ad1d-a84d4554cbca",
+              "asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+              "kind": "image",
+              "binding_state": "bound_original_verification_pending",
+              "role": "scene_reference",
+              "full_original_sha256": null,
+              "original_check": "must verify exact selected original",
+              "provenance": "revisions/opening-weather-v4.json .strong_reference"
+            }
+          ],
+          "speech_alignment": null,
+          "caption": "At sea \u2022 Later"
+        },
+        {
+          "key": "F21",
+          "native_shot_id": "8b9e9c3a-95fd-447c-b225-a69bb711ad62",
+          "canvas_node_id": "e314dbcd-6a67-50cc-a469-253a6f8f3be8",
+          "prompt": "Almost black Baltic water ripples in weak reflected light. A pale line of foam fades into darkness. Faint water. No speech or music.",
+          "camera": "Held dark texture from above, fine ripple movement under the title area.",
+          "requested_seconds": 5,
+          "program_frames": [
+            2796,
+            2880
+          ],
+          "proposed_source_frames": [
+            0,
+            84
+          ],
+          "retained_source_frames_verified": false,
+          "required_cast": [],
+          "canvas_revision": 12,
+          "direct_input_node_ids": [],
+          "references": [],
+          "speech_alignment": null,
+          "caption": "KLAUS ST\u00d6RTEBEKER"
+        }
+      ],
+      "speech": [
+        {
+          "lane": "narration",
+          "samples": [
+            870000,
+            1098480
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "Anna sent salt to Stockholm. It took every hand Klaus had."
+            }
+          ]
+        },
+        {
+          "lane": "dialogue",
+          "samples": [
+            1446000,
+            1584240
+          ],
+          "copy": [
+            {
+              "speaker": "maren",
+              "text": "Hold the line. Let him get his feet down."
+            }
+          ]
+        },
+        {
+          "lane": "dialogue",
+          "samples": [
+            2454000,
+            2692080
+          ],
+          "copy": [
+            {
+              "speaker": "klaus",
+              "text": "I carry cargo. I don't fight for kings."
+            },
+            {
+              "speaker": "johan",
+              "text": "Then carry theirs."
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            3558000,
+            3792240
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "Margaret buried her son. By autumn, the lords answered to her."
+            }
+          ]
+        },
+        {
+          "lane": "narration",
+          "samples": [
+            5022000,
+            5212080
+          ],
+          "copy": [
+            {
+              "speaker": "narrator",
+              "text": "They could divide the prize. They still had to get one another home."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

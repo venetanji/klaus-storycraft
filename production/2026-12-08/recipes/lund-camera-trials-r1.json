@@ -1,0 +1,201 @@
+{
+  "schema": "klaus.lund-camera-trials.v1",
+  "source": {
+    "knowledge_base_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+    "screenplay": "writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "prompt_guide_commit": "fc7b55667c74d0844373dd5d08d8b0337e1d97a1",
+    "storycraft_main": "a6725eb9fe49853b362b6ce04b55277e5dc4a8dc",
+    "tested_adapter": "5713d5b78f4a241664f44d35b94ec11639348e66",
+    "task_native": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+    "rc3_tag": "6b3fd79461a9f70f83269206b5720932962b0cee",
+    "opt_in_assembly_commit": "c1bbacd57be94aa4c50e5f55e04bff40d8f23bd0",
+    "opt_in_assembly_published_main": "1463e9381a98cacde1ae28ed585e963ef9948be8"
+  },
+  "model": "flux-3-omni",
+  "requested_resolution": "uhd",
+  "requested_seconds_per_trial": 7,
+  "requested_generation_mode": "quality",
+  "mode": "references",
+  "first_frame": false,
+  "sound_setting": false,
+  "guide_source": {
+    "file": "../guides/lund_guide.py",
+    "sha256": "61ec44d2c3400380ff6da07bb3e842a9c30cee721cc94f93f0020369fdfa0a25",
+    "method": "Original empty Blender 5.2.3 CPU room blockout; invented layout, static lighting, no camera calibration."
+  },
+  "cases": [
+    {
+      "key": "a",
+      "project_id": "0b83a14b-4dcf-46f3-ac6c-cb411548fbc0",
+      "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+      "node_id": "763e298d-03d1-530b-a13b-1ae440889d19",
+      "native_shot_id": "dfd3bab4-d506-4f33-87a8-1b5de63e4a16",
+      "native_batch_operation_id": "346ae468-b538-574e-ba56-948f485bfeb0",
+      "prompt": "In the stone assembly room from @lund-council, @margaret places her palm on a folded declaration and looks across the oak table. The lords quiet and lift their heads. Low candlelight on the wax and a cool high window on her face. One sleeve rustles. No speech or music.",
+      "camera": "Short push from the declaration to Margaret's face without crossing the table axis.",
+      "video_settings": {
+        "model": "flux-3-omni",
+        "duration": 7,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": false,
+        "speed": "quality"
+      },
+      "direct_references": [
+        {
+          "alias": "margaret",
+          "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "role": "character_sheet",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "bytes": 16408022,
+          "file": "externally-provisioned/input-01.png"
+        },
+        {
+          "alias": "lund-council",
+          "asset_id": "5eec512b-abf1-4c81-91bb-f9ec3f89f8d9",
+          "role": "ordinary layout guide",
+          "sha256": "0d0072fb740e93d79bbb0275d9a0fc54fa647ce8639db347e093e5ff54728235",
+          "bytes": 594724,
+          "file": "council-wide.png",
+          "native_asset_id": "b1aee57f-f1c9-44c2-954f-235fa64ab73b",
+          "source": "original Blender CPU render"
+        }
+      ],
+      "receipt": {
+        "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+        "node_id": "763e298d-03d1-530b-a13b-1ae440889d19",
+        "operation_id": "9c22a6d3-37a2-4f8c-9d61-d79ff838bfbe",
+        "run_id": "bad57003-4800-4534-a2a3-6bcab94e988c",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "b32b9cc8-6d4f-4bd7-a55a-90c5d0d96714",
+            "kind": "video",
+            "nodeId": "763e298d-03d1-530b-a13b-1ae440889d19",
+            "requestId": "f309c698-8e0e-427b-877f-1baa1ce6fe97"
+          }
+        ],
+        "error": null
+      },
+      "frozen_input_evidence_sha256": "a1836c46547941797a3b07516dd8b17eeb9a79b5bea476de44c1c5a628c03244",
+      "recovery_evidence_sha256": null
+    },
+    {
+      "key": "b",
+      "project_id": "02c0270c-b7d8-45d6-9e34-216cccc60918",
+      "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+      "node_id": "919190bc-9300-51ff-afb6-c387c258ab09",
+      "native_shot_id": "7c05cbdd-4b89-43d2-b4d5-5bb5d9be9610",
+      "native_batch_operation_id": "0103543e-f0ab-536a-98b2-ee5130672967",
+      "prompt": "In the stone assembly room from @lund-council, @margaret places her palm on a folded declaration and looks across the oak table. The lords quiet and lift their heads. Low candlelight on the wax and a cool high window on her face. One sleeve rustles. No speech or music.",
+      "camera": "Low eye-level held medium across the table, declaration and hand at frame bottom.",
+      "video_settings": {
+        "model": "flux-3-omni",
+        "duration": 7,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": false,
+        "speed": "quality"
+      },
+      "direct_references": [
+        {
+          "alias": "margaret",
+          "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "role": "character_sheet",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "bytes": 16408022,
+          "file": "externally-provisioned/input-01.png"
+        },
+        {
+          "alias": "lund-council",
+          "asset_id": "7a740709-3304-4193-bc2a-b25c05a61a0e",
+          "role": "ordinary layout guide",
+          "sha256": "d185ab91d0600aedaea71e7221949368ea98343e5aaf441394a2b0178c8f8e8a",
+          "bytes": 597200,
+          "file": "declaration-angle.png",
+          "native_asset_id": "42ae6f48-d7ea-4e3c-97ce-fe793a093425",
+          "source": "original Blender CPU render"
+        }
+      ],
+      "receipt": {
+        "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+        "node_id": "919190bc-9300-51ff-afb6-c387c258ab09",
+        "operation_id": "0e227c73-a3ad-4c54-8361-2ec15ad71418",
+        "run_id": "76f079f7-84ad-478e-8e13-e9b6cd02f470",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "9652a415-4a19-4013-ac5e-42792ded1d65",
+            "kind": "video",
+            "nodeId": "919190bc-9300-51ff-afb6-c387c258ab09",
+            "requestId": "a96b5d77-354a-4fa8-9d70-51974fe5fbfd"
+          }
+        ],
+        "error": null
+      },
+      "frozen_input_evidence_sha256": "2ff0c66b5c96d14898ba575549f6ef3b1f547347b33589665737daa6d70a2d23",
+      "recovery_evidence_sha256": "0b24ec2dd8637307a5f3752bf729aaa399ba527b652bac38717d06392d236267"
+    },
+    {
+      "key": "c",
+      "project_id": "f377577e-3eda-4a4d-9488-f02759a8b086",
+      "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+      "node_id": "cd9ce519-15ca-5f77-a8a3-d4c6e204c9f8",
+      "native_shot_id": "af2a53e0-52b0-4be9-b0e8-07c601913a3e",
+      "native_batch_operation_id": "9903a576-16fe-5e5b-8397-c90634e83f90",
+      "prompt": "In the stone assembly room from @lund-council, @margaret places her palm on a folded declaration and looks across the oak table. The lords quiet and lift their heads. Low candlelight on the wax and a cool high window on her face. One sleeve rustles. No speech or music.",
+      "camera": "Fixed medium-wide from the table end; the lords settle into silence around Margaret.",
+      "video_settings": {
+        "model": "flux-3-omni",
+        "duration": 7,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": false,
+        "speed": "quality"
+      },
+      "direct_references": [
+        {
+          "alias": "margaret",
+          "asset_id": "005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "role": "character_sheet",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "bytes": 16408022,
+          "file": "externally-provisioned/input-01.png"
+        },
+        {
+          "alias": "lund-council",
+          "asset_id": "5eec512b-abf1-4c81-91bb-f9ec3f89f8d9",
+          "role": "ordinary layout guide",
+          "sha256": "0d0072fb740e93d79bbb0275d9a0fc54fa647ce8639db347e093e5ff54728235",
+          "bytes": 594724,
+          "file": "council-wide.png",
+          "native_asset_id": "b1aee57f-f1c9-44c2-954f-235fa64ab73b",
+          "source": "original Blender CPU render"
+        }
+      ],
+      "receipt": {
+        "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+        "node_id": "cd9ce519-15ca-5f77-a8a3-d4c6e204c9f8",
+        "operation_id": "d32a43a6-753f-4315-9508-68e428afd6d4",
+        "run_id": "557e1a6f-beba-4db7-bde0-b38f52c0407e",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "d0c52af3-5681-426d-8e1e-6a4bbe886beb",
+            "kind": "video",
+            "nodeId": "cd9ce519-15ca-5f77-a8a3-d4c6e204c9f8",
+            "requestId": "282493b9-1506-4728-a1f9-67fe9e079edf"
+          }
+        ],
+        "error": null
+      },
+      "frozen_input_evidence_sha256": "589b86d41db434d411ac1673bac5070f52c131cb3fb328bba978f885c0ae0e85",
+      "recovery_evidence_sha256": null
+    }
+  ],
+  "review": "Exact local Margaret sheet plus local guide hashes and typed roles verified before paid calls; ready outputs remain unselected. Full output dimensions, motion and performance await originals."
+}
