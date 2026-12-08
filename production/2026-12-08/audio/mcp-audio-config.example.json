@@ -1,0 +1,58 @@
+{
+  "revision": "dialogue-effects-r1",
+  "outputDir": "/private/output/dialogue-effects-r1",
+  "sourceRoot": "/private/audio-assets",
+  "sdkRoot": "/path/to/node_modules/@modelcontextprotocol/sdk",
+  "soundcraft": "/path/to/soundcraft-cli",
+  "soundcraftSha256": "09be99a170378a04e9adea5204fb97188f99c81a65ff71288466653a096e1e68",
+  "filmcraft": "/path/to/filmcraft-cli",
+  "filmcraftSha256": "4dbedbae3d5261066aa87c503b02c7d52a0cb5898014cb38ad11b2f659a5ddb9",
+  "toolVersion": "0.21.0",
+  "baseProject": "/private/source-project/dry.fcproj",
+  "baseProjectSha256": "0b746b1904bbe91a66762bc940c9ec3b95fae9e1ea2c45df4573bc9f4ef1d6eb",
+  "baseMedia": [
+    {
+      "path": "/private/source-project/edit-media/Wismar quay water - dry source.wav",
+      "name": "Wismar quay water - dry source.wav",
+      "sha256": "0fa81618637db6eb52683b523516cf30f5761074346a9daf53eb81a009270777"
+    },
+    {
+      "path": "/private/source-project/edit-media/Gangway second board - dry source.wav",
+      "name": "Gangway second board - dry source.wav",
+      "sha256": "fc03a98eab4a5308db9047b604ce1b1f187a6b5433e11ed1127b97257d1a046e"
+    }
+  ],
+  "baselineConformSource": "/private/source-project/edit-media/Wismar quay water - dry source.wav",
+  "baselineConformSha256": "0fa81618637db6eb52683b523516cf30f5761074346a9daf53eb81a009270777",
+  "totalSamples": 452000,
+  "sampleRate": 48000,
+  "frameRate": 24,
+  "lanes": [
+    {
+      "name": "Dialogue - dry",
+      "source": "/private/audio-assets/dialogue-dry-48k.wav",
+      "sha256": "5eade9057ebd90506b650c3bc5fb70514bf1ee603f337613b058103f79e11820",
+      "sourceRange": [0, 422400],
+      "at": 12000,
+      "gainDb": 0
+    },
+    {
+      "name": "Ambience",
+      "source": "/private/audio-assets/ambience.mp3",
+      "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696",
+      "sourceRange": [38400, 490400],
+      "at": 0,
+      "gainDb": -6.7,
+      "fades": [2400, 4800]
+    },
+    {
+      "name": "Foley",
+      "source": "/private/audio-assets/foley.mp3",
+      "sha256": "f3deee312c45573bd2993a6e7a956b01b0b001955b707d465d6890a68f72ab8f",
+      "sourceRange": [0, 336000],
+      "at": 0,
+      "gainDb": -11.2,
+      "fades": [2400, 4800]
+    }
+  ]
+}
