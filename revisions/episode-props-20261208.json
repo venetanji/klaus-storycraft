@@ -1,0 +1,947 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "source_pr14": "3e1523a6ac935a5086280e311213366cbdf9f538",
+  "source_pr14_main_merge": "7ac1c5bdbd1e1ecd554e17b93cf42eaf4b060782",
+  "source_pr15": "eecfa90c57a32cf8e9b6b2107eabcdb1ede4f276",
+  "project_id": "18452443-d4b4-4324-98f0-85c0c8918bfe",
+  "main_knowledge_canvas": "bda074e2-2f41-496d-b8d6-6b35efe8018c",
+  "episode_workflow_canvas": "46c5bb01-b2b7-47ef-b8a7-498c5c1d72da",
+  "adapter_source": "e499b06e3590f6543e8daaae347121bc4c8f73d2",
+  "native_owner_source": "1bcf90268ccf5b3a600689f5409d0c41cf57e813",
+  "counts": {
+    "base_prop_concepts": 21,
+    "base_images_ready": 21,
+    "pilot_backlog_concepts_not_generated": 6,
+    "dialogue_shots_staged_not_submitted": 8,
+    "voice_takes_generated": 0,
+    "dialogue_videos_generated": 0,
+    "speaking_extra_concepts_not_generated": 3
+  },
+  "props": [
+    {
+      "world_id": "cargo.wismar-beer",
+      "title": "Wismar beer - freight cask",
+      "alias": "beer-cask",
+      "episodes": [
+        1
+      ],
+      "prompt": "A reused late-medieval oak beer cask, wooden hoops, fitted bung and damp end grain. A small burned open diamond crossed by one short vertical stroke marks its head. Three views of the same cask: side, head and bung detail, on a neutral linen backdrop.",
+      "notes": "Commodity attested; brewer, cargo lot and diamond mark fictional. Closed/checked/sold states must retain the same mark.",
+      "source_reference": null,
+      "node_id": "3de124c1-e3e2-5ddf-84b1-73320e5cbe76",
+      "operation_id": "f82b31ea-1540-5b6b-98fc-5009b2de713c",
+      "concept_id": "4ebe2270-f01e-413a-8d40-d9324a71701a",
+      "native_generator_ids": [
+        "305e7bcf-906a-4229-8fab-7b3cb88e7e51"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "31268d89-9006-4ebd-b828-44a4c400e4b6",
+      "request_id": "063b2af1-1f94-4ce8-bf7c-4b3506ec8699",
+      "asset_id": "c0cc7b8f-bf31-41da-91f0-3d08394cb53f",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Dark metal-looking hoops conflict with intended wood; diamond prototype superseded by PR15 forked lot. Do not use as the final pilot lot.",
+      "preview_sha256": "5f6759f88e0777dfa3d7337d2da29a41c9867af671f0a7276247a09a1e0569a5",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.salt",
+      "title": "Salt - dry cargo cask",
+      "alias": "salt-cask",
+      "episodes": [
+        3,
+        4
+      ],
+      "prompt": "A weathered wooden salt cask with its lid beside it. Coarse white salt fills the vessel; a small spill shows large uneven crystals. Dry staves and a faint white seam crust. Side view and open-top detail of the same object against warm grey.",
+      "notes": "Commodity attested; container and Anna-owned lot are design/fiction.",
+      "source_reference": null,
+      "node_id": "dbf6dda7-d18e-5d0a-9958-701da0e345fe",
+      "operation_id": "2d231ae4-41c2-5131-b1ff-d26eccec9d04",
+      "concept_id": "49eb5ee7-90a8-4f4b-bc0d-dc3f5341550d",
+      "native_generator_ids": [
+        "e0db33c0-bc09-4fde-aefb-f096b1639646"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "f38ab983-6600-484a-aa34-98abb14a9860",
+      "request_id": "c6360fe1-1677-4d4e-bd0e-872a60d81882",
+      "asset_id": "dffe62e2-8c63-4f5a-b6b8-42038179fe1b",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "2a7f5aca9059eeff71ed97e731c15090a7be27f58fa36c3bafd995c35a33b792",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.osmund-iron",
+      "title": "Osmund iron - small wrought pieces",
+      "alias": "osmund-iron",
+      "episodes": [
+        3,
+        6
+      ],
+      "prompt": "A low heap of small rounded, irregular dark wrought-iron pieces on coarse sacking, with a few pieces inside a plain low wooden container. Rough black-brown surfaces, worn grey edges, compact heavy shapes. Neutral workshop daylight.",
+      "notes": "Swedish commodity attested; packing is an unverified design, with later wreck analogy only. Not shining bars, weapons or measured volume.",
+      "source_reference": null,
+      "node_id": "39110c44-446b-5e4c-a5ad-65c7defaa527",
+      "operation_id": "a11a65b0-f9e4-5b01-8222-023829f24379",
+      "concept_id": "4a125c5d-5cee-4afb-b826-a711bdf2bdd0",
+      "native_generator_ids": [
+        "b10f3766-b29d-40ac-8258-ca021b334657"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "0a085452-9b6a-4f3e-a69c-1490b886edd4",
+      "request_id": "0141d53a-2c0a-45e6-baea-9c07c5e76862",
+      "asset_id": "54ab56d8-18a8-4ffc-9d51-35d8c948267a",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Dark pieces visible; angular/uniform forms need material/period review. Packing is provisional.",
+      "preview_sha256": "eee79852f44d6056f8b056f8b867af6b9f04776922b4a83dd2a754bd0c32a454",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.linen",
+      "title": "Gese private linen roll",
+      "alias": "gese-linen",
+      "episodes": [
+        3,
+        5,
+        7
+      ],
+      "prompt": "One modest roll of coarse unbleached flax linen, wrapped in a patched ochre cloth and tied with plain flax cord. One end is unrolled to show the open weave and a previously cut edge. Three-quarter view with close weave detail, warm neutral background.",
+      "notes": "Private crew cargo and Gese ownership fictional; keep separate from fine prize cloth.",
+      "source_reference": null,
+      "node_id": "a4305447-f56f-5973-a36c-90ec5ed24936",
+      "operation_id": "f41ab6d0-48e5-5c38-92a5-63a4b88726e7",
+      "concept_id": "7a2a2265-d632-4d33-b776-06313322d9fa",
+      "native_generator_ids": [
+        "6fddff50-bf5f-45d5-b4cb-ec46f6190d9e"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "66bd4a2e-a784-45a0-bf2f-ce5b3a3d53e2",
+      "request_id": "3448bd24-3811-4264-9af9-36af2e4d7e91",
+      "asset_id": "3514dc9c-f29b-4030-b69e-22da359567bf",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "1e67e37e9a895785b54c8440042bbf19389a2e84fb3523a57bf6df60ebd0f539",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.salted-herring",
+      "title": "Salted herring - prize cask",
+      "alias": "herring-cask",
+      "episodes": [
+        4
+      ],
+      "prompt": "A wooden transport cask containing small whole silver herring packed in clear brine. Its wet lid rests beside it; dark damp staves and salt at the rim. Closed-cask view beside an open-top inspection view of the same cask, neutral background.",
+      "notes": "Scanian trade attested; Danish prize and particular lot fictional; not the Stockholm relief cargo.",
+      "source_reference": null,
+      "node_id": "a4f72d4a-dbc3-518e-8175-4fb34700a941",
+      "operation_id": "8ffdc2b1-6894-50ee-95fb-dc64f6610404",
+      "concept_id": "a2cd73f7-0413-4c95-a5e3-2b51ac23b018",
+      "native_generator_ids": [
+        "da6c26c0-07d7-420c-9038-8d019ed5da27"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "e73c74f9-19a0-4f72-b96a-d0da2faad1f8",
+      "request_id": "1e447637-c4dc-4960-8952-460b993ae611",
+      "asset_id": "53fb09b6-fdf5-433b-a5d0-6d6fc23b506c",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "035361870304c0400ab2b3dd48c895caa0542bbc9efc44da023f23c3983c8380",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.flemish-wool-cloth",
+      "title": "Flemish wool - bolt and origin seal",
+      "alias": "wool-cloth",
+      "episodes": [
+        4,
+        7
+      ],
+      "prompt": "A dense muted blue-grey wool cloth bolt wrapped for transit in plain coarse cloth. A small dull lead cloth seal hangs from the cloth edge on a short cord. Beside it, a close detail shows the seal and dense weave. Soft raking light, neutral background.",
+      "notes": "Commodity/origin seals attested; this bolt fictional. Lead seal is not proof of owner or sale.",
+      "source_reference": null,
+      "node_id": "b6329c05-5508-5152-8483-34507fbac8c9",
+      "operation_id": "bf35da15-2e54-5caa-8467-1122f11ff105",
+      "concept_id": "05874312-01c6-4de4-9356-1a1f25a89c94",
+      "native_generator_ids": [
+        "681970da-127a-4f17-947a-d8182c8894ec"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "a8c0c768-cdcd-4f18-b763-156a76457d73",
+      "request_id": "9b04f394-aba5-47e3-848d-10799a7666c7",
+      "asset_id": "a689f787-8d00-47a4-b24f-93ff49eb96f6",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "b2f86d2394eb791ae8279d2b3bbf7a8676e9b846d4cbbe6b2e4731ce5223873a",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "prop.cargo-owner-mark",
+      "title": "Fictional cloth lot ownership mark",
+      "alias": "cloth-owner-mark",
+      "episodes": [
+        4,
+        7
+      ],
+      "prompt": "A rough pale cloth wrapper bears two offset dark chevrons and one round dot, painted by hand. Close detail beside a folded parcel bearing exactly that same small mark. Uneven brush edges and worn fabric, neutral daylight.",
+      "notes": "Deliberately fictional lot mark; distinct from brewer diamond and lead origin seal.",
+      "source_reference": null,
+      "node_id": "c6b6c873-1aac-52da-b0b5-0bf98b17711a",
+      "operation_id": "f48c41df-7e7c-5e24-aefa-448d2c818d5e",
+      "concept_id": "bf7aee3d-31af-4b00-8294-4c441951ddd7",
+      "native_generator_ids": [
+        "0b748250-31bc-44c5-8fc3-f025d8103800"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "40cf2a68-7052-418b-9534-468cdeeb0d0f",
+      "request_id": "27273e7f-4402-4180-8228-378b6f89a50a",
+      "asset_id": "8e69eb3f-bfc6-47b6-a488-d473d13faee6",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "0dd9bdec643f197efa01193ce6ef91fdd2d138faade5ce49dcc9bbd48749c712",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "prop.sale-receipt",
+      "title": "Cloth sale receipt - buyer evidence",
+      "alias": "sale-receipt",
+      "episodes": [
+        4,
+        7
+      ],
+      "prompt": "A small worn sheet of handmade paper, a plain inked cargo mark of two offset chevrons and one dot near its top, ruled entry lines and short pen strokes below, folded once. Front and folded views, raking window light.",
+      "notes": "Fictional sale evidence. Final names, amounts and readable wording require an authored overlay; generated handwriting is not a verified legal document.",
+      "source_reference": null,
+      "node_id": "c1134db5-0354-5378-8296-9f5d808ef5ce",
+      "operation_id": "c86f23e8-abfb-5992-96bd-514c30548334",
+      "concept_id": "d2e1f653-6e8b-448a-b913-77189efe65e6",
+      "native_generator_ids": [
+        "e03de0c8-a292-453b-b1d6-0c6e831e8e12"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "c723b391-42ae-48e7-80cb-d20a0440d8df",
+      "request_id": "78314694-9bba-4259-b098-23c0e3ac55ef",
+      "asset_id": "ef020ed7-87f8-461c-b43a-d2fbaf8ce2dc",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Initial mark points upward and mismatches owner mark; do not use this candidate for continuity. Separate corrected Library candidate reviewed.",
+      "preview_sha256": "9e24a6cb642286da7a5045b9394f9bf23b3271561a724a059e12ece6fd99af85",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "prop.public-beam-scale",
+      "title": "Elin public beam scale and weights",
+      "alias": "public-scale",
+      "episodes": [
+        4,
+        8
+      ],
+      "prompt": "A sturdy small iron balance with a central upright, equal-arm beam, two shallow hanging pans and a set of worn nested weights on an oak weighing table. Full object and pivot detail under neutral side light.",
+      "notes": "Design for public weighing; exact weights and legal measure remain unverified.",
+      "source_reference": "letters",
+      "node_id": "39da6f14-894a-5841-b503-4b3dea97edfc",
+      "operation_id": "c876d60a-54f6-5369-a766-7f6bd2637548",
+      "concept_id": "96af3da8-fdf0-4696-84c4-caaeb4a4656f",
+      "native_generator_ids": [
+        "ba12a399-ed97-4882-93f8-dec14e8a8f24"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "f11e8e4f-90da-41c7-a143-077bbd7f2d47",
+      "request_id": "41f50c0a-8de0-41b1-a1d6-57ed3bd52a68",
+      "asset_id": "37f1bcce-1319-47b0-ad05-f069a03200d1",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "49ba49a1448fa1974ba1b2b6e03dd279c46a3468b95c9a63e8a2a9e661d64518",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "prop.public-tally",
+      "title": "Elin public tally board",
+      "alias": "public-tally",
+      "episodes": [
+        4,
+        8
+      ],
+      "prompt": "An open wooden tally board with rows of simple count strokes and distinct small household symbols, beside a short split tally stick. Hand-worn wood, ink and chalk traces, front view and edge detail on neutral linen.",
+      "notes": "Fictional inspectable count. Actual household names and totals are authored during edit; not a documented port form.",
+      "source_reference": "letters",
+      "node_id": "03966611-267e-5984-a449-cac1ba268f3b",
+      "operation_id": "1bf69735-acbc-5ccf-a64d-755b0cffc975",
+      "concept_id": "a1c93e18-aadd-479a-b5bd-e4eab49c0f37",
+      "native_generator_ids": [
+        "97c84da5-e0ba-4d1f-85da-451b43ef1be1"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "87b64ff6-8fb6-42a0-9f1f-210450413026",
+      "request_id": "5ec4fc1a-2252-4c63-91fc-771aebecff2d",
+      "asset_id": "196983d9-8fe0-4842-9bbe-09db76c7ab73",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "86983362c0f6e367dac1e2d6f6b212f166b7cbd7f7e20fd979937831c551c131",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "prop.beer-sampling-kit",
+      "title": "Beer sample cup and stoppered flask",
+      "alias": "beer-sample",
+      "episodes": [
+        1
+      ],
+      "prompt": "A small brown earthenware sampling flask with a fitted wooden stopper, a shallow ceramic tasting cup, and a plain wooden bung mallet. Two views of the same set on rough oak, soft daylight.",
+      "notes": "Fictional Episode 1 sampling kit, distinct from freight barrel and large tavern stein.",
+      "source_reference": "tavern",
+      "node_id": "289216c2-ce81-5c84-9b1b-8b691bef25d9",
+      "operation_id": "cdda3b39-f647-5f76-8940-18525df23b19",
+      "concept_id": "21d8ed8c-1791-49cf-b6fe-cbf15cfb3cfc",
+      "native_generator_ids": [
+        "49180078-4853-45f5-bcc9-e3aa469cbce9"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "380f1768-d7b2-4bff-815d-48283c2ead71",
+      "request_id": "3a95ff90-18f6-4f3e-95c3-394d537b86ba",
+      "asset_id": "c9027769-71e5-4e32-9f19-c82f0bdea6eb",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "ed869e076859c746cf7ea90c08a4a2becbbc9608672c0a69e5db33874cf7e6fe",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "prop.klaus-four-litre-stein",
+      "title": "Klaus four-litre stoneware stein",
+      "alias": "klaus-stein",
+      "episodes": [
+        1,
+        3
+      ],
+      "prompt": "A very large heavy four-litre stoneware drinking stein, mottled grey-brown salt-glazed clay, thick broad base, deep belly and stout side handle. Front, side and base views of the same vessel on oak; broad opening and coarse pottery texture.",
+      "notes": "User-directed approximately four-litre hero prop. Generated proportions are not a measured volume. Older small pewter beaker remains separate.",
+      "source_reference": null,
+      "node_id": "d28f9915-0327-51da-9a36-fdf4f4af3b18",
+      "operation_id": "4e30bf59-1e85-5c6e-8445-7c3af131c07e",
+      "concept_id": "d86b3edc-5619-4ddf-8bb5-33684ae923d2",
+      "native_generator_ids": [
+        "febf8c52-be6d-4ca9-8c87-24876c252c83"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "b61114ee-1b4a-4cfd-b8e0-c615f0368513",
+      "request_id": "2fb9adca-4c1b-469d-b323-3cf836f22ab1",
+      "asset_id": "a8788832-fa87-444e-ba5e-6e6cec3d4409",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Large stoneware design is distinct from old pewter beaker; no measured proof of four-litre capacity or hand interaction.",
+      "preview_sha256": "39a21d74550e967a7f250504c129213d49891e4ca0ccb8be0590d609c99aa1fd",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.malt",
+      "title": "Malt - brewing grain",
+      "alias": "malt",
+      "episodes": [
+        1,
+        4
+      ],
+      "prompt": "A small open coarse linen sack of malted barley with a scoopful spread beside it. Dry golden kernels, a few with tiny rootlet remnants. A ceramic brewer sample bowl sits at the edge; neutral workshop daylight.",
+      "notes": "Commodity attested; December 1395 letter is not a manifest for 1393-94 relief.",
+      "source_reference": null,
+      "node_id": "3e3b8ad4-e5d8-5f72-8740-dff7139b6404",
+      "operation_id": "105e7d6e-cae8-5a95-9e68-bdaa322202ee",
+      "concept_id": "1f819bc1-8612-459a-918c-df233eb649c0",
+      "native_generator_ids": [
+        "42ea9b54-e81f-4db2-b2b7-8f33c4933167"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "ebda8f4b-3cbf-4504-b29e-ab6f2c3d2631",
+      "request_id": "d9f23985-3b3f-4b3d-b419-8e8e51569ab4",
+      "asset_id": "7af4d577-3f27-47da-8d5d-12bd8ff3580d",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "c0292a66f01b1479a92853529ecd2617011c0843787912549618b86dbde82524",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.rye",
+      "title": "Rye - staple sack",
+      "alias": "rye",
+      "episodes": [
+        3,
+        4
+      ],
+      "prompt": "An open coarse flax sack of long grey-gold rye kernels with a small loose handful on an oak board. Worn stitched seam, dry grain texture, quiet side light and neutral background.",
+      "notes": "Staple cargo design; not the revised Episode 1 beer trade.",
+      "source_reference": null,
+      "node_id": "4bb850e0-1cb7-560a-b65c-9e1b837e2bbd",
+      "operation_id": "4220bba6-0092-5e68-ab7e-74b4b34d55c1",
+      "concept_id": "e3dda380-675e-43ff-bbf6-57a74c51721a",
+      "native_generator_ids": [
+        "ecf81e44-30ce-4337-898b-1a5e674ada4b"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "45548993-29b7-44c8-bb8b-53fc245acb87",
+      "request_id": "e93d6b8b-2699-405d-a4cd-2dbc856d3a98",
+      "asset_id": "6a42490e-f93c-49cb-b1db-e86bd5e8992c",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "3aca6930033f942d9ede159c5070435d77fae2b5da77973a36cee1552dbebf26",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.flour",
+      "title": "Flour - civilian consignment",
+      "alias": "flour",
+      "episodes": [
+        4,
+        8
+      ],
+      "prompt": "A tied coarse linen flour sack beside a shallow wooden bowl containing pale flour. A light dusting marks the sack seam and oak table. Three-quarter view with a close seam detail, neutral side light.",
+      "notes": "Civilian relief lot fictional; do not identify it as the earlier Danish prize.",
+      "source_reference": null,
+      "node_id": "bc0c2144-08d7-58b6-a523-d07230918300",
+      "operation_id": "788416a3-3bde-5ce4-9908-f32160043a2c",
+      "concept_id": "6ccdb29d-2986-4b7b-9afb-9ee11468780e",
+      "native_generator_ids": [
+        "85daa640-143c-45a8-a2ae-86e09a02ed47"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "8a6aff4c-2901-4dfd-8361-1259bb50d202",
+      "request_id": "882d79a6-3101-45d6-b873-2e30964b3ffb",
+      "asset_id": "421bf1b2-dc32-47c9-880b-785e177e52d7",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "bc168ffd68b70208377969a9b0cb89d2719b2c71017e6244a59e333b5a727862",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.stockfish",
+      "title": "Stockfish - tied dry cod",
+      "alias": "stockfish",
+      "episodes": [
+        4
+      ],
+      "prompt": "A small tied bundle of stiff air-dried cod, pale hard skin and long rigid bodies bound with coarse cord. One separate dried fish beside the bundle on a rough wooden trestle, soft neutral daylight.",
+      "notes": "Bergen trade analogy; no specific Bergen shipment attributed to Klaus.",
+      "source_reference": null,
+      "node_id": "cf9ef951-ab88-5f1b-8be5-302b0eb21f13",
+      "operation_id": "3f3923d2-9048-5cd1-96e5-cf5233853472",
+      "concept_id": "4e50d2ce-c8e5-4a2f-8a29-47aec1dae24e",
+      "native_generator_ids": [
+        "97353d09-2883-4142-b769-da1e57285205"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "948e62fb-f659-4749-b7e0-b40b86816e6a",
+      "request_id": "26df4bae-c556-4ea3-b778-1119724c2188",
+      "asset_id": "bdc12785-6a4e-4a43-8f7c-fb17c9fee4ab",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Bundle is readable but still looks too much like whole fresh fish; drying/processing morphology needs review.",
+      "preview_sha256": "0000c1b610110d77298721fca823f32dee8e7fd41a5cf98adaf79348b3e2022b",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.butter",
+      "title": "Butter - closed wooden trade vessel",
+      "alias": "butter",
+      "episodes": [
+        4
+      ],
+      "prompt": "A small coopered wooden vessel with fitted wooden lid; a second view shows the lid lifted just enough to reveal pale yellow butter. Plain work-worn staves, cool window light, neutral backdrop.",
+      "notes": "Export commodity attested; vessel and particular lot design only.",
+      "source_reference": null,
+      "node_id": "87b88355-1fbb-5490-b045-5d0fc45747f8",
+      "operation_id": "5fafa912-745e-5d21-9b54-d046bee939bc",
+      "concept_id": "96589a5d-69e5-40a8-b5f1-f7552ed78c87",
+      "native_generator_ids": [
+        "cd4019f9-95de-4be4-8281-305ad2d9ae3e"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "19b09330-8e7c-4b11-ab0b-3db0aca5a666",
+      "request_id": "7c6c00c6-e986-46a6-b566-a1bd58ad91a0",
+      "asset_id": "2992215a-41f7-4647-87d0-2d3de109a32a",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "9d873ed116e62d61373ae2900e5e6f3a06eb2fa3a48d9e35969232e61121d669",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.hides-and-furs",
+      "title": "Hides and separately wrapped furs",
+      "alias": "hides-furs",
+      "episodes": [
+        4
+      ],
+      "prompt": "A folded rough cured hide beside a separate small parcel of brown fur wrapped in coarse cloth. Plain cord ties and untrimmed edges, shown as merchant stock on a dry wooden bench, neutral daylight.",
+      "notes": "Separate goods rather than a dressed garment; species and lot unassigned.",
+      "source_reference": null,
+      "node_id": "8d17a336-9aa8-5716-aa15-6a18ca5ee358",
+      "operation_id": "bf08ff3c-4f0f-5837-99f4-4fef4b0d844b",
+      "concept_id": "14c497b3-5f02-4934-acc4-cdbeb0ab427f",
+      "native_generator_ids": [
+        "ffa300ef-8304-4164-9b7d-94ddadb0a5b6"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "31e1e9db-5c39-46f7-93c2-008d205123b5",
+      "request_id": "69789707-ee91-43db-ae1e-95d743ee5947",
+      "asset_id": "57957716-4a6a-4e50-9b65-46ee7c7c0224",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "9b4282a841c4523dbac6191a5a9629600ce7ccea92d85d1717b769c01891d4f6",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.beeswax",
+      "title": "Beeswax - trade lump",
+      "alias": "beeswax",
+      "episodes": [
+        4
+      ],
+      "prompt": "A dull yellow-brown irregular lump of beeswax on a small linen square, one cut edge exposing a dense wax interior. Fine surface wear, warm raking light, neutral grey background.",
+      "notes": "Wax commodity; distinct from candles and chancery sealing wax.",
+      "source_reference": null,
+      "node_id": "f425bbb1-946e-523f-80c6-c5c2c5bc0109",
+      "operation_id": "98f4c845-97d6-57f3-abe2-43a16b7c398b",
+      "concept_id": "79e6cad8-1149-4d23-8082-a9891e74c150",
+      "native_generator_ids": [
+        "1f9c6320-09f3-4aa1-b281-47a6dfc0400a"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "2a707cec-3670-4ee9-b729-6032a414a55d",
+      "request_id": "f7cd21b8-a553-48fd-b01e-ed11d58ff298",
+      "asset_id": "8b7aeb47-8b3c-40f8-964d-c1408b725ef1",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "eb07a3316fddf3c2ed5517ea66fbdfadadc7bba24ce72a886e7fcbe040ffb3c5",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.pepper",
+      "title": "Pepper - small high-value parcel",
+      "alias": "pepper",
+      "episodes": [
+        4
+      ],
+      "prompt": "A palm-sized linen parcel opened around a few dark wrinkled peppercorns, tied cord lying beside it. Tiny lot on an oak merchant table, close natural-light object study with neutral background.",
+      "notes": "Background trade design; no sourced inventory for Klaus or deck full of spice casks.",
+      "source_reference": null,
+      "node_id": "db3cbc8e-eaf6-5e77-9c93-c61afd61d684",
+      "operation_id": "98e57118-e8cc-5190-9176-91d4e8789450",
+      "concept_id": "414a4f73-5a6f-45c3-acdd-20a706183355",
+      "native_generator_ids": [
+        "398143bc-18b5-4fa1-a6b7-bb1323e6cc52"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "eb6696c1-5e76-4d17-840d-5713f418fc8c",
+      "request_id": "71dd640b-bcd2-46ff-98c8-4e01e3eae956",
+      "asset_id": "67084b96-3638-4c29-8665-166c8b7bec41",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Visible object/material arrangement checked in a small inline preview. Not a measured or archaeological reconstruction.",
+      "preview_sha256": "e9dc11924e9aac112bf620055848675a61e7ffb6b8b94987f0c0b35dd9618596",
+      "asset_sha256": null
+    },
+    {
+      "world_id": "cargo.copper",
+      "title": "Copper - unshaped oxidized trade piece",
+      "alias": "copper",
+      "episodes": [
+        3,
+        4
+      ],
+      "prompt": "A modest irregular oxidized copper fragment on a small balance pan, dark brown-green surface with a restrained reddish worn edge. Rough unshaped mass, neutral workshop daylight and plain backdrop.",
+      "notes": "Commodity attested; no particular medieval ingot form or manufacturer asserted. Geometry provisional.",
+      "source_reference": null,
+      "node_id": "d1c63b21-cc27-5b53-9641-2cdb899cd002",
+      "operation_id": "960323af-a0fd-585b-9ffe-bac52a5275c2",
+      "concept_id": "d63a18f9-d858-41ad-9d4b-1845ae971b35",
+      "native_generator_ids": [
+        "31c71f49-e1d7-4340-85a1-509775c8d1d9"
+      ],
+      "model": "flux-3-1-image",
+      "settings": {
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "run_id": "49d4ee9d-e17c-486d-8aaf-da2a6d77edf9",
+      "request_id": "5d947d80-1cb0-4e4b-b11f-1f52affa0367",
+      "asset_id": "f6fa955d-68b2-4e96-ac0c-e50664dd255c",
+      "status": "ready",
+      "review": "visual design candidate; historical geometry/material approval remains separate",
+      "review_note": "Original has a modern-looking scale; do not use it as a period scale reference. Refined output completed, inline visual preview unavailable.",
+      "preview_sha256": "1e37c0940214321d72a049b3665a0cb3019dfe058ece101127e6aa72614dc9ce",
+      "asset_sha256": null
+    }
+  ],
+  "material_refinement_receipts": [
+    {
+      "canvas_id": "bda074e2-2f41-496d-b8d6-6b35efe8018c",
+      "node_id": "72320e3e-e866-4c8f-badb-8bfb6ad6e192",
+      "operation_id": "7c11a21c-dde3-45ca-a519-50698ed0a595",
+      "run_id": "79a3af95-7b8c-42e9-bf0d-8a33771544cd",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "690553a6-fae3-4c4b-8c84-5c9575f63b1c",
+          "kind": "image",
+          "nodeId": "72320e3e-e866-4c8f-badb-8bfb6ad6e192",
+          "requestId": "ff7755d3-ba95-4fd8-8eb9-ef5043aab3bb"
+        }
+      ],
+      "error": null
+    },
+    {
+      "canvas_id": "bda074e2-2f41-496d-b8d6-6b35efe8018c",
+      "node_id": "0a060fe2-9f02-4be8-89f7-48c302fdddc6",
+      "operation_id": "615fec21-f369-4f4f-8ba9-a4d0bd82a93b",
+      "run_id": "5321df10-654c-4afb-9d01-09420d88be34",
+      "status": "ready",
+      "outputs": [
+        {
+          "assetId": "53c532a9-9e18-4ffe-9628-d240c92f0849",
+          "kind": "image",
+          "nodeId": "0a060fe2-9f02-4be8-89f7-48c302fdddc6",
+          "requestId": "c259f026-2be1-40c5-83c0-b8e77b108811"
+        }
+      ],
+      "error": null
+    }
+  ],
+  "receipt_library_candidate": {
+    "node_id": "3c44918d-4068-4d8c-8809-239d38663ec6",
+    "asset_id": "179c57e6-26b3-4b91-a566-88e0448a2e48",
+    "request_id": "d7a66156-1b33-4442-89a2-4145f2edb635",
+    "visual_review": "Downward double chevron and dot now match the owner-mark orientation; entry rows blank for authored names.",
+    "preview_sha256": "cf97ca1a676fd5ba9a340b27e394ebbf37e8d3ffad29b9cf4dd0ca4e076f773a",
+    "original_canvas_run_association": "unresolved; original uncertain operation not rebound; this is a supplied Library candidate"
+  },
+  "pilot_backlog_concepts": [
+    {
+      "world_id": "place.wismar-working-waterfront",
+      "concept_id": "d5b16655-d2d1-4718-ae62-00738f0317b9",
+      "node_id": "919253a0-a69b-44a0-b823-905332388eab",
+      "status": "proposal; not queued/generated; existing designs to be reviewed/reused"
+    },
+    {
+      "world_id": "ship.wismar-local-carrier",
+      "concept_id": "d52b10a8-c834-4dab-823d-f48a4b58e6fb",
+      "node_id": "81c283b6-8123-412b-a6e9-3a6f920eea73",
+      "status": "proposal; not queued/generated; existing designs to be reviewed/reused"
+    },
+    {
+      "world_id": "prop.wismar-beer-lot",
+      "concept_id": "33c273dd-16fa-4890-b6a7-60776700ce33",
+      "node_id": "a0ebad1e-a429-41e9-b5e6-e74450067f40",
+      "status": "proposal; not queued/generated; existing designs to be reviewed/reused"
+    },
+    {
+      "world_id": "prop.keys-seals-and-copies",
+      "concept_id": "faedd3a2-3888-4886-baf9-a1c994ecf53c",
+      "node_id": "0ba1f57a-cb56-4da7-8f7d-7cd0b92e30d9",
+      "status": "proposal; not queued/generated; existing designs to be reviewed/reused"
+    },
+    {
+      "world_id": "place.stockholm-landing-states",
+      "concept_id": "000fbe62-ea64-40e1-8943-3e40e90107fe",
+      "node_id": "bd4dfd33-ece7-43ba-905b-962bc94908fe",
+      "status": "proposal; not queued/generated; existing designs to be reviewed/reused"
+    },
+    {
+      "world_id": "look.night-working-light",
+      "concept_id": "d329bc49-4740-4795-8fb0-bd79971b7b7c",
+      "node_id": "5e968c84-fce0-44ef-87ab-18b9b5874390",
+      "status": "proposal; not queued/generated; existing designs to be reviewed/reused"
+    }
+  ],
+  "native_dialogue": {
+    "scene_id": "63068d60-5e80-4b73-a54b-14d44400e047",
+    "shots": [
+      {
+        "coverage_id": "M01",
+        "shot_id": "5d40ecaf-e200-4b0b-bd3e-b0401f2e0efa"
+      },
+      {
+        "coverage_id": "A01",
+        "shot_id": "efeb4069-98f2-429c-b2bd-54df1502f00a"
+      },
+      {
+        "coverage_id": "B01",
+        "shot_id": "ad689c03-9f6a-499e-b416-e04118593685"
+      },
+      {
+        "coverage_id": "A02",
+        "shot_id": "4b96bd30-5589-4257-969a-0983e1ff22eb"
+      },
+      {
+        "coverage_id": "B02",
+        "shot_id": "01a01f93-03d8-4005-b688-a01fb31a0155"
+      },
+      {
+        "coverage_id": "A03",
+        "shot_id": "bf7d93b8-76a5-4604-9dc5-a95a567a4cfd"
+      },
+      {
+        "coverage_id": "B03",
+        "shot_id": "83492b91-46ee-4d6a-b7e6-820ff4effc88"
+      },
+      {
+        "coverage_id": "R01",
+        "shot_id": "9fd7867e-6cac-4291-8c2c-18dab8b29bba"
+      }
+    ],
+    "hold": "Audio and exact native asset bindings are required before generation.prepare; these are authored draft shots only."
+  },
+  "character_capture": {
+    "checked_at": "2026-12-08",
+    "app_url": "https://bfl-studio.preview.bfl.ai/apps/character-capture",
+    "direct_character_capture_mcp_tool": false,
+    "advertised_model_ids": [
+      "flux-3-1-image",
+      "flux-3-omni",
+      "flux-3-max",
+      "flux-3-image",
+      "flux-3-image-klein",
+      "flux-3-video"
+    ],
+    "advertised_image_tools": [
+      "remove-background",
+      "expand-image",
+      "deblur-image",
+      "remove-object",
+      "virtual-try-on",
+      "upscale-video",
+      "edit-video"
+    ],
+    "canvas_sheet_presets": [
+      "front-back",
+      "ref4",
+      "turnaround5",
+      "face-sheet",
+      "expressions",
+      "hero",
+      "video-pack",
+      "two-row"
+    ],
+    "paid_capture_test": false,
+    "limit": "Canvas sheet schema is available; equivalence with the Character Capture app and its exact capture behavior are unqualified."
+  },
+  "limits": [
+    "All full media remains in Studio; only small preview images were reviewed locally. No full-asset SHA or output pixel dimensions were obtained.",
+    "Native concepts are linked to Canvas image studies; native local image variants/assets are not fabricated or imported. Reuse the actual selected Canvas Library assets.",
+    "Base studies are not automatic production approval. Material/shape/mark issues are explicit per prop.",
+    "Two original refinement Canvas receipts remain unknown; one associated Library receipt candidate is reviewed without inventing a Canvas run identity.",
+    "Earlier diamond mark and metal-looking hoops are not the updated PR15 forked pilot lot.",
+    "A separately changed-source forked cask design preserves the older uncertain operations; no blind paid retry.",
+    "No narration/dialogue overlap: this pass has no new narrator or performed audio."
+  ],
+  "forked_beer_receipt": {
+    "project_id": "18452443-d4b4-4324-98f0-85c0c8918bfe",
+    "batch_id": "cbb0ff82-80b0-457d-a86f-205c692e1e2c",
+    "total": 1,
+    "counts": {
+      "submission_unknown": 1
+    },
+    "entries": [
+      {
+        "canvas_id": "bda074e2-2f41-496d-b8d6-6b35efe8018c",
+        "node_id": "d075e8d7-df9f-4654-8911-d45a3e7a9e30",
+        "operation_id": "594ac296-cf89-4856-b91a-aedd57515719",
+        "run_id": null,
+        "status": "submission_unknown",
+        "outputs": [],
+        "error": "Studio response unavailable; inspect this saved run or operation before further action."
+      }
+    ],
+    "next_check_after_ms": null,
+    "recovery_required": true
+  },
+  "preservation_proof": {
+    "original_cards": 68,
+    "unchanged_original_cards": true,
+    "total_cards": 100,
+    "knowledge_revision": 17,
+    "native_concepts": 30,
+    "native_shots": 8,
+    "native_assets": 0,
+    "angle_drafts": 3,
+    "angle_sheet_bindings_verified": true,
+    "all_new_dialogue_shots_held": true,
+    "voice_or_video_submissions": 0,
+    "at": "2026-12-08T04:18:25.561Z"
+  },
+  "forked_beer_source_revision": {
+    "key": "beer-forked-pr15",
+    "node_id": "d075e8d7-df9f-4654-8911-d45a3e7a9e30",
+    "concept_id": "4ebe2270-f01e-413a-8d40-d9324a71701a",
+    "prompt": "A late-medieval oak beer freight cask held by broad overlapping split-willow hoops with visible tied joins. A small forked Y-shaped house mark is burned into its wooden head. Side, head and fitted wooden bung detail of the same cask on plain linen, warm neutral daylight.",
+    "reason": "PR15 b1bc74e explicitly changes the pilot lot to a forked mark. This new T2I design is a changed source revision; not a retry or receipt check of the earlier diamond/wood-hoop edit."
+  },
+  "speaking_extra_concepts": [
+    {
+      "world_id": "person.beer-merchant-proposed",
+      "concept_id": "fd960747-fb38-4686-88ca-d4c3a61829b6",
+      "node_id": "f06ad0a3-17d4-4856-84a7-498c23f0dd79",
+      "status": "unselected fictional speaking role; no portrait, sheet, voice or capture job created"
+    },
+    {
+      "world_id": "person.local-carrier-master-proposed",
+      "concept_id": "c6aa92e7-e1b4-423c-9283-7a8e21123487",
+      "node_id": "78a80b95-471d-404d-992c-7c8b22c32116",
+      "status": "unselected fictional speaking role; no portrait, sheet, voice or capture job created"
+    },
+    {
+      "world_id": "person.siege-officer-proposed",
+      "concept_id": "01632339-4298-4868-afee-55196fabeb48",
+      "node_id": "252f42bc-fefc-42ce-ac8e-5193a4142428",
+      "status": "unselected fictional speaking role; no portrait, sheet, voice or capture job created"
+    }
+  ],
+  "coverage_angle_drafts": {
+    "canvas_id": "46c5bb01-b2b7-47ef-b8a7-498c5c1d72da",
+    "images": [
+      {
+        "id": "98027adb-9291-4170-a7aa-17c32cb272c4",
+        "name": "HOLD - shared two-person master",
+        "inputs": [
+          "e20ac884-d252-4fb3-85ed-02e062365a80",
+          "320381b0-09ee-483a-99d3-9de69b36b03c",
+          "ea899c43-421d-4607-b7e2-f64893e9db28"
+        ],
+        "prompt": "Waist-up two-shot at the quay table in image 1. Klaus from image 2 stands left, Anna from image 3 right. A small price board lies between their hands. The harbour supplies soft daylight from the same physical side. They look at each other, the working waterfront behind them."
+      },
+      {
+        "id": "d0672688-63c1-4836-bf79-aa02a7ded379",
+        "name": "HOLD - A / Klaus over Anna shoulder",
+        "inputs": [
+          "98027adb-9291-4170-a7aa-17c32cb272c4",
+          "320381b0-09ee-483a-99d3-9de69b36b03c",
+          "ea899c43-421d-4607-b7e2-f64893e9db28"
+        ],
+        "prompt": "Same table and people as image 1. Over the near shoulder of Anna from image 3, Klaus from image 2 fills the left half and looks screen right toward her. Same daylight, costumes and board between their hands. Camera remains on the harbour side of their eyeline."
+      },
+      {
+        "id": "d9faf0da-b212-4b26-9b49-1911e9b33d0e",
+        "name": "HOLD - B / Anna over Klaus shoulder",
+        "inputs": [
+          "98027adb-9291-4170-a7aa-17c32cb272c4",
+          "320381b0-09ee-483a-99d3-9de69b36b03c",
+          "ea899c43-421d-4607-b7e2-f64893e9db28"
+        ],
+        "prompt": "Same table and people as image 1. Reverse over the near shoulder of Klaus from image 2, Anna from image 3 fills the right half and looks screen left toward him. Same daylight, costumes and board between their hands. Camera remains on the harbour side of their eyeline."
+      }
+    ],
+    "submitted": false
+  }
+}
