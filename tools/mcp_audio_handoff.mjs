@@ -13,11 +13,12 @@ const c = JSON.parse(await readFile(configPath, 'utf8'));
 const out = resolve(c.outputDir);
 const totalSamples = c.totalSamples;
 const sampleRate = c.sampleRate;
-const frameCount = Math.ceil(totalSamples / (sampleRate / c.frameRate));
+const samplesPerFrame = sampleRate / c.frameRate;
+assert(Number.isInteger(samplesPerFrame));
+const frameCount = Math.ceil(totalSamples / samplesPerFrame);
 const ticksPerSample = 254016000000 / sampleRate;
 assert(Number.isSafeInteger(totalSamples) && totalSamples > 0);
 assert(sampleRate === 48000 && c.frameRate === 24, 'This qualified handoff uses 48 kHz / 24 fps.');
-assert.equal(frameCount, Math.ceil(totalSamples / 2000));
 assert(out !== resolve(dirname(configPath)) && out !== resolve(c.sourceRoot), 'Output must be separate from source/config.');
 await mkdir(out, {recursive: false});
 const sdk = resolve(c.sdkRoot);
@@ -140,7 +141,7 @@ const baseline = await withMcp('filmcraft', c.filmcraft, filmArgs(stagedProject)
   if (unConformed.durationFrames < frameCount) {
     const extension = await call('media_import', {paths: [c.baselineConformSource]});
     assert.deepEqual(extension.errors, []); assert.equal(extension.items.length, 1);
-    const startSample = unConformed.durationFrames * 2000;
+    const startSample = unConformed.durationFrames * samplesPerFrame;
     const remainingSamples = totalSamples - startSample;
     assert(remainingSamples > 0);
     await command('timeline.place', {item: extension.items[0], track: unConformed.audio[0].id,
