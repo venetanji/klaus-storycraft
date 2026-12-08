@@ -1,0 +1,103 @@
+{
+  "schema": "klaus.episode-court-paper-closeups.v1",
+  "date": "2026-12-09",
+  "status": "Two selected ordinary prop references; final video lettering, motion and actor performance still require review.",
+  "ready_to_submit": false,
+  "source_commit": "5f74b57c9998dea3e7b72717b47db8e275c4bf54",
+  "method": "Use the storyboard ordered-reference image-edit pattern through Storycraft MCP. Every later named-character video retains direct selected character sheets and its real mixed R2 audio guide.",
+  "source_requirement": "D03 supplies no literal names, dates or figures for these two papers. Keep the early opened death notification/executors list distinct from the later reply packet and unfinished acknowledgments.",
+  "studies": [
+    {
+      "slot": "E01-S120-D02",
+      "concept_id": "74435079-0368-43ce-a16c-1211e3303f65",
+      "canvas_id": "631b7df5-b021-4b09-92a4-e5da61278471",
+      "node_id": "5afc43cb-af32-4bf4-bf26-5bf4905da759",
+      "model": "flux-3-1-image",
+      "settings": {
+        "model": "flux-3-1-image",
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "prompt": "The opened packet, list, quill and candlelit desk from image 1. Replace the four legible names with tiny sparse brown quill strokes at the left of widely spaced lines. Several rows remain bare, with an empty upper margin. A clear patch beside the list waits for the clerk's first mark. Same arrangement and warm candlelight.",
+      "ordered_reference": [
+        {
+          "kind": "image",
+          "asset_id": "11cd8c17-a866-40ea-967d-d31f32151d57",
+          "sha256": "658e040c79c512506febcd7a63fce38c62d83a82c0230a26a7212b72949e307b"
+        }
+      ],
+      "receipt": {
+        "run_id": "8a1b3d3f-1c99-48f8-9b39-32e82ebafc5f",
+        "request_id": "d797fb81-7cdf-492b-8a3d-a4289f0508cc",
+        "output_asset_id": "8d790389-55ce-4c17-ba8a-5d94302f4d07"
+      },
+      "original": {
+        "bytes": 21477709,
+        "sha256": "6a4dea3d176e5691d8adf0b318ae5b899f321ff0a0fc2afb6e8c72d2c2f60e1d",
+        "dimensions": [
+          5456,
+          3072
+        ]
+      },
+      "selection": "Ordinary paper/layout reference selected through Storycraft MCP; not a pinned video first frame.",
+      "review": "Root and Terra accept ordinary later-packet/list reference: no readable names, separate opened packet and blank rows. Does not prove writing motion, text stability, speech or actor identity; preserve direct actor sheets and exact R2 guide.",
+      "native_import_note": "The current local importer can label backend Easel by default. The actual source is the BFL Studio image edit and verified receipt/hash here; it was not generated with Easel."
+    },
+    {
+      "slot": "E01-S104-X09",
+      "concept_id": "4a8511e0-bfa0-4fdf-8a51-19446c99d545",
+      "canvas_id": "631b7df5-b021-4b09-92a4-e5da61278471",
+      "node_id": "1b93a269-1d0b-4832-ab6e-bd4876ec6a69",
+      "model": "flux-3-1-image",
+      "settings": {
+        "model": "flux-3-1-image",
+        "resolution": "4k",
+        "quality": "quality",
+        "aspect": "16:9"
+      },
+      "prompt": "Erase the writing and numbers from the right-hand list in image 1. Its bare rag paper has ten faint hand-ruled rows with tiny indistinct ink flecks at the left. Keep the two papers, broken seal, curled list corner, desk and daylight.",
+      "ordered_reference": [
+        {
+          "kind": "image",
+          "asset_id": "c5b84453-7e6f-4e9f-86c0-a7d4375e8b01",
+          "sha256": "6f2670290de4870dc0b44244b017e3cf54250969cf93ae568eb4e2646752faaa"
+        }
+      ],
+      "receipt": {
+        "run_id": "869e0bee-a3f6-4fc3-8c7c-6ab6ba89981a",
+        "request_id": "24d7b7ea-4a6b-4c57-9896-6e879d04f913",
+        "output_asset_id": "5a192da8-a11e-45fb-89c6-d498b4cea323"
+      },
+      "original": {
+        "bytes": 14734852,
+        "sha256": "fa94272990ed2b31f43cf734bc6984240ceb7e50c02ffe5c8626b236190361f5",
+        "dimensions": [
+          5456,
+          3072
+        ]
+      },
+      "selection": "Ordinary paper/layout reference selected through Storycraft MCP; not a pinned video first frame.",
+      "review": {
+        "decision": "Accept ordinary physical-paper/layout reference, not a readable historical document.",
+        "observed": "Invented dates, numbers and large words are gone. Separate list carries faint rules and tiny indistinct marks. The notification has a visibly broken seal; its inner writing/open folds remain ambiguous.",
+        "limits": [
+          "The screenplay supplies no literal names, dates or figures for this insert.",
+          "Video must show the opened notification and the distinct curled list; this ordinary reference does not pin frame zero or certify paper-opening mechanics.",
+          "Preserve Albrecht and clerk direct sheets, complete action and R2 guide. Review actual corner-flattening and text stability before final approval."
+        ]
+      },
+      "native_import_note": "The current local importer can label backend Easel by default. The actual source is the BFL Studio image edit and verified receipt/hash here; it was not generated with Easel."
+    }
+  ],
+  "rejected_intermediate": {
+    "asset_id": "c5b84453-7e6f-4e9f-86c0-a7d4375e8b01",
+    "sha256": "6f2670290de4870dc0b44244b017e3cf54250969cf93ae568eb4e2646752faaa",
+    "reason": "Large invented numerals and apparent year1336 survived the first notification edit. Retained as source for the focused R12 removal; not selected unchanged for the close insert."
+  },
+  "limits": [
+    "The reply packet has blank rows and tiny indistinct marks; it does not prove the clerk trims the quill or makes the first scratch at the intended frame.",
+    "The notification has a broken seal and a distinct list; inner writing and exact unfolding remain ambiguous. Inspect the actual video action.",
+    "Keep old prop candidates and paid receipts. These text recipes are not an import or permission to repeat an ambiguous paid request."
+  ]
+}

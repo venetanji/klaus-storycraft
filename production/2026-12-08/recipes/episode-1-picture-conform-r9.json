@@ -1,0 +1,65 @@
+{
+  "schema": "klaus.episode-picture-conform-correction.v1",
+  "date": "2026-12-09",
+  "status": "Verified clock and source-accounting correction; selected picture and motion review remain provisional.",
+  "ready_to_submit": false,
+  "basis": [
+    {
+      "path": "episode-1-provisional-edl-r8.json",
+      "sha256": "f5c314f6a2a0a8d886cd9b339e2f4308c2b638b976e7d9f280065dcb0a485163"
+    },
+    {
+      "path": "episode-1-sound-edl-r7.json",
+      "sha256": "dd2e91f2b5d41f84a25283ea8488889791cd257993575fa0dee965aefc6c7b9b"
+    }
+  ],
+  "preservation": "Keep the R8 recipe, R7 audio and their hashes unchanged. Apply this as a named derivative picture conform, not as a rewrite of earlier receipts.",
+  "source_accounting": {
+    "primary_picture_events": 101,
+    "native_source_shots": 107,
+    "nested_only_source_ids": [
+      "E01-S102-X05",
+      "E01-S106-X11",
+      "E01-S110-X16",
+      "E01-S114-X20",
+      "E01-S115-X21",
+      "E01-S116-X22"
+    ],
+    "rule": "Resolve and inspect the six nested source events too. Their inserts own picture over the stated parent intervals; the 101 primary event list alone is incomplete source intake."
+  },
+  "clock": {
+    "fps": 24,
+    "sample_rate": 48000,
+    "samples_per_frame": 2000,
+    "program_samples_per_channel": 31206000,
+    "program_frames": 15603,
+    "seconds": 650.125,
+    "timeline_rounding": "Round shared absolute sample boundaries once to the nearest 24fps frame, ties upward. Keep continuous R7 audio sample positions unchanged.",
+    "source_frames": "Choose from hash-verified decoded video ranges and actual speech/action evidence. A guide sample position alone does not identify a source video frame."
+  },
+  "final_black": {
+    "picture_id": "E01-S120-D02",
+    "stale_nested_field": "picture_events/100/action_only_windows/0/black_start_sample",
+    "stale_sample": 30968000,
+    "authoritative_sample": 31064000,
+    "authoritative_frame": 15532,
+    "authority": "R7 action_holds/H120-QUILL-TO-BLACK and R8 top-level timeline action hold agree. The old nested value precedes the inserted two-second payment hold.",
+    "picture_frames": [
+      15532,
+      15603
+    ],
+    "black_frame_count": 71,
+    "audio": "Keep the quill and R7 master tail through the full 31,206,000 samples; do not truncate the final line or stretch the mix."
+  },
+  "verification": {
+    "all_source_turns": 216,
+    "unique_native_picture_ids": 107,
+    "nested_only_sources": 6,
+    "new_generation_submitted_by_this_recipe": false,
+    "limits": [
+      "Waveform/ASR timing supports speech placement, not lip-sync or physical-contact approval.",
+      "Review actual coin, stool, tray, jam/catch, second board, final payment and quill actions before selecting final source spans.",
+      "This correction does not assert that all Episode originals are available or that a finished Episode movie exists."
+    ]
+  }
+}

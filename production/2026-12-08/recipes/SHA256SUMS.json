@@ -70,6 +70,16 @@
       "path": "episode-1-action-order-r9.json",
       "sha256": "896a65f959824d062e8e212b4aa50a8029c7330d57d4e9917a6d817078de64ca",
       "bytes": 13197
+    },
+    {
+      "path": "episode-1-picture-conform-r9.json",
+      "sha256": "3cad1a6414f71a71f340d61160c75689abd3caa4042e79d82da298669e5f2fc5",
+      "bytes": 2886
+    },
+    {
+      "path": "episode-court-paper-closeups-r1.json",
+      "sha256": "40d1f638d1db422ffc34152720a6ff1882d208ed57249e8a198a0fb9af69e5a4",
+      "bytes": 5992
     }
   ]
 }
