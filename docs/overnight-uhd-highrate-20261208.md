@@ -1,5 +1,9 @@
 # Eight-slot overnight expansion
 
+The later [other-scene auditions](other-scenes-uhd-20261208.md) add a separate
+56-video pack after Gio's morning review. The overnight receipts and cutoff
+recorded here remain unchanged.
+
 The campaign now targets 48 submissions per hour with a rolling ceiling of 60
 and eight nonterminal jobs across the campaign. This follows Gio's instruction
 to raise the rate to 30-60 per hour and expand concurrency to eight. Actual

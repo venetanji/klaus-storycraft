@@ -1,0 +1,2490 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "status": "frozen auditions; delivery state tracked separately from creative acceptance",
+  "authoring_guide": "docs/prompt-authoring.md",
+  "model_guide_pin": "fc7b55667c74d0844373dd5d08d8b0337e1d97a1",
+  "observed_klaus_main": "70810cc02600680e4e7f44f7f17c4b3fd2d9f670",
+  "storycraft_native_source": "1bcf90268ccf5b3a600689f5409d0c41cf57e813",
+  "storycraft_adapter_source": "3e08da966d1eefc28c5f7686541845bd166fcb79",
+  "campaign_plan_sha256": "79646434ad96f14280396aa28d13f7e5090ae457df81667c91e39abf0cf4d88f",
+  "counts": {
+    "videos": 56,
+    "canvases": 7,
+    "reviewed_new_sheets": 3,
+    "sheet_receipt_held": 1
+  },
+  "schedule": {
+    "max_nonterminal_videos": 8,
+    "target_per_hour": 48,
+    "rolling_hour_ceiling": 60,
+    "finite_deadline": "2026-12-08T12:37:30+08:00",
+    "full_media_downloads": false
+  },
+  "canvases": [
+    {
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "family": "Margaret Grief and Power"
+    },
+    {
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "family": "Johan Offer"
+    },
+    {
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "family": "Asle Battle Contact"
+    },
+    {
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "family": "Stockholm Castle Siege"
+    },
+    {
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "family": "Visby and Cord"
+    },
+    {
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "family": "Tavern and Crew"
+    },
+    {
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "family": "Rescue and Sunset"
+    }
+  ],
+  "new_cast_sheets": {
+    "oluf": {
+      "asset_id": "2a00cdc6-ea1a-4974-9c00-53d7adccfe49",
+      "kind": "image",
+      "run_id": "6c712140-2e0e-4432-b83f-8dacafbbb461",
+      "request_id": "908d10ee-14ad-4865-a25e-ea38bae039b8",
+      "source_asset_id": "441ae78f-7c26-42ba-8e56-22f3f47349a9",
+      "reviewed": "2026-12-08: face portrait + front/profile/back verified; exact source design retained for comparison",
+      "preview_sha256": "e031e945f96ae2918c90747e665816e99163e1305a17a0fc37f14371c42bce62",
+      "full_asset_sha256": null,
+      "limit": "Generated white trousers differ from bare lower legs in source; bedside use keeps legs covered. Not a measured historical age/costume reconstruction."
+    },
+    "erik": {
+      "asset_id": "510c9e06-3906-4dce-9278-b3117539fd3d",
+      "kind": "image",
+      "run_id": "d10bc4b8-15dd-44fb-a394-6beaf4cacaea",
+      "request_id": "35d22733-d18d-404b-9304-7a63d88c0050",
+      "source_asset_id": "aa88ed26-9a3d-4310-bbca-d678dfd14b30",
+      "reviewed": "2026-12-08: face portrait + front/profile/back verified; exact source design retained for comparison",
+      "preview_sha256": "5570146435c4467e21ec259bb973462d4f970036f6af414f65c4888cd4e57b15",
+      "full_asset_sha256": null
+    },
+    "johan": {
+      "asset_id": "67e71689-1951-46d4-8cb1-34048b677d9b",
+      "kind": "image",
+      "run_id": "f7cb5f7e-fb62-4def-ae8e-d969cf15d668",
+      "request_id": "960b6ba0-70e1-439b-8184-e51ada207680",
+      "source_asset_id": "0d680a86-2f9e-4616-87df-31ed6b7e3d06",
+      "reviewed": "2026-12-08: face portrait + front/profile/back verified; exact source design retained for comparison",
+      "preview_sha256": "3ece719a5c01bffe4704a808a937945f85b65ad5910f5ad8e611cb4394bf000e",
+      "full_asset_sha256": null
+    }
+  },
+  "tests": [
+    {
+      "key": "MG-V1",
+      "label": "Margaret at Oluf bedside / control",
+      "group": "Margaret Grief and Power",
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "node_id": "6e4c5ad4-2d8f-591f-9ec7-dcd93b60995d",
+      "prompt": "@margaret cradles @oluf at the bedside in @bedside. His laboured breathing fades. She holds him closer; the maids stop moving. Candlelight, breathing and the rustle of linen. No music.",
+      "camera": "Quiet medium-wide view, slowly closing on mother and son.",
+      "required_cast": [
+        "margaret",
+        "oluf"
+      ],
+      "seconds": 14,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "margaret",
+          "type": "image",
+          "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "oluf",
+          "type": "image",
+          "source": "asset:2a00cdc6-ea1a-4974-9c00-53d7adccfe49",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "bedside",
+          "type": "image",
+          "source": "asset:bea355c1-be6f-4c0b-b80f-ebd4565d06cc",
+          "sha256": "12e5a5e99cb324528f68ea38ee01aff44bf6295fdb3329ecb7171d8391194fdb",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "MG-V2",
+      "label": "Margaret at Oluf bedside / camera",
+      "group": "Margaret Grief and Power",
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "node_id": "5b2022d0-d5ab-5522-b2fb-20cc1633d378",
+      "prompt": "@margaret cradles @oluf at the bedside in @bedside. His laboured breathing fades. She holds him closer; the maids stop moving. Candlelight, breathing and the rustle of linen. No music.",
+      "camera": "Held close two-shot, her hand and his face together.",
+      "required_cast": [
+        "margaret",
+        "oluf"
+      ],
+      "seconds": 14,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "margaret",
+          "type": "image",
+          "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "oluf",
+          "type": "image",
+          "source": "asset:2a00cdc6-ea1a-4974-9c00-53d7adccfe49",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "bedside",
+          "type": "image",
+          "source": "asset:bea355c1-be6f-4c0b-b80f-ebd4565d06cc",
+          "sha256": "12e5a5e99cb324528f68ea38ee01aff44bf6295fdb3329ecb7171d8391194fdb",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "MG-V3",
+      "label": "Margaret at Oluf bedside / native vocal / acted delivery",
+      "group": "Margaret Grief and Power",
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "node_id": "433f025e-2832-5a80-b94f-d627006659f1",
+      "prompt": "@margaret cradles @oluf at the bedside in @bedside. His laboured breathing fades. She holds him closer; the maids stop moving. Candlelight, breathing and the rustle of linen. No music. Her grief is held in a long silent breath.",
+      "camera": "Quiet medium-wide view, slowly closing on mother and son.",
+      "required_cast": [
+        "margaret",
+        "oluf"
+      ],
+      "seconds": 14,
+      "variable": "native vocal / acted delivery",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "margaret",
+          "type": "image",
+          "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "oluf",
+          "type": "image",
+          "source": "asset:2a00cdc6-ea1a-4974-9c00-53d7adccfe49",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "bedside",
+          "type": "image",
+          "source": "asset:bea355c1-be6f-4c0b-b80f-ebd4565d06cc",
+          "sha256": "12e5a5e99cb324528f68ea38ee01aff44bf6295fdb3329ecb7171d8391194fdb",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "MG-V4",
+      "label": "Margaret at Oluf bedside / scene action / sound emphasis",
+      "group": "Margaret Grief and Power",
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "node_id": "2bcf5812-2435-55e4-a60f-3e0c538d211e",
+      "prompt": "@margaret cradles @oluf at the bedside in @bedside. His laboured breathing fades. She holds him closer; the maids stop moving. Candlelight, breathing and the rustle of linen. No music. Margaret presses her cheek to his hair.",
+      "camera": "Held close two-shot, her hand and his face together.",
+      "required_cast": [
+        "margaret",
+        "oluf"
+      ],
+      "seconds": 14,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "margaret",
+          "type": "image",
+          "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "oluf",
+          "type": "image",
+          "source": "asset:2a00cdc6-ea1a-4974-9c00-53d7adccfe49",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "bedside",
+          "type": "image",
+          "source": "asset:bea355c1-be6f-4c0b-b80f-ebd4565d06cc",
+          "sha256": "12e5a5e99cb324528f68ea38ee01aff44bf6295fdb3329ecb7171d8391194fdb",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "MC-V1",
+      "label": "Margaret claims Stockholm / control",
+      "group": "Margaret Grief and Power",
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "node_id": "7ddcd391-6a60-54c5-bb1d-3f28011f79e0",
+      "prompt": "@margaret plants her palm on the declaration at @council and faces the lords. She says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" Mature low voice, quiet authority. A bench creaks as the room falls still. No music.",
+      "camera": "Slow push across the council table into a steady medium close-up.",
+      "required_cast": [
+        "margaret"
+      ],
+      "seconds": 16,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "margaret",
+          "type": "image",
+          "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "council",
+          "type": "image",
+          "source": "asset:8c2469d9-baf2-4c4b-be9b-0b4681983837",
+          "sha256": "bc7d28dc442c03d7a4937378df197b8f536930ac9c4e288e8c6a46e05fce010d",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "MC-V2",
+      "label": "Margaret claims Stockholm / camera",
+      "group": "Margaret Grief and Power",
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "node_id": "c9d89594-77de-5282-ab24-c06c582f4121",
+      "prompt": "@margaret plants her palm on the declaration at @council and faces the lords. She says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" Mature low voice, quiet authority. A bench creaks as the room falls still. No music.",
+      "camera": "Low eye-level medium shot across the table, held on Margaret.",
+      "required_cast": [
+        "margaret"
+      ],
+      "seconds": 16,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "margaret",
+          "type": "image",
+          "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "council",
+          "type": "image",
+          "source": "asset:8c2469d9-baf2-4c4b-be9b-0b4681983837",
+          "sha256": "bc7d28dc442c03d7a4937378df197b8f536930ac9c4e288e8c6a46e05fce010d",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "MC-V3",
+      "label": "Margaret claims Stockholm / native vocal / acted delivery",
+      "group": "Margaret Grief and Power",
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "node_id": "d7b452bc-91a2-53c3-be01-e6ab0ec8904a",
+      "prompt": "@margaret plants her palm on the declaration at @council and faces the lords. She says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" Mature low voice, quiet authority. A bench creaks as the room falls still. No music. Her voice is resonant and measured; a deliberate pause follows \"rule\".",
+      "camera": "Slow push across the council table into a steady medium close-up.",
+      "required_cast": [
+        "margaret"
+      ],
+      "seconds": 16,
+      "variable": "native vocal / acted delivery",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "margaret",
+          "type": "image",
+          "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "council",
+          "type": "image",
+          "source": "asset:8c2469d9-baf2-4c4b-be9b-0b4681983837",
+          "sha256": "bc7d28dc442c03d7a4937378df197b8f536930ac9c4e288e8c6a46e05fce010d",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "MC-V4",
+      "label": "Margaret claims Stockholm / scene action / sound emphasis",
+      "group": "Margaret Grief and Power",
+      "canvas_id": "38a03aaf-44a3-48ab-abc7-8da7e1a80970",
+      "node_id": "d1a82144-6011-59f4-9664-d43c5ffba6e2",
+      "prompt": "@margaret plants her palm on the declaration at @council and faces the lords. She says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" Mature low voice, quiet authority. A bench creaks as the room falls still. No music. Her calm voice carries to the far end of the hall.",
+      "camera": "Low eye-level medium shot across the table, held on Margaret.",
+      "required_cast": [
+        "margaret"
+      ],
+      "seconds": 16,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 16,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "margaret",
+          "type": "image",
+          "source": "asset:005fdc20-618c-4ae3-93b5-a9563fe19b6b",
+          "sha256": "307491ec7ae9cc13a6244bf6e4ac8c587db2e46aa0c93a2ac4f8c37dae078a6b",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "council",
+          "type": "image",
+          "source": "asset:8c2469d9-baf2-4c4b-be9b-0b4681983837",
+          "sha256": "bc7d28dc442c03d7a4937378df197b8f536930ac9c4e288e8c6a46e05fce010d",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "JF-V1",
+      "label": "Johan full raid offer / control",
+      "group": "Johan Offer",
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "node_id": "b33a5ff7-758e-54eb-97c2-2efc9a1a33b7",
+      "prompt": "At @johan-quay, @johan looks at Klaus off camera and says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" His palm settles on the parchment. Low confidential older voice; harbour water and cloth. No music.",
+      "camera": "Continuous close-up of Johan, slow almost imperceptible push.",
+      "required_cast": [
+        "johan"
+      ],
+      "seconds": 20,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 20,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "johan",
+          "type": "image",
+          "source": "asset:67e71689-1951-46d4-8cb1-34048b677d9b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-quay",
+          "type": "image",
+          "source": "asset:9aae3a5c-9bc6-48de-8e78-68789a481d94",
+          "sha256": "13b4d27a0f4061742170a5869e43ce1dbab90eedb40b3014525f4f4c095177a4",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "JF-V2",
+      "label": "Johan full raid offer / camera",
+      "group": "Johan Offer",
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "node_id": "c46c47ae-ce2c-57be-b7f6-08325d78caa1",
+      "prompt": "At @johan-quay, @johan looks at Klaus off camera and says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" His palm settles on the parchment. Low confidential older voice; harbour water and cloth. No music.",
+      "camera": "Steady eye-level medium close-up across the quay table.",
+      "required_cast": [
+        "johan"
+      ],
+      "seconds": 20,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 20,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "johan",
+          "type": "image",
+          "source": "asset:67e71689-1951-46d4-8cb1-34048b677d9b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-quay",
+          "type": "image",
+          "source": "asset:9aae3a5c-9bc6-48de-8e78-68789a481d94",
+          "sha256": "13b4d27a0f4061742170a5869e43ce1dbab90eedb40b3014525f4f4c095177a4",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "JF-V3",
+      "label": "Johan full raid offer / native vocal / acted delivery",
+      "group": "Johan Offer",
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "node_id": "5bfd3df9-b6fc-5ecd-935b-6b2d73fe864b",
+      "prompt": "At @johan-quay, @johan looks at Klaus off camera and says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" His palm settles on the parchment. Low confidential older voice; harbour water and cloth. No music. His gravelly voice is warm at first, then hardens on \"raiding Margaret's ships\".",
+      "camera": "Continuous close-up of Johan, slow almost imperceptible push.",
+      "required_cast": [
+        "johan"
+      ],
+      "seconds": 20,
+      "variable": "native vocal / acted delivery",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 20,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "johan",
+          "type": "image",
+          "source": "asset:67e71689-1951-46d4-8cb1-34048b677d9b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-quay",
+          "type": "image",
+          "source": "asset:9aae3a5c-9bc6-48de-8e78-68789a481d94",
+          "sha256": "13b4d27a0f4061742170a5869e43ce1dbab90eedb40b3014525f4f4c095177a4",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "JF-V4",
+      "label": "Johan full raid offer / scene action / sound emphasis",
+      "group": "Johan Offer",
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "node_id": "d7bf5a14-415c-5f95-b867-06c86f27158a",
+      "prompt": "At @johan-quay, @johan looks at Klaus off camera and says, \"I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?\" His palm settles on the parchment. Low confidential older voice; harbour water and cloth. No music. Johan waits in silence after the final question.",
+      "camera": "Steady eye-level medium close-up across the quay table.",
+      "required_cast": [
+        "johan"
+      ],
+      "seconds": 20,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 20,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "johan",
+          "type": "image",
+          "source": "asset:67e71689-1951-46d4-8cb1-34048b677d9b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-quay",
+          "type": "image",
+          "source": "asset:9aae3a5c-9bc6-48de-8e78-68789a481d94",
+          "sha256": "13b4d27a0f4061742170a5869e43ce1dbab90eedb40b3014525f4f4c095177a4",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "JS-V1",
+      "label": "Johan and Klaus true audio exchange / control",
+      "group": "Johan Offer",
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "node_id": "04e88ee7-9de2-59d8-8ce9-fedae55e0910",
+      "prompt": "At @johan-meeting, @klaus says, \"I carry cargo. I don't fight for kings.\" @johan answers, \"Then carry theirs.\" Klaus studies him, his hand still on the table. Dialogue voices and timing from @johan-dialogue. Quiet harbour water; no music.",
+      "camera": "Medium two-shot, then a clean reverse angle for Johan's answer.",
+      "required_cast": [
+        "klaus",
+        "johan"
+      ],
+      "seconds": 12,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan",
+          "type": "image",
+          "source": "asset:67e71689-1951-46d4-8cb1-34048b677d9b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-meeting",
+          "type": "image",
+          "source": "asset:1a62b281-5321-493e-ac4a-7f387b51e4c8",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-dialogue",
+          "type": "audio",
+          "source": "asset:5fdb6b9a-b589-4a3a-8a49-03b1a4950979",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "JS-V2",
+      "label": "Johan and Klaus true audio exchange / camera",
+      "group": "Johan Offer",
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "node_id": "b0b8ffef-6d9d-5862-b2af-fe03ae6aea0f",
+      "prompt": "At @johan-meeting, @klaus says, \"I carry cargo. I don't fight for kings.\" @johan answers, \"Then carry theirs.\" Klaus studies him, his hand still on the table. Dialogue voices and timing from @johan-dialogue. Quiet harbour water; no music.",
+      "camera": "Held eye-level two-shot across the table, both faces in profile.",
+      "required_cast": [
+        "klaus",
+        "johan"
+      ],
+      "seconds": 12,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan",
+          "type": "image",
+          "source": "asset:67e71689-1951-46d4-8cb1-34048b677d9b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-meeting",
+          "type": "image",
+          "source": "asset:1a62b281-5321-493e-ac4a-7f387b51e4c8",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-dialogue",
+          "type": "audio",
+          "source": "asset:5fdb6b9a-b589-4a3a-8a49-03b1a4950979",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "JS-V3",
+      "label": "Johan and Klaus true audio exchange / native voices versus actual MP3",
+      "group": "Johan Offer",
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "node_id": "c0f91ed1-bffc-5fb3-bc32-742a8f9aa478",
+      "prompt": "At @johan-meeting, @klaus says, \"I carry cargo. I don't fight for kings.\" @johan answers, \"Then carry theirs.\" Klaus studies him, his hand still on the table. Johan has a low gravelly older voice; Klaus answers in a dry, guarded baritone. Quiet harbour water; no music.",
+      "camera": "Medium two-shot, then a clean reverse angle for Johan's answer.",
+      "required_cast": [
+        "klaus",
+        "johan"
+      ],
+      "seconds": 12,
+      "variable": "native voices versus actual MP3",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan",
+          "type": "image",
+          "source": "asset:67e71689-1951-46d4-8cb1-34048b677d9b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-meeting",
+          "type": "image",
+          "source": "asset:1a62b281-5321-493e-ac4a-7f387b51e4c8",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "JS-V4",
+      "label": "Johan and Klaus true audio exchange / scene action / sound emphasis",
+      "group": "Johan Offer",
+      "canvas_id": "ba48ddfb-d84d-415a-a42a-85bcb8e395d0",
+      "node_id": "145c5642-ea5d-505b-ac3c-26597f9a2611",
+      "prompt": "At @johan-meeting, @klaus says, \"I carry cargo. I don't fight for kings.\" @johan answers, \"Then carry theirs.\" Klaus studies him, his hand still on the table. Dialogue voices and timing from @johan-dialogue. Quiet harbour water; no music. The last answer hangs between them over the harbour water.",
+      "camera": "Held eye-level two-shot across the table, both faces in profile.",
+      "required_cast": [
+        "klaus",
+        "johan"
+      ],
+      "seconds": 12,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan",
+          "type": "image",
+          "source": "asset:67e71689-1951-46d4-8cb1-34048b677d9b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-meeting",
+          "type": "image",
+          "source": "asset:1a62b281-5321-493e-ac4a-7f387b51e4c8",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "johan-dialogue",
+          "type": "audio",
+          "source": "asset:5fdb6b9a-b589-4a3a-8a49-03b1a4950979",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "BW-V1",
+      "label": "Asle cavalry through shield line / control",
+      "group": "Asle Battle Contact",
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "node_id": "ffeb3f34-e36f-551e-8d06-d04a8967e1e2",
+      "prompt": "Mounted swordsmen gallop into a gap in the infantry at @battle-wide. One rider strikes a raised wooden shield as his horse passes through; foot soldiers turn and fight back. A second rider follows through churned winter slush. Hooves, steel and battle cries; swords and spears, no firearms or music.",
+      "camera": "Wide lateral track follows the moving riders into contact.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "battle-wide",
+          "type": "image",
+          "source": "asset:94311047-3406-4eaf-ae8e-dac743fe9049",
+          "sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "BW-V2",
+      "label": "Asle cavalry through shield line / camera",
+      "group": "Asle Battle Contact",
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "node_id": "7d5a7f39-3822-56f4-9c62-2c1056c131b9",
+      "prompt": "Mounted swordsmen gallop into a gap in the infantry at @battle-wide. One rider strikes a raised wooden shield as his horse passes through; foot soldiers turn and fight back. A second rider follows through churned winter slush. Hooves, steel and battle cries; swords and spears, no firearms or music.",
+      "camera": "Low three-quarter tracking view alongside the leading horse.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "battle-wide",
+          "type": "image",
+          "source": "asset:94311047-3406-4eaf-ae8e-dac743fe9049",
+          "sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "BW-V3",
+      "label": "Asle cavalry through shield line / close physical sound",
+      "group": "Asle Battle Contact",
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "node_id": "76f8e4fc-b9a0-511a-9b5e-4ea372cb8b78",
+      "prompt": "Mounted swordsmen gallop into a gap in the infantry at @battle-wide. One rider strikes a raised wooden shield as his horse passes through; foot soldiers turn and fight back. A second rider follows through churned winter slush. Hooves, steel and battle cries; swords and spears, no firearms or music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Low three-quarter tracking view alongside the leading horse.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "battle-wide",
+          "type": "image",
+          "source": "asset:94311047-3406-4eaf-ae8e-dac743fe9049",
+          "sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "BW-V4",
+      "label": "Asle cavalry through shield line / scene action / sound emphasis",
+      "group": "Asle Battle Contact",
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "node_id": "34528a17-fa6d-5fa6-a889-2500a6a4dc93",
+      "prompt": "Mounted swordsmen gallop into a gap in the infantry at @battle-wide. One rider strikes a raised wooden shield as his horse passes through; foot soldiers turn and fight back. A second rider follows through churned winter slush. Hooves, steel and battle cries; swords and spears, no firearms or music. Clods of slush kick backward as the horses drive past the shield line.",
+      "camera": "Low three-quarter tracking view alongside the leading horse.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "battle-wide",
+          "type": "image",
+          "source": "asset:94311047-3406-4eaf-ae8e-dac743fe9049",
+          "sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "BC-V1",
+      "label": "Asle blade shield contact / control",
+      "group": "Asle Battle Contact",
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "node_id": "3b784bd3-0fc9-550d-8b86-1d897c533433",
+      "prompt": "A mounted swordsman at @battle-close rides past a spearman, striking his raised shield. The defender staggers, recovers and drives his spear after the passing rider. The horse continues through the muddy gap. Hoofbeats, wood impact, steel and breath; no firearms or music.",
+      "camera": "Low lateral track keeps rider and defender together through the strike.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "battle-close",
+          "type": "image",
+          "source": "asset:4492730b-1d78-4dfa-8857-4b91e308cc7f",
+          "sha256": "45c34466042a5aeb1242897fcd4f6f97b0bef88f5f207119a94b1f9601374c0c",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "BC-V2",
+      "label": "Asle blade shield contact / camera",
+      "group": "Asle Battle Contact",
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "node_id": "df6f9d20-97ed-59e1-bbae-9917ff10ef12",
+      "prompt": "A mounted swordsman at @battle-close rides past a spearman, striking his raised shield. The defender staggers, recovers and drives his spear after the passing rider. The horse continues through the muddy gap. Hoofbeats, wood impact, steel and breath; no firearms or music.",
+      "camera": "Long-lens view across the shield line, tracking the rider through the gap.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "battle-close",
+          "type": "image",
+          "source": "asset:4492730b-1d78-4dfa-8857-4b91e308cc7f",
+          "sha256": "45c34466042a5aeb1242897fcd4f6f97b0bef88f5f207119a94b1f9601374c0c",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "BC-V3",
+      "label": "Asle blade shield contact / close physical sound",
+      "group": "Asle Battle Contact",
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "node_id": "b05255ec-05f5-520d-9ab0-8eaa18aae77e",
+      "prompt": "A mounted swordsman at @battle-close rides past a spearman, striking his raised shield. The defender staggers, recovers and drives his spear after the passing rider. The horse continues through the muddy gap. Hoofbeats, wood impact, steel and breath; no firearms or music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Long-lens view across the shield line, tracking the rider through the gap.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "battle-close",
+          "type": "image",
+          "source": "asset:4492730b-1d78-4dfa-8857-4b91e308cc7f",
+          "sha256": "45c34466042a5aeb1242897fcd4f6f97b0bef88f5f207119a94b1f9601374c0c",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "BC-V4",
+      "label": "Asle blade shield contact / scene action / sound emphasis",
+      "group": "Asle Battle Contact",
+      "canvas_id": "a3257701-7b4b-4750-8d9d-f6ca0db135f0",
+      "node_id": "bcc2ae0d-ff65-5431-9123-e016c66bcb14",
+      "prompt": "A mounted swordsman at @battle-close rides past a spearman, striking his raised shield. The defender staggers, recovers and drives his spear after the passing rider. The horse continues through the muddy gap. Hoofbeats, wood impact, steel and breath; no firearms or music. The shield rings at the instant of contact; the rider's cloak streams behind him.",
+      "camera": "Long-lens view across the shield line, tracking the rider through the gap.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "battle-close",
+          "type": "image",
+          "source": "asset:4492730b-1d78-4dfa-8857-4b91e308cc7f",
+          "sha256": "45c34466042a5aeb1242897fcd4f6f97b0bef88f5f207119a94b1f9601374c0c",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SA-V1",
+      "label": "Stockholm castle report aerial / control",
+      "group": "Stockholm Castle Siege",
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "node_id": "cc818841-a86b-5b61-90ed-f1d274e3dfac",
+      "prompt": "Provisioning boats row through @stockholm's narrow channels toward the besieged castle. Guards duck behind stone cover as one castle-side stone gun fires; grey smoke tears sideways in the rain. Civilians shelter under timber awnings. Oars, waves and the single report follow @siege-fx. No speech or music.",
+      "camera": "Continuous aerial approach above the boats toward the castle.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "stockholm",
+          "type": "image",
+          "source": "asset:4910f728-6584-46a9-a05e-94d252f801cf",
+          "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "siege-fx",
+          "type": "audio",
+          "source": "asset:6952a377-2779-4296-9944-8fef3883ef77",
+          "sha256": "9432d924f4ed2fb6d2177b0f7687e0c68ece88ce14fb39c6c640d10c6cdb9a8e",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SA-V2",
+      "label": "Stockholm castle report aerial / camera",
+      "group": "Stockholm Castle Siege",
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "node_id": "d7458859-2261-52ce-a6d3-6cccaa3cbe89",
+      "prompt": "Provisioning boats row through @stockholm's narrow channels toward the besieged castle. Guards duck behind stone cover as one castle-side stone gun fires; grey smoke tears sideways in the rain. Civilians shelter under timber awnings. Oars, waves and the single report follow @siege-fx. No speech or music.",
+      "camera": "High oblique aerial track parallel to the waterfront toward the castle.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "stockholm",
+          "type": "image",
+          "source": "asset:4910f728-6584-46a9-a05e-94d252f801cf",
+          "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "siege-fx",
+          "type": "audio",
+          "source": "asset:6952a377-2779-4296-9944-8fef3883ef77",
+          "sha256": "9432d924f4ed2fb6d2177b0f7687e0c68ece88ce14fb39c6c640d10c6cdb9a8e",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SA-V3",
+      "label": "Stockholm castle report aerial / native FX versus actual MP3",
+      "group": "Stockholm Castle Siege",
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "node_id": "22b6dd26-583a-53da-b86b-90551ab5e72d",
+      "prompt": "Provisioning boats row through @stockholm's narrow channels toward the besieged castle. Guards duck behind stone cover as one castle-side stone gun fires; grey smoke tears sideways in the rain. Civilians shelter under timber awnings. Close oar strokes, wind and a single deep gun report. No speech or music.",
+      "camera": "Continuous aerial approach above the boats toward the castle.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "native FX versus actual MP3",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "stockholm",
+          "type": "image",
+          "source": "asset:4910f728-6584-46a9-a05e-94d252f801cf",
+          "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SA-V4",
+      "label": "Stockholm castle report aerial / scene action / sound emphasis",
+      "group": "Stockholm Castle Siege",
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "node_id": "569c1323-457b-52a5-a86d-062fe5f1036f",
+      "prompt": "Provisioning boats row through @stockholm's narrow channels toward the besieged castle. Guards duck behind stone cover as one castle-side stone gun fires; grey smoke tears sideways in the rain. Civilians shelter under timber awnings. Oars, waves and the single report follow @siege-fx. No speech or music. The boats keep rowing beneath the drifting smoke.",
+      "camera": "High oblique aerial track parallel to the waterfront toward the castle.",
+      "required_cast": [],
+      "seconds": 10,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "stockholm",
+          "type": "image",
+          "source": "asset:4910f728-6584-46a9-a05e-94d252f801cf",
+          "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a",
+          "hash_scope": "original retained source bytes"
+        },
+        {
+          "name": "siege-fx",
+          "type": "audio",
+          "source": "asset:6952a377-2779-4296-9944-8fef3883ef77",
+          "sha256": "9432d924f4ed2fb6d2177b0f7687e0c68ece88ce14fb39c6c640d10c6cdb9a8e",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SS-V1",
+      "label": "Stockholm civilians shelter boats unload / control",
+      "group": "Stockholm Castle Siege",
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "node_id": "46bca432-f4b1-5221-b450-69d61dc34476",
+      "prompt": "At @stockholm, sailors pull a provisioning boat beneath the castle wall. Civilians hurry into timber shelters with sacks of grain as guards crouch behind stone cover. A single distant castle-side gun report rolls across the wet channel. Rain, oars and urgent footsteps; no dialogue or music.",
+      "camera": "Low view from the boat approaches the sheltered landing beneath the wall.",
+      "required_cast": [],
+      "seconds": 12,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "stockholm",
+          "type": "image",
+          "source": "asset:4910f728-6584-46a9-a05e-94d252f801cf",
+          "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SS-V2",
+      "label": "Stockholm civilians shelter boats unload / camera",
+      "group": "Stockholm Castle Siege",
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "node_id": "ce715eb9-6895-5f0b-8cff-6befc5fcd9c3",
+      "prompt": "At @stockholm, sailors pull a provisioning boat beneath the castle wall. Civilians hurry into timber shelters with sacks of grain as guards crouch behind stone cover. A single distant castle-side gun report rolls across the wet channel. Rain, oars and urgent footsteps; no dialogue or music.",
+      "camera": "Steady wide from beneath the awning, boats and castle across the channel.",
+      "required_cast": [],
+      "seconds": 12,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "stockholm",
+          "type": "image",
+          "source": "asset:4910f728-6584-46a9-a05e-94d252f801cf",
+          "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SS-V3",
+      "label": "Stockholm civilians shelter boats unload / close physical sound",
+      "group": "Stockholm Castle Siege",
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "node_id": "58b3112e-1305-50d3-a6ed-5f647f0b7361",
+      "prompt": "At @stockholm, sailors pull a provisioning boat beneath the castle wall. Civilians hurry into timber shelters with sacks of grain as guards crouch behind stone cover. A single distant castle-side gun report rolls across the wet channel. Rain, oars and urgent footsteps; no dialogue or music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Steady wide from beneath the awning, boats and castle across the channel.",
+      "required_cast": [],
+      "seconds": 12,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "stockholm",
+          "type": "image",
+          "source": "asset:4910f728-6584-46a9-a05e-94d252f801cf",
+          "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SS-V4",
+      "label": "Stockholm civilians shelter boats unload / scene action / sound emphasis",
+      "group": "Stockholm Castle Siege",
+      "canvas_id": "81d00aed-423c-407d-9dee-9ea4a7f60522",
+      "node_id": "84132b7a-a33f-5f0d-b34d-984693f5a457",
+      "prompt": "At @stockholm, sailors pull a provisioning boat beneath the castle wall. Civilians hurry into timber shelters with sacks of grain as guards crouch behind stone cover. A single distant castle-side gun report rolls across the wet channel. Rain, oars and urgent footsteps; no dialogue or music. Sacks pass from hand to hand under the shelter.",
+      "camera": "Steady wide from beneath the awning, boats and castle across the channel.",
+      "required_cast": [],
+      "seconds": 12,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "stockholm",
+          "type": "image",
+          "source": "asset:4910f728-6584-46a9-a05e-94d252f801cf",
+          "sha256": "18c5c47f08e2e70c64514f47e1d1cce32e04a2e356040bd25b0ee590366eb74a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "VH-V1",
+      "label": "Visby inhabited harbour / control",
+      "group": "Visby and Cord",
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "node_id": "f6bf95a7-2112-5950-8d9b-0cd9a4584846",
+      "prompt": "Cogs rock at @visby's timber quays. Sailors carry sacks along the gangplanks beneath the stone town wall. Harbour sails flutter in the cold morning breeze; gulls cross above the masts. Water, ropes and distant carts; no speech or music.",
+      "camera": "Slow unbroken aerial approach across the harbour toward the wall.",
+      "required_cast": [],
+      "seconds": 12,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "visby",
+          "type": "image",
+          "source": "asset:ef3fd490-00d1-42c9-ad12-6d6bc04b4c40",
+          "sha256": "39900fc77383c5e7e0937831e4c08bfdae96dd2f874e16fa90efdf2fdc4bd990",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "VH-V2",
+      "label": "Visby inhabited harbour / camera",
+      "group": "Visby and Cord",
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "node_id": "c93aee9c-a730-5d0b-9984-e09dd948832e",
+      "prompt": "Cogs rock at @visby's timber quays. Sailors carry sacks along the gangplanks beneath the stone town wall. Harbour sails flutter in the cold morning breeze; gulls cross above the masts. Water, ropes and distant carts; no speech or music.",
+      "camera": "Wide lateral aerial move past the masts, revealing the inhabited quays.",
+      "required_cast": [],
+      "seconds": 12,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "visby",
+          "type": "image",
+          "source": "asset:ef3fd490-00d1-42c9-ad12-6d6bc04b4c40",
+          "sha256": "39900fc77383c5e7e0937831e4c08bfdae96dd2f874e16fa90efdf2fdc4bd990",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "VH-V3",
+      "label": "Visby inhabited harbour / close physical sound",
+      "group": "Visby and Cord",
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "node_id": "fa5c5b44-5e20-542e-8ef8-3b7b4c9a3beb",
+      "prompt": "Cogs rock at @visby's timber quays. Sailors carry sacks along the gangplanks beneath the stone town wall. Harbour sails flutter in the cold morning breeze; gulls cross above the masts. Water, ropes and distant carts; no speech or music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Wide lateral aerial move past the masts, revealing the inhabited quays.",
+      "required_cast": [],
+      "seconds": 12,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "visby",
+          "type": "image",
+          "source": "asset:ef3fd490-00d1-42c9-ad12-6d6bc04b4c40",
+          "sha256": "39900fc77383c5e7e0937831e4c08bfdae96dd2f874e16fa90efdf2fdc4bd990",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "VH-V4",
+      "label": "Visby inhabited harbour / scene action / sound emphasis",
+      "group": "Visby and Cord",
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "node_id": "8cea0208-aff1-568a-b33d-1663792a3598",
+      "prompt": "Cogs rock at @visby's timber quays. Sailors carry sacks along the gangplanks beneath the stone town wall. Harbour sails flutter in the cold morning breeze; gulls cross above the masts. Water, ropes and distant carts; no speech or music. A loaded barrow rumbles from a gangplank onto the quay.",
+      "camera": "Wide lateral aerial move past the masts, revealing the inhabited quays.",
+      "required_cast": [],
+      "seconds": 12,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "visby",
+          "type": "image",
+          "source": "asset:ef3fd490-00d1-42c9-ad12-6d6bc04b4c40",
+          "sha256": "39900fc77383c5e7e0937831e4c08bfdae96dd2f874e16fa90efdf2fdc4bd990",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "CQ-V1",
+      "label": "Cord waits after the delivery / control",
+      "group": "Visby and Cord",
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "node_id": "59be476c-888f-55f9-8774-1f0d61666650",
+      "prompt": "@cord waits on the bollard at @cord-quay after unloading. Footsteps make him look up hopefully. The adults pass; his smile fades and he rubs his thumb across his knuckles. Harbour water, distant carts and indistinct voices. No featured speech or music.",
+      "camera": "Still medium close-up on Cord, passing adults soft behind him.",
+      "required_cast": [
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord-quay",
+          "type": "image",
+          "source": "asset:4d58b2a8-da4d-4481-a3cd-4671bf9cb97e",
+          "sha256": "3efd2cef434713cb93d7798f0f74b5444fead346777524286ea0647bf25988d2",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "CQ-V2",
+      "label": "Cord waits after the delivery / camera",
+      "group": "Visby and Cord",
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "node_id": "46bbfea3-21b6-5853-af35-8b72340db56f",
+      "prompt": "@cord waits on the bollard at @cord-quay after unloading. Footsteps make him look up hopefully. The adults pass; his smile fades and he rubs his thumb across his knuckles. Harbour water, distant carts and indistinct voices. No featured speech or music.",
+      "camera": "Slow push from his empty hands to his expectant face.",
+      "required_cast": [
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord-quay",
+          "type": "image",
+          "source": "asset:4d58b2a8-da4d-4481-a3cd-4671bf9cb97e",
+          "sha256": "3efd2cef434713cb93d7798f0f74b5444fead346777524286ea0647bf25988d2",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "CQ-V3",
+      "label": "Cord waits after the delivery / close physical sound",
+      "group": "Visby and Cord",
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "node_id": "b468b40f-ee8f-5932-9d8b-ab2af0233a11",
+      "prompt": "@cord waits on the bollard at @cord-quay after unloading. Footsteps make him look up hopefully. The adults pass; his smile fades and he rubs his thumb across his knuckles. Harbour water, distant carts and indistinct voices. No featured speech or music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Slow push from his empty hands to his expectant face.",
+      "required_cast": [
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord-quay",
+          "type": "image",
+          "source": "asset:4d58b2a8-da4d-4481-a3cd-4671bf9cb97e",
+          "sha256": "3efd2cef434713cb93d7798f0f74b5444fead346777524286ea0647bf25988d2",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "CQ-V4",
+      "label": "Cord waits after the delivery / scene action / sound emphasis",
+      "group": "Visby and Cord",
+      "canvas_id": "3b171cad-9a9f-4078-94a1-af7890e42994",
+      "node_id": "fa873a83-4141-57cc-8809-b546f8ef1dd0",
+      "prompt": "@cord waits on the bollard at @cord-quay after unloading. Footsteps make him look up hopefully. The adults pass; his smile fades and he rubs his thumb across his knuckles. Harbour water, distant carts and indistinct voices. No featured speech or music. Cord straightens at the footsteps, then lets his shoulders sink.",
+      "camera": "Slow push from his empty hands to his expectant face.",
+      "required_cast": [
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord-quay",
+          "type": "image",
+          "source": "asset:4d58b2a8-da4d-4481-a3cd-4671bf9cb97e",
+          "sha256": "3efd2cef434713cb93d7798f0f74b5444fead346777524286ea0647bf25988d2",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "TS-V1",
+      "label": "Klaus four litre stein / control",
+      "group": "Tavern and Crew",
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "node_id": "f5375313-1e8d-5117-baf4-5e8d171c1c07",
+      "prompt": "At @tavern, @klaus lifts a heavy four-litre stoneware stein with both hands under its handle and base. He takes the last gulp and sets it down with a deep thud. @hinrik laughs; @cord stares at the huge vessel, then grins. Table pounding and tavern cheers; no music.",
+      "camera": "Lively medium three-shot, vessel and both supporting hands in view.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "tavern",
+          "type": "image",
+          "source": "asset:cde3b8f2-290f-4e69-b825-103bd244a352",
+          "sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "TS-V2",
+      "label": "Klaus four litre stein / camera",
+      "group": "Tavern and Crew",
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "node_id": "462fec08-bd41-533a-a7a9-ba24e83642c5",
+      "prompt": "At @tavern, @klaus lifts a heavy four-litre stoneware stein with both hands under its handle and base. He takes the last gulp and sets it down with a deep thud. @hinrik laughs; @cord stares at the huge vessel, then grins. Table pounding and tavern cheers; no music.",
+      "camera": "Low view across the tabletop, the huge stein between the three faces.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "tavern",
+          "type": "image",
+          "source": "asset:cde3b8f2-290f-4e69-b825-103bd244a352",
+          "sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "TS-V3",
+      "label": "Klaus four litre stein / close physical sound",
+      "group": "Tavern and Crew",
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "node_id": "63bb2aa2-d17f-5ccc-879b-2860c9eae54d",
+      "prompt": "At @tavern, @klaus lifts a heavy four-litre stoneware stein with both hands under its handle and base. He takes the last gulp and sets it down with a deep thud. @hinrik laughs; @cord stares at the huge vessel, then grins. Table pounding and tavern cheers; no music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Low view across the tabletop, the huge stein between the three faces.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "tavern",
+          "type": "image",
+          "source": "asset:cde3b8f2-290f-4e69-b825-103bd244a352",
+          "sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "TS-V4",
+      "label": "Klaus four litre stein / scene action / sound emphasis",
+      "group": "Tavern and Crew",
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "node_id": "a1eefe24-f701-50ac-93e3-638f6c9ab82e",
+      "prompt": "At @tavern, @klaus lifts a heavy four-litre stoneware stein with both hands under its handle and base. He takes the last gulp and sets it down with a deep thud. @hinrik laughs; @cord stares at the huge vessel, then grins. Table pounding and tavern cheers; no music. Cord touches the broad empty stein in disbelief.",
+      "camera": "Low view across the tabletop, the huge stein between the three faces.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "tavern",
+          "type": "image",
+          "source": "asset:cde3b8f2-290f-4e69-b825-103bd244a352",
+          "sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "CB-V1",
+      "label": "Crew shares bread / control",
+      "group": "Tavern and Crew",
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "node_id": "e4713847-9eb9-5fcc-848b-bf59b831215e",
+      "prompt": "At the rail of @cog, @hinrik breaks coarse bread and passes half to @cord. He offers the remaining piece to @klaus, who breaks it and hands half back. They share a tired grin; sailors mend rigging behind them. Soft sea and creaking oak; no speech or music.",
+      "camera": "Eye-level medium three-shot with the passing bread in view.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cog",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "CB-V2",
+      "label": "Crew shares bread / camera",
+      "group": "Tavern and Crew",
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "node_id": "5ccb08c4-45ee-5436-babd-84c453bb2819",
+      "prompt": "At the rail of @cog, @hinrik breaks coarse bread and passes half to @cord. He offers the remaining piece to @klaus, who breaks it and hands half back. They share a tired grin; sailors mend rigging behind them. Soft sea and creaking oak; no speech or music.",
+      "camera": "Gentle lateral move along the rail, ending on Cord's grateful smile.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cog",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "CB-V3",
+      "label": "Crew shares bread / close physical sound",
+      "group": "Tavern and Crew",
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "node_id": "107acf1f-153e-577c-b70c-186f40c341f4",
+      "prompt": "At the rail of @cog, @hinrik breaks coarse bread and passes half to @cord. He offers the remaining piece to @klaus, who breaks it and hands half back. They share a tired grin; sailors mend rigging behind them. Soft sea and creaking oak; no speech or music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Gentle lateral move along the rail, ending on Cord's grateful smile.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cog",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "CB-V4",
+      "label": "Crew shares bread / scene action / sound emphasis",
+      "group": "Tavern and Crew",
+      "canvas_id": "ded3d848-8c89-4972-9212-78813049d9b3",
+      "node_id": "5149ea9b-590c-5843-a40a-3eea8359bd40",
+      "prompt": "At the rail of @cog, @hinrik breaks coarse bread and passes half to @cord. He offers the remaining piece to @klaus, who breaks it and hands half back. They share a tired grin; sailors mend rigging behind them. Soft sea and creaking oak; no speech or music. Hinrik raises the small piece of bread with a weary smile.",
+      "camera": "Gentle lateral move along the rail, ending on Cord's grateful smile.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 12,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cog",
+          "type": "image",
+          "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "RS-V1",
+      "label": "Storm rescue with male crew / control",
+      "group": "Rescue and Sunset",
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "node_id": "3f0f992b-c11f-57d0-9c9f-4af27b712885",
+      "prompt": "A wave sweeps @cord toward the rail of @storm-cog. @klaus catches his wrist and drops his weight backward. @hinrik braces Klaus's shoulder and pulls with him; Cord slides onto the flooded deck and scrambles to his knees as it drains. Following seas lift the stern beneath the wind-filled shortened sail. Crashing water, breath and effort; no dialogue or music.",
+      "camera": "Low wide shot holds all three sailors, the rail and draining water.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 14,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "storm-cog",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "RS-V2",
+      "label": "Storm rescue with male crew / camera",
+      "group": "Rescue and Sunset",
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "node_id": "aaea1845-b76e-5d75-8f69-ae2b4f7d32d6",
+      "prompt": "A wave sweeps @cord toward the rail of @storm-cog. @klaus catches his wrist and drops his weight backward. @hinrik braces Klaus's shoulder and pulls with him; Cord slides onto the flooded deck and scrambles to his knees as it drains. Following seas lift the stern beneath the wind-filled shortened sail. Crashing water, breath and effort; no dialogue or music.",
+      "camera": "Deck-level lateral view follows the wrist catch and backward pull.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 14,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "storm-cog",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "RS-V3",
+      "label": "Storm rescue with male crew / close physical sound",
+      "group": "Rescue and Sunset",
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "node_id": "93a4dd15-30c7-579f-9243-a7776b45d005",
+      "prompt": "A wave sweeps @cord toward the rail of @storm-cog. @klaus catches his wrist and drops his weight backward. @hinrik braces Klaus's shoulder and pulls with him; Cord slides onto the flooded deck and scrambles to his knees as it drains. Following seas lift the stern beneath the wind-filled shortened sail. Crashing water, breath and effort; no dialogue or music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Deck-level lateral view follows the wrist catch and backward pull.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 14,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "storm-cog",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "RS-V4",
+      "label": "Storm rescue with male crew / scene action / sound emphasis",
+      "group": "Rescue and Sunset",
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "node_id": "dbbd4d91-2309-5edb-bb12-1be9e58c66b4",
+      "prompt": "A wave sweeps @cord toward the rail of @storm-cog. @klaus catches his wrist and drops his weight backward. @hinrik braces Klaus's shoulder and pulls with him; Cord slides onto the flooded deck and scrambles to his knees as it drains. Following seas lift the stern beneath the wind-filled shortened sail. Crashing water, breath and effort; no dialogue or music. Hinrik plants both feet and pulls on a long strained breath.",
+      "camera": "Deck-level lateral view follows the wrist catch and backward pull.",
+      "required_cast": [
+        "klaus",
+        "hinrik",
+        "cord"
+      ],
+      "seconds": 14,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 14,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "hinrik",
+          "type": "image",
+          "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "cord",
+          "type": "image",
+          "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "storm-cog",
+          "type": "image",
+          "source": "asset:a5c3d09e-55cd-4925-980f-90d2868b01f8",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        }
+      ]
+    },
+    {
+      "key": "SK-V1",
+      "label": "Anna and Klaus sunset kiss / control",
+      "group": "Rescue and Sunset",
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "node_id": "4e88f27e-3f54-5e5e-b0a5-45bbe6f84cfc",
+      "prompt": "At @sunset, @anna draws @klaus into a lingering kiss. His hand settles at her waist. They part with a soft laugh and rest their foreheads together. Warm harbour light, lapping water and seabirds; no dialogue or music.",
+      "camera": "Slow intimate arc around the two-shot.",
+      "required_cast": [
+        "anna",
+        "klaus"
+      ],
+      "seconds": 12,
+      "variable": "control",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "anna",
+          "type": "image",
+          "source": "asset:d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "sunset",
+          "type": "image",
+          "source": "asset:da27cf03-54bd-40cc-b504-751e1e902cc1",
+          "sha256": "b6775e370d6730c208fdb2047f7a7f1a86396a7183aa06f1284b5950f60c4b4a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SK-V2",
+      "label": "Anna and Klaus sunset kiss / camera",
+      "group": "Rescue and Sunset",
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "node_id": "18bccf87-33cb-56cc-a3cb-4cd91cda2b9f",
+      "prompt": "At @sunset, @anna draws @klaus into a lingering kiss. His hand settles at her waist. They part with a soft laugh and rest their foreheads together. Warm harbour light, lapping water and seabirds; no dialogue or music.",
+      "camera": "Held intimate two-shot in profile against the warm harbour.",
+      "required_cast": [
+        "anna",
+        "klaus"
+      ],
+      "seconds": 12,
+      "variable": "camera",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "anna",
+          "type": "image",
+          "source": "asset:d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "sunset",
+          "type": "image",
+          "source": "asset:da27cf03-54bd-40cc-b504-751e1e902cc1",
+          "sha256": "b6775e370d6730c208fdb2047f7a7f1a86396a7183aa06f1284b5950f60c4b4a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SK-V3",
+      "label": "Anna and Klaus sunset kiss / close physical sound",
+      "group": "Rescue and Sunset",
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "node_id": "c79c94c3-71e4-5c61-a357-e97acf0d0d7c",
+      "prompt": "At @sunset, @anna draws @klaus into a lingering kiss. His hand settles at her waist. They part with a soft laugh and rest their foreheads together. Warm harbour light, lapping water and seabirds; no dialogue or music. Close, dry action sounds carry through the surrounding ambience.",
+      "camera": "Held intimate two-shot in profile against the warm harbour.",
+      "required_cast": [
+        "anna",
+        "klaus"
+      ],
+      "seconds": 12,
+      "variable": "close physical sound",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "anna",
+          "type": "image",
+          "source": "asset:d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "sunset",
+          "type": "image",
+          "source": "asset:da27cf03-54bd-40cc-b504-751e1e902cc1",
+          "sha256": "b6775e370d6730c208fdb2047f7a7f1a86396a7183aa06f1284b5950f60c4b4a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    },
+    {
+      "key": "SK-V4",
+      "label": "Anna and Klaus sunset kiss / scene action / sound emphasis",
+      "group": "Rescue and Sunset",
+      "canvas_id": "60a8fd2e-18b5-4d9a-a8cb-22db2b3e136b",
+      "node_id": "7a50cd28-1f94-5304-b7a4-538a01613543",
+      "prompt": "At @sunset, @anna draws @klaus into a lingering kiss. His hand settles at her waist. They part with a soft laugh and rest their foreheads together. Warm harbour light, lapping water and seabirds; no dialogue or music. Anna brushes his wet hair back before leaning in again.",
+      "camera": "Held intimate two-shot in profile against the warm harbour.",
+      "required_cast": [
+        "anna",
+        "klaus"
+      ],
+      "seconds": 12,
+      "variable": "scene action / sound emphasis",
+      "model": "flux-3-omni",
+      "settings": {
+        "model": "flux-3-omni",
+        "mode": "references",
+        "duration": 12,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "sound": true,
+        "speed": "quality"
+      },
+      "references": [
+        {
+          "name": "anna",
+          "type": "image",
+          "source": "asset:d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "klaus",
+          "type": "image",
+          "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+          "sha256": null,
+          "hash_scope": "not exposed; exact Library ID bound, full media not fetched"
+        },
+        {
+          "name": "sunset",
+          "type": "image",
+          "source": "asset:da27cf03-54bd-40cc-b504-751e1e902cc1",
+          "sha256": "b6775e370d6730c208fdb2047f7a7f1a86396a7183aa06f1284b5950f60c4b4a",
+          "hash_scope": "original retained source bytes"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Albrecht sheet receipt is unresolved: no automatic retry, his eight intended videos withheld.",
+    "Full new sheet bytes not downloaded or hashed; recorded preview hashes identify only the small visual review image.",
+    "Oluf sheet adds white trousers; bedside staging keeps legs covered.",
+    "Native voice treatments audition timbre; they are not a verified cloned voice.",
+    "Audio-reference acceptance does not prove lip sync or voice preservation.",
+    "Asle land battle is separate from Stockholm siege and Danish raid.",
+    "No narration/dialogue overlap: these trials have no narrator.",
+    "Accepted FilmCraft cut, original takes, historical prompts and eight older unknown receipts remain untouched.",
+    "Context7 is unavailable in this session; maintained pinned guide and live list_models schema are the API references."
+  ]
+}
