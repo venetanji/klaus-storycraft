@@ -5,6 +5,7 @@ The storyworld is shared across the trailer, pilot and series. **It describes wh
 - [Rough series timeline](timeline.md): historical order, gaps in the record and possible scenes.
 - [Crew and relationships](crew-and-relationships.md): proposed backstories for Klaus, his crew, Anna and Elin.
 - [Baltic trade and cargo props](trade-and-cargo.md): goods by route, their containers and marks, and the distinction between Stockholm’s siege and trade disruption.
+- [Dialogue and performance](../writing/dialogue-and-performance.md): period phrases, character voices, episode cues and Eleven v4 examples.
 - [Battle props and visual continuity](battle-props.md): Åsle field arms, the Stockholm stone gun and handgonne, and the optional merchant-ship gun.
 - [World register](register.md): reusable people, factions, places, vessels and events, with picture briefs and evidence.
 - [Season One · eight episode treatments](../writing/season-one.md): 40-minute outlines, main events, point of view and the final reveals.
