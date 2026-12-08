@@ -12,6 +12,8 @@ Art department and storyworld backlog for the [eight episodes](../season-one.md)
 | Cargo and documents | [Fifteen cargo concepts](../../storyworld/trade-and-cargo.md); existing writing or art notes for letters, purse, cup and practical deck work. | Add matched prop sets with an ownership trail. A brewer's stamp, an owner's tally and an official seal aren't interchangeable. |
 | Character continuity | [Crew/cast](../../storyworld/season-one-cast.md), [voice cues](../dialogue-and-performance.md) and the [pilot continuity notes](README.md) already cover the principals and unresolved Hanne/Maren naming. | Check reference IDs and reuse existing faces. New faces are for speaking roles, not every background trade. Never create a second pilot out of the accepted Maren sheet. |
 
+For ships belonging to different patrons, see [fleet, clothing and heraldry references](fleets-and-heraldry.md). Develop one comparative board for the ships before dressing the siege and Gotland wides.
+
 ## First build: six references with the most reuse
 
 These are **P0** for a pilot/lookbook. Make one stable establishing design and the named working variants, not six unrelated images. Leave later work listed, not queued.
