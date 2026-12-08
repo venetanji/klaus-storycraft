@@ -1,6 +1,6 @@
 # Klaus · writers’ room
 
-The framed trailer proposal below and the six-episode spine are provisional, not approved chronology or a revision to the completed v2 trailer. Use [the world register](../storyworld/register.md) for reusable details and [crew and relationship backstories](../storyworld/crew-and-relationships.md) for character choices. Scenes may change POV, move or drop; a changed scene does not rename ships, reuse a face for a different person, or rewrite the historical record.
+The two trailer proposals below are provisional and do not revise the completed v2 trailer. The expanded series has a separate [eight-episode treatment](season-one.md). Use [the world register](../storyworld/register.md) for reusable details and [crew and relationship backstories](../storyworld/crew-and-relationships.md) for character choices. Scenes may change POV, move or drop; a changed scene does not rename ships, reuse a face for a different person, or rewrite the historical record.
 
 **Battle staging proposal:** Keep the Åsle opening to horses, crossbows and steel. Save the first gunpowder report for the Stockholm siege wide, from the castle side. Keep any optional gun on the Danish ship silent if that encounter appears first. See [battle props](../storyworld/battle-props.md) for references and what is invented.
 
@@ -26,14 +26,9 @@ Anna and Elin aren't rivals for Klaus. Anna trusts him with her grain; Elin won'
 
 **Picture priorities:** Gotland map-to-harbour, Stockholm siege aerial, two-ship clash wide. Give each wide an uninterrupted moment to read before any tight coverage. Preserve the established v2 takes and the separate brisk-dialogue audition; this reframe is a new assembly, not a replacement.
 
-| Episode | Working title | Present action | Flashback earns its place when… |
-| --- | --- | --- | --- |
-| 1 | The Five-Year-Old King | Klaus takes Anna's grain commission in Wismar and meets the crew aboard. After delivery, Elin holds him to what he promised at the closed ledger. Johan comes to him only after he has proved himself. Start with the Åsle/Wismar contrast in the new trailer option; keep the earlier map-led option below. | Young Klaus wins the room by saying what makes adults laugh; adult Klaus faces a promise he can’t charm his way out of. |
-| 2 | The Danish Cargo | Show the Danish merchant encounter as a fictional event against the documented maritime war, preferably circa 1392 in the series chronology. It's Klaus's first raid, not his first time at sea. Meet the crew through their work. No assumption that the cargo fed Stockholm. | We see Klaus learn the difference between pleasing one person and letting someone else pay. |
-| 3 | Bread at the Gate | Winter 1393–94. The siege becomes visible when supplies run low and new cargo reaches the city. Anna's shipment and Elin's weighing ledger give the port story its own stakes. Show the siege itself in a wide. | Maria’s invented conversation with Margaret about Bogislaw shows a royal family making a promise someone younger must live with. |
-| 4 | A Room in Visby | Circa 1394–95. A busy port becomes a foothold and the crew starts to disagree about who speaks for them. Their rented storeroom is fiction, not a claim of founding a pirate city. | A previous bargain shows why the different crew members expect different shares and loyalties. |
-| 5 | Who Will Stand Surety? | At Lindholm, Lubbert Sak and the seven towns secure the pledge. At Helsingborg, Erik leaves custody; Klaus can carry him afterward in a fictional passage. Switch between the negotiators and the people waiting on a quay for their decision. | A promise from the earlier bargain returns in a different mouth. |
-| 6 | What We Carry | Carry the consequences of losing a patron and the changing Baltic balance. A later season can handle the historic disputes around Klaus’s end; don’t canonize a legend just to finish the arc. | Only if a callback changes the choice Klaus makes now. |
+## Series order
+
+The [eight-episode season treatment](season-one.md) supersedes the earlier six-episode sketch. The principal events run chronologically from Bo Jonsson’s death through the Hamburg finale. Short flashbacks within episodes change our understanding of a choice; the two trailer cuts above keep their own order.
 
 **Next pictures, in order:** the three wides above, then Visby’s council and the active deck. Keep the siege visible at full scale and the ships recognizable from above and on deck. For each image, attach the world ID, date variant, source reference, and review status before using it across scenes.
 
