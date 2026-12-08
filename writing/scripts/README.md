@@ -22,6 +22,8 @@ This is a text draft, not a shot list, an EDL or a ready-to-submit generation pa
 
 [The changing opposition](../opposition-and-perspective.md) gives the military, civic and trading figures their episode entrances, perspectives and payoffs.
 
+[Soundscape and ElevenLabs SFX plan](../soundscape-and-sfx.md) for location beds, foreground cues and the first pilot auditions.
+
 ## Continuity to settle before the later crew episodes
 
 - **Pilot identity:** PR14 separates `person.hanne` (pilot) from `person.maren`

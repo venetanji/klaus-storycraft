@@ -55,6 +55,8 @@ These are **P0** for a pilot/lookbook. Make one stable establishing design and t
 | `kit.sickroom-and-absence` | Bed, linens, basin, seat for Margaret, place for attendants to stand. For later crew care, a stool, blanket and simple dressing as visual props, no unsupported remedy or diagnosis. | Establish where the light source stays when the room empties. Grief has a clean image without adding dialogue or inventing a cause of death. |
 | `sound.working-baltic` | Separate concept takes for harbor labor, mugs/noisy tavern, workshop/load, stone hall, a sheltered berth at night, rigging/weather, scales and held silence. Voice remains its own stem. No assumption that a later song was heard on Klaus's deck. | One sound gives the night working space scale. No generator audio over the final audible name. Use the [dialogue guide](../dialogue-and-performance.md) when planning a voice take. |
 
+See [soundscape and ElevenLabs SFX](../soundscape-and-sfx.md) for location beds, foreground cues and the first pilot auditions.
+
 ## Coverage by episode
 
 | Episode | Establishing sets | Prop or action that must read in close-up |
