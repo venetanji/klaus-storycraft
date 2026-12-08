@@ -20,6 +20,8 @@ This is a text draft, not a shot list, an EDL or a ready-to-submit generation pa
 
 [Season One production concept list](production-concepts.md) audits the existing weapons, ships and storyworld references, then lists the missing sets, props, lighting and sound by episode. Build the six pilot references first; the rest are candidates, not queued work.
 
+[The changing opposition](../opposition-and-perspective.md) gives the military, civic and trading figures their episode entrances, perspectives and payoffs.
+
 ## Continuity to settle before the later crew episodes
 
 - **Pilot identity:** PR14 separates `person.hanne` (pilot) from `person.maren`
