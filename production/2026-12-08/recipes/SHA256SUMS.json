@@ -80,6 +80,16 @@
       "path": "episode-court-paper-closeups-r1.json",
       "sha256": "40d1f638d1db422ffc34152720a6ff1882d208ed57249e8a198a0fb9af69e5a4",
       "bytes": 5992
+    },
+    {
+      "path": "trailer-selected-source-receipts-r1.json",
+      "sha256": "a7c5be994caf0ad24bcd56503045efab450c03afa76863b9f60d636da2221ec1",
+      "bytes": 209559
+    },
+    {
+      "path": "complete-trailer-review-r1.json",
+      "sha256": "086cb67b45ac1dc8ea27c1cd4f855ff4fcadc76f50883f25c154dd3774654f76",
+      "bytes": 6295
     }
   ]
 }
