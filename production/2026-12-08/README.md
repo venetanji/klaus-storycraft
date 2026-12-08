@@ -39,8 +39,11 @@ payment at the tally, and the final unanswered letters and quill.
 ## Reviewed recipes and sound edits
 
 [Trailer recipes](recipes/trailers-r3.json) describe the three distinct 120-second
-cuts. [Episode recipes](recipes/episode-1-r8.json) retain all 216 spoken turns,
-107 shot prompts, exact connected MP3 aliases and five active production boards.
+cuts. [Episode baseline recipes](recipes/episode-1-r8.json) retain all 216
+spoken turns, 107 shot prompts, exact connected MP3 aliases and five active
+production boards. The [R9 action-order delta](recipes/episode-1-action-order-r9.json)
+records the current X22A prompt, the applied Storycraft change and the
+picture-order corrections in the provisional EDL.
 Their image inputs remain supplied selection gates until the exact current
 cast, location and prop originals have been verified. These files describe this
 production instance; their historical IDs and operations are not an import or
@@ -52,10 +55,13 @@ notification, trading letter and later acknowledgment packet, and Anna's ledger
 from Klaus's slate. Thirty shot records were corrected while preserving every
 actor and audio edge and every quoted line.
 
-[The provisional Episode EDL](recipes/episode-1-provisional-edl-r7.json) and
-[sound EDL](recipes/episode-1-sound-edl-r7.json) use a 650.125-second guide clock.
-This includes the two-second final payment/tally hold; final picture runtime is
-still undetermined. Separate [A](recipes/trailer-a-sound-edl-r3.json),
+[The current provisional Episode EDL](recipes/episode-1-provisional-edl-r8.json)
+places the coin before the stool and the tray after the merchant's full line.
+It uses the existing 650.125-second [R7 sound clock](recipes/episode-1-sound-edl-r7.json),
+including the two-second final payment and tally hold. The
+[R7 picture EDL](recipes/episode-1-provisional-edl-r7.json) retains the earlier
+picture-order record. Final picture runtime remains undetermined. Separate
+[A](recipes/trailer-a-sound-edl-r3.json),
 [B](recipes/trailer-b-sound-edl-r3.json) and
 [C](recipes/trailer-c-sound-edl-r3.json) sound edits preserve source hashes,
 complete speech intervals, Foley transforms, gain automation and stem checks.

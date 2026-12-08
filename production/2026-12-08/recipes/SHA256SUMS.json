@@ -60,6 +60,16 @@
       "path": "bounded-assembly-qualification.json",
       "sha256": "67d7288d56cae9159052cc4e02067281d1e371943bdb247ada3bf18b4783aa3a",
       "bytes": 1764
+    },
+    {
+      "path": "episode-1-provisional-edl-r8.json",
+      "sha256": "f5c314f6a2a0a8d886cd9b339e2f4308c2b638b976e7d9f280065dcb0a485163",
+      "bytes": 270889
+    },
+    {
+      "path": "episode-1-action-order-r9.json",
+      "sha256": "896a65f959824d062e8e212b4aa50a8029c7330d57d4e9917a6d817078de64ca",
+      "bytes": 13197
     }
   ]
 }
