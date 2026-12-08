@@ -1,0 +1,2079 @@
+{
+  "schema": "klaus.episode-alternate-coverage.v1",
+  "status": "reviewed authoring and exact reference bindings; result quality unselected",
+  "ready_to_submit": false,
+  "source": {
+    "knowledge_base_commit": "ee558a926ff3fc4fce64f455227f85218e3714fc",
+    "screenplay": "writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "base_recipe": "production/2026-12-08/recipes/episode-1-r8.json",
+    "base_recipe_sha256": "b0f65536002061c19d6438d67beb1accb94a2d55dcb78a40c9350b4040446f3b",
+    "prompt_guide_commit": "fc7b55667c74d0844373dd5d08d8b0337e1d97a1",
+    "reviewed_proposal_sha256": "15d927f3d5c43bd95d72a176ffe5f7a96a3ed22503744b11e138f9d83ebdfa97"
+  },
+  "scope": {
+    "model": "flux-3-omni",
+    "resolution": "uhd",
+    "generation_mode": "quality",
+    "explicit_start_frame": false,
+    "sample_rate": 48000,
+    "frame_rate": 24,
+    "clip_count": 14,
+    "spoken_line_count": 33
+  },
+  "submission_policy": "Intentional new camera/framing studies. Preserve unresolved earlier attempts; never replay an ambiguous generation to check it. New inputs need new versioned nodes and durable operations. Native Storycraft review/binding and fresh quotes remain required.",
+  "media_policy": "Text only. Library IDs and hashes identify retained media, not included files or portable download rights. Rebind exact selected media through Storycraft in the admitted account. Missing local downloads must not idle authorized generation.",
+  "shots": [
+    {
+      "slot_id": "E01-S101-D01",
+      "scene": "101",
+      "prompt": "Hamburg tavern, night, 1376. @young_klaus waits for space to set down his jug. @hamburg_merchant says on camera, \"Five years old.\" @second_merchant says on camera, \"Nearly six.\" @hamburg_merchant says on camera, \"Then he can sign for it himself.\" Laughter rises from the next table over a mug tapping oak. Dialogue and scene sound from @aud-e01-s101-d01-mix-r2.",
+      "camera": "From the end of the service aisle, a waist-high three-quarter angle along the table. Young Klaus's jug fills the near corner. Both merchants' faces are visible beyond it.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 6,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "hamburg_merchant",
+        "second_merchant",
+        "young_klaus"
+      ],
+      "ordered_references": [
+        {
+          "alias": "hamburg_merchant",
+          "kind": "image",
+          "asset_id": "5faddca1-7eaf-4be7-8a1d-3d58c53e48be",
+          "role": "character_sheet",
+          "sha256": "ee7fbdbbc258d7339670691bc8f614e79aa798f9768c22373a096a9a8cfa5b8a",
+          "bytes": 27301470,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "second_merchant",
+          "kind": "image",
+          "asset_id": "071b8475-1f14-4d17-9bcb-61632745bc7a",
+          "role": "character_sheet",
+          "sha256": "aa3ef618b1b1ef77bd796f83e82a6f7ced3e37e28cfd7f8fb3ef761424b5503c",
+          "bytes": 24335597,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "young_klaus",
+          "kind": "image",
+          "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+          "role": "character_sheet",
+          "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e",
+          "bytes": 26598184,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c06",
+          "kind": "image",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "role": "scene_or_prop_reference",
+          "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+          "bytes": 24743433,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "tavern_work_props",
+          "kind": "image",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "role": "scene_or_prop_reference",
+          "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+          "bytes": 26062546,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s101-d01-mix-r2",
+          "kind": "audio",
+          "asset_id": "6ae5f4e1-9cb2-4cb4-aa6c-9295e959b29d",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "4aad6c5ab876384d34d42011de8f782fc9347289a3be83323b73714045fc4436",
+          "bytes": 145196
+        }
+      ],
+      "source_script_line_span": [
+        9,
+        113
+      ],
+      "creative_rationale": "Places the three lines behind the jug Klaus is trying to put down. The audience can watch the men ignore the same blocked space he is looking at.",
+      "review_risk": "The near jug can conceal the merchant's mouth. Match the sleeve and the table edge from X02.",
+      "prompt_sha256": "cce5f8007397dbe005e258305585488538492dd219bcafca41a9277476660967",
+      "camera_sha256": "4b9c7e8f129cdbc041940fcb9cd444416ea6ac5231cf25a6b5abf7b77f10da62",
+      "previous_prompt_sha256": "cce5f8007397dbe005e258305585488538492dd219bcafca41a9277476660967",
+      "previous_camera_sha256": "5723063ce5e0082c5b47686b162e4af83bfa68dbf417d85d043da68aefcf10b3",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 288000,
+        "retained_guide_sample_span": [
+          0,
+          288000
+        ],
+        "program_span": [
+          528000,
+          816000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "101-01",
+            "program_half_open_samples": [
+              536640,
+              601920
+            ],
+            "guide_half_open_samples": [
+              8640,
+              73920
+            ],
+            "speaker": "hamburg_merchant",
+            "line": "Five years old."
+          },
+          {
+            "turn_id": "101-02",
+            "program_half_open_samples": [
+              601920,
+              663360
+            ],
+            "guide_half_open_samples": [
+              73920,
+              135360
+            ],
+            "speaker": "second_merchant",
+            "line": "Nearly six."
+          },
+          {
+            "turn_id": "101-03",
+            "program_half_open_samples": [
+              663360,
+              759360
+            ],
+            "guide_half_open_samples": [
+              135360,
+              231360
+            ],
+            "speaker": "hamburg_merchant",
+            "line": "Then he can sign for it himself."
+          }
+        ]
+      },
+      "guide_file_name": "E01-S101-D01-mix-r2.mp3",
+      "guide_sha256": "4aad6c5ab876384d34d42011de8f782fc9347289a3be83323b73714045fc4436",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            528000,
+            816000
+          ],
+          "program_seconds": [
+            11.0,
+            17.0
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S101-D02",
+      "scene": "101",
+      "prompt": "Hamburg tavern, night, 1376. @young_klaus reaches between shoulders and changes hands when a mug shifts away from the pour. @second_merchant says on camera, \"The Danes chose him. They can teach him to write.\" @third_merchant says on camera, \"His mother can do that.\" @hamburg_merchant says on camera, \"And choose his friends. And tell him when to go to bed.\" A mug taps oak beneath low hearth crackle and indistinct room murmur. Dialogue and scene sound from @aud-e01-s101-d02-mix-r2.",
+      "camera": "From the other end of the same service aisle, a shoulder-height diagonal along the bench. Hold the three merchants' faces in a staggered row, with Klaus's hands and the shifting mug across the lower frame.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 9,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "second_merchant",
+        "third_merchant",
+        "hamburg_merchant",
+        "young_klaus"
+      ],
+      "ordered_references": [
+        {
+          "alias": "second_merchant",
+          "kind": "image",
+          "asset_id": "071b8475-1f14-4d17-9bcb-61632745bc7a",
+          "role": "character_sheet",
+          "sha256": "aa3ef618b1b1ef77bd796f83e82a6f7ced3e37e28cfd7f8fb3ef761424b5503c",
+          "bytes": 24335597,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "third_merchant",
+          "kind": "image",
+          "asset_id": "11ff8634-3b77-4899-afc3-0e8bc8c10ea1",
+          "role": "character_sheet",
+          "sha256": "4c0b8d15064e69b0f7d96364260756fb93c645a6510c789e53e1193fe8829998",
+          "bytes": 25936551,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "hamburg_merchant",
+          "kind": "image",
+          "asset_id": "5faddca1-7eaf-4be7-8a1d-3d58c53e48be",
+          "role": "character_sheet",
+          "sha256": "ee7fbdbbc258d7339670691bc8f614e79aa798f9768c22373a096a9a8cfa5b8a",
+          "bytes": 27301470,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "young_klaus",
+          "kind": "image",
+          "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+          "role": "character_sheet",
+          "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e",
+          "bytes": 26598184,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c06",
+          "kind": "image",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "role": "scene_or_prop_reference",
+          "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+          "bytes": 24743433,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "tavern_work_props",
+          "kind": "image",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "role": "scene_or_prop_reference",
+          "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+          "bytes": 26062546,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s101-d02-mix-r2",
+          "kind": "audio",
+          "asset_id": "d9e24970-a57f-4944-9593-600ab33758a6",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "fc509133ebd271c17a16176181389ca9751cbc40a7b20938b7031f06d97787b0",
+          "bytes": 217196
+        }
+      ],
+      "source_script_line_span": [
+        9,
+        113
+      ],
+      "creative_rationale": "The change of end gives each reply a distinct face and makes the hand swap an answer to the moving mug.",
+      "review_risk": "If near shoulders hide the third merchant's mouth, the short second reply becomes hard to attribute. Keep Klaus upright with the jug through the cut.",
+      "prompt_sha256": "81b273f9ae297d387a80a791599dd83b59303e7ee34f7561f531e14ce27d1442",
+      "camera_sha256": "d636afdfc06a31fa57d9194d184bd92801d1f79fc452e2bbf75a7b69215212c2",
+      "previous_prompt_sha256": "81b273f9ae297d387a80a791599dd83b59303e7ee34f7561f531e14ce27d1442",
+      "previous_camera_sha256": "94648012cd0351a55e447815d4788dc99f4aa778d7bd5042a34086c8eb7f073d",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 432000,
+        "retained_guide_sample_span": [
+          0,
+          432000
+        ],
+        "program_span": [
+          816000,
+          1248000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "101-04",
+            "program_half_open_samples": [
+              824640,
+              959040
+            ],
+            "guide_half_open_samples": [
+              8640,
+              143040
+            ],
+            "speaker": "second_merchant",
+            "line": "The Danes chose him. They can teach him to write."
+          },
+          {
+            "turn_id": "101-05",
+            "program_half_open_samples": [
+              959040,
+              1028160
+            ],
+            "guide_half_open_samples": [
+              143040,
+              212160
+            ],
+            "speaker": "third_merchant",
+            "line": "His mother can do that."
+          },
+          {
+            "turn_id": "101-06",
+            "program_half_open_samples": [
+              1028160,
+              1185600
+            ],
+            "guide_half_open_samples": [
+              212160,
+              369600
+            ],
+            "speaker": "hamburg_merchant",
+            "line": "And choose his friends. And tell him when to go to bed."
+          }
+        ]
+      },
+      "guide_file_name": "E01-S101-D02-mix-r2.mp3",
+      "guide_sha256": "fc509133ebd271c17a16176181389ca9751cbc40a7b20938b7031f06d97787b0",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            816000,
+            1248000
+          ],
+          "program_seconds": [
+            17.0,
+            26.0
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S101-D03",
+      "scene": "101",
+      "prompt": "Hamburg tavern, night, 1376. @young_klaus smiles a moment after the others laugh. @second_merchant says on camera, \"My boy is five. He won't wear his boots unless the dog watches.\" The table breaks into laughter again. @third_merchant notices Klaus still standing. @third_merchant says on camera, \"What about you?\" @young_klaus says on camera, \"Me?\" Dialogue and scene sound from @aud-e01-s101-d03-mix-r2.",
+      "camera": "On the service-aisle side, look up from the third merchant's near shoulder toward standing Klaus. The two merchants are in three-quarter profile. A short rack of focus carries their attention from the second merchant to Klaus.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 7,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "second_merchant",
+        "third_merchant",
+        "young_klaus",
+        "serving_woman"
+      ],
+      "ordered_references": [
+        {
+          "alias": "second_merchant",
+          "kind": "image",
+          "asset_id": "071b8475-1f14-4d17-9bcb-61632745bc7a",
+          "role": "character_sheet",
+          "sha256": "aa3ef618b1b1ef77bd796f83e82a6f7ced3e37e28cfd7f8fb3ef761424b5503c",
+          "bytes": 24335597,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "third_merchant",
+          "kind": "image",
+          "asset_id": "11ff8634-3b77-4899-afc3-0e8bc8c10ea1",
+          "role": "character_sheet",
+          "sha256": "4c0b8d15064e69b0f7d96364260756fb93c645a6510c789e53e1193fe8829998",
+          "bytes": 25936551,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "young_klaus",
+          "kind": "image",
+          "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+          "role": "character_sheet",
+          "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e",
+          "bytes": 26598184,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "serving_woman",
+          "kind": "image",
+          "asset_id": "ff28dcf3-217f-4f07-90d0-1a4b59a7e242",
+          "role": "character_sheet",
+          "sha256": "259c18ae1254c7e1e57cfb511bb275f7e384fd9f4d8c17f5c4396709429dc55c",
+          "bytes": 21190835,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c06",
+          "kind": "image",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "role": "scene_or_prop_reference",
+          "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+          "bytes": 24743433,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "tavern_work_props",
+          "kind": "image",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "role": "scene_or_prop_reference",
+          "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+          "bytes": 26062546,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s101-d03-mix-r2",
+          "kind": "audio",
+          "asset_id": "241b6e5b-1848-448e-b792-cf6e8c0f719c",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "9122cfa81d98b1655162e28fffb256631762858c14a03b1808d2b5001bd417c5",
+          "bytes": 169388
+        }
+      ],
+      "source_script_line_span": [
+        9,
+        113
+      ],
+      "creative_rationale": "Moves the shot toward the boy when the third merchant finally notices him. Klaus's delayed smile is visible before his short answer.",
+      "review_risk": "The focus pull may outrun the first line or soften the third merchant's mouth. Carry the same serving woman and traverse direction in the far aisle.",
+      "prompt_sha256": "b46109497aa219d636e287450a934f49af997d686ad1238394c5eee875e14871",
+      "camera_sha256": "4ce8a29b53837849ac51d66f9a17362ed1aa504325c5f87e668d7c4415305b8d",
+      "previous_prompt_sha256": "b46109497aa219d636e287450a934f49af997d686ad1238394c5eee875e14871",
+      "previous_camera_sha256": "07f887c175de6788b499395d8447faffb8a0d861810dee5ac400f3cc60a05465",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 336000,
+        "retained_guide_sample_span": [
+          0,
+          336000
+        ],
+        "program_span": [
+          1248000,
+          1584000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "101-07",
+            "program_half_open_samples": [
+              1256640,
+              1471680
+            ],
+            "guide_half_open_samples": [
+              8640,
+              223680
+            ],
+            "speaker": "second_merchant",
+            "line": "My boy is five. He won't wear his boots unless the dog watches."
+          },
+          {
+            "turn_id": "101-08",
+            "program_half_open_samples": [
+              1471680,
+              1525440
+            ],
+            "guide_half_open_samples": [
+              223680,
+              277440
+            ],
+            "speaker": "third_merchant",
+            "line": "What about you?"
+          },
+          {
+            "turn_id": "101-09",
+            "program_half_open_samples": [
+              1525440,
+              1552320
+            ],
+            "guide_half_open_samples": [
+              277440,
+              304320
+            ],
+            "speaker": "young_klaus",
+            "line": "Me?"
+          }
+        ]
+      },
+      "guide_file_name": "E01-S101-D03-mix-r2.mp3",
+      "guide_sha256": "9122cfa81d98b1655162e28fffb256631762858c14a03b1808d2b5001bd417c5",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            1248000,
+            1584000
+          ],
+          "program_seconds": [
+            26.0,
+            33.0
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S101-D04",
+      "scene": "101",
+      "prompt": "Hamburg tavern, night, 1376. @third_merchant says on camera, \"What would you do with a crown?\" @young_klaus looks across at @serving_woman as she frees her apron from a stool and takes back an untouched loaf. @young_klaus says on camera, \"Make her my queen.\" @third_merchant laughs first. @hamburg_merchant says on camera, \"Hear that? He'd have her collecting his money by morning.\" Dialogue and scene sound from @aud-e01-s101-d04-mix-r2.",
+      "camera": "From the service aisle close beside young Klaus, hold a diagonal across the table to the merchants, with the far aisle at the open end of the frame. A small pan follows his glance to the serving woman and returns to his profile.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 8,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "third_merchant",
+        "young_klaus",
+        "hamburg_merchant",
+        "serving_woman"
+      ],
+      "ordered_references": [
+        {
+          "alias": "third_merchant",
+          "kind": "image",
+          "asset_id": "11ff8634-3b77-4899-afc3-0e8bc8c10ea1",
+          "role": "character_sheet",
+          "sha256": "4c0b8d15064e69b0f7d96364260756fb93c645a6510c789e53e1193fe8829998",
+          "bytes": 25936551,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "young_klaus",
+          "kind": "image",
+          "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+          "role": "character_sheet",
+          "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e",
+          "bytes": 26598184,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "hamburg_merchant",
+          "kind": "image",
+          "asset_id": "5faddca1-7eaf-4be7-8a1d-3d58c53e48be",
+          "role": "character_sheet",
+          "sha256": "ee7fbdbbc258d7339670691bc8f614e79aa798f9768c22373a096a9a8cfa5b8a",
+          "bytes": 27301470,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "serving_woman",
+          "kind": "image",
+          "asset_id": "ff28dcf3-217f-4f07-90d0-1a4b59a7e242",
+          "role": "character_sheet",
+          "sha256": "259c18ae1254c7e1e57cfb511bb275f7e384fd9f4d8c17f5c4396709429dc55c",
+          "bytes": 21190835,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c06",
+          "kind": "image",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "role": "scene_or_prop_reference",
+          "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+          "bytes": 24743433,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "tavern_work_props",
+          "kind": "image",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "role": "scene_or_prop_reference",
+          "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+          "bytes": 26062546,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s101-d04-mix-r2",
+          "kind": "audio",
+          "asset_id": "ea12ddca-ff1d-49da-aa39-339a47b96106",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "2baccd3cf811f8eefebd20ff6b315e060d158de7d158732a06c43780a842b80f",
+          "bytes": 193580
+        }
+      ],
+      "source_script_line_span": [
+        9,
+        113
+      ],
+      "creative_rationale": "Makes the audience see what turns Klaus's attention before his answer, while keeping the third merchant's question and Hamburg merchant's punchline addressable in the same angle.",
+      "review_risk": "The apron and loaf action must fit inside the established glance and avoid covering the start of Klaus's answer. Review the shot's pan and reaction against D03 and D05.",
+      "prompt_sha256": "73b59bc2ee27ae9eb7dcfe80dd6e040ad7fcc84b524bde849e3fd9327cf4f9e0",
+      "camera_sha256": "f7d0f6d140ff6d84fc05bb8fcdd209200a4e3c8344ac8ed803f04dd2413e9eea",
+      "previous_prompt_sha256": "73b59bc2ee27ae9eb7dcfe80dd6e040ad7fcc84b524bde849e3fd9327cf4f9e0",
+      "previous_camera_sha256": "c3c8f465985fe7ef1699a5603d7326b15b57f3551e275a0adf5aad8fb4367b68",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 384000,
+        "retained_guide_sample_span": [
+          0,
+          384000
+        ],
+        "program_span": [
+          1584000,
+          1968000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "101-10",
+            "program_half_open_samples": [
+              1592640,
+              1680960
+            ],
+            "guide_half_open_samples": [
+              8640,
+              96960
+            ],
+            "speaker": "third_merchant",
+            "line": "What would you do with a crown?"
+          },
+          {
+            "turn_id": "101-11",
+            "program_half_open_samples": [
+              1680960,
+              1750080
+            ],
+            "guide_half_open_samples": [
+              96960,
+              166080
+            ],
+            "speaker": "young_klaus",
+            "line": "Make her my queen."
+          },
+          {
+            "turn_id": "101-12",
+            "program_half_open_samples": [
+              1750080,
+              1907520
+            ],
+            "guide_half_open_samples": [
+              166080,
+              323520
+            ],
+            "speaker": "hamburg_merchant",
+            "line": "Hear that? He'd have her collecting his money by morning."
+          }
+        ]
+      },
+      "guide_file_name": "E01-S101-D04-mix-r2.mp3",
+      "guide_sha256": "2baccd3cf811f8eefebd20ff6b315e060d158de7d158732a06c43780a842b80f",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            1584000,
+            1968000
+          ],
+          "program_seconds": [
+            33.0,
+            41.0
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S101-D05",
+      "scene": "101",
+      "prompt": "Hamburg tavern, night, 1376. @serving_woman sets the basket between the men. @serving_woman says on camera, \"She'd collect yours first.\" The @hamburg_merchant puts a coin in her open palm. @second_merchant says on camera, \"Here. Before someone else claims her.\" He hooks the stool toward Klaus with his boot as he speaks. @young_klaus perches on the stool with the tray still in his lap. @hamburg_merchant says on camera, \"Put that down. You look as though you're waiting for permission.\" After the merchant finishes, Klaus lowers the tray beneath his feet. Dialogue and scene sound from @aud-e01-s101-d05-mix-r2.",
+      "camera": "At seated shoulder height from the service aisle, hold a three-quarter angle down the table with the basket at one end and Klaus's feet at the near margin. Follow the tray down with a short tilt after the merchant finishes.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "serving_woman",
+        "second_merchant",
+        "hamburg_merchant",
+        "young_klaus"
+      ],
+      "ordered_references": [
+        {
+          "alias": "serving_woman",
+          "kind": "image",
+          "asset_id": "ff28dcf3-217f-4f07-90d0-1a4b59a7e242",
+          "role": "character_sheet",
+          "sha256": "259c18ae1254c7e1e57cfb511bb275f7e384fd9f4d8c17f5c4396709429dc55c",
+          "bytes": 21190835,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "second_merchant",
+          "kind": "image",
+          "asset_id": "071b8475-1f14-4d17-9bcb-61632745bc7a",
+          "role": "character_sheet",
+          "sha256": "aa3ef618b1b1ef77bd796f83e82a6f7ced3e37e28cfd7f8fb3ef761424b5503c",
+          "bytes": 24335597,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "hamburg_merchant",
+          "kind": "image",
+          "asset_id": "5faddca1-7eaf-4be7-8a1d-3d58c53e48be",
+          "role": "character_sheet",
+          "sha256": "ee7fbdbbc258d7339670691bc8f614e79aa798f9768c22373a096a9a8cfa5b8a",
+          "bytes": 27301470,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "young_klaus",
+          "kind": "image",
+          "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+          "role": "character_sheet",
+          "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e",
+          "bytes": 26598184,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c06",
+          "kind": "image",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "role": "scene_or_prop_reference",
+          "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+          "bytes": 24743433,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "tavern_work_props",
+          "kind": "image",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "role": "scene_or_prop_reference",
+          "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+          "bytes": 26062546,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s101-d05-mix-r2",
+          "kind": "audio",
+          "asset_id": "91d5fa29-49aa-4603-8648-7cb352b11262",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "88d34cfe2ff092fc24748869e1200a23210b7fd7fb6fbe69f8c3c8ee5f985d7c",
+          "bytes": 241388
+        }
+      ],
+      "source_script_line_span": [
+        9,
+        113
+      ],
+      "creative_rationale": "The diagonal links the same tabletop payment to the near-floor invitation and later instruction. A lower camera reveals the tray's final landing without revisiting the payment.",
+      "review_risk": "The coin exchange has 0.5 s of editorial time and the tray has 1.14 s after the complete command. If the master obscures coin contact or the offered stool, use the existing R8 X03 and X04 overlay windows on the preserved dialogue clock.",
+      "prompt_sha256": "d4290b935447b05b8af4135b7039f444963df05f909b5ff47bdde8cf6cb6d07a",
+      "camera_sha256": "4c52775a1028b379dc567a0dc4bcdf966567d4339a6fef8a7f6bf9cc4426628e",
+      "previous_prompt_sha256": "caea2df50bc9b96d3c7068e4b8e826ee33e3411a8855d9a6bc7231aa98c9df59",
+      "previous_camera_sha256": "f184ef36b0b6096bf083aef014e41b91d031e8469fd816a0fe01e2050b70b0c8",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 480000,
+        "retained_guide_sample_span": [
+          0,
+          456000
+        ],
+        "program_span": [
+          1968000,
+          2448000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "101-13",
+            "program_half_open_samples": [
+              1976640,
+              2076480
+            ],
+            "guide_half_open_samples": [
+              8640,
+              108480
+            ],
+            "speaker": "serving_woman",
+            "line": "She'd collect yours first."
+          },
+          {
+            "turn_id": "101-14",
+            "program_half_open_samples": [
+              2100480,
+              2211840
+            ],
+            "guide_half_open_samples": [
+              132480,
+              243840
+            ],
+            "speaker": "second_merchant",
+            "line": "Here. Before someone else claims her."
+          },
+          {
+            "turn_id": "101-15",
+            "program_half_open_samples": [
+              2211840,
+              2369280
+            ],
+            "guide_half_open_samples": [
+              243840,
+              401280
+            ],
+            "speaker": "hamburg_merchant",
+            "line": "Put that down. You look as though you're waiting for permission."
+          }
+        ]
+      },
+      "guide_file_name": "E01-S101-D05-mix-r2.mp3",
+      "guide_sha256": "88d34cfe2ff092fc24748869e1200a23210b7fd7fb6fbe69f8c3c8ee5f985d7c",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            1968000,
+            2424000
+          ],
+          "program_seconds": [
+            41.0,
+            50.5
+          ],
+          "placement_rationale": "Keep the live D03 exchange in its existing coverage window. Coin payment and stool/sit are separate short overlays in script order; the tray stays on Klaus\u2019s lap until 101-15 finishes, then lowers in the existing 1.14-second tail.",
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S101-X02",
+      "scene": "101",
+      "prompt": "Hamburg tavern, night, 1376. Beer creeps over the mug rim; @young_klaus catches the spill with a folded cloth before it reaches the merchant\u2019s sleeve. Scene sound from @aud-e01-s101-x02-mix-r2.",
+      "camera": "Close oblique from young Klaus's working side, just above his wrist. Hold the approach of the cloth, the table edge, and the anonymous sleeve cuff in one fixed plane.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 5,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "young_klaus"
+      ],
+      "ordered_references": [
+        {
+          "alias": "young_klaus",
+          "kind": "image",
+          "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+          "role": "character_sheet",
+          "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e",
+          "bytes": 26598184,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c06",
+          "kind": "image",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "role": "scene_or_prop_reference",
+          "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+          "bytes": 24743433,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "tavern_work_props",
+          "kind": "image",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "role": "scene_or_prop_reference",
+          "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+          "bytes": 26062546,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s101-x02-mix-r2",
+          "kind": "audio",
+          "asset_id": "aecdf721-9cba-4ea3-ab86-dea9c6f79253",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "39ea2ad88f87855dc74ddc3c109feee1a41a6d83153801a601c50efff9961fd3",
+          "bytes": 121580
+        }
+      ],
+      "source_script_line_span": [
+        9,
+        113
+      ],
+      "creative_rationale": "Puts Klaus's work in the foreground and makes the catch legible before the first merchant speaks. The viewpoint is lower and more oblique than the tabletop follow.",
+      "review_risk": "The liquid, cloth and cuff must meet in screen order, with the cuff staying dry. Keep the sleeve owner cropped to the cuff.",
+      "prompt_sha256": "47c16a4eeda9abd6b45b232a511b0cf0ab1b826dedfc7fa7c15fce3b52f5322b",
+      "camera_sha256": "8d859f76c08bb48a25802894c46a567e8ca06c8f6c6324c3794dbf1f444f067c",
+      "previous_prompt_sha256": "47c16a4eeda9abd6b45b232a511b0cf0ab1b826dedfc7fa7c15fce3b52f5322b",
+      "previous_camera_sha256": "36355b51c29b4b7fdf58d9c013a06dc650c401484e9d12841a68e87408d4f9a9",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 240000,
+        "retained_guide_sample_span": [
+          0,
+          240000
+        ],
+        "program_span": [
+          288000,
+          528000
+        ],
+        "spoken_turns": []
+      },
+      "guide_file_name": "E01-S101-X02-mix-r2.mp3",
+      "guide_sha256": "39ea2ad88f87855dc74ddc3c109feee1a41a6d83153801a601c50efff9961fd3",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            288000,
+            528000
+          ],
+          "program_seconds": [
+            6.0,
+            11.0
+          ],
+          "placement_rationale": "Source scene opening action precedes its first spoken turn.",
+          "event_type": "silent_action_or_insert"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S101-X03",
+      "scene": "101",
+      "prompt": "Hamburg tavern, night, 1376. @serving_woman holds out her open palm beside the bread basket. @hamburg_merchant drops a coin into it while @young_klaus watches and the table laughs. Scene sound from @aud-e01-s101-x03-mix-r2.",
+      "camera": "Tight over the serving woman's near shoulder on the service-aisle side. Her palm and the descending coin are sharp beside the basket. Klaus's reaction sits beyond them in profile.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 6,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "young_klaus",
+        "serving_woman",
+        "hamburg_merchant"
+      ],
+      "ordered_references": [
+        {
+          "alias": "young_klaus",
+          "kind": "image",
+          "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+          "role": "character_sheet",
+          "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e",
+          "bytes": 26598184,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "serving_woman",
+          "kind": "image",
+          "asset_id": "ff28dcf3-217f-4f07-90d0-1a4b59a7e242",
+          "role": "character_sheet",
+          "sha256": "259c18ae1254c7e1e57cfb511bb275f7e384fd9f4d8c17f5c4396709429dc55c",
+          "bytes": 21190835,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "hamburg_merchant",
+          "kind": "image",
+          "asset_id": "5faddca1-7eaf-4be7-8a1d-3d58c53e48be",
+          "role": "character_sheet",
+          "sha256": "ee7fbdbbc258d7339670691bc8f614e79aa798f9768c22373a096a9a8cfa5b8a",
+          "bytes": 27301470,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c06",
+          "kind": "image",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "role": "scene_or_prop_reference",
+          "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+          "bytes": 24743433,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "tavern_work_props",
+          "kind": "image",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "role": "scene_or_prop_reference",
+          "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+          "bytes": 26062546,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s101-x03-mix-r2",
+          "kind": "audio",
+          "asset_id": "8f147121-6669-44f2-b15c-b2a553654286",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "14305c3880a8b49bb316548a06e0be7c251fed555cdee264c0f45d2e5819fdeb",
+          "bytes": 145196
+        }
+      ],
+      "source_script_line_span": [
+        9,
+        113
+      ],
+      "creative_rationale": "Moves the angle to the recipient's side and keeps the exchange readable in twelve retained frames, with Klaus seeing who has leverage.",
+      "review_risk": "At 24 fps the R8 overlay has only twelve frames. Start with the palm ready and cut on the coin landing. Keep the table's eyelines usable against D05.",
+      "prompt_sha256": "762ec31494ac72d946881c69344628000b4cc536133e4c61e891a42a65fc487c",
+      "camera_sha256": "f2ceb7572aa0e6a142fb9b0f89317098488e6faa5dfdb788011ee11e821053ee",
+      "previous_prompt_sha256": "762ec31494ac72d946881c69344628000b4cc536133e4c61e891a42a65fc487c",
+      "previous_camera_sha256": "93d703c8b93e777d2ea1acfd6881d05c75312a1b82c80fcc7f0c2784ce07a22b",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 288000,
+        "retained_guide_sample_span": [
+          132000,
+          156000
+        ],
+        "program_span": [
+          1944480,
+          2232480
+        ],
+        "spoken_turns": []
+      },
+      "guide_file_name": "E01-S101-X03-mix-r2.mp3",
+      "guide_sha256": "14305c3880a8b49bb316548a06e0be7c251fed555cdee264c0f45d2e5819fdeb",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            2076480,
+            2100480
+          ],
+          "program_seconds": [
+            43.26,
+            43.76
+          ],
+          "placement_rationale": "After 101-13 and before 101-14: show the merchant paying for the bread into the serving woman\u2019s open palm.",
+          "event_type": "silent_overlay"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S101-X04",
+      "scene": "101",
+      "prompt": "Hamburg tavern, night, 1376. @second_merchant hooks the stool out from under the table with his boot. @young_klaus settles on its edge with the tray still balanced on his lap. Scene sound from @aud-e01-s101-x04-mix-r2.",
+      "camera": "Ankle-height reverse from the bench end of the same service aisle. The boot and near stool leg open the frame, then a small tilt follows the seat to the tray in Klaus's lap.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 5,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "young_klaus",
+        "second_merchant"
+      ],
+      "ordered_references": [
+        {
+          "alias": "young_klaus",
+          "kind": "image",
+          "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+          "role": "character_sheet",
+          "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e",
+          "bytes": 26598184,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "second_merchant",
+          "kind": "image",
+          "asset_id": "071b8475-1f14-4d17-9bcb-61632745bc7a",
+          "role": "character_sheet",
+          "sha256": "aa3ef618b1b1ef77bd796f83e82a6f7ced3e37e28cfd7f8fb3ef761424b5503c",
+          "bytes": 24335597,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c06",
+          "kind": "image",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "role": "scene_or_prop_reference",
+          "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+          "bytes": 24743433,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "tavern_work_props",
+          "kind": "image",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "role": "scene_or_prop_reference",
+          "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+          "bytes": 26062546,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s101-x04-mix-r2",
+          "kind": "audio",
+          "asset_id": "88790e6d-9deb-4e8f-a6b2-3207f4add6be",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "add596cc0abd7761f06b4538ebcbd8994d0749ac8f17f491c322861c8fceeb8b",
+          "bytes": 121580
+        }
+      ],
+      "source_script_line_span": [
+        9,
+        113
+      ],
+      "creative_rationale": "Answers the coin insert with a different level and shows who moves the stool, whose place it becomes, and what Klaus is still holding.",
+      "review_risk": "The boot must move the stool toward Klaus and the tray must stay in his lap. Cut on the stool offer from 101-14 and avoid repeating the sit when returning to D05.",
+      "prompt_sha256": "f58dc3b26fdfd6eef08096a6d887a2f5aa35b44f116c6ca60f3181c42e1aa430",
+      "camera_sha256": "4e72d2615a6db97251087658324ea14c28055f54cac3486b1f5ace76694bd54e",
+      "previous_prompt_sha256": "f58dc3b26fdfd6eef08096a6d887a2f5aa35b44f116c6ca60f3181c42e1aa430",
+      "previous_camera_sha256": "2d86a016838713d928ba1490d741efb603b2b5da6e7cfe861c146e014c65b49a",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 240000,
+        "retained_guide_sample_span": [
+          64000,
+          175360
+        ],
+        "program_span": [
+          2036480,
+          2276480
+        ],
+        "spoken_turns": []
+      },
+      "guide_file_name": "E01-S101-X04-mix-r2.mp3",
+      "guide_sha256": "add596cc0abd7761f06b4538ebcbd8994d0749ac8f17f491c322861c8fceeb8b",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            2100480,
+            2211840
+          ],
+          "program_seconds": [
+            43.76,
+            46.08
+          ],
+          "placement_rationale": "During 101-14 and before 101-15: pull out the stool and let Klaus sit with the tray still balanced on his lap.",
+          "event_type": "silent_overlay"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S110-D01",
+      "scene": "110",
+      "prompt": "Wismar beer store, afternoon, 1386. The @beer_merchant looks past @klaus toward the yard expecting the buyer; @klaus asks for the due amount instead. @beer_merchant says on camera, \"Where is she?\" @klaus says on camera, \"Still working. What do you owe him today?\" @beer_merchant says on camera, \"You have my price.\" Chalk scratches, tools shift and the quay water remains distant through the store door. Dialogue and scene sound from @aud-e01-s110-d01-mix-r2.",
+      "camera": "From the open aisle beside the board, look past Klaus in three-quarter profile toward the seller. The bright door stays visible beyond Klaus, with the board edge low in frame.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 6,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "beer_merchant",
+        "klaus"
+      ],
+      "ordered_references": [
+        {
+          "alias": "beer_merchant",
+          "kind": "image",
+          "asset_id": "0b99869c-a2ab-48b1-85fe-615f40f76f95",
+          "role": "character_sheet",
+          "sha256": "61cb22a0cb985285d1304c5b29dec514399b574143f6e8919f1d49df66d6d7a0",
+          "bytes": 26008829,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "asset_id": "772cefe4-42e4-4040-9ff9-311e0fd437b2",
+          "role": "character_sheet",
+          "sha256": "0857d24c3e5d9213c2e5bc4ac0d3d5ff20838bd10e07e1a0e6740ed968c195a9",
+          "bytes": 25873783,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c07",
+          "kind": "image",
+          "asset_id": "1de6efaa-c2e4-41fa-a8c1-85159fc07b7b",
+          "role": "scene_or_prop_reference",
+          "sha256": "8cdcdad130320cd0717b9236970834b71605d11e3470e63015449c67fb66e2d6",
+          "bytes": 25481959,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c14",
+          "kind": "image",
+          "asset_id": "62b5d136-3011-4c63-bf89-51921d9d5102",
+          "role": "scene_or_prop_reference",
+          "sha256": "abdb63acb82065de0a0b1fa34af7f4634d6af9d821b04fc66c08157dbeb5fdda",
+          "bytes": 25533353,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c16",
+          "kind": "image",
+          "asset_id": "fe9bf5b0-e1ed-4706-9b33-3cf2ed07213f",
+          "role": "scene_or_prop_reference",
+          "sha256": "8eb213495ac5fe039889c91457dc6f0ce25382525544f99214a1228d0b500b89",
+          "bytes": 27625771,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s110-d01-mix-r2",
+          "kind": "audio",
+          "asset_id": "d5a8ce86-113f-440b-96ad-b02894e68647",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "915578638e5aa43fb4b7572a59552cb4f453b282fff8fed87b237ac14e1d227d",
+          "bytes": 145196
+        }
+      ],
+      "source_script_line_span": [
+        576,
+        647
+      ],
+      "creative_rationale": "Makes the seller's glance past Klaus an unmistakable search for a buyer. Near-side profile gives Klaus a readable reply while holding the seller's doorway sightline.",
+      "review_risk": "Match Klaus's left/right position across D02. Leave the cooper and his tally outside the composition until his own entrance into the exchange.",
+      "prompt_sha256": "7e1e95742ecbd06499e78bd74d4cfa6a7587c038094c5c44667939a74a32da7c",
+      "camera_sha256": "3fa3fcc4f30a72b5fc22d020a458c3c09fa5bde87ba26438bb401965fb8c19ef",
+      "previous_prompt_sha256": "7e1e95742ecbd06499e78bd74d4cfa6a7587c038094c5c44667939a74a32da7c",
+      "previous_camera_sha256": "c249477998f20c2b9576668dcbbc540f853867165e697f3bef363ad45dd05856",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 288000,
+        "retained_guide_sample_span": [
+          0,
+          288000
+        ],
+        "program_span": [
+          16776000,
+          17064000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "110-01",
+            "program_half_open_samples": [
+              16784640,
+              16819200
+            ],
+            "guide_half_open_samples": [
+              8640,
+              43200
+            ],
+            "speaker": "beer_merchant",
+            "line": "Where is she?"
+          },
+          {
+            "turn_id": "110-02",
+            "program_half_open_samples": [
+              16819200,
+              16961280
+            ],
+            "guide_half_open_samples": [
+              43200,
+              185280
+            ],
+            "speaker": "klaus",
+            "line": "Still working. What do you owe him today?"
+          },
+          {
+            "turn_id": "110-03",
+            "program_half_open_samples": [
+              16961280,
+              17034240
+            ],
+            "guide_half_open_samples": [
+              185280,
+              258240
+            ],
+            "speaker": "beer_merchant",
+            "line": "You have my price."
+          }
+        ]
+      },
+      "guide_file_name": "E01-S110-D01-mix-r2.mp3",
+      "guide_sha256": "915578638e5aa43fb4b7572a59552cb4f453b282fff8fed87b237ac14e1d227d",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            16776000,
+            17064000
+          ],
+          "program_seconds": [
+            349.5,
+            355.5
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S110-D02",
+      "scene": "110",
+      "prompt": "Wismar beer store, afternoon, 1386. @cooper says on camera, \"He hasn't asked your price.\" @cooper sets his tally on the board between @klaus and @beer_merchant. @cooper says on camera, \"This much is due. The rest is next week.\" The merchant gives him a look. @cooper says on camera, \"You want me to lie to the man who's paying?\" Klaus leaves the assumption unanswered. Dialogue and scene sound from @aud-e01-s110-d02-mix-r2.",
+      "camera": "From the other end of the same aisle, a shoulder-height near-over on the cooper. Keep Klaus and the beer merchant in profile and leave room below the cooper's hand for the tally to come down on the board.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 10,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "cooper",
+        "klaus",
+        "beer_merchant"
+      ],
+      "ordered_references": [
+        {
+          "alias": "cooper",
+          "kind": "image",
+          "asset_id": "f6a5c929-0119-4215-b5ba-b02dbd0a6211",
+          "role": "character_sheet",
+          "sha256": "3c29691a5b6696fe3c66f71b0382057665729d2d51ac268d230296006cef45d8",
+          "bytes": 27877165,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "asset_id": "772cefe4-42e4-4040-9ff9-311e0fd437b2",
+          "role": "character_sheet",
+          "sha256": "0857d24c3e5d9213c2e5bc4ac0d3d5ff20838bd10e07e1a0e6740ed968c195a9",
+          "bytes": 25873783,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "beer_merchant",
+          "kind": "image",
+          "asset_id": "0b99869c-a2ab-48b1-85fe-615f40f76f95",
+          "role": "character_sheet",
+          "sha256": "61cb22a0cb985285d1304c5b29dec514399b574143f6e8919f1d49df66d6d7a0",
+          "bytes": 26008829,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c07",
+          "kind": "image",
+          "asset_id": "1de6efaa-c2e4-41fa-a8c1-85159fc07b7b",
+          "role": "scene_or_prop_reference",
+          "sha256": "8cdcdad130320cd0717b9236970834b71605d11e3470e63015449c67fb66e2d6",
+          "bytes": 25481959,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c14",
+          "kind": "image",
+          "asset_id": "62b5d136-3011-4c63-bf89-51921d9d5102",
+          "role": "scene_or_prop_reference",
+          "sha256": "abdb63acb82065de0a0b1fa34af7f4634d6af9d821b04fc66c08157dbeb5fdda",
+          "bytes": 25533353,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c16",
+          "kind": "image",
+          "asset_id": "fe9bf5b0-e1ed-4706-9b33-3cf2ed07213f",
+          "role": "scene_or_prop_reference",
+          "sha256": "8eb213495ac5fe039889c91457dc6f0ce25382525544f99214a1228d0b500b89",
+          "bytes": 27625771,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s110-d02-mix-r2",
+          "kind": "audio",
+          "asset_id": "9099f183-05e2-4469-95eb-84fdecb94d04",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "3916837e8c910fb37835162c8e1088b540cbda680b84121e49d68238c28fb4c6",
+          "bytes": 241388
+        }
+      ],
+      "source_script_line_span": [
+        576,
+        647
+      ],
+      "creative_rationale": "Delays the tally reveal until its owner challenges the seller. The angle makes the cooper's gaze and Klaus's silent decision equally readable.",
+      "review_risk": "Keep the tally distinct from the chalk slate. The cooper sets the tally down after his first reply. Klaus leaves the implied promise unanswered.",
+      "prompt_sha256": "889f8ae2dbc537dd52b06a551fdac255d927b4021365df7131b07f86a3a85058",
+      "camera_sha256": "968b0b214e7c2afff7ff3bef95fd53706dc48625c0feeac70af426ddc9753632",
+      "previous_prompt_sha256": "889f8ae2dbc537dd52b06a551fdac255d927b4021365df7131b07f86a3a85058",
+      "previous_camera_sha256": "39f72bf7cc85fdffe45d93bc01b2460b10cd6305c6051c84175648cf13413a4c",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 480000,
+        "retained_guide_sample_span": [
+          0,
+          480000
+        ],
+        "program_span": [
+          17064000,
+          17544000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "110-04",
+            "program_half_open_samples": [
+              17072640,
+              17176320
+            ],
+            "guide_half_open_samples": [
+              8640,
+              112320
+            ],
+            "speaker": "cooper",
+            "line": "He hasn't asked your price."
+          },
+          {
+            "turn_id": "110-05",
+            "program_half_open_samples": [
+              17176320,
+              17347200
+            ],
+            "guide_half_open_samples": [
+              112320,
+              283200
+            ],
+            "speaker": "cooper",
+            "line": "This much is due. The rest is next week."
+          },
+          {
+            "turn_id": "110-06",
+            "program_half_open_samples": [
+              17347200,
+              17475840
+            ],
+            "guide_half_open_samples": [
+              283200,
+              411840
+            ],
+            "speaker": "cooper",
+            "line": "You want me to lie to the man who's paying?"
+          }
+        ]
+      },
+      "guide_file_name": "E01-S110-D02-mix-r2.mp3",
+      "guide_sha256": "3916837e8c910fb37835162c8e1088b540cbda680b84121e49d68238c28fb4c6",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            17064000,
+            17544000
+          ],
+          "program_seconds": [
+            355.5,
+            365.5
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S116-D02",
+      "scene": "116",
+      "prompt": "Coasting boat alongside, late afternoon, 1386. @hinrik holds his shoulder against the cask while @klaus braces the rope. @hinrik says on camera, \"We need another pair.\" Klaus signals to a loader finishing at the next cart. @klaus says on camera, \"Bring him. I'll pay him.\" @hinrik says on camera, \"Your end. Down a little.\" Klaus yields his end a little. Dialogue and scene sound from @aud-e01-s116-d02-mix-r2.",
+      "camera": "From the lower quay end of the established gangway side, a waist-height diagonal uphill. Klaus's hands and the loaded rope lead to Hinrik's shoulder on the cask. The next cart is visible beyond Klaus down the quay.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 6,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "hinrik",
+        "klaus"
+      ],
+      "ordered_references": [
+        {
+          "alias": "hinrik",
+          "kind": "image",
+          "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+          "role": "character_sheet",
+          "sha256": "7b7c9411dcd6454595a23f401838afbeecd0d8d1ef3de7ab419c28e60823da99",
+          "bytes": 17383773,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "asset_id": "772cefe4-42e4-4040-9ff9-311e0fd437b2",
+          "role": "character_sheet",
+          "sha256": "0857d24c3e5d9213c2e5bc4ac0d3d5ff20838bd10e07e1a0e6740ed968c195a9",
+          "bytes": 25873783,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c11",
+          "kind": "image",
+          "asset_id": "7bde455b-4e16-4571-9c37-538210bc520c",
+          "role": "scene_or_prop_reference",
+          "sha256": "0312369bfaf44ae9c6de5641a48e8a31970d45ec0edbb088f33aceb0bfd30d13",
+          "bytes": 25041294,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c14",
+          "kind": "image",
+          "asset_id": "62b5d136-3011-4c63-bf89-51921d9d5102",
+          "role": "scene_or_prop_reference",
+          "sha256": "abdb63acb82065de0a0b1fa34af7f4634d6af9d821b04fc66c08157dbeb5fdda",
+          "bytes": 25533353,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c16",
+          "kind": "image",
+          "asset_id": "fe9bf5b0-e1ed-4706-9b33-3cf2ed07213f",
+          "role": "scene_or_prop_reference",
+          "sha256": "8eb213495ac5fe039889c91457dc6f0ce25382525544f99214a1228d0b500b89",
+          "bytes": 27625771,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s116-d02-mix-r2",
+          "kind": "audio",
+          "asset_id": "3c7d9034-b7b9-4720-aad1-630ee946602e",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "2ca490b649e58c0cccd62d5a7ee3398044c2c7cdd67a706fdae5832192fd6384",
+          "bytes": 145196
+        }
+      ],
+      "source_script_line_span": [
+        894,
+        941
+      ],
+      "creative_rationale": "Shows the slope, point of contact and two different jobs in one frame. Gives Klaus a clear eyeline to the extra hand while Hinrik controls the cask.",
+      "review_risk": "Match the up-slope direction and the jam from D01. Klaus's look to the loader must preserve his rope grip. End on the controlled give, leaving the back-off and the second board for the following coverage.",
+      "prompt_sha256": "df2530209e3341afb06c0c7c073d761c10655809225d6f10fc65567f51a74cde",
+      "camera_sha256": "8fdbb94981159e0df1bdf771190e822b2ea63db9955014030ad14627d47d606d",
+      "previous_prompt_sha256": "df2530209e3341afb06c0c7c073d761c10655809225d6f10fc65567f51a74cde",
+      "previous_camera_sha256": "e10cb6b60c58d434ca60c3fc0f360c5c277857bdec3c2841e90e0ae3f0ab3f08",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 288000,
+        "retained_guide_sample_span": [
+          0,
+          288000
+        ],
+        "program_span": [
+          27288000,
+          27576000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "116-04",
+            "program_half_open_samples": [
+              27296640,
+              27354240
+            ],
+            "guide_half_open_samples": [
+              8640,
+              66240
+            ],
+            "speaker": "hinrik",
+            "line": "We need another pair."
+          },
+          {
+            "turn_id": "116-05",
+            "program_half_open_samples": [
+              27354240,
+              27438720
+            ],
+            "guide_half_open_samples": [
+              66240,
+              150720
+            ],
+            "speaker": "klaus",
+            "line": "Bring him. I'll pay him."
+          },
+          {
+            "turn_id": "116-06",
+            "program_half_open_samples": [
+              27438720,
+              27530880
+            ],
+            "guide_half_open_samples": [
+              150720,
+              242880
+            ],
+            "speaker": "hinrik",
+            "line": "Your end. Down a little."
+          }
+        ]
+      },
+      "guide_file_name": "E01-S116-D02-mix-r2.mp3",
+      "guide_sha256": "2ca490b649e58c0cccd62d5a7ee3398044c2c7cdd67a706fdae5832192fd6384",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            27288000,
+            27576000
+          ],
+          "program_seconds": [
+            568.5,
+            574.5
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S105-D02",
+      "scene": "105",
+      "prompt": "Wismar quay, some days later, 1386. The @beer_merchant stops at the doorway and presses the letter reader on whether the ships have stopped. @other_merchant says on camera, \"What about the money coming from Sweden?\" @quay_merchant says on camera, \"There are men asking that before you.\" @beer_merchant says on camera, \"Does it say the ships have stopped?\" Harbor water under the planks, cart wheels and a bale settling. Dialogue and scene sound from @aud-e01-s105-d02-mix-r2.",
+      "camera": "From the quay side, a three-quarter angle along the warehouse wall toward the threshold. Keep the two letter readers in close profile, then shift focus to the beer merchant as he speaks. Klaus waits down the wall.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 8,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "other_merchant",
+        "quay_merchant",
+        "beer_merchant",
+        "klaus"
+      ],
+      "ordered_references": [
+        {
+          "alias": "other_merchant",
+          "kind": "image",
+          "asset_id": "9b213a33-6595-4410-b49c-c4e2afebac27",
+          "role": "character_sheet",
+          "sha256": "3e7a0f0e2ba78067137a5ae5ca813a56540bb3fc219505e3c219c5a62f14f1f6",
+          "bytes": 29306659,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "quay_merchant",
+          "kind": "image",
+          "asset_id": "8df4bff4-aa29-40ce-95ca-c250dc9338f1",
+          "role": "character_sheet",
+          "sha256": "096b304b81cff780244588ef30c167e92c014681095a81931c421a7fbd93c7d5",
+          "bytes": 24127219,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "beer_merchant",
+          "kind": "image",
+          "asset_id": "0b99869c-a2ab-48b1-85fe-615f40f76f95",
+          "role": "character_sheet",
+          "sha256": "61cb22a0cb985285d1304c5b29dec514399b574143f6e8919f1d49df66d6d7a0",
+          "bytes": 26008829,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "asset_id": "772cefe4-42e4-4040-9ff9-311e0fd437b2",
+          "role": "character_sheet",
+          "sha256": "0857d24c3e5d9213c2e5bc4ac0d3d5ff20838bd10e07e1a0e6740ed968c195a9",
+          "bytes": 25873783,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c08",
+          "kind": "image",
+          "asset_id": "fe2c3474-6d2c-410f-a221-35509e999387",
+          "role": "scene_or_prop_reference",
+          "sha256": "ec1d46e7d6fc833ed404c6745bf2acd522e124b2ae4b660553fd6493ec0ec3f7",
+          "bytes": 28169445,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "wismar_trading_letter",
+          "kind": "image",
+          "asset_id": "3d022a71-af0f-4e96-a245-a3a08f53b882",
+          "role": "scene_or_prop_reference",
+          "sha256": "e86a99bddbe25c84f898a8ef646753a5bc5870ddeac9213a78605c946ca61a0a",
+          "bytes": 23310471,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s105-d02-mix-r2",
+          "kind": "audio",
+          "asset_id": "9ad93f3a-cd48-4396-8bf1-dd09b7461fd3",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "1cff95b28da313648122704d1ff72c312cde4cd7acf5d4e9e71f0418c0141dd4",
+          "bytes": 193580
+        }
+      ],
+      "source_script_line_span": [
+        283,
+        320
+      ],
+      "creative_rationale": "Uses the warehouse doorway as a distinct plane for the merchant's interruption. The folded letter remains with the reader while the question moves from credit to ships.",
+      "review_risk": "Keep the beer merchant at the threshold and leave his question unanswered in this clip. A passing cart must leave all three speaking faces readable and must not reverse the quay traffic established in D01.",
+      "prompt_sha256": "a9cac2111fd6ff24a6a7114469e88fb8a3ccc54923a489782a523fa36cfb8aa4",
+      "camera_sha256": "74fd481924943a3415e251b56cfc3804a18d9a7118354baf6f0db96be2fff75a",
+      "previous_prompt_sha256": "a9cac2111fd6ff24a6a7114469e88fb8a3ccc54923a489782a523fa36cfb8aa4",
+      "previous_camera_sha256": "a8ae2f996a6f2e322ddbbf80e4fc8b9e637e3d9ffdf066b3ddc75390dc91e91d",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 384000,
+        "retained_guide_sample_span": [
+          0,
+          384000
+        ],
+        "program_span": [
+          8280000,
+          8664000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "105-04",
+            "program_half_open_samples": [
+              8288640,
+              8400000
+            ],
+            "guide_half_open_samples": [
+              8640,
+              120000
+            ],
+            "speaker": "other_merchant",
+            "line": "What about the money coming from Sweden?"
+          },
+          {
+            "turn_id": "105-05",
+            "program_half_open_samples": [
+              8400000,
+              8507520
+            ],
+            "guide_half_open_samples": [
+              120000,
+              227520
+            ],
+            "speaker": "quay_merchant",
+            "line": "There are men asking that before you."
+          },
+          {
+            "turn_id": "105-06",
+            "program_half_open_samples": [
+              8507520,
+              8595840
+            ],
+            "guide_half_open_samples": [
+              227520,
+              315840
+            ],
+            "speaker": "beer_merchant",
+            "line": "Does it say the ships have stopped?"
+          }
+        ]
+      },
+      "guide_file_name": "E01-S105-D02-mix-r2.mp3",
+      "guide_sha256": "1cff95b28da313648122704d1ff72c312cde4cd7acf5d4e9e71f0418c0141dd4",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            8280000,
+            8664000
+          ],
+          "program_seconds": [
+            172.5,
+            180.5
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S109-D01",
+      "scene": "109",
+      "prompt": "Anna\u2019s yard, later, 1386. @klaus sets the seller\u2019s terms beside @anna\u2019s upside-down cup; she checks the cask count. @klaus says on camera, \"He'll take that for the marked lot. Cash today.\" @anna says on camera, \"He told you to ask for more.\" @klaus says on camera, \"He told me what he'd take.\" Cup and slate on wood; sheltered harbor water stays low under the conversation. Dialogue and scene sound from @aud-e01-s109-d01-mix-r2.",
+      "camera": "From Anna's end of the harbour side, a chest-height near-over on Klaus. Anna's three-quarter profile stays at frame right. The inverted cup and slate share the lower center, with the closed cask beside Klaus at left.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 8,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "klaus",
+        "anna"
+      ],
+      "ordered_references": [
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "asset_id": "772cefe4-42e4-4040-9ff9-311e0fd437b2",
+          "role": "character_sheet",
+          "sha256": "0857d24c3e5d9213c2e5bc4ac0d3d5ff20838bd10e07e1a0e6740ed968c195a9",
+          "bytes": 25873783,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "anna",
+          "kind": "image",
+          "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+          "role": "character_sheet",
+          "sha256": "22fb776b29fe082f225b598ffe20f210419a31e911831b657a03be86c722d373",
+          "bytes": 17124244,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c09",
+          "kind": "image",
+          "asset_id": "d216b8be-38ee-43e0-a0d2-486ed80c9070",
+          "role": "scene_or_prop_reference",
+          "sha256": "5314ffcbd1fcbac96cc6534699dd60a33bf7ee247d01e04a6471d79f64125ec5",
+          "bytes": 26323302,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c14",
+          "kind": "image",
+          "asset_id": "62b5d136-3011-4c63-bf89-51921d9d5102",
+          "role": "scene_or_prop_reference",
+          "sha256": "abdb63acb82065de0a0b1fa34af7f4634d6af9d821b04fc66c08157dbeb5fdda",
+          "bytes": 25533353,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c16",
+          "kind": "image",
+          "asset_id": "fe9bf5b0-e1ed-4706-9b33-3cf2ed07213f",
+          "role": "scene_or_prop_reference",
+          "sha256": "8eb213495ac5fe039889c91457dc6f0ce25382525544f99214a1228d0b500b89",
+          "bytes": 27625771,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s109-d01-mix-r2",
+          "kind": "audio",
+          "asset_id": "ec4252d9-715e-40f8-b675-b27dcddd0fda",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "73def2a33268ade9132d2159e03dfe9ffb10ecf865cdbf018ff4ca77659e3cff",
+          "bytes": 193580
+        }
+      ],
+      "source_script_line_span": [
+        482,
+        575
+      ],
+      "creative_rationale": "Makes Klaus's delivery the initial point of view while giving Anna a usable reaction and visible mouth for her one-line counter.",
+      "review_risk": "Hold both faces through Anna's line. Keep the cup upside down and the slate between them. This is before either character slides or turns the slate.",
+      "prompt_sha256": "36c953437c3305ad50ab30fe3db8f2e39718359660757d7c161f22b33f371a38",
+      "camera_sha256": "b20b44d932c5490e8626f53444da2af646a774315db6392d3f6ae83ba3e2b84a",
+      "previous_prompt_sha256": "36c953437c3305ad50ab30fe3db8f2e39718359660757d7c161f22b33f371a38",
+      "previous_camera_sha256": "ec04af2258432e2126f209f8e245b7a119e5e0ab252fec21473f4b51c3c513b7",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 384000,
+        "retained_guide_sample_span": [
+          0,
+          384000
+        ],
+        "program_span": [
+          13560000,
+          13944000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "109-01",
+            "program_half_open_samples": [
+              13568640,
+              13714560
+            ],
+            "guide_half_open_samples": [
+              8640,
+              154560
+            ],
+            "speaker": "klaus",
+            "line": "He'll take that for the marked lot. Cash today."
+          },
+          {
+            "turn_id": "109-02",
+            "program_half_open_samples": [
+              13714560,
+              13806720
+            ],
+            "guide_half_open_samples": [
+              154560,
+              246720
+            ],
+            "speaker": "anna",
+            "line": "He told you to ask for more."
+          },
+          {
+            "turn_id": "109-03",
+            "program_half_open_samples": [
+              13806720,
+              13887360
+            ],
+            "guide_half_open_samples": [
+              246720,
+              327360
+            ],
+            "speaker": "klaus",
+            "line": "He told me what he'd take."
+          }
+        ]
+      },
+      "guide_file_name": "E01-S109-D01-mix-r2.mp3",
+      "guide_sha256": "73def2a33268ade9132d2159e03dfe9ffb10ecf865cdbf018ff4ca77659e3cff",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            13560000,
+            13944000
+          ],
+          "program_seconds": [
+            282.5,
+            290.5
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    },
+    {
+      "slot_id": "E01-S109-D02",
+      "scene": "109",
+      "prompt": "Anna\u2019s yard, later, 1386. @anna asks for the ship; @klaus has only the open quay to point toward. @klaus says on camera, \"I can have the casks aboard before the tide turns.\" @anna says on camera, \"Which ship?\" @klaus says on camera, \"There's space on the quay.\" Cup and slate on wood; sheltered harbor water stays low under the conversation. Dialogue and scene sound from @aud-e01-s109-d02-mix-r2.",
+      "camera": "From Klaus's end of the same harbour side, reverse to a chest-height near-over on Anna. Leave Klaus's left profile and pointing hand in the edge of frame. Anna looks screen left, Klaus screen right.",
+      "settings": {
+        "model": "flux-3-omni",
+        "duration": 7,
+        "aspect": "16:9",
+        "resolution": "uhd",
+        "mode": "references",
+        "sound": true,
+        "speed": "quality"
+      },
+      "required_character_sheets": [
+        "klaus",
+        "anna"
+      ],
+      "ordered_references": [
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "asset_id": "772cefe4-42e4-4040-9ff9-311e0fd437b2",
+          "role": "character_sheet",
+          "sha256": "0857d24c3e5d9213c2e5bc4ac0d3d5ff20838bd10e07e1a0e6740ed968c195a9",
+          "bytes": 25873783,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "anna",
+          "kind": "image",
+          "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+          "role": "character_sheet",
+          "sha256": "22fb776b29fe082f225b598ffe20f210419a31e911831b657a03be86c722d373",
+          "bytes": 17124244,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c09",
+          "kind": "image",
+          "asset_id": "d216b8be-38ee-43e0-a0d2-486ed80c9070",
+          "role": "scene_or_prop_reference",
+          "sha256": "5314ffcbd1fcbac96cc6534699dd60a33bf7ee247d01e04a6471d79f64125ec5",
+          "bytes": 26323302,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c14",
+          "kind": "image",
+          "asset_id": "62b5d136-3011-4c63-bf89-51921d9d5102",
+          "role": "scene_or_prop_reference",
+          "sha256": "abdb63acb82065de0a0b1fa34af7f4634d6af9d821b04fc66c08157dbeb5fdda",
+          "bytes": 25533353,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "c16",
+          "kind": "image",
+          "asset_id": "fe9bf5b0-e1ed-4706-9b33-3cf2ed07213f",
+          "role": "scene_or_prop_reference",
+          "sha256": "8eb213495ac5fe039889c91457dc6f0ce25382525544f99214a1228d0b500b89",
+          "bytes": 27625771,
+          "full_byte_verification": "verified"
+        },
+        {
+          "alias": "aud-e01-s109-d02-mix-r2",
+          "kind": "audio",
+          "asset_id": "9361e061-18e3-448f-b759-fba615031e5e",
+          "role": "mixed_dialogue_and_scene_sound",
+          "sha256": "1561cd6b94046492937fb9e5ce3caf9c50de41afaca9348c28f7caf62e0cedd6",
+          "bytes": 169388
+        }
+      ],
+      "source_script_line_span": [
+        482,
+        575
+      ],
+      "creative_rationale": "Centers Anna's short question and lets Klaus's empty-quay gesture hang against the same yard and table geometry.",
+      "review_risk": "The foreground shoulder must leave Klaus's mouth visible for both lines. Keep the established light source and the yard's empty quay opening in the same direction.",
+      "prompt_sha256": "23831cc8e84550990ef2238177634e8f6bd654a05c351358a51639061e5f9259",
+      "camera_sha256": "7473d06fe91ffe4fc1183c633ad9634b592b5c53d13a925d04c7ad19458d59e1",
+      "previous_prompt_sha256": "23831cc8e84550990ef2238177634e8f6bd654a05c351358a51639061e5f9259",
+      "previous_camera_sha256": "ec04af2258432e2126f209f8e245b7a119e5e0ab252fec21473f4b51c3c513b7",
+      "guide_clock": {
+        "sample_rate": 48000,
+        "requested_samples": 336000,
+        "retained_guide_sample_span": [
+          0,
+          336000
+        ],
+        "program_span": [
+          13944000,
+          14280000
+        ],
+        "spoken_turns": [
+          {
+            "turn_id": "109-04",
+            "program_half_open_samples": [
+              13952640,
+              14094720
+            ],
+            "guide_half_open_samples": [
+              8640,
+              150720
+            ],
+            "speaker": "klaus",
+            "line": "I can have the casks aboard before the tide turns."
+          },
+          {
+            "turn_id": "109-05",
+            "program_half_open_samples": [
+              14094720,
+              14140800
+            ],
+            "guide_half_open_samples": [
+              150720,
+              196800
+            ],
+            "speaker": "anna",
+            "line": "Which ship?"
+          },
+          {
+            "turn_id": "109-06",
+            "program_half_open_samples": [
+              14140800,
+              14206080
+            ],
+            "guide_half_open_samples": [
+              196800,
+              262080
+            ],
+            "speaker": "klaus",
+            "line": "There's space on the quay."
+          }
+        ]
+      },
+      "guide_file_name": "E01-S109-D02-mix-r2.mp3",
+      "guide_sha256": "1561cd6b94046492937fb9e5ce3caf9c50de41afaca9348c28f7caf62e0cedd6",
+      "r8_picture_events": [
+        {
+          "program_half_open_samples": [
+            13944000,
+            14280000
+          ],
+          "program_seconds": [
+            290.5,
+            297.5
+          ],
+          "event_type": "dialogue_coverage_group"
+        }
+      ]
+    }
+  ]
+}
