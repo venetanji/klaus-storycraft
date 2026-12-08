@@ -16,6 +16,10 @@ proposed timing and continuity questions. The screenplay holds the performance.
 Forty minutes is a planning target; the opening has not been table-read or timed.
 This is a text draft, not a shot list, an EDL or a ready-to-submit generation pack.
 
+## Art and concept backlog
+
+[Season One production concept list](production-concepts.md) audits the existing weapons, ships and storyworld references, then lists the missing sets, props, lighting and sound by episode. Build the six pilot references first; the rest are candidates, not queued work.
+
 ## Continuity to settle before the later crew episodes
 
 - **Pilot identity:** PR14 separates `person.hanne` (pilot) from `person.maren`
