@@ -22,8 +22,13 @@ Run from the repository root:
 node tools/mcp_audio_handoff.mjs /path/to/private-config.json
 ```
 
-The runner checks every source and tool hash before opening either editor. It
-starts a new SoundCraft session, retains the editable source ranges, gains and
+The runner checks every source, source-project and tool hash before starting
+either MCP editor. A read-only FilmCraft CLI preflight checks the source
+timeline's
+settings, empty video tracks, sample-aligned end and relation to the guide
+clock before SoundCraft starts. It validates plain, unique staging filenames
+and uses exclusive copies, so traversal and collisions fail before any MCP
+starts. It starts a new SoundCraft session, retains the editable source ranges, gains and
 linear fades, bounces a stereo PCM24 master and aligned stems, then saves and
 reopens the session. It verifies decoded sample counts, 24-bit format, the
 dialogue's lead/tail silence and that the master equals the aligned stems
@@ -31,12 +36,25 @@ within two PCM24 least-significant bits.
 
 FilmCraft receives a private copy of the empty-video two-audio-track template.
 Before taking its baseline snapshot, the runner extends the existing ambience
-to the 452,000-sample guide clock, producing a 226-frame baseline. It then
-imports the master on a new muted A3, verifies the prior picture tracks and A1
+from the exact native duration ticks to the 452,000-sample guide clock, then
+checks exact ticks, frame rate, sample rate and every empty video track. It
+derives the displayed frame count with ceiling only after duration is exact.
+It imports the master on a new muted A3, verifies the prior picture tracks and A1
 and A2 snapshot are identical, saves a new project and reopens it through a
 second native MCP process. The original source project is hash-checked before
 and after the run. Output media and MCP transcripts stay in the configured
 output directory, outside Git.
+
+Effect source ranges are expressed in SoundCraft's 48 kHz session samples after
+its import/resample step. The water and cask originals are 44.1 kHz MP3; saved
+session readback confirmed the requested offsets and lengths in the 48 kHz edit
+clock.
+
+An additional native run started from a 287,000-sample baseline that FilmCraft
+reported as 144 frames. The runner extended from that exact sample end by
+165,000 samples, then froze the 452,000-sample/226-frame baseline before A3.
+Separate preflight runs rejected a traversal filename and duplicate staging
+names before creating output directories or launching either MCP.
 
 ## Verified run
 

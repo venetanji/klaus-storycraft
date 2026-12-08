@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import {execFile} from 'node:child_process';
 import {createHash} from 'node:crypto';
+import {constants as fsConstants} from 'node:fs';
 import {copyFile, mkdir, readFile, writeFile} from 'node:fs/promises';
-import {basename, dirname, join, resolve} from 'node:path';
+import {basename, dirname, isAbsolute, join, relative, resolve, sep} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {promisify} from 'node:util';
 
@@ -17,9 +18,29 @@ const samplesPerFrame = sampleRate / c.frameRate;
 assert(Number.isInteger(samplesPerFrame));
 const frameCount = Math.ceil(totalSamples / samplesPerFrame);
 const ticksPerSample = 254016000000 / sampleRate;
+const durationTicks = totalSamples * ticksPerSample;
 assert(Number.isSafeInteger(totalSamples) && totalSamples > 0);
 assert(sampleRate === 48000 && c.frameRate === 24, 'This qualified handoff uses 48 kHz / 24 fps.');
-assert(out !== resolve(dirname(configPath)) && out !== resolve(c.sourceRoot), 'Output must be separate from source/config.');
+const within = (parent, target) => {
+  const rel = relative(parent, target);
+  return rel === '' || (rel !== '..' && !rel.startsWith(`..${sep}`) && !isAbsolute(rel));
+};
+assert(!within(out, configPath), 'Output must not contain the private config.');
+assert(Number.isSafeInteger(totalSamples * 6 + 65536), 'Guide is too long for a safe decode buffer.');
+assert(/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(c.revision) && !c.revision.includes('..'),
+  'Revision must be a plain filename stem.');
+assert(Array.isArray(c.baseMedia) && c.baseMedia.length > 0);
+const names = new Set();
+for (const source of c.baseMedia) {
+  assert(typeof source.name === 'string' && source.name.length > 0);
+  assert(source.name === basename(source.name) && !source.name.includes('/') && !source.name.includes('\\'),
+    `Base media name must be a plain filename: ${source.name}`);
+  assert(!['.', '..'].includes(source.name));
+  const stagedPath = resolve(out, 'FilmCraft', 'edit-media', source.name);
+  assert(within(resolve(out, 'FilmCraft', 'edit-media'), stagedPath), 'Base media path escaped its staging directory.');
+  assert(!names.has(source.name), `Colliding base media name: ${source.name}`);
+  names.add(source.name);
+}
 await mkdir(out, {recursive: false});
 const sdk = resolve(c.sdkRoot);
 const {Client} = await import(pathToFileURL(join(sdk, 'dist/esm/client/index.js')));
@@ -74,6 +95,17 @@ assert.equal(await sha256(c.soundcraft), c.soundcraftSha256);
 assert.equal(await sha256(c.filmcraft), c.filmcraftSha256);
 assert.equal(await sha256(c.baselineConformSource), c.baselineConformSha256);
 for (const source of c.baseMedia) assert.equal(await sha256(source.path), source.sha256);
+const originalProject = resolve(c.baseProject);
+const baseHash = await sha256(originalProject);
+assert.equal(baseHash, c.baseProjectSha256);
+const {stdout: baselineJson} = await runCommand(c.filmcraft, ['--project', originalProject, 'inspect', 'sequence']);
+const baselinePreflight = JSON.parse(baselineJson);
+assert(baselinePreflight.video.every(track => track.items.length === 0), 'Baseline must not contain video.');
+assert.equal(baselinePreflight.audio.length, 2, 'Baseline must contain two source audio lanes.');
+assert.deepEqual(baselinePreflight.settings.frame_rate, {num: c.frameRate, den: 1});
+assert.equal(baselinePreflight.settings.sample_rate, sampleRate);
+assert(baselinePreflight.duration <= durationTicks, 'Baseline must not exceed the guide clock.');
+assert.equal(baselinePreflight.duration % ticksPerSample, 0, 'Baseline duration must align to an audio sample.');
 const master = join(out, `${c.revision}-SoundCraft-master.wav`);
 const stemsDir = join(out, 'stems'); await mkdir(stemsDir);
 const session = join(out, 'SoundCraft', `${c.revision}.scraft`); await mkdir(dirname(session));
@@ -122,34 +154,36 @@ assert.equal(sound.stems.files.length, lanes.length);
 
 const projectDir = join(out, 'FilmCraft');
 for (const d of ['project', 'edit-media', 'data']) await mkdir(join(projectDir, d), {recursive: true});
-const originalProject = resolve(c.baseProject);
-const baseHash = await sha256(originalProject);
-assert.equal(baseHash, c.baseProjectSha256);
 const stagedProject = join(projectDir, 'project', basename(originalProject));
-await copyFile(originalProject, stagedProject);
-for (const source of c.baseMedia) await copyFile(source.path, join(projectDir, 'edit-media', source.name));
-for (const lane of lanes) await copyFile(lane.source, join(projectDir, 'edit-media', basename(lane.source)));
+await copyFile(originalProject, stagedProject, fsConstants.COPYFILE_EXCL);
+for (const source of c.baseMedia)
+  await copyFile(source.path, join(projectDir, 'edit-media', source.name), fsConstants.COPYFILE_EXCL);
 const savedProject = join(projectDir, 'project', `${c.revision}-A3.fcproj`);
 const filmArgs = project => ['--project', project, '--data-dir', join(projectDir, 'data'), 'mcp'];
-const durationTicks = totalSamples * ticksPerSample;
 const baseline = await withMcp('filmcraft', c.filmcraft, filmArgs(stagedProject), async call => {
   const command = (id, params) => call('command_run', {id, params});
   const unConformed = await call('sequence_inspect');
   assert.equal(unConformed.video[0].items.length, 0, 'Baseline must not contain video.');
+  assert(unConformed.video.every(track => track.items.length === 0), 'Every baseline video track must be empty.');
   assert.equal(unConformed.audio.length, 2, 'Baseline must contain two source audio lanes.');
-  assert(unConformed.durationFrames <= frameCount, 'Use a fresh baseline shorter than the guide clock.');
-  if (unConformed.durationFrames < frameCount) {
+  assert.deepEqual(unConformed.settings.frame_rate, {num: c.frameRate, den: 1});
+  assert.equal(unConformed.settings.sample_rate, sampleRate);
+  assert(unConformed.duration <= durationTicks, 'Baseline must not exceed the guide clock.');
+  assert.equal(unConformed.duration % ticksPerSample, 0, 'Baseline duration must align to an audio sample.');
+  if (unConformed.duration < durationTicks) {
     const extension = await call('media_import', {paths: [c.baselineConformSource]});
     assert.deepEqual(extension.errors, []); assert.equal(extension.items.length, 1);
-    const startSample = unConformed.durationFrames * samplesPerFrame;
-    const remainingSamples = totalSamples - startSample;
-    assert(remainingSamples > 0);
+    const remainingTicks = durationTicks - unConformed.duration;
     await command('timeline.place', {item: extension.items[0], track: unConformed.audio[0].id,
-      time: startSample * ticksPerSample, sourceIn: 0, duration: remainingSamples * ticksPerSample,
+      time: unConformed.duration, sourceIn: 0, duration: remainingTicks,
       video: false, audio: true, insert: false});
   }
   const initial = await call('sequence_inspect');
+  assert.equal(initial.duration, durationTicks, 'Conformed baseline must reach the exact audio end.');
   assert.equal(initial.durationFrames, frameCount, 'Baseline must be conformed before its snapshot.');
+  assert(initial.video.every(track => track.items.length === 0));
+  assert.deepEqual(initial.settings.frame_rate, {num: c.frameRate, den: 1});
+  assert.equal(initial.settings.sample_rate, sampleRate);
   await save('filmcraft-baseline.json', initial);
   const imported = await call('media_import', {paths: [master]});
   assert.deepEqual(imported.errors, []); assert.equal(imported.items.length, 1);
@@ -161,7 +195,11 @@ const baseline = await withMcp('filmcraft', c.filmcraft, filmArgs(stagedProject)
   const after = await call('sequence_inspect');
   assert.deepEqual(after.video, initial.video);
   assert.deepEqual(after.audio.slice(0, 2), initial.audio);
-  assert.equal(after.audio.length, 3); assert.equal(after.durationFrames, frameCount);
+  assert.equal(after.audio.length, 3);
+  assert.equal(after.duration, durationTicks);
+  assert.equal(after.durationFrames, frameCount);
+  assert.deepEqual(after.settings.frame_rate, {num: c.frameRate, den: 1});
+  assert.equal(after.settings.sample_rate, sampleRate);
   const a3 = after.audio[2]; assert.equal(a3.muted, true); assert.equal(a3.items.length, 1);
   assert.deepEqual([a3.items[0].start, a3.items[0].sourceIn, a3.items[0].sourceOut, a3.items[0].duration],
     [0, 0, durationTicks, durationTicks]);
@@ -183,7 +221,7 @@ for (const file of [master, ...sound.stems.files]) {
   assert.equal(stream.channels, 2); assert.equal(stream.duration_ts, totalSamples);
   audio.push({path: file, sha256: await sha256(file), ...stream});
   const decoded = await runCommand('ffmpeg', ['-v', 'error', '-xerror', '-i', file, '-map', '0:a:0', '-f', 's24le', '-'],
-    {encoding: 'buffer', maxBuffer: 4 * 1024 * 1024});
+    {encoding: 'buffer', maxBuffer: totalSamples * 6 + 65536});
   assert.equal(decoded.stdout.length, totalSamples * 6);
   pcm.push(decoded.stdout);
 }
@@ -200,7 +238,7 @@ for (let byte = 0; byte < dialoguePcm.length; byte += 3) {
   if (sample < dialogue.at || sample >= dialogue.at + dialogue.sourceRange[1] - dialogue.sourceRange[0])
     assert.equal(dialoguePcm.readIntLE(byte, 3), 0, 'Dialogue stem must have lead and tail silence.');
 }
-await save('handoff.json', {revision: c.revision, sampleRate, frameRate: c.frameRate, totalSamples, frameCount,
+await save('handoff.json', {revision: c.revision, sampleRate, frameRate: c.frameRate, totalSamples, durationTicks, frameCount,
   ticksPerSample, audio, session: {path: session, sha256: await sha256(session)},
   originalProject, baseHash, filmcraftProject: {path: savedProject, sha256: await sha256(savedProject)},
   previousTracksAndPictureIdentical: true, reopenedEditIdentical: true, lanes,
