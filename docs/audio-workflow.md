@@ -27,7 +27,8 @@ unwanted on-scene music. Keep narration out of on-camera dialogue guides unless
 that specific off-screen performance is an intended conditioning input.
 
 Upload the actual audio file and attach the exact selected Library asset with
-the audio role. Preserve the guide's source-to-shot offset and the actual
+the audio role. Check both the media kind and the frozen input role. Preserve
+the guide's source-to-shot offset and the actual
 decoded duration. MP3 is an exchange copy; use the lossless WAV and its sample
 clock for the edit. Do not rename or relabel a video as an audio asset. Verify
 the frozen request also includes every required direct character sheet and the
@@ -72,8 +73,9 @@ salvage attempt, with artifacts to review, not a prerequisite for every cut.
 
 ## One clock for guide, edit and master
 
-Use integer 24 fps picture ranges and 48 kHz audio samples. One frame is exactly
-2,000 samples. Keep half-open ranges, the picture source In/Out and the source
+Use integer 24 fps timeline ranges and 48 kHz audio samples. One timeline frame
+is exactly 2,000 samples. Keep half-open ranges, the picture source In/Out in
+its native frame rate/timebase, and the source
 audio In/Out; do not recover timing from rounded decimal seconds or file
 modification order. Word and transient timing may fall between frames.
 
@@ -109,9 +111,9 @@ the stereo master, source hashes, cue/edit map and mix revision. Aligned stems
 permit a later rebalance; source clips plus automation permit a later change
 to one footstep or line. Preserve both levels of editability.
 
-Use AudioCraft as the mixer if its installed version supports the required
+Use SoundCraft as the mixer if its installed version supports the required
 clip offsets, tracks and saved automation. Qualify that actual interchange
-before claiming an AudioCraft/FilmCraft round trip. Keep FilmCraft's accepted
+before claiming a SoundCraft/FilmCraft round trip. Keep FilmCraft's accepted
 picture revision as the shared clock. A master WAV accompanies that revision;
 after a recut, re-conform and render a new master rather than assuming it stays
 in sync.
@@ -122,10 +124,19 @@ automation, stem export and loudness reporting. That makes it a candidate for
 this role; source inspection does not qualify its installation or a live
 FilmCraft interchange. Do not confuse this editor with Meta's AudioCraft
 audio-generation library.
+Its documented AAF input is a strict subset for external WAV SourceClip/Filler
+and source offsets; it rejects gain, fades, transitions, nested sequences and
+embedded essence. Do not treat that importer as a complete mix-automation
+round trip. Preserve the picture reference, WAV sources/stems and cue map as
+the currently usable fallback.
 
 Current Storycraft source has a portable OTIO handoff for picture and placed
 Voice/SFX clips. Its documented behavior suppresses embedded source sound on
-Voice-overlapped picture clips, but leaves source sound active elsewhere.
+Voice-overlapped picture clips, but leaves source sound active elsewhere. Any
+Voice intersection mutes that picture clip's entire retained source soundtrack
+in the FilmCraft handoff, not just the intersection. An SFX placement alone
+does not mute it. The mute is FilmCraft-specific OTIO metadata; check that the
+actual importer honors it.
 Its ordinary MP4 export does not include those separate Voice/SFX placements.
 Consequently, neither button alone proves this complete sound policy: verify
 source mute and the layered final mix in FilmCraft or the qualified assembly.
@@ -133,6 +144,28 @@ OTIO does not by itself guarantee transfer of mixer automation or processing.
 This behavior was checked in Storycraft source
 `28125a222ed3b8ae20a67acedaff50d1f8f1eb46`, particularly
 `docs/SEQUENCER.md`, `src/timeline_audio.rs` and `src/filmcraft.rs`.
+
+## Storycraft's agent coordinates the applications
+
+The production agent should drive Storycraft, SoundCraft and FilmCraft through
+their maintained MCP interfaces. Storycraft keeps concepts, reference
+selections, generation inputs and receipts. FilmCraft owns the chosen picture
+and its cut revision. SoundCraft owns the editable sound session, source clips,
+processing and automation. Keep each application's document identity explicit.
+
+The coordinated workflow is to read the accepted FilmCraft cut, conform sound
+cues in SoundCraft, render its master and aligned stems, verify their decoded
+duration against that cut, then attach the master to that same FilmCraft
+revision. On a recut, preserve the earlier mix and re-conform the changed cues.
+Do not attach an old master to a new cut silently. Operations need durable IDs
+and readback so an interrupted reply cannot duplicate an import or edit.
+
+The current Storycraft embedded agent bridge exposes Storycraft tool discovery
+and calls. Cross-application dispatch from that embedded agent is an integration
+target, not a qualified feature of that build. An external MCP agent can use
+the applications' existing tools once their exact connections and project
+identities have been qualified. Neither a helper script nor a Studio grant
+establishes those additional connections.
 
 ## Automation and review
 
