@@ -1,0 +1,241 @@
+{
+  "schema": "klaus.episode-action-order-delta.v1",
+  "revision": "R9",
+  "status": "applied Storycraft X22A action correction and provisional picture-order metadata",
+  "source": {
+    "episode_baseline": "episode-1-r8.json",
+    "episode_baseline_sha256": "b0f65536002061c19d6438d67beb1accb94a2d55dcb78a40c9350b4040446f3b",
+    "current_picture_edl": "episode-1-provisional-edl-r8.json",
+    "previous_picture_edl": "episode-1-provisional-edl-r7.json",
+    "sound_edl": "episode-1-sound-edl-r7.json",
+    "sound_edl_sha256": "dd2e91f2b5d41f84a25283ea8488889791cd257993575fa0dee965aefc6c7b9b",
+    "screenplay": "writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "retained_r7_edl_sha256": "8cc22e5f34c888522fb35027424d8ed249b376a8ecf6e04fb82db54d18428e41",
+    "retained_r8_edl_sha256": "c5c67363bfebd5c0b8a2c2d99fbb1bde1b68f4ac3b1aaa2a4c73c87a0393290b",
+    "retained_change_plan_sha256": "24a9d9e03670fb1e94f550ee6e7368ad979b161ea8534a71aef1d6949cddc636",
+    "retained_validation_sha256": "f010ac55b3f58a47297fc2e597c9c3c9800a5fc83c850dacafc45efe09cd2e04",
+    "current_picture_edl_sha256": "f5c314f6a2a0a8d886cd9b339e2f4308c2b638b976e7d9f280065dcb0a485163"
+  },
+  "applied_storycraft_change": {
+    "picture_id": "E01-S116-X22A",
+    "project_id": "51ed6614-8df2-4565-b5ce-36bbb306909f",
+    "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+    "canvas_node_id": "fdc03843-4968-409c-b499-591ac5585b54",
+    "native_shot_id": "59e9fd22-17a5-483c-9f69-ad1ad32712b2",
+    "canvas_operation_id": "6ff484e0-7339-44fc-88f4-6bcd6d577e42",
+    "native_operation_id": "3afdba2e-37bd-4c25-8da6-919a99f0235e",
+    "base_canvas_revision": 6,
+    "applied_canvas_revision": 7,
+    "reason": "D03 has Klaus start the next cask before Hinrik calls; the preparation shot must not announce readiness first.",
+    "old_prompt": "Coasting boat loading place, late afternoon, 1386. A cask rests in its rope sling at the foot of the gangway. @hinrik checks the clear route and signals the crew when the sling is set.",
+    "old_prompt_sha256": "8130b8db50390665fdc2e1994d1aa38ad4faa1dbb78b5161cda07d5b06192510",
+    "new_prompt": "Coasting boat loading place, late afternoon, 1386. A cask rests in its rope sling at the foot of the gangway. @hinrik checks the sling and watches the crew, his signalling hand still lowered.",
+    "new_prompt_sha256": "7a153e4ff789672ec7cc41fc558a2c649fdf020a0b55b3c7f1f35b4b0d49d1e2",
+    "native_changed_fields": [
+      "description"
+    ],
+    "canvas_changed_fields": [
+      "prompt"
+    ],
+    "unchanged_camera": "Low side medium on the cask base and the gangway, with @hinrik above the sling.",
+    "unchanged_video_settings": {
+      "model": "flux-3-omni",
+      "duration": 7,
+      "aspect": "16:9",
+      "resolution": "uhd",
+      "mode": "references",
+      "sound": false,
+      "speed": "quality"
+    },
+    "unchanged_ordered_direct_inputs": [
+      {
+        "node_id": "021e3f84-7df6-50c3-9416-d07d62c40216",
+        "alias": "hinrik",
+        "kind": "image",
+        "supplied": true,
+        "selected_asset_id": null
+      },
+      {
+        "node_id": "6367df60-6d35-5e97-a507-fb6e22c257b4",
+        "alias": "c11",
+        "kind": "image",
+        "supplied": true,
+        "selected_asset_id": null
+      },
+      {
+        "node_id": "be4243c2-bcbb-5f77-9566-d003c707e37f",
+        "alias": "c14",
+        "kind": "image",
+        "supplied": true,
+        "selected_asset_id": null
+      },
+      {
+        "node_id": "cada7ae6-bdf0-5d51-b9c1-d83351110dce",
+        "alias": "c16",
+        "kind": "image",
+        "supplied": true,
+        "selected_asset_id": null
+      }
+    ],
+    "evidence_sha256": {
+      "intent": "0233a1613ebbd9731c46bd1ef8e0205c545d3486fba72dec3076c1e132d84c14",
+      "before": "40767e212b87bf72e137461815317a1284ff5f336c57023948af832131ec9859",
+      "after": "f2220a6282d343874f8628967c5b7f55b13998e50932e9f49a87e57e09bce644",
+      "final_workspace": "e0d46221d936e2bbc06e38a1190b31e573a6a776b6d22d18bb40c5be88ac708f"
+    }
+  },
+  "picture_order_changes": [
+    {
+      "picture_id": "E01-S101-D05",
+      "scope": "EDL metadata only",
+      "native_shot_id": "77f17994-1723-464c-9a76-9033dfe588ef",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "canvas_node_id": "aec93b86-216e-5829-8193-271894d1a648",
+      "canvas_revision_at_readback": 9,
+      "r7_edl_description": "Hamburg tavern, night, 1376. Cover the complete exchange and reactions for the serving woman, second merchant and merchant. @serving_woman says on camera, \"She'd collect yours first.\" @second_merchant says on camera, \"Here. Before someone else claims her.\" @hamburg_merchant says on camera, \"Put that down. You look as though you're waiting for permission.\" Do not stage the bread payment or stool/tray action; those silent beats are separate overlays anchored within this dialogue group.",
+      "r7_edl_description_sha256": "52638749dcb87c5ccf381557fb91a92a2266e872c8040a54a93e85c960fcbeea",
+      "r8_edl_description": "Hamburg tavern, night, 1376. @serving_woman sets the basket between the men. @serving_woman says on camera, \"She'd collect yours first.\" @second_merchant says on camera, \"Here. Before someone else claims her.\" @young_klaus perches on the stool with the tray still in his lap. @hamburg_merchant says on camera, \"Put that down. You look as though you're waiting for permission.\" Klaus slides it beneath his feet. Dialogue voices and timing from @aud-07676360f6ca4dbfa55205789314.",
+      "r8_edl_description_sha256": "829b11ed90d87515939eb4bcb493e6f2b0b5239ad1b22f6ebb84e53161d09c97",
+      "camera": "Steady eye-level medium at the table. Frame @serving_woman, @second_merchant and @hamburg_merchant around @young_klaus.",
+      "camera_sha256": "f184ef36b0b6096bf083aef014e41b91d031e8469fd816a0fe01e2050b70b0c8",
+      "native_description_sha256": "0ee451f152dee534c51c7c940b7b3232c4f81e8666476a2ac0ae0114701cba72",
+      "canvas_prompt_sha256": "829b11ed90d87515939eb4bcb493e6f2b0b5239ad1b22f6ebb84e53161d09c97"
+    },
+    {
+      "picture_id": "E01-S101-X03",
+      "scope": "EDL metadata only",
+      "native_shot_id": "b074cc9c-4d5b-4255-8655-a45eb547e2b0",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "canvas_node_id": "8ded4861-4588-5f1a-be83-d1737148c5d4",
+      "canvas_revision_at_readback": 9,
+      "r7_edl_description": null,
+      "r7_edl_description_sha256": null,
+      "r8_edl_description": "Hamburg tavern, night, 1376. @serving_woman holds out her open palm beside the bread basket. @hamburg_merchant drops a coin into it while @young_klaus watches and the table laughs.",
+      "r8_edl_description_sha256": "468932ed1c0e11a21ee97c3981f3ea883bbd4bfe26d4f725bbc60a1198a458e7",
+      "camera": "Table-height close-up on the open palm and the coin; Klaus is just beyond.",
+      "camera_sha256": "93d703c8b93e777d2ea1acfd6881d05c75312a1b82c80fcc7f0c2784ce07a22b",
+      "native_description_sha256": "468932ed1c0e11a21ee97c3981f3ea883bbd4bfe26d4f725bbc60a1198a458e7",
+      "canvas_prompt_sha256": "468932ed1c0e11a21ee97c3981f3ea883bbd4bfe26d4f725bbc60a1198a458e7"
+    },
+    {
+      "picture_id": "E01-S101-X04",
+      "scope": "EDL metadata only",
+      "native_shot_id": "fff4b0e8-abf6-42a2-9d12-f4092290997c",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "canvas_node_id": "75dacebd-05cb-536f-87ff-97a19405a86a",
+      "canvas_revision_at_readback": 9,
+      "r7_edl_description": null,
+      "r7_edl_description_sha256": null,
+      "r8_edl_description": "Hamburg tavern, night, 1376. @second_merchant hooks the stool out from under the table with his boot. @young_klaus settles on its edge with the tray still balanced on his lap.",
+      "r8_edl_description_sha256": "e393fbb4ffff030d6446ddac83f6650f0ab6ac5bb02ea03a430526bf9ab090e3",
+      "camera": "Still low medium at table height on the stool and @young_klaus, with @second_merchant's boot at frame edge.",
+      "camera_sha256": "2d86a016838713d928ba1490d741efb603b2b5da6e7cfe861c146e014c65b49a",
+      "native_description_sha256": "e393fbb4ffff030d6446ddac83f6650f0ab6ac5bb02ea03a430526bf9ab090e3",
+      "canvas_prompt_sha256": "e393fbb4ffff030d6446ddac83f6650f0ab6ac5bb02ea03a430526bf9ab090e3"
+    },
+    {
+      "picture_id": "E01-S117-X23",
+      "scope": "EDL metadata only",
+      "native_shot_id": "3a4edc13-116a-49b8-8eb9-7ea164db72bc",
+      "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "canvas_node_id": "7e089ed1-992a-4170-9ebe-f07c70f6962d",
+      "canvas_revision_at_readback": 6,
+      "r7_edl_description": "Wismar quay tally, sunset, 1386. @klaus sets his own coin beside the loading money after the extra hand is paid; Hinrik turns the completed tally so @klaus can check it.",
+      "r7_edl_description_sha256": "49e101ed41f8fb64e30adc7c497ca24d9ebf71a45825522480012f007a8cd4cd",
+      "r8_edl_description": "Wismar quay tally, sunset, 1386. @klaus checks the extra cost on his chalk slate and sets his own small coin beside the counted wages on the cask head. @hinrik waits by the tally.",
+      "r8_edl_description_sha256": "bb18bacb55fea6455a8d376a70f2e3b5a0e7cd48c10ed1c27dac83503a6b7600",
+      "camera": "Close on the separate coin and wages, with @klaus and @hinrik's hands around the tally.",
+      "camera_sha256": "7a93d5b3a0fe36c9cf9b86a4f6f30313d4226a89a88e9efad9e15386f1997ecc",
+      "native_description_sha256": "bb18bacb55fea6455a8d376a70f2e3b5a0e7cd48c10ed1c27dac83503a6b7600",
+      "canvas_prompt_sha256": "bb18bacb55fea6455a8d376a70f2e3b5a0e7cd48c10ed1c27dac83503a6b7600"
+    },
+    {
+      "picture_id": "E01-S116-X22A",
+      "scope": "applied Storycraft prompt and EDL metadata",
+      "native_shot_id": "59e9fd22-17a5-483c-9f69-ad1ad32712b2",
+      "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "canvas_node_id": "fdc03843-4968-409c-b499-591ac5585b54",
+      "canvas_revision_at_readback": 7,
+      "r7_edl_description": "Coasting boat loading place, late afternoon, 1386. Before the next cask moves, the crew settles the rope sling and tests the gangway. Hinrik checks the route and signals readiness. Keep the cask at rest and show no lift yet. Keep faces outside the frame except Hinrik.",
+      "r7_edl_description_sha256": "74a3f8aad8733af26298c0887bddc28e805a774a7b426f34983ba64089e2103f",
+      "r8_edl_description": "Coasting boat loading place, late afternoon, 1386. A cask rests in its rope sling at the foot of the gangway. @hinrik checks the sling and watches the crew, his signalling hand still lowered.",
+      "r8_edl_description_sha256": "7a153e4ff789672ec7cc41fc558a2c649fdf020a0b55b3c7f1f35b4b0d49d1e2",
+      "camera": "Low side medium on the cask base and the gangway, with @hinrik above the sling.",
+      "camera_sha256": "12e344fdeb240263be639138ac8c7f6a2bd819d05d91821e62417c2390656389",
+      "native_description_sha256": "7a153e4ff789672ec7cc41fc558a2c649fdf020a0b55b3c7f1f35b4b0d49d1e2",
+      "canvas_prompt_sha256": "7a153e4ff789672ec7cc41fc558a2c649fdf020a0b55b3c7f1f35b4b0d49d1e2"
+    }
+  ],
+  "tavern_overlays": [
+    {
+      "picture_id": "E01-S101-X03",
+      "samples": [
+        2076480,
+        2100480
+      ],
+      "seconds": [
+        43.26,
+        43.76
+      ],
+      "ordering": "After 101-13 and before 101-14: show the merchant paying for the bread into the serving woman\u2019s open palm."
+    },
+    {
+      "picture_id": "E01-S101-X04",
+      "samples": [
+        2100480,
+        2211840
+      ],
+      "seconds": [
+        43.76,
+        46.08
+      ],
+      "ordering": "During 101-14 and before 101-15: pull out the stool and let Klaus sit with the tray still balanced on his lap."
+    }
+  ],
+  "tray_lowering": {
+    "picture_id": "E01-S101-D05",
+    "after_turn_id": "101-15",
+    "available_tail_half_open_samples": [
+      2369280,
+      2424000
+    ],
+    "available_tail_seconds": [
+      49.36,
+      50.5
+    ]
+  },
+  "tally_hold": {
+    "id": "H117-LAST-HAND-PAYMENT-TALLY",
+    "after_turn_id": "117-02",
+    "after_picture_id": null,
+    "picture_id": "E01-S117-D01",
+    "frames_at_24fps": 48,
+    "duration_samples": 96000,
+    "duration_seconds": 2.0,
+    "base_anchor_sample": 29147520,
+    "reason": "After Klaus says he noticed, Hinrik pays the last hand and turns the completed tally; Anna's reply begins only after the full 48-frame action hold.",
+    "program_half_open_samples": [
+      29147520,
+      29243520
+    ],
+    "program_seconds": [
+      607.24,
+      609.24
+    ],
+    "audio_policy": "no dialogue; separately mixed ambience/Foley only",
+    "library_asset_id": "30e7b07f-ba45-4578-9070-8cd4e421ecb4",
+    "conditioning_guide_sha256": "64bf46ace7c6001f33f35205e8e1ce35434d4196820ea8979ac9a59f47ac046e"
+  },
+  "verification": {
+    "dialogue_turns": 216,
+    "sample_rate": 48000,
+    "program_samples": 31206000,
+    "program_seconds": 650.125,
+    "episode_r7_mix_sha256": "cb94b653c590b579224bb1fbd02a1e24fecc6fd16531fef014a4f93c99de3d48",
+    "audio_and_existing_guide_metadata_unchanged": true,
+    "new_generation_submitted": false,
+    "finished_picture_runtime_seconds": null,
+    "x03_motion_readability": "pending"
+  }
+}
