@@ -101,6 +101,18 @@ remaining original-media, performance, motion and assembly checks. The
 footage was checked against the new 69 trailer slots; none was an exact current
 shot match, so it was not assembled under the new dialogue as a review cut.
 
+That review-state file remains its historical checkpoint. The later
+[complete trailer review](recipes/complete-trailer-review-r1.json) records three
+playable 120-second UHD cuts, their output/project hashes and full decode,
+frame/sample-count and external-master checks. The
+[selected-source receipts](recipes/trailer-selected-source-receipts-r1.json)
+retain all 69 editorial spans, their actual generation receipts, direct typed
+references and original hashes. B deliberately shares seven seconds of A's
+corrected wide while retaining its own other 22 pictures and sound treatment.
+The movies remain provisional for continuous motion, performance, physical
+contact and listening review. Episode 1 is still in production; these records
+do not imply a complete Episode movie. Media remains outside this repository.
+
 The three trailer boards now have nine additional supplied image gates and ten
 direct edges for the Danish ship, Lund room and Albrecht. The old text notes
 remain as history. Albrecht's four required direct attachments and the Danish
