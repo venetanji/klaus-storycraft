@@ -1,6 +1,6 @@
 # Klaus · Season One
 
-Development draft · **8 × 40 minutes**. These are episode treatments, not a shooting script or changes to the accepted trailer. For fixed chronology see the [historical timeline](../storyworld/timeline.md); for each character's past, alliances and choices see the [season cast](../storyworld/season-one-cast.md).
+Development draft · **8 × 40 minutes**. These are episode treatments, not a shooting script or changes to the accepted trailer. For fixed chronology see the [historical timeline](../storyworld/timeline.md); for each character's past, alliances and choices see the [season cast](../storyworld/season-one-cast.md). For emotional turns, period language and voice-take preparation see [dialogue and performance](dialogue-and-performance.md).
 
 ## The spine
 
