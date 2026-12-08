@@ -43,7 +43,10 @@ is an untested draft until its result has been watched and heard.
 
 Attach the exact selected character sheets for every named visible character,
 alongside the necessary ship, scene, prop and audio inputs. Inspect actual IDs,
-hashes, media kinds and selected variants in Storycraft's frozen call. Do not
+media kinds, roles and selected variants in Storycraft's frozen call. Record original
+hashes when available; missing download access must not stop authorized
+generation when the exact selected Library references are verifiable. Mark
+local full-byte verification pending and keep the bounded queue working. Do not
 replace these with extra descriptive prose or remove them to shorten a prompt.
 An @alias only identifies a reference already attached to that request.
 
@@ -73,6 +76,23 @@ storm performances, distinct actors and room for replies. Specify off-screen
 narration explicitly and schedule it outside character speech. Brief "no music"
 or "no speech" directions can be useful; long exclusion lists are not a default.
 Reference acceptance alone proves neither voice fidelity nor lip sync.
+
+Follow the [sound-guide and editable-mix workflow](audio-workflow.md). Before
+every new video generation, mix the external dialogue and intended scene effects,
+put the real audio guide in that scene's Canvas, connect it directly to the
+video node and reference its actual audio alias in the effective prompt.
+Speech-free shots require their ambience/Foley guide too. Keep dry layers and cue timings, review
+contact and lip timing against selected picture, and mute unselected FLUX sound
+in the final export. A flattened guide is not the only surviving master.
+
+For conversational auditions, preserve the original dialogue and cast as a
+baseline. Try alternate wording in a separate draft: let each response react
+to the previous line, give the characters immediate wants, and leave shared
+knowledge implied where the scene remains clear. Contractions, incomplete
+sentences and pauses should fit the character and action, not follow a quota.
+Generate the exchange with both speakers in context where supported. Compare
+writing and delivery separately with the same voice seats. Do not replace
+approved screenplay lines, old guides or receipts with an unreviewed audition.
 
 ## Current drafts and historical takes
 
