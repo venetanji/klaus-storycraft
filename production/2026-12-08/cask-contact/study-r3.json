@@ -1,0 +1,221 @@
+{
+  "schema": "klaus.cask-contact-study.v1",
+  "source": {
+    "knowledge_base_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+    "screenplay": "../../../writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "prompt_guide_commit": "fc7b55667c74d0844373dd5d08d8b0337e1d97a1",
+    "storycraft_main": "a6725eb9fe49853b362b6ce04b55277e5dc4a8dc",
+    "task_adapter": "5713d5b78f4a241664f44d35b94ec11639348e66"
+  },
+  "target": "E01-S116-X22C",
+  "scope": "standalone Scene 116 contact study",
+  "revision": "R3 forward-line trials using the R2 local guide",
+  "project_id": "fc53da1e-dc21-468f-830a-a7702eebce00",
+  "canvas_id": "283d57cb-d69f-4e7b-bb2c-7a646a3b3263",
+  "submitted_canvas_revision": 4,
+  "frozen_input_evidence_sha256": "e0077dc09112d429824956ee86c1d8c2c31b2a8b09b190961b3adf39030dcdc1",
+  "guide": {
+    "source": {
+      "filename": "cask_guide.py",
+      "bytes": 5594,
+      "sha256": "174fa80b0740fd528580981881986586a6d6ae924fbffce295a6c7ac5c8b0b65"
+    },
+    "retained_artifacts": [
+      {
+        "filename": "cask-contact.blend",
+        "bytes": 134755,
+        "sha256": "7fe19d83278dc184045e1108389c90a15e23ddf232651b9b1a36ae6a8846fb03"
+      },
+      {
+        "filename": "cask-still.png",
+        "bytes": 195196,
+        "sha256": "09e29a012342bb6d40a8490f17af1eebe88ac8bd028e0539ce2e1f899d62f89f"
+      },
+      {
+        "filename": "cask-contact.mp4",
+        "bytes": 103522,
+        "sha256": "96c367eae319033a97cc861dc73fc80d6dbee9c1e2eefcab4ee3e5d2116a4ba4"
+      }
+    ],
+    "video": {
+      "codec": "h264",
+      "width": 640,
+      "height": 360,
+      "pixel_format": "yuv420p",
+      "fps": 12,
+      "frames": 60,
+      "seconds": 5,
+      "audio": false
+    },
+    "render": {
+      "engine": "Cycles",
+      "device": "CPU",
+      "threads": 4,
+      "samples": 4,
+      "denoise": true
+    }
+  },
+  "audio_guide": {
+    "alias": "cask-fx",
+    "sources": [
+      {
+        "lane": "ambience",
+        "sha256": "829f713d34d476b80d62dbb0df82085c8353b40a4872c028205e2f0839ff99a7"
+      },
+      {
+        "lane": "foley",
+        "sha256": "1cb99acc40cdb06708177bfafc8ab26e8d1f71e8736185c2ec1b06d4db053131"
+      }
+    ],
+    "source_window_half_open_samples": [
+      28311520,
+      28695520
+    ],
+    "sample_rate": 48000,
+    "channels": 2,
+    "decoded_samples": 384000,
+    "seconds": 8,
+    "filter": "[0:a]aresample=48000,atrim=start_sample=28311520:end_sample=28695520,asetpts=N/SR/TB[a0];[1:a]aresample=48000,atrim=start_sample=28311520:end_sample=28695520,asetpts=N/SR/TB[a1];[a0][a1]amix=inputs=2:normalize=0,loudnorm=I=-23:TP=-2:LRA=8,atrim=duration=8[a]",
+    "speech_stems_included": []
+  },
+  "request_settings": {
+    "model": "flux-3-omni",
+    "seconds": 8,
+    "aspect": "16:9",
+    "resolution": "uhd",
+    "mode": "references",
+    "first_frame": false,
+    "sound": true,
+    "speed": "quality",
+    "seed": null
+  },
+  "direct_reference_catalog": [
+    {
+      "node_id": "8aaaf1ff-92cf-5bb3-a0d6-0dcbc3930f0a",
+      "alias": "cask-layout",
+      "kind": "image",
+      "role": "composition image",
+      "library_asset_id": "91632a33-2fc0-49e2-b434-301425682d49",
+      "mime": "image/png",
+      "filename": "cask-still.png",
+      "bytes": 195196,
+      "sha256": "09e29a012342bb6d40a8490f17af1eebe88ac8bd028e0539ce2e1f899d62f89f"
+    },
+    {
+      "node_id": "b6291802-90d1-586c-a088-82afebfe3e48",
+      "alias": "fork-y",
+      "kind": "image",
+      "role": "fork mark image",
+      "library_asset_id": "265c8349-99a9-49ec-815a-3dd9cdfe0c3b",
+      "mime": "image/png",
+      "filename": "fork-y.png",
+      "bytes": 19246,
+      "sha256": "834c34bd77e39e643abe37dbc4024edbc77b92595fc3dcdf68d72970812fb483"
+    },
+    {
+      "node_id": "8768c3f6-a177-5d20-b881-47f59ffebe6f",
+      "alias": "cask-motion",
+      "kind": "video",
+      "role": "roll and stop video guide",
+      "library_asset_id": "08fa1177-0bd4-4f73-be4d-8743d35220e0",
+      "mime": "video/mp4",
+      "filename": "cask-contact.mp4",
+      "bytes": 103522,
+      "sha256": "96c367eae319033a97cc861dc73fc80d6dbee9c1e2eefcab4ee3e5d2116a4ba4"
+    },
+    {
+      "node_id": "d50ece47-9982-5e7c-84b1-9877cb1703ad",
+      "alias": "cask-fx",
+      "kind": "audio",
+      "role": "harbour ambience and Foley audio guide",
+      "library_asset_id": "ed04517a-589e-4cab-9b30-1008b68da17a",
+      "mime": "audio/mpeg",
+      "filename": "cask-rope-guide-8s.mp3",
+      "bytes": 193580,
+      "sha256": "9c9c1f6dd26c1eadaed7d9e3885f8e57b8190f0d8bdeafabe08e9691aa608db3"
+    }
+  ],
+  "trials": [
+    {
+      "key": "a",
+      "variant": "image control",
+      "native_shot_id": "8859bfbf-97ce-47a1-8768-0f4dad82e4f4",
+      "canvas_node_id": "a62acf58-c7a3-5540-99da-1331a12ecb1c",
+      "prompt": "Live-action close insert of a heavy oak beer cask marked with @fork-y rolling on its staves up the gangway from @cask-layout. It crosses the added board and settles against a low wooden chock inside the moored coasting boat. A taut hemp line from the upper hold draws it uphill. Late-afternoon harbour light. No people, speech or music.",
+      "camera": "Low three-quarter tracking insert, following the cask over the boards into the hold. Tight frame on cask, hemp line and reinforced crossing.",
+      "direct_input_node_ids": [
+        "8aaaf1ff-92cf-5bb3-a0d6-0dcbc3930f0a",
+        "b6291802-90d1-586c-a088-82afebfe3e48"
+      ],
+      "native_batch_id": "9378b9d3-5315-5396-b98c-e4b1aa1ab401-a",
+      "provider_operation_id": "8ba6facf-9a36-4223-a9ff-edde7878a87b",
+      "run_id": "a7a4d2d9-3e01-405d-a464-c725219f5931",
+      "request_id": "ddf9ffd2-2041-4b54-bc82-1835e12b1dd9",
+      "output_asset_id": "bd9fa725-547e-45dd-b18a-c72da0455d34",
+      "status": "ready",
+      "status_evidence_sha256": "4cda2f29d598c49a9b73a8603ec8d8fd51642ae8e313fe5dac4c4dced58f618a"
+    },
+    {
+      "key": "b",
+      "variant": "image and motion",
+      "native_shot_id": "c8ccb863-4b2e-42ae-898c-7372199a8681",
+      "canvas_node_id": "e56f4c55-0f8b-56e3-b7bd-cda5c473cfc5",
+      "prompt": "Live-action close insert of a heavy oak beer cask marked with @fork-y rolling on its staves up the gangway from @cask-layout. It crosses the added board and settles against a low wooden chock inside the moored coasting boat. A taut hemp line from the upper hold draws it uphill. Late-afternoon harbour light. No people, speech or music. The roll and stop follow @cask-motion.",
+      "camera": "Low three-quarter tracking insert, following the cask over the boards into the hold. Tight frame on cask, hemp line and reinforced crossing.",
+      "direct_input_node_ids": [
+        "8aaaf1ff-92cf-5bb3-a0d6-0dcbc3930f0a",
+        "b6291802-90d1-586c-a088-82afebfe3e48",
+        "8768c3f6-a177-5d20-b881-47f59ffebe6f"
+      ],
+      "native_batch_id": "9378b9d3-5315-5396-b98c-e4b1aa1ab401-b",
+      "provider_operation_id": "e23b7871-cf20-431f-a1a1-72b58839f1b5",
+      "run_id": "3d9efa15-4da8-4884-a45f-07f13090d563",
+      "request_id": "11b1668a-5e62-421f-a46e-b410fbfccf43",
+      "output_asset_id": "bdbe3250-5379-4e9f-a2b1-f263497ed6ff",
+      "status": "ready",
+      "status_evidence_sha256": "908eb035b3e6c1614b9f3b1edfb30e22f1780118dc7b474f441f895391f5606a"
+    },
+    {
+      "key": "c",
+      "variant": "image, motion and sound effects",
+      "native_shot_id": "6e10261d-83dc-42fe-b26e-a4222bf97b61",
+      "canvas_node_id": "b45f7426-30e2-5458-95f2-254f5c3dd657",
+      "prompt": "Live-action close insert of a heavy oak beer cask marked with @fork-y rolling on its staves up the gangway from @cask-layout. It crosses the added board and settles against a low wooden chock inside the moored coasting boat. A taut hemp line from the upper hold draws it uphill. Late-afternoon harbour light. No people, speech or music. The roll and stop follow @cask-motion. Rope strain and quiet wood contact come from @cask-fx.",
+      "camera": "Low three-quarter tracking insert, following the cask over the boards into the hold. Tight frame on cask, hemp line and reinforced crossing.",
+      "direct_input_node_ids": [
+        "8aaaf1ff-92cf-5bb3-a0d6-0dcbc3930f0a",
+        "b6291802-90d1-586c-a088-82afebfe3e48",
+        "8768c3f6-a177-5d20-b881-47f59ffebe6f",
+        "d50ece47-9982-5e7c-84b1-9877cb1703ad"
+      ],
+      "native_batch_id": "9378b9d3-5315-5396-b98c-e4b1aa1ab401-c",
+      "provider_operation_id": "7608b531-02c7-41a2-b2ba-988dd6e0a4a8",
+      "run_id": "3a04ae00-17e8-4e1b-b808-80d1a6835078",
+      "request_id": "c44d76b2-20f6-4817-8219-a6f9b4355d65",
+      "output_asset_id": "c0060fb6-aaa3-4a36-aa4e-5b25cbb34bda",
+      "status": "ready",
+      "status_evidence_sha256": "6c940b1a6cb26320cd372b1fc832d01818a9a705b8d8a58beccceebc7e668aed"
+    }
+  ],
+  "comparison_playback": {
+    "base_revision": 4,
+    "applied_revision": 5,
+    "operation_id": "919174d9-419a-58ff-90df-894380816232",
+    "readback_sha256": "f644ec906f63956937808c58e8ac82da8481f676fb58a89eac0fe88cda41c58f",
+    "scope": "study comparison playback only",
+    "production_approval": false
+  },
+  "review": {
+    "samples_per_variant": 1,
+    "seeds_exposed": false,
+    "guide_to_output_timing_verified": false,
+    "audio_motion_alignment_verified": false,
+    "output_originals_downloaded": false,
+    "output_motion_review": "pending",
+    "output_original_dimensions_verified": false,
+    "production_selected_outputs": 0,
+    "finished_campaign_movies": 0,
+    "planned_campaign_movies": 4
+  }
+}
