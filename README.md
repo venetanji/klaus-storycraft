@@ -14,6 +14,10 @@ Before authoring new generations, read the [required prompt guide](docs/prompt-a
 Current shot drafts use concise action and separate camera direction; historical
 requests and selected takes retain their original provenance.
 
+[Sound guides and editable mixing](docs/audio-workflow.md) describe external
+dialogue/effects before generation, picture-matched Foley afterwards, and the
+shared clock and separate layers for the FilmCraft master.
+
 [Canvas camera tests and FLUX 3.1 migration](docs/canvas-camera.md) record the
 current character-sheet audition, separate camera directions and exact inputs.
 

@@ -43,7 +43,10 @@ is an untested draft until its result has been watched and heard.
 
 Attach the exact selected character sheets for every named visible character,
 alongside the necessary ship, scene, prop and audio inputs. Inspect actual IDs,
-hashes, media kinds and selected variants in Storycraft's frozen call. Do not
+media kinds and selected variants in Storycraft's frozen call. Record original
+hashes when available; missing download access must not stop authorized
+generation when the exact selected Library references are verifiable. Mark
+local full-byte verification pending and keep the bounded queue working. Do not
 replace these with extra descriptive prose or remove them to shorten a prompt.
 An @alias only identifies a reference already attached to that request.
 
@@ -73,6 +76,12 @@ storm performances, distinct actors and room for replies. Specify off-screen
 narration explicitly and schedule it outside character speech. Brief "no music"
 or "no speech" directions can be useful; long exclusion lists are not a default.
 Reference acceptance alone proves neither voice fidelity nor lip sync.
+
+Follow the [sound-guide and editable-mix workflow](audio-workflow.md). Prepare
+external dialogue and intended effects before generation, including guides for
+speech-free shots where appropriate. Keep dry layers and cue timings, review
+contact and lip timing against selected picture, and mute unselected FLUX sound
+in the final export. A flattened guide is not the only surviving master.
 
 ## Current drafts and historical takes
 

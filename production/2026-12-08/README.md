@@ -68,6 +68,15 @@ complete speech intervals, Foley transforms, gain automation and stem checks.
 Provision the identified masters separately; this source repository contains
 text only.
 
+For new authorized submissions, exact selected Library IDs, variants and typed
+roles are mandatory. Downloaded original hashes are recorded when available;
+missing download access is not a reason to idle generation when those exact
+references can be verified in Studio. Mark byte verification pending. The
+selection-gate statuses in these frozen recipes describe their recorded
+checkpoint and must not be rewritten to imply later submissions or selections.
+Follow the [current sound workflow](../../docs/audio-workflow.md) for external
+guides, editable cues and the final mix.
+
 [Review state](recipes/review-state-r7.json) records zero finished movies and the
 remaining original-media, performance, motion and assembly checks. The
 [checksums](recipes/SHA256SUMS.json) identify these source artifacts. Older local
