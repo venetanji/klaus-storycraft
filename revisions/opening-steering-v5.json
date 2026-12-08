@@ -1,0 +1,196 @@
+{
+  "schema": "klaus.opening-steering-review.v1",
+  "date": "2026-12-09",
+  "status": "completed picture study, provisional establishing wide; full performance and mechanical review incomplete",
+  "ready_to_submit": false,
+  "production_owner": "Storycraft MCP",
+  "base_source_commit": "e30a9d96856e8810cd02883b4488885b92fd710f",
+  "historical_ship_recipe": "revisions/opening-large-cog-v3.json",
+  "immediate_video_parent": {
+    "slot": "A-F01",
+    "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+    "node_id": "ce5ee7e3-8739-47db-b164-97caf7a11ca0",
+    "run_id": "a35e4fbb-ee23-41ec-90e8-d83c4802a2ed",
+    "request_id": "a7c9db21-193c-45d2-9fad-afa56fa74778",
+    "output_asset_id": "41d84332-5132-4929-90f9-e0d9a3bf8d9a",
+    "frozen_card_sha256": "3bfb34e97d9f666c6149113cd939ff24e9d79395ab879bd5e08c984c4e2b195f",
+    "frozen_input_roles_sha256": "f0b1278c6d50c7da392089ea5123ddade41890e9c722fa59695d97bccc9c5157"
+  },
+  "change": "Versioned exterior image correction removes the conspicuous steering wheel. Compared with the immediate production A-F01 parent identified here, only its ordinary ship reference changes; direct cast, R2 sound, prose, camera and settings remain. The historical V3 ship recipe is contextual provenance, not this video's immediate comparison baseline. Prior takes stay retained.",
+  "image_study": {
+    "model": "flux-3-1-image",
+    "settings": {
+      "model": "flux-3-1-image",
+      "aspect": "16:9",
+      "resolution": "4k",
+      "quality": "quality"
+    },
+    "prompt": "The large Baltic cog from image 1 in the same broadside composition. Replace the wheel on the raised sterncastle with a plain timber rail. Beneath that platform, Maren from image 6 holds a long horizontal wooden tiller leading aft to the stern rudder. Klaus from image 2 watches the distant ship from the bow. Hinrik from image 3 and Cord from image 4 fold cloth over their weapons by the rail. Gese from image 5 tends a line by the hatch. Around twenty sailors wait quietly on the long working deck. The full square sail draws gently in pale fog; light ripples and a faint wake surround the heavy hull.",
+    "ordered_references": [
+      {
+        "source": "asset:5c54c975-2953-48da-8bae-f28222959ea6",
+        "type": "image",
+        "original_sha256": "be60b0b3e94833e11f693e35bcf08791a16c7388db82fd589161b803434de1ce",
+        "original_bytes": 23121470
+      },
+      {
+        "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+        "type": "image",
+        "original_sha256": "9ff9867d3c59a331c44fa335c97d56752aa25f23153d314a2e9add0b85a1cd0b",
+        "original_bytes": 16193430
+      },
+      {
+        "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+        "type": "image",
+        "original_sha256": "7b7c9411dcd6454595a23f401838afbeecd0d8d1ef3de7ab419c28e60823da99",
+        "original_bytes": 17383773
+      },
+      {
+        "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+        "type": "image",
+        "original_sha256": "60f7cfab23b73e11c24f2fa6df8e4f4a6df441986fd1da9ebc82d6607b4d9ea4",
+        "original_bytes": 17197815
+      },
+      {
+        "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61",
+        "type": "image",
+        "original_sha256": "5ab93226018b8b457c076a47af904c13b68fa0705af6634e7c50e5ba705d88b7",
+        "original_bytes": 19233768
+      },
+      {
+        "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296",
+        "type": "image",
+        "original_sha256": "db5ee7b428abd61acfc964dc15216a83325e28b5b88d376b716d60d88413396b",
+        "original_bytes": 17781012
+      }
+    ],
+    "selected_asset_id": "59a457f6-fe65-4e1a-8242-0e66de5b3d22",
+    "request_id": "86688ff0-38f9-4d24-a03b-de4e88ba3cfa",
+    "run_id": "c08b953f-3a3a-4b2e-a140-8ab0f1c90bd4",
+    "original_sha256": "d2edf88d362f2e477b24e68f14a71e56bb7da32a00033944a681c16802cdf21c",
+    "original_bytes": 23023640,
+    "dimensions": [
+      5456,
+      3072
+    ],
+    "review": "Wheel absent, plain stern rail, large occupied hull and drawing sail; tiller-to-rudder connection obscured. Ordinary wide composition reference only. Nominal hull dimensions and crew count remain art direction, not measurement."
+  },
+  "a_video_study": {
+    "project_id": "0b83a14b-4dcf-46f3-ac6c-cb411548fbc0",
+    "canvas_id": "5f5adfc1-be73-4397-bec2-02dc4ccf41bf",
+    "node_id": "d5371e7e-2a01-4317-9bf4-828d71171783",
+    "prompt": "@cog-large advances in pale fog under its fully spread, softly drawing square sail. @klaus watches a ship far ahead; @maren checks the waiting crew and a working line, @gese tends the sail and @hinrik and @cord cover their weapons with canvas. Small waves lift the heavy hull. Water and rigging, no speech or music. Scene sound from @aud-a-f01-mix-r2.",
+    "camera": "Sea-level wide lateral track. Keep the entire hull and working sail in frame and the far ship ahead at screen right.",
+    "settings": {
+      "model": "flux-3-omni",
+      "duration": 8,
+      "aspect": "16:9",
+      "resolution": "uhd",
+      "mode": "references",
+      "sound": true,
+      "speed": "quality"
+    },
+    "explicit_start_frame": false,
+    "ordered_references": [
+      {
+        "alias": "klaus",
+        "type": "image",
+        "source": "asset:fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+        "original_bytes": 16193430,
+        "original_sha256": "9ff9867d3c59a331c44fa335c97d56752aa25f23153d314a2e9add0b85a1cd0b",
+        "role": "character_sheet"
+      },
+      {
+        "alias": "hinrik",
+        "type": "image",
+        "source": "asset:1ed3a994-84c0-49e4-8963-1fed16de6359",
+        "original_bytes": 17383773,
+        "original_sha256": "7b7c9411dcd6454595a23f401838afbeecd0d8d1ef3de7ab419c28e60823da99",
+        "role": "character_sheet"
+      },
+      {
+        "alias": "cord",
+        "type": "image",
+        "source": "asset:77d43d3a-31d9-4d50-b147-68e928791f2a",
+        "original_bytes": 17197815,
+        "original_sha256": "60f7cfab23b73e11c24f2fa6df8e4f4a6df441986fd1da9ebc82d6607b4d9ea4",
+        "role": "character_sheet"
+      },
+      {
+        "alias": "gese",
+        "type": "image",
+        "source": "asset:7dbaa56d-cfaa-4865-8bfa-a74a63ac2c61",
+        "original_bytes": 19233768,
+        "original_sha256": "5ab93226018b8b457c076a47af904c13b68fa0705af6634e7c50e5ba705d88b7",
+        "role": "character_sheet"
+      },
+      {
+        "alias": "maren",
+        "type": "image",
+        "source": "asset:3e4473ad-6188-40b9-9e60-2288cb9a0296",
+        "original_bytes": 17781012,
+        "original_sha256": "db5ee7b428abd61acfc964dc15216a83325e28b5b88d376b716d60d88413396b",
+        "role": "character_sheet"
+      },
+      {
+        "alias": "cog-large",
+        "type": "image",
+        "source": "asset:59a457f6-fe65-4e1a-8242-0e66de5b3d22",
+        "original_bytes": 23023640,
+        "original_sha256": "d2edf88d362f2e477b24e68f14a71e56bb7da32a00033944a681c16802cdf21c",
+        "role": "ordinary_scene_reference"
+      },
+      {
+        "alias": "aud-a-f01-mix-r2",
+        "type": "audio",
+        "source": "asset:195bd740-1e06-4092-b788-a005f431e919",
+        "original_bytes": 193580,
+        "original_sha256": "59f3035fa4170c839a5b139d576d363b6200387dc1039a0d7b70b7b667657325",
+        "role": "mixed_scene_audio_guide"
+      }
+    ],
+    "run_id": "79a68c28-075e-4f5d-a102-730f8dab607f",
+    "request_id": "efe4a2bc-64cc-4ed8-8488-fa7c61a933de",
+    "output_asset_id": "bd0b8ac5-3ccf-4068-8e0c-dc691ed00cad",
+    "original_bytes": 75203986,
+    "original_sha256": "005ad5b67a794430ab4d5eeb98b243170bbad38fba17c6fb6ce25397cec0f231",
+    "intended_retained_frames": [
+      0,
+      192
+    ],
+    "fps": 24,
+    "sample_rate": 48000,
+    "guide_decoded_samples": 384000,
+    "guide_source_model": "eleven_text_to_sound_v3",
+    "guide_description": "Quiet hull-side water and wake ambience, without speech or score. The provider MP3, conditioned PCM24 WAV, isolated ambience and edit transforms are retained separately. The source was commissioned as isolated water with ropes excluded; the prompt's rigging sound is an intended audible detail, not an additional verified guide layer.",
+    "review": {
+      "method": "16 sampled frames across the eight-second source and t=4s stern/deck crops; independently reviewed",
+      "wheel": "absent in reviewed samples",
+      "steering": "aft blade and long forward pole visible, pivot and connection obscured",
+      "sail_and_water": "drawing square sail, heavy hull and distributed crew; white wake reads brisker than near-drifting fog approach",
+      "concealment": "cloth raised and lowered, covered weapons or purpose not resolved at this distance",
+      "target_geography": "distant second vessel visible, direction and exact relation ambiguous",
+      "decision": "provisional eight-second establishing wide, pending continuous playback/editorial review",
+      "not_verified": [
+        "continuous motion quality",
+        "lip sync or actor likeness at this scale",
+        "actual tiller/rudder mechanics",
+        "calibrated hull dimensions or crew count",
+        "final soundtrack quality"
+      ]
+    }
+  },
+  "unselected_deck_study": {
+    "asset_id": "c7d93447-bdf0-4c46-8fdd-bc3a0b45aed8",
+    "selected": false,
+    "reason": "Generated study is retained; steering geometry not established, so it is not a certified technical guide."
+  },
+  "b_c_policy": "The corrected exterior may be an ordinary continuity reference in independent revised B/C shots, with exact direct cast sheets and each shot R2 audio guide. New nodes and durable operations preserve originals. This source checkpoint does not assert B/C submission or completion.",
+  "software": {
+    "native_owner": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+    "base_adapter": "5713d5b78f4a241664f44d35b94ec11639348e66",
+    "run_deadline_overlay": "b6f5b260aa7b09ec289ca86eb68cd535feec518e",
+    "sdk": "1.32.2"
+  },
+  "replay_policy": "Evidence and recipe only; not an import, paid replay instruction or complete movie. Provision exact original media separately, verify current account selections and prepare a fresh deliberate version in Storycraft."
+}

@@ -111,3 +111,29 @@ The revised source recipe and exact selected Library IDs are recorded in
 [`revisions/opening-large-cog-v3.json`](../revisions/opening-large-cog-v3.json).
 Provider acceptance or completion establishes receipt state, not successful
 physics, identity or acting. Preserve earlier takes for comparison.
+
+## Steering correction, 9 December
+
+The earlier large-cog exterior contains a conspicuous wheel. A versioned
+[steering study](../revisions/opening-steering-v5.json) replaces that exterior
+with selected image `59a457f6-fe65-4e1a-8242-0e66de5b3d22`. Its ordinary scene
+reference, all five directly attached cast sheets and the genuine R2 mixed
+audio guide are recorded with original byte counts and SHA-256 hashes. The
+first new eight-second A opening is ready and downloaded; earlier images,
+videos and receipts remain retained.
+
+Two independent sampled-frame reviews accept provisional use as an establishing
+wide. The wheel is absent, the square sail draws and the deck is inhabited.
+The long wooden pole and aft blade do not expose a verified pivot or connection.
+The foamy wake reads brisker than a near-drifting approach; raised cloth alone
+does not clearly establish weapon concealment, and the distant target's
+geography is ambiguous. Continuous playback, physical contact and final audio
+remain review tasks. This is a composition reference, not a calibrated steering
+or sailing simulation. Do not describe those mechanics as proven or select the
+unreviewed sibling deck image as a technical guide.
+
+Independent B/C revisions may use the same exterior for continuity while keeping
+their own camera and scene action. Each still requires the direct selected
+character sheets and its own real mixed audio guide; none is replaced by the
+earlier image's cast conditioning. The source record does not assert B/C
+completion or approve the full trailer.
