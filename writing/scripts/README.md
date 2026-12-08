@@ -1,14 +1,13 @@
 # Episode scripts
 
-Working screenplay drafts based on [PR14: the eight-episode season](https://github.com/venetanji/klaus-storycraft/pull/14),
-fetched at `01cdb634aed54c33e404d5fbc862273ffa1654db` on 8 December 2026.
-The [season treatment](../season-one.md), [cast](../../storyworld/season-one-cast.md)
-and [historical timeline](../../storyworld/timeline.md) supply the development
-baseline. PR14 is still a proposal; this branch does not merge it into main.
+Working screenplay drafts aligned with the [merged eight-episode season](https://github.com/venetanji/klaus-storycraft/pull/14) at `7ac1c5bdbd1e1ecd554e17b93cf42eaf4b060782`.
+The [season treatment](../season-one.md), [cast](../../storyworld/season-one-cast.md),
+[historical timeline](../../storyworld/timeline.md), [cargo props](../../storyworld/trade-and-cargo.md)
+and [dialogue guide](../dialogue-and-performance.md) supply the development baseline.
 
 | Episode | Material | Status |
 | --- | --- | --- |
-| S01E01 - Who Holds the Keys? | [Forty-minute scene outline](s01e01-outline.md) and [opening screenplay](s01e01-opening.fountain) | D01: scenes 101-108A drafted; scenes 109-120 outlined |
+| S01E01 - Who Holds the Keys? | [Forty-minute scene outline](s01e01-outline.md) and [opening screenplay](s01e01-opening.fountain) | D02: beer deal; scenes 101-108A drafted; scenes 109-120 outlined |
 | S01E02-S01E08 | [Existing episode treatments](../season-one.md) | Screenplays not started |
 
 The screenplay uses plain-text Fountain so dialogue and action can be reviewed
@@ -32,7 +31,7 @@ This is a text draft, not a shot list, an EDL or a ready-to-submit generation pa
   later crew are separate date variants. The young actor's age is a fictional
   casting choice, not a claim about Klaus's documented birth. Existing trailer
   sheets do not automatically approve a younger or older likeness.
-- **New supporting parts:** The tavern staff, merchants, rye seller, clerk,
+- **New supporting parts:** The tavern staff, merchants, beer merchant, clerk,
   courier and shipmaster in this draft are unnamed fictional roles. They are
   not Evert, Niels, Lubbert Sak or an invented historical attribution.
 
