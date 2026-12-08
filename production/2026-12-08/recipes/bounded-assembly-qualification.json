@@ -1,0 +1,36 @@
+{
+  "schema": "klaus.bounded-assembly-qualification.v1",
+  "source": {
+    "knowledge_base_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+    "screenplay": "writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "prompt_guide_commit": "fc7b55667c74d0844373dd5d08d8b0337e1d97a1",
+    "storycraft_main": "a6725eb9fe49853b362b6ce04b55277e5dc4a8dc",
+    "tested_adapter": "5713d5b78f4a241664f44d35b94ec11639348e66",
+    "task_native": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+    "rc3_tag": "6b3fd79461a9f70f83269206b5720932962b0cee",
+    "opt_in_assembly_commit": "c1bbacd57be94aa4c50e5f55e04bff40d8f23bd0",
+    "opt_in_assembly_published_main": "1463e9381a98cacde1ae28ed585e963ef9948be8"
+  },
+  "helper": "storyboard/lib/assemble.py",
+  "helper_sha256": "9ad6341f13bf9bb6171b9acb075a34318cb211dc6afb73dd58208162c0c3d061",
+  "call": "assemble_frame_spans(clips, master, output, fps=24, width=3840, height=2160, sequential=True, threads=4)",
+  "verification": {
+    "focused_checks": 9,
+    "combined_checks": 129,
+    "root_independent_focused_checks": 9,
+    "fixture_dimensions": [
+      64,
+      64
+    ],
+    "fixture_frames": 107,
+    "fps": 24,
+    "decoded_audio_samples": 214000,
+    "sample_rate": 48000,
+    "peak_simultaneous_intermediate_video_file_descriptors": 1
+  },
+  "method": "Encode each frame span sequentially; stream-copy final video and mux one sample-trimmed external master.",
+  "limits": "Synthetic clock/resource-bound qualification; UHD throughput, peak RAM and production caller adoption remain unverified.",
+  "active_workspace_submodule_changed": false,
+  "local_evidence_sha256": "ae81883ba164835099fc81619a5c307f4c54f4c735084f980eaa566e07fcf85e"
+}

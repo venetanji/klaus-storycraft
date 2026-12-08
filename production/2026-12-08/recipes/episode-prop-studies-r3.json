@@ -1,0 +1,345 @@
+{
+  "schema": "klaus.episode-prop-studies.v1",
+  "source": {
+    "knowledge_base_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+    "screenplay": "writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "prompt_guide_commit": "fc7b55667c74d0844373dd5d08d8b0337e1d97a1",
+    "storycraft_main": "a6725eb9fe49853b362b6ce04b55277e5dc4a8dc",
+    "tested_adapter": "5713d5b78f4a241664f44d35b94ec11639348e66",
+    "task_native": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+    "rc3_tag": "6b3fd79461a9f70f83269206b5720932962b0cee",
+    "opt_in_assembly_commit": "c1bbacd57be94aa4c50e5f55e04bff40d8f23bd0",
+    "opt_in_assembly_published_main": "1463e9381a98cacde1ae28ed585e963ef9948be8"
+  },
+  "studies": [
+    {
+      "id": "anna-ledger",
+      "revision": "R1",
+      "concept_id": "11aa0d1c-d617-488a-8ea1-9ce950272b0c",
+      "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+      "node_id": "8602d09b-a4cc-5672-8684-4d4497be0ca3",
+      "prompt": "An open late-medieval merchant account book on a worn weighing-yard table beside a narrow wooden tally. Sparse dark ruled entries on handmade paper, with room left for more entries. Soft harbour daylight, close three-quarter view.",
+      "image_settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "operation_type": "image generation",
+      "direct_references": [],
+      "receipt": {
+        "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+        "node_id": "8602d09b-a4cc-5672-8684-4d4497be0ca3",
+        "operation_id": "7dc82880-9a2c-4220-b13f-9a9711bd700f",
+        "run_id": "6abbb8c7-b889-4825-8267-d4b1a9800c7e",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "ff18032b-b30b-4813-ae6f-06800c8189dd",
+            "kind": "image",
+            "nodeId": "8602d09b-a4cc-5672-8684-4d4497be0ca3",
+            "requestId": "4b71eab4-fa80-4ac9-8387-7205cd45c9d9"
+          }
+        ],
+        "error": null
+      },
+      "preview_review": "Rejected at preview: prominent or unapproved lettering/date/financial entries compete with the scene purpose.",
+      "selected_for_production": false,
+      "preview_observation": "Prominent regular-looking month and commodity rows; handwriting treatment revised."
+    },
+    {
+      "id": "trading-letter",
+      "revision": "R1",
+      "concept_id": "3c4d686f-8e69-423f-ac3e-337eb08dcd71",
+      "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+      "node_id": "16fce11c-da7c-51da-b27b-c115dc36a1e1",
+      "prompt": "A single unfolded trading letter on a rough oak warehouse workbench in late-medieval Wismar. Broken plain wax seal and worn fold marks; compact uneven black ink on handmade paper. Grey harbour daylight, close three-quarter view.",
+      "image_settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "operation_type": "image generation",
+      "direct_references": [],
+      "receipt": {
+        "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+        "node_id": "16fce11c-da7c-51da-b27b-c115dc36a1e1",
+        "operation_id": "4d0612ed-3fe0-415a-b0b3-12518e1cf440",
+        "run_id": "06309d2e-ded5-40f0-87a9-0fdf1ba6da6d",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "6ba8d303-fb3f-45b6-9e80-00352dbf54f2",
+            "kind": "image",
+            "nodeId": "16fce11c-da7c-51da-b27b-c115dc36a1e1",
+            "requestId": "38cbb97c-0e25-489a-bef3-26253fa0cf9d"
+          }
+        ],
+        "error": null
+      },
+      "preview_review": "Rejected at preview: prominent or unapproved lettering/date/financial entries compete with the scene purpose.",
+      "selected_for_production": false,
+      "preview_observation": "Prominent date reads 1492; outside the scene year."
+    },
+    {
+      "id": "castle-replies",
+      "revision": "R1",
+      "concept_id": "21d2a574-47e9-4295-a96d-255cf43d1a4c",
+      "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+      "node_id": "f1313cad-5337-5356-9094-15c2f6390400",
+      "prompt": "An opened folded paper packet beside a separate acknowledgment list on a late-medieval royal clerk desk at night. Several spaced entry lines remain blank among dark ink marks. Paper folds, a trimmed quill and candlelight, close three-quarter view.",
+      "image_settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "operation_type": "image generation",
+      "direct_references": [],
+      "receipt": {
+        "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+        "node_id": "f1313cad-5337-5356-9094-15c2f6390400",
+        "operation_id": "299cba30-4bdd-4068-9024-7ba22094c264",
+        "run_id": "aa0b2c7d-7496-4aef-af79-197f8a46e18b",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "f1170dfe-3249-4ab6-9ce7-b6bacb5707ed",
+            "kind": "image",
+            "nodeId": "f1313cad-5337-5356-9094-15c2f6390400",
+            "requestId": "dc8e0a45-dca4-44d8-8c4d-0afd9a5cef33"
+          }
+        ],
+        "error": null
+      },
+      "preview_review": "Rejected at preview: prominent or unapproved lettering/date/financial entries compete with the scene purpose.",
+      "selected_for_production": false,
+      "preview_observation": "English acknowledgment heading and financial text compete with the reply-list purpose."
+    },
+    {
+      "id": "anna-ledger",
+      "revision": "R2",
+      "concept_id": "11aa0d1c-d617-488a-8ea1-9ce950272b0c",
+      "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+      "node_id": "dc6fa55f-34d7-5d0b-b2d7-653cbc4dee02",
+      "prompt": "Same book, tally and quay-side table as image 1. The 1386 merchant ledger carries tiny, uneven brown-ink quill cursive in hand-ruled columns. Crowded medieval abbreviations and irregular pen strokes soften into the coarse paper texture. Close three-quarter view in soft harbour daylight.",
+      "image_settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "operation_type": "image edit",
+      "direct_references": [
+        {
+          "node_id": "a80c4872-7251-5fe7-9411-f8b156fe2a54",
+          "alias": "prop-anna-ledger-r1",
+          "asset_id": "ff18032b-b30b-4813-ae6f-06800c8189dd",
+          "role": "geometry reference",
+          "full_original_sha256": null,
+          "review": "preview only"
+        }
+      ],
+      "receipt": {
+        "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+        "node_id": "dc6fa55f-34d7-5d0b-b2d7-653cbc4dee02",
+        "operation_id": "4ec61db6-f60a-4fa0-841f-612cd1d19d83",
+        "run_id": "11531e5c-5524-477d-81f0-007e11553fa6",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "b19fe747-7890-457c-9020-7ec268d20ebd",
+            "kind": "image",
+            "nodeId": "dc6fa55f-34d7-5d0b-b2d7-653cbc4dee02",
+            "requestId": "4168c1b5-d780-4d42-9625-d2a0f908661c"
+          }
+        ],
+        "error": null
+      },
+      "preview_review": "Conditional preview candidate; original resolution, lettering and contents still need review.",
+      "selected_for_production": false,
+      "preview_observation": "Smaller dense quill-style columns visible; full-size lettering still unverified."
+    },
+    {
+      "id": "trading-letter",
+      "revision": "R2",
+      "concept_id": "3c4d686f-8e69-423f-ac3e-337eb08dcd71",
+      "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+      "node_id": "b8361b41-d1f0-5aa2-85c4-3be83501ed34",
+      "prompt": "The folded Wismar trading letter from image 1 on the same rough oak workbench in 1386. Dense brown-ink quill cursive, with interlinked small letter forms and uneven abbreviated entries, fills the inner page. Worn creases and the broken wax seal catch grey harbour daylight. Close three-quarter view.",
+      "image_settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "operation_type": "image edit",
+      "direct_references": [
+        {
+          "node_id": "8172fdf5-ee7b-5c80-a639-9b25006fd2a0",
+          "alias": "prop-trading-letter-r1",
+          "asset_id": "6ba8d303-fb3f-45b6-9e80-00352dbf54f2",
+          "role": "geometry reference",
+          "full_original_sha256": null,
+          "review": "preview only"
+        }
+      ],
+      "receipt": {
+        "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+        "node_id": "b8361b41-d1f0-5aa2-85c4-3be83501ed34",
+        "operation_id": "baabeb58-7bb9-4384-ae7f-1c95636be7ec",
+        "run_id": "692ce20b-15c0-4bc3-890f-1324ac529d2c",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "1f1fd484-9391-46ba-b46a-025dacff95b0",
+            "kind": "image",
+            "nodeId": "b8361b41-d1f0-5aa2-85c4-3be83501ed34",
+            "requestId": "ddd084e6-ed60-4220-9eab-272aef4aa025"
+          }
+        ],
+        "error": null
+      },
+      "preview_review": "Rejected at preview: prominent or unapproved lettering/date/financial entries compete with the scene purpose.",
+      "selected_for_production": false,
+      "preview_observation": "Year changes to 1386 but a prominent unapproved month/day and body remain."
+    },
+    {
+      "id": "castle-replies",
+      "revision": "R2",
+      "concept_id": "21d2a574-47e9-4295-a96d-255cf43d1a4c",
+      "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+      "node_id": "7686c2d9-9ff6-5cbe-b63a-aa1213db0d07",
+      "prompt": "The same opened packet, separate acknowledgment list and candlelit court desk as image 1, in 1386. The list has tiny, closely written brown-ink cursive entries along one narrow column, with wide unfilled rows below. Quill-written marks mingle with ink smudges and the rough paper grain. Close three-quarter view.",
+      "image_settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "operation_type": "image edit",
+      "direct_references": [
+        {
+          "node_id": "bd95c95e-6206-54b7-8f26-a87a98e2e3ca",
+          "alias": "prop-castle-replies-r1",
+          "asset_id": "f1170dfe-3249-4ab6-9ce7-b6bacb5707ed",
+          "role": "geometry reference",
+          "full_original_sha256": null,
+          "review": "preview only"
+        }
+      ],
+      "receipt": {
+        "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+        "node_id": "7686c2d9-9ff6-5cbe-b63a-aa1213db0d07",
+        "operation_id": "29456a89-25ec-4aa1-9ba1-6b7fad071fb2",
+        "run_id": "451ee745-4184-4ed2-9436-58df56c9f851",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "26c40068-e88e-4475-a1b7-397799615c61",
+            "kind": "image",
+            "nodeId": "7686c2d9-9ff6-5cbe-b63a-aa1213db0d07",
+            "requestId": "8a69464b-a58c-4368-8ea9-752fc8b30c52"
+          }
+        ],
+        "error": null
+      },
+      "preview_review": "Rejected at preview: prominent or unapproved lettering/date/financial entries compete with the scene purpose.",
+      "selected_for_production": false,
+      "preview_observation": "The heading persists and new financial rows appear."
+    },
+    {
+      "id": "trading-letter",
+      "revision": "R3",
+      "concept_id": "3c4d686f-8e69-423f-ac3e-337eb08dcd71",
+      "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+      "node_id": "31465d1d-671f-545d-9667-b0f94e1f007d",
+      "prompt": "Replace the prominent heading and date on the letter from image 1 with a bare upper margin. Below it, a small block of closely written medieval quill cursive fades into the rough paper grain. Keep the folded paper, broken wax, oak workbench and grey harbour light.",
+      "image_settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "operation_type": "image edit",
+      "direct_references": [
+        {
+          "node_id": "4f55e539-ac6b-5c86-bc66-299606a258e4",
+          "alias": "source-trading-letter-r2",
+          "asset_id": "1f1fd484-9391-46ba-b46a-025dacff95b0",
+          "role": "geometry reference",
+          "full_original_sha256": null,
+          "review": "preview only"
+        }
+      ],
+      "receipt": {
+        "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+        "node_id": "31465d1d-671f-545d-9667-b0f94e1f007d",
+        "operation_id": "4e06f662-3510-4415-b3b6-1018c42e0266",
+        "run_id": "83a449a3-cd93-4505-88ed-caa5203b864a",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "3d022a71-af0f-4e96-a245-a3a08f53b882",
+            "kind": "image",
+            "nodeId": "31465d1d-671f-545d-9667-b0f94e1f007d",
+            "requestId": "cf1f1ed2-dbe1-4250-8836-58ed31f819e7"
+          }
+        ],
+        "error": null
+      },
+      "preview_review": "Conditional preview candidate; original resolution, lettering and contents still need review.",
+      "selected_for_production": false,
+      "preview_observation": "Prominent date/heading removed; bare upper margin and small cursive body remain."
+    },
+    {
+      "id": "castle-replies",
+      "revision": "R3",
+      "concept_id": "21d2a574-47e9-4295-a96d-255cf43d1a4c",
+      "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+      "node_id": "1de57e83-308a-5c03-9643-01782505dc91",
+      "prompt": "Replace the lettering on the right-hand sheet in image 1 with four tiny, uneven quill-written names on widely spaced lines, leaving the top quarter blank. The remaining rows are bare parchment. Keep the opened packet, quill, candlelight, desk and view.",
+      "image_settings": {
+        "model": "flux-3-1-image",
+        "aspect": "16:9",
+        "resolution": "4k",
+        "quality": "quality"
+      },
+      "operation_type": "image edit",
+      "direct_references": [
+        {
+          "node_id": "b1434093-5ea5-598a-9a88-f934f2c38510",
+          "alias": "source-castle-replies-r2",
+          "asset_id": "26c40068-e88e-4475-a1b7-397799615c61",
+          "role": "geometry reference",
+          "full_original_sha256": null,
+          "review": "preview only"
+        }
+      ],
+      "receipt": {
+        "canvas_id": "eca12e6f-7b3d-4147-978e-1b7e5f5e4ab9",
+        "node_id": "1de57e83-308a-5c03-9643-01782505dc91",
+        "operation_id": "949ba3ac-54e8-4885-82e3-bd9cc0da23e3",
+        "run_id": "5605c504-c797-471c-993d-ec4217302653",
+        "status": "ready",
+        "outputs": [
+          {
+            "assetId": "11cd8c17-a866-40ea-967d-d31f32151d57",
+            "kind": "image",
+            "nodeId": "1de57e83-308a-5c03-9643-01782505dc91",
+            "requestId": "96135d2b-b229-43b1-bb17-b75e2b6b76da"
+          }
+        ],
+        "error": null
+      },
+      "preview_review": "Conditional preview candidate; original resolution, lettering and contents still need review.",
+      "selected_for_production": false,
+      "preview_observation": "Heading removed; four short entries and a large unfilled area visible; exact names and writing require original review."
+    }
+  ],
+  "full_original_verification": "pending",
+  "method": "Concise image-edit instructions correct the visible lettering; these are not video prompts.",
+  "limit": "Eight ready candidates were reviewed as small previews. No study was selected or used as a named-character video input."
+}

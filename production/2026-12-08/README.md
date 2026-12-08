@@ -28,11 +28,52 @@ montage. The later sea encounter ends unresolved.
 
 Episode 1 follows all 216 D03 turns once, with its marked beer lot, unbooked
 berth, smaller workable bargain and independently costed labor. The 107 picture
-request windows total 690 seconds. This is not retained screen time. The forty
+request windows originally totaled 690 seconds. Three conformed dialogue guides
+now require explicit requests totaling 695 seconds; native request settings and
+Canvas settings agree. This is not retained screen time. The forty
 minutes in the older treatment is an untimed planning target. Final duration
 follows the performed exchanges, selected picture and necessary physical action.
 The source-order plan preserves the bread and stool reversal, the extra hand's
 payment at the tally, and the final unanswered letters and quill.
+
+## Reviewed recipes and sound edits
+
+[Trailer recipes](recipes/trailers-r3.json) describe the three distinct 120-second
+cuts. [Episode recipes](recipes/episode-1-r8.json) retain all 216 spoken turns,
+107 shot prompts, exact connected MP3 aliases and five active production boards.
+Their image inputs remain supplied selection gates until the exact current
+cast, location and prop originals have been verified. These files describe this
+production instance; their historical IDs and operations are not an import or
+an instruction to replay generation.
+
+[The continuity correction](recipes/episode-1-prop-continuity-r8.json) separates
+Hamburg and Wismar taverns, the first carrier and second working boat, the royal
+notification, trading letter and later acknowledgment packet, and Anna's ledger
+from Klaus's slate. Thirty shot records were corrected while preserving every
+actor and audio edge and every quoted line.
+
+[The provisional Episode EDL](recipes/episode-1-provisional-edl-r7.json) and
+[sound EDL](recipes/episode-1-sound-edl-r7.json) use a 650.125-second guide clock.
+This includes the two-second final payment/tally hold; final picture runtime is
+still undetermined. Separate [A](recipes/trailer-a-sound-edl-r3.json),
+[B](recipes/trailer-b-sound-edl-r3.json) and
+[C](recipes/trailer-c-sound-edl-r3.json) sound edits preserve source hashes,
+complete speech intervals, Foley transforms, gain automation and stem checks.
+Provision the identified masters separately; this source repository contains
+text only.
+
+[Review state](recipes/review-state-r7.json) records zero finished movies and the
+remaining original-media, performance, motion and assembly checks. The
+[checksums](recipes/SHA256SUMS.json) identify these source artifacts. Older local
+footage was checked against the new 69 trailer slots; none was an exact current
+shot match, so it was not assembled under the new dialogue as a review cut.
+
+The three trailer boards now have nine additional supplied image gates and ten
+direct edges for the Danish ship, Lund room and Albrecht. The old text notes
+remain as history. Albrecht's four required direct attachments and the Danish
+ship attachments wait for selected originals. The Lund gates use the verified
+local layout guides described below. The exported references use actual Canvas
+aliases and ordered direct inputs, including the selected F08 dialogue alias.
 
 ## Production owner and review
 
@@ -66,6 +107,7 @@ contact timing and lip sync still require review against the selected picture.
 It creates a nominal 28 m by 8 m hull, 2.4 m freeboard, raised stern, twenty
 anonymous human-scale proxies and a full square sail. The wave phase travels
 from stern to bow; pitch follows the sampled water heights at those endpoints.
+Run these commands from `production/2026-12-08/`:
 
 ```sh
 blender --background --factory-startup --threads 4 --python guides/cog_guide.py
@@ -78,6 +120,55 @@ with a boxy hull, fixed crew, a fixed sail and no computed wake. They do not
 solve buoyancy, cloth, rigging tension or crew contact. Keep their provenance
 distinct from final FLUX imagery. The prior guide and its original scene remain
 unchanged. Generated guide media and scene files stay outside Git.
+
+## CPU council-room guide and camera trials
+
+`guides/lund_guide.py` builds an empty council-room composition with an oak
+table, folded declaration, benches, candles and high window. It reuses the
+retained cog guide's Blender material, primitive, camera and CPU render methods.
+The two 960 x 540 stills are ordinary spatial references. The room is invented;
+the luminous window plane sits over a solid wall. There are no people or
+animation, and no surveyed historical geometry. From the repository root:
+
+```sh
+blender --background --factory-startup --threads 4 --python production/2026-12-08/guides/lund_guide.py
+```
+
+This runs a separate background Blender process and writes two PNGs and a
+local `.blend` beside the script. Keep those generated artifacts outside Git.
+
+[Three Lund camera trials](recipes/lund-camera-trials-r1.json) directly attach
+the exact selected Margaret sheet plus a verified local guide. A uses the wide
+layout with a short push toward her face; B uses the declaration angle and held
+medium; C uses a fixed medium-wide at the table end. Each requests 7 seconds,
+UHD, Quality, Omni reference mode with sound disabled. All three have ready
+receipts and remain unselected. One uncertain submission was reconciled to its
+existing run, preserving its original provider operation and output IDs.
+No replacement submission was sent. Original-output dimensions and motion
+still await download and review.
+
+[Eight prop-image studies](recipes/episode-prop-studies-r3.json) record the
+account book, trading letter and later reply list, including the exact prompts,
+reference roles, receipts and preview decisions. Prominent invented dates and
+headings were rejected. The final image edits clear those margins; their full
+originals and lettering still need review before selection.
+
+## Bounded assembly
+
+[The assembly qualification](recipes/bounded-assembly-qualification.json) pins
+the opt-in shared helper at `c1bbacd57be94aa4c50e5f55e04bff40d8f23bd0`, published
+on creative-skills main at `1463e9381a98cacde1ae28ed585e963ef9948be8`.
+`assemble_frame_spans(..., sequential=True, threads=4)` encodes one retained span
+at a time, then stream-copies the picture and muxes the continuous external
+master. The workspace's active creative-skills submodule remains unchanged.
+
+All 129 storyboard, drama and music checks passed on the isolated integration;
+the nine focused checks also passed on independent replay. A 107-span 64 x 64
+fixture preserved its marked frames and 214,000 decoded audio samples, with at
+most one intermediate video file open during muxing. This qualifies exact
+clocks and the input bound. UHD throughput, peak RAM and production caller
+adoption still require verification. Avoid the older single 107-input encode
+for the Episode's UHD delivery.
 
 ## Software qualification
 

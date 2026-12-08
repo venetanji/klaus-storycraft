@@ -1,0 +1,7380 @@
+{
+  "edition": "episode-1-provisional-guide-mix",
+  "source_edl": "local-evidence/planning/episode-audio-luna/episode1-story-edl-r7.json",
+  "source_edl_sha256": "8cc22e5f34c888522fb35027424d8ed249b376a8ecf6e04fb82db54d18428e41",
+  "source_script": {
+    "d03_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+    "screenplay_path": "writing/scripts/s01e01.fountain",
+    "screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+    "picture_plan_path": "local-evidence/planning/episode-audio-luna/episode-1-picture-plan-r4.json",
+    "picture_plan_sha256": "2fed6e159d5e5b5fa2e67d583d5f27c4e0d3b987f781d9884e3225f06a8ea622",
+    "prior_story_edl_path": "local-evidence/planning/episode-audio-luna/episode1-story-edl-r5.json",
+    "prior_story_edl_sha256": "423b9b3e562d3f1fe552337395af2302a545f53d83e39f1ef9bc8e8870b5ed6d",
+    "native_readback_path": "local-evidence/episode-r5-native-readback.json",
+    "native_shots": 107
+  },
+  "spots_sha256": "db0d224b994f5b6c1867612d381a60b4013e627870a68e974fbc06abfea021bc",
+  "audio_sources": {
+    "101": {
+      "path": "local-evidence/audio/audio-sol/pilot-101-full-r1/master.mp3",
+      "sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9",
+      "samples": 1870080
+    },
+    "102": {
+      "path": "local-evidence/audio/audio-sol/pilot-102-full-r1/master.mp3",
+      "sha256": "89f3f36f450352f9fb3e8ab1aec2b3736adfd2af40e9da50a5339decd5c6ac97",
+      "samples": 337920
+    },
+    "103": {
+      "path": "local-evidence/audio/audio-sol/pilot-103-full-r1/master.mp3",
+      "sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342",
+      "samples": 1209600
+    },
+    "104": {
+      "path": "local-evidence/audio/audio-sol/pilot-104-full-r1/master.mp3",
+      "sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2",
+      "samples": 1248000
+    },
+    "105": {
+      "path": "local-evidence/audio/audio-sol/pilot-105-full-r1/master.mp3",
+      "sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626",
+      "samples": 702720
+    },
+    "106": {
+      "path": "local-evidence/audio/audio-sol/pilot-106-full-r1/master.mp3",
+      "sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f",
+      "samples": 1178880
+    },
+    "107": {
+      "path": "local-evidence/audio/audio-sol/pilot-107-full-r1/master.mp3",
+      "sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a",
+      "samples": 1248000
+    },
+    "108": {
+      "path": "local-evidence/audio/audio-sol/pilot-108-full-r1/master.mp3",
+      "sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6",
+      "samples": 683520
+    },
+    "109": {
+      "path": "local-evidence/audio/audio-sol/pilot-109-full-r1/master.mp3",
+      "sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349",
+      "samples": 2307840
+    },
+    "110": {
+      "path": "local-evidence/audio/audio-sol/pilot-110-full-r1/master.mp3",
+      "sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976",
+      "samples": 1693440
+    },
+    "111": {
+      "path": "local-evidence/audio/audio-sol/pilot-111-full-r1/master.mp3",
+      "sha256": "9c4429b19e7bb8844169b7156176d3aa8d471c0fdeb4e30f22c4a3d4f2b25af9",
+      "samples": 495360
+    },
+    "112": {
+      "path": "local-evidence/audio/audio-sol/pilot-112-full-r1/master.mp3",
+      "sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf",
+      "samples": 1543680
+    },
+    "113": {
+      "path": "local-evidence/audio/audio-sol/pilot-113-wages-r1/master.mp3",
+      "sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f",
+      "samples": 1232640
+    },
+    "114": {
+      "path": "local-evidence/audio/audio-sol/pilot-114-full-r1/master.mp3",
+      "sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b",
+      "samples": 2273280
+    },
+    "115": {
+      "path": "local-evidence/audio/audio-sol/pilot-115-full-r1/master.mp3",
+      "sha256": "dca4a2e6ab1b703bb568ee7335b707f0d6fb333337527fcbaeea74823d7e6309",
+      "samples": 264960
+    },
+    "116": {
+      "path": "local-evidence/audio/audio-sol/pilot-116-full-r1/master.mp3",
+      "sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19",
+      "samples": 522240
+    },
+    "117": {
+      "path": "local-evidence/audio/audio-sol/pilot-117-full-r1/master.mp3",
+      "sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47",
+      "samples": 556800
+    },
+    "118": {
+      "path": "local-evidence/audio/audio-sol/pilot-118-full-r1/master.mp3",
+      "sha256": "4bf16a79f918eea83077b00b6675c12468804035e8348194e0d489d499527dee",
+      "samples": 161280
+    },
+    "119": {
+      "path": "local-evidence/audio/audio-sol/pilot-119-full-r1/master.mp3",
+      "sha256": "f33bbbaae118235503b4a46e638106324aaa9a274e2a6ef768215f86d2ebede0",
+      "samples": 403200
+    },
+    "120": {
+      "path": "local-evidence/audio/audio-sol/pilot-120-full-r1/master.mp3",
+      "sha256": "bc83dfbfda081639d22ba59a5c0bae86e7e47bf2abbea6a36e67bfc3770569a8",
+      "samples": 261120
+    }
+  },
+  "audio": {
+    "dialogue-dry": {
+      "path": "dialogue-dry.wav",
+      "sha256": "82237d63e6536642cab7d0e407672a4fee3f95e13e99d7eae86cae2dfd7df03b",
+      "bytes": 93618102,
+      "rate": 48000,
+      "channels": 1,
+      "decoded_samples": 31206000,
+      "integrated_lufs": -20.8,
+      "loudness_range_lu": 7.6,
+      "true_peak_dbtp": -1.0
+    },
+    "ambience": {
+      "path": "ambience.wav",
+      "sha256": "829f713d34d476b80d62dbb0df82085c8353b40a4872c028205e2f0839ff99a7",
+      "bytes": 187236102,
+      "rate": 48000,
+      "channels": 2,
+      "decoded_samples": 31206000,
+      "integrated_lufs": -38.1,
+      "loudness_range_lu": 10.4,
+      "true_peak_dbtp": -10.4
+    },
+    "foley": {
+      "path": "foley.wav",
+      "sha256": "1cb99acc40cdb06708177bfafc8ab26e8d1f71e8736185c2ec1b06d4db053131",
+      "bytes": 187236102,
+      "rate": 48000,
+      "channels": 2,
+      "decoded_samples": 31206000,
+      "integrated_lufs": -43.7,
+      "loudness_range_lu": 17.4,
+      "true_peak_dbtp": -18.0
+    },
+    "review-mix": {
+      "path": "review-mix.wav",
+      "sha256": "cb94b653c590b579224bb1fbd02a1e24fecc6fd16531fef014a4f93c99de3d48",
+      "bytes": 187236102,
+      "rate": 48000,
+      "channels": 2,
+      "decoded_samples": 31206000,
+      "integrated_lufs": -18.0,
+      "loudness_range_lu": 14.5,
+      "true_peak_dbtp": -1.2
+    }
+  },
+  "clock": {
+    "frames": 15603,
+    "fps": 24,
+    "sample_rate": 48000,
+    "samples": 31206000,
+    "seconds": 650.125,
+    "retained_picture_seconds": null,
+    "proposed_black_start_sample": 31064000
+  },
+  "scenes": {
+    "101": [
+      0,
+      2952000
+    ],
+    "102": [
+      2952000,
+      3480000
+    ],
+    "103": [
+      3480000,
+      5496000
+    ],
+    "104": [
+      5496000,
+      7656000
+    ],
+    "105": [
+      7656000,
+      8904000
+    ],
+    "106": [
+      8904000,
+      10344000
+    ],
+    "107": [
+      10344000,
+      12120000
+    ],
+    "108": [
+      12120000,
+      13272000
+    ],
+    "108A": [
+      13272000,
+      13560000
+    ],
+    "109": [
+      13560000,
+      16776000
+    ],
+    "110": [
+      16776000,
+      18888000
+    ],
+    "111": [
+      18888000,
+      19752000
+    ],
+    "112": [
+      19752000,
+      21768000
+    ],
+    "113": [
+      21768000,
+      23640000
+    ],
+    "114": [
+      23640000,
+      26328000
+    ],
+    "115": [
+      26328000,
+      26664000
+    ],
+    "116": [
+      26664000,
+      28776000
+    ],
+    "117": [
+      28776000,
+      29832000
+    ],
+    "118": [
+      29832000,
+      30072000
+    ],
+    "119": [
+      30072000,
+      30726000
+    ],
+    "120": [
+      30726000,
+      31206000
+    ]
+  },
+  "turns": [
+    {
+      "turn_id": "101-01",
+      "speaker": "MERCHANT",
+      "text": "Five years old.",
+      "source_line": 20,
+      "master_half_open_samples": [
+        8640,
+        73920
+      ],
+      "program_half_open_samples": [
+        536640,
+        601920
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D01",
+      "original_scene_half_open_samples": [
+        0,
+        65280
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-02",
+      "speaker": "SECOND MERCHANT",
+      "text": "Nearly six.",
+      "source_line": 23,
+      "master_half_open_samples": [
+        73920,
+        135360
+      ],
+      "program_half_open_samples": [
+        601920,
+        663360
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D01",
+      "original_scene_half_open_samples": [
+        65280,
+        126720
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-03",
+      "speaker": "MERCHANT",
+      "text": "Then he can sign for it himself.",
+      "source_line": 26,
+      "master_half_open_samples": [
+        135360,
+        231360
+      ],
+      "program_half_open_samples": [
+        663360,
+        759360
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D01",
+      "original_scene_half_open_samples": [
+        126720,
+        222720
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-04",
+      "speaker": "SECOND MERCHANT",
+      "text": "The Danes chose him. They can teach him to write.",
+      "source_line": 31,
+      "master_half_open_samples": [
+        296640,
+        431040
+      ],
+      "program_half_open_samples": [
+        824640,
+        959040
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D02",
+      "original_scene_half_open_samples": [
+        222720,
+        357120
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-05",
+      "speaker": "THIRD MERCHANT",
+      "text": "His mother can do that.",
+      "source_line": 34,
+      "master_half_open_samples": [
+        431040,
+        500160
+      ],
+      "program_half_open_samples": [
+        959040,
+        1028160
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D02",
+      "original_scene_half_open_samples": [
+        357120,
+        426240
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-06",
+      "speaker": "MERCHANT",
+      "text": "And choose his friends. And tell him when to go to bed.",
+      "source_line": 37,
+      "master_half_open_samples": [
+        500160,
+        657600
+      ],
+      "program_half_open_samples": [
+        1028160,
+        1185600
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D02",
+      "original_scene_half_open_samples": [
+        426240,
+        583680
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-07",
+      "speaker": "SECOND MERCHANT",
+      "text": "My boy is five. He won't wear his boots unless the dog watches.",
+      "source_line": 42,
+      "master_half_open_samples": [
+        728640,
+        943680
+      ],
+      "program_half_open_samples": [
+        1256640,
+        1471680
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D03",
+      "original_scene_half_open_samples": [
+        583680,
+        798720
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-08",
+      "speaker": "THIRD MERCHANT",
+      "text": "What about you?",
+      "source_line": 49,
+      "master_half_open_samples": [
+        943680,
+        997440
+      ],
+      "program_half_open_samples": [
+        1471680,
+        1525440
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D03",
+      "original_scene_half_open_samples": [
+        798720,
+        852480
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-09",
+      "speaker": "YOUNG KLAUS",
+      "text": "Me?",
+      "source_line": 52,
+      "master_half_open_samples": [
+        997440,
+        1024320
+      ],
+      "program_half_open_samples": [
+        1525440,
+        1552320
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D03",
+      "original_scene_half_open_samples": [
+        852480,
+        879360
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-10",
+      "speaker": "THIRD MERCHANT",
+      "text": "What would you do with a crown?",
+      "source_line": 55,
+      "master_half_open_samples": [
+        1064640,
+        1152960
+      ],
+      "program_half_open_samples": [
+        1592640,
+        1680960
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D04",
+      "original_scene_half_open_samples": [
+        879360,
+        967680
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-11",
+      "speaker": "YOUNG KLAUS",
+      "text": "Make her my queen.",
+      "source_line": 64,
+      "master_half_open_samples": [
+        1152960,
+        1222080
+      ],
+      "program_half_open_samples": [
+        1680960,
+        1750080
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D04",
+      "original_scene_half_open_samples": [
+        967680,
+        1036800
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-12",
+      "speaker": "MERCHANT",
+      "text": "Hear that? He'd have her collecting his money by morning.",
+      "source_line": 69,
+      "master_half_open_samples": [
+        1222080,
+        1379520
+      ],
+      "program_half_open_samples": [
+        1750080,
+        1907520
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D04",
+      "original_scene_half_open_samples": [
+        1036800,
+        1194240
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-13",
+      "speaker": "SERVING WOMAN",
+      "text": "She'd collect yours first.",
+      "source_line": 74,
+      "master_half_open_samples": [
+        1448640,
+        1548480
+      ],
+      "program_half_open_samples": [
+        1976640,
+        2076480
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D05",
+      "original_scene_half_open_samples": [
+        1194240,
+        1294080
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-14",
+      "speaker": "SECOND MERCHANT",
+      "text": "Here. Before someone else claims her.",
+      "source_line": 81,
+      "master_half_open_samples": [
+        1548480,
+        1659840
+      ],
+      "program_half_open_samples": [
+        2100480,
+        2211840
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D05",
+      "original_scene_half_open_samples": [
+        1294080,
+        1405440
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-15",
+      "speaker": "MERCHANT",
+      "text": "Put that down. You look as though you're waiting for permission.",
+      "source_line": 88,
+      "master_half_open_samples": [
+        1659840,
+        1817280
+      ],
+      "program_half_open_samples": [
+        2211840,
+        2369280
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D05",
+      "original_scene_half_open_samples": [
+        1405440,
+        1562880
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-16",
+      "speaker": "SECOND MERCHANT",
+      "text": "Where's your father trading?",
+      "source_line": 95,
+      "master_half_open_samples": [
+        1880640,
+        1953600
+      ],
+      "program_half_open_samples": [
+        2432640,
+        2505600
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D06",
+      "original_scene_half_open_samples": [
+        1562880,
+        1635840
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-17",
+      "speaker": "YOUNG KLAUS",
+      "text": "I'm working here.",
+      "source_line": 98,
+      "master_half_open_samples": [
+        1953600,
+        2007360
+      ],
+      "program_half_open_samples": [
+        2505600,
+        2559360
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D06",
+      "original_scene_half_open_samples": [
+        1635840,
+        1689600
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-18",
+      "speaker": "THIRD MERCHANT",
+      "text": "Then you know more about our business than he does.",
+      "source_line": 103,
+      "master_half_open_samples": [
+        2007360,
+        2130240
+      ],
+      "program_half_open_samples": [
+        2559360,
+        2682240
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D06",
+      "original_scene_half_open_samples": [
+        1689600,
+        1812480
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "101-19",
+      "speaker": "MERCHANT",
+      "text": "Since you're there.",
+      "source_line": 110,
+      "master_half_open_samples": [
+        2168640,
+        2226240
+      ],
+      "program_half_open_samples": [
+        2720640,
+        2778240
+      ],
+      "scene_id": "101",
+      "picture_id": "E01-S101-D07",
+      "original_scene_half_open_samples": [
+        1812480,
+        1870080
+      ],
+      "original_scene_sha256": "cad5121029a712ad7e2ba26ab38b80faef45de47b837e53b0bc4fd8d7fd946e9"
+    },
+    {
+      "turn_id": "102-01",
+      "speaker": "TAVERN KEEPER",
+      "text": "End table. Then the floor.",
+      "source_line": 121,
+      "master_half_open_samples": [
+        2408640,
+        2539200
+      ],
+      "program_half_open_samples": [
+        2960640,
+        3091200
+      ],
+      "scene_id": "102",
+      "picture_id": "E01-S102-D01",
+      "original_scene_half_open_samples": [
+        0,
+        130560
+      ],
+      "original_scene_sha256": "89f3f36f450352f9fb3e8ab1aec2b3736adfd2af40e9da50a5339decd5c6ac97"
+    },
+    {
+      "turn_id": "102-02",
+      "speaker": "YOUNG KLAUS",
+      "text": "They asked me to sit.",
+      "source_line": 124,
+      "master_half_open_samples": [
+        2539200,
+        2604480
+      ],
+      "program_half_open_samples": [
+        3091200,
+        3156480
+      ],
+      "scene_id": "102",
+      "picture_id": "E01-S102-D01",
+      "original_scene_half_open_samples": [
+        130560,
+        195840
+      ],
+      "original_scene_sha256": "89f3f36f450352f9fb3e8ab1aec2b3736adfd2af40e9da50a5339decd5c6ac97"
+    },
+    {
+      "turn_id": "102-03",
+      "speaker": "TAVERN KEEPER",
+      "text": "Did they?",
+      "source_line": 129,
+      "master_half_open_samples": [
+        2604480,
+        2639040
+      ],
+      "program_half_open_samples": [
+        3156480,
+        3191040
+      ],
+      "scene_id": "102",
+      "picture_id": "E01-S102-D01",
+      "original_scene_half_open_samples": [
+        195840,
+        230400
+      ],
+      "original_scene_sha256": "89f3f36f450352f9fb3e8ab1aec2b3736adfd2af40e9da50a5339decd5c6ac97"
+    },
+    {
+      "turn_id": "102-04",
+      "speaker": "SECOND MERCHANT",
+      "text": "Where's our king gone?",
+      "source_line": 134,
+      "master_half_open_samples": [
+        2696640,
+        2773440
+      ],
+      "program_half_open_samples": [
+        3248640,
+        3325440
+      ],
+      "scene_id": "102",
+      "picture_id": "E01-S102-D02",
+      "original_scene_half_open_samples": [
+        230400,
+        307200
+      ],
+      "original_scene_sha256": "89f3f36f450352f9fb3e8ab1aec2b3736adfd2af40e9da50a5339decd5c6ac97"
+    },
+    {
+      "turn_id": "102-05",
+      "speaker": "YOUNG KLAUS",
+      "text": "Coming.",
+      "source_line": 141,
+      "master_half_open_samples": [
+        2773440,
+        2804160
+      ],
+      "program_half_open_samples": [
+        3325440,
+        3356160
+      ],
+      "scene_id": "102",
+      "picture_id": "E01-S102-D02",
+      "original_scene_half_open_samples": [
+        307200,
+        337920
+      ],
+      "original_scene_sha256": "89f3f36f450352f9fb3e8ab1aec2b3736adfd2af40e9da50a5339decd5c6ac97"
+    },
+    {
+      "turn_id": "103-01",
+      "speaker": "BEER MERCHANT",
+      "text": "Tomorrow.",
+      "source_line": 156,
+      "master_half_open_samples": [
+        2936640,
+        2963520
+      ],
+      "program_half_open_samples": [
+        3728640,
+        3755520
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D01",
+      "original_scene_half_open_samples": [
+        0,
+        26880
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-02",
+      "speaker": "SERVER",
+      "text": "You said that yesterday.",
+      "source_line": 159,
+      "master_half_open_samples": [
+        2963520,
+        3059520
+      ],
+      "program_half_open_samples": [
+        3755520,
+        3851520
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D01",
+      "original_scene_half_open_samples": [
+        26880,
+        122880
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-03",
+      "speaker": "BEER MERCHANT",
+      "text": "Then you know I mean it.",
+      "source_line": 162,
+      "master_half_open_samples": [
+        3059520,
+        3126720
+      ],
+      "program_half_open_samples": [
+        3851520,
+        3918720
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D01",
+      "original_scene_half_open_samples": [
+        122880,
+        190080
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-04",
+      "speaker": "BEER MERCHANT",
+      "text": "What do you want?",
+      "source_line": 169,
+      "master_half_open_samples": [
+        3176640,
+        3232320
+      ],
+      "program_half_open_samples": [
+        4256640,
+        4312320
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D02",
+      "original_scene_half_open_samples": [
+        190080,
+        245760
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-05",
+      "speaker": "KLAUS",
+      "text": "Did the buyer come for your casks?",
+      "source_line": 172,
+      "master_half_open_samples": [
+        3232320,
+        3332160
+      ],
+      "program_half_open_samples": [
+        4312320,
+        4412160
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D02",
+      "original_scene_half_open_samples": [
+        245760,
+        345600
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-06",
+      "speaker": "BEER MERCHANT",
+      "text": "He sent word.",
+      "source_line": 175,
+      "master_half_open_samples": [
+        3332160,
+        3382080
+      ],
+      "program_half_open_samples": [
+        4412160,
+        4462080
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D02",
+      "original_scene_half_open_samples": [
+        345600,
+        395520
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-07",
+      "speaker": "KLAUS",
+      "text": "Did he send money?",
+      "source_line": 178,
+      "master_half_open_samples": [
+        3464640,
+        3522240
+      ],
+      "program_half_open_samples": [
+        4544640,
+        4602240
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D03",
+      "original_scene_half_open_samples": [
+        395520,
+        453120
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-08",
+      "speaker": "BEER MERCHANT",
+      "text": "He sent word.",
+      "source_line": 183,
+      "master_half_open_samples": [
+        3522240,
+        3583680
+      ],
+      "program_half_open_samples": [
+        4602240,
+        4663680
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D03",
+      "original_scene_half_open_samples": [
+        453120,
+        514560
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-09",
+      "speaker": "KLAUS",
+      "text": "The beer was sound last time I tasted it. It's the buyer who's gone sour.",
+      "source_line": 186,
+      "master_half_open_samples": [
+        3583680,
+        3802560
+      ],
+      "program_half_open_samples": [
+        4663680,
+        4882560
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D03",
+      "original_scene_half_open_samples": [
+        514560,
+        733440
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-10",
+      "speaker": "BEER MERCHANT",
+      "text": "You can tell him that. After he pays.",
+      "source_line": 191,
+      "master_half_open_samples": [
+        3848640,
+        3979200
+      ],
+      "program_half_open_samples": [
+        4928640,
+        5059200
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D04",
+      "original_scene_half_open_samples": [
+        733440,
+        864000
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-11",
+      "speaker": "KLAUS",
+      "text": "I might find you another.",
+      "source_line": 194,
+      "master_half_open_samples": [
+        3979200,
+        4056000
+      ],
+      "program_half_open_samples": [
+        5059200,
+        5136000
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D04",
+      "original_scene_half_open_samples": [
+        864000,
+        940800
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-12",
+      "speaker": "BEER MERCHANT",
+      "text": "Where were you yesterday?",
+      "source_line": 197,
+      "master_half_open_samples": [
+        4056000,
+        4121280
+      ],
+      "program_half_open_samples": [
+        5136000,
+        5201280
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D04",
+      "original_scene_half_open_samples": [
+        940800,
+        1006080
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-13",
+      "speaker": "KLAUS",
+      "text": "Buying beer.",
+      "source_line": 200,
+      "master_half_open_samples": [
+        4184640,
+        4238400
+      ],
+      "program_half_open_samples": [
+        5264640,
+        5318400
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D05",
+      "original_scene_half_open_samples": [
+        1006080,
+        1059840
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-14",
+      "speaker": "KLAUS",
+      "text": "Where are the casks?",
+      "source_line": 205,
+      "master_half_open_samples": [
+        4238400,
+        4299840
+      ],
+      "program_half_open_samples": [
+        5318400,
+        5379840
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D05",
+      "original_scene_half_open_samples": [
+        1059840,
+        1121280
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "103-15",
+      "speaker": "BEER MERCHANT",
+      "text": "Same store. Near the landing.",
+      "source_line": 208,
+      "master_half_open_samples": [
+        4299840,
+        4388160
+      ],
+      "program_half_open_samples": [
+        5379840,
+        5468160
+      ],
+      "scene_id": "103",
+      "picture_id": "E01-S103-D05",
+      "original_scene_half_open_samples": [
+        1121280,
+        1209600
+      ],
+      "original_scene_sha256": "62b0184c0b8ce4a23fc838b593c779e990c4bcf5cc803da406373587f50d6342"
+    },
+    {
+      "turn_id": "104-01",
+      "speaker": "ALBRECHT",
+      "text": "Bo is dead.",
+      "source_line": 223,
+      "master_half_open_samples": [
+        4424640,
+        4478400
+      ],
+      "program_half_open_samples": [
+        5744640,
+        5798400
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D01",
+      "original_scene_half_open_samples": [
+        0,
+        53760
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-02",
+      "speaker": "ALBRECHT",
+      "text": "When?",
+      "source_line": 230,
+      "master_half_open_samples": [
+        4478400,
+        4520640
+      ],
+      "program_half_open_samples": [
+        5798400,
+        5840640
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D01",
+      "original_scene_half_open_samples": [
+        53760,
+        96000
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-03",
+      "speaker": "COURIER",
+      "text": "Before I was sent, my lord. That is what I was given.",
+      "source_line": 233,
+      "master_half_open_samples": [
+        4520640,
+        4708800
+      ],
+      "program_half_open_samples": [
+        5840640,
+        6028800
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D01",
+      "original_scene_half_open_samples": [
+        96000,
+        284160
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-04",
+      "speaker": "ALBRECHT",
+      "text": "Who has the keys?",
+      "source_line": 236,
+      "master_half_open_samples": [
+        4760640,
+        4825920
+      ],
+      "program_half_open_samples": [
+        6080640,
+        6145920
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D02",
+      "original_scene_half_open_samples": [
+        284160,
+        349440
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-05",
+      "speaker": "CLERK",
+      "text": "The castles have their keepers.",
+      "source_line": 241,
+      "master_half_open_samples": [
+        4825920,
+        4914240
+      ],
+      "program_half_open_samples": [
+        6145920,
+        6234240
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D02",
+      "original_scene_half_open_samples": [
+        349440,
+        437760
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-06",
+      "speaker": "ALBRECHT",
+      "text": "I know they have keepers. Who gives them their orders now?",
+      "source_line": 244,
+      "master_half_open_samples": [
+        4914240,
+        5098560
+      ],
+      "program_half_open_samples": [
+        6234240,
+        6418560
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D02",
+      "original_scene_half_open_samples": [
+        437760,
+        622080
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-07",
+      "speaker": "CLERK",
+      "text": "His executors have written to them.",
+      "source_line": 249,
+      "master_half_open_samples": [
+        5144640,
+        5236800
+      ],
+      "program_half_open_samples": [
+        6464640,
+        6556800
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D03",
+      "original_scene_half_open_samples": [
+        622080,
+        714240
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-08",
+      "speaker": "ALBRECHT",
+      "text": "And what have they told them?",
+      "source_line": 254,
+      "master_half_open_samples": [
+        5236800,
+        5302080
+      ],
+      "program_half_open_samples": [
+        6556800,
+        6622080
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D03",
+      "original_scene_half_open_samples": [
+        714240,
+        779520
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-09",
+      "speaker": "CLERK",
+      "text": "I haven't seen those letters.",
+      "source_line": 257,
+      "master_half_open_samples": [
+        5302080,
+        5386560
+      ],
+      "program_half_open_samples": [
+        6622080,
+        6706560
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D03",
+      "original_scene_half_open_samples": [
+        779520,
+        864000
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-10",
+      "speaker": "ALBRECHT",
+      "text": "Ask for their replies. Each castle. To me.",
+      "source_line": 262,
+      "master_half_open_samples": [
+        5432640,
+        5609280
+      ],
+      "program_half_open_samples": [
+        7040640,
+        7217280
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D04",
+      "original_scene_half_open_samples": [
+        864000,
+        1040640
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-11",
+      "speaker": "ALBRECHT",
+      "text": "Where will he be buried?",
+      "source_line": 269,
+      "master_half_open_samples": [
+        5609280,
+        5674560
+      ],
+      "program_half_open_samples": [
+        7217280,
+        7282560
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D04",
+      "original_scene_half_open_samples": [
+        1040640,
+        1105920
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-12",
+      "speaker": "COURIER",
+      "text": "I wasn't told, my lord.",
+      "source_line": 272,
+      "master_half_open_samples": [
+        5674560,
+        5751360
+      ],
+      "program_half_open_samples": [
+        7282560,
+        7359360
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D04",
+      "original_scene_half_open_samples": [
+        1105920,
+        1182720
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "104-13",
+      "speaker": "ALBRECHT",
+      "text": "Find that out as well.",
+      "source_line": 281,
+      "master_half_open_samples": [
+        5816640,
+        5881920
+      ],
+      "program_half_open_samples": [
+        7424640,
+        7489920
+      ],
+      "scene_id": "104",
+      "picture_id": "E01-S104-D05",
+      "original_scene_half_open_samples": [
+        1182720,
+        1248000
+      ],
+      "original_scene_sha256": "26bacf2adc63dc4483839541742727b1097d912ccb7aeb3ee363211c08abbee2"
+    },
+    {
+      "turn_id": "105-01",
+      "speaker": "MERCHANT",
+      "text": "Bo Jonsson. Dead.",
+      "source_line": 292,
+      "master_half_open_samples": [
+        6056640,
+        6171840
+      ],
+      "program_half_open_samples": [
+        7952640,
+        8067840
+      ],
+      "scene_id": "105",
+      "picture_id": "E01-S105-D01",
+      "original_scene_half_open_samples": [
+        0,
+        115200
+      ],
+      "original_scene_sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626"
+    },
+    {
+      "turn_id": "105-02",
+      "speaker": "OTHER MERCHANT",
+      "text": "Since when?",
+      "source_line": 295,
+      "master_half_open_samples": [
+        6171840,
+        6229440
+      ],
+      "program_half_open_samples": [
+        8067840,
+        8125440
+      ],
+      "scene_id": "105",
+      "picture_id": "E01-S105-D01",
+      "original_scene_half_open_samples": [
+        115200,
+        172800
+      ],
+      "original_scene_sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626"
+    },
+    {
+      "turn_id": "105-03",
+      "speaker": "MERCHANT",
+      "text": "Long enough for that to get here.",
+      "source_line": 298,
+      "master_half_open_samples": [
+        6229440,
+        6321600
+      ],
+      "program_half_open_samples": [
+        8125440,
+        8217600
+      ],
+      "scene_id": "105",
+      "picture_id": "E01-S105-D01",
+      "original_scene_half_open_samples": [
+        172800,
+        264960
+      ],
+      "original_scene_sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626"
+    },
+    {
+      "turn_id": "105-04",
+      "speaker": "OTHER MERCHANT",
+      "text": "What about the money coming from Sweden?",
+      "source_line": 303,
+      "master_half_open_samples": [
+        6392640,
+        6504000
+      ],
+      "program_half_open_samples": [
+        8288640,
+        8400000
+      ],
+      "scene_id": "105",
+      "picture_id": "E01-S105-D02",
+      "original_scene_half_open_samples": [
+        264960,
+        376320
+      ],
+      "original_scene_sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626"
+    },
+    {
+      "turn_id": "105-05",
+      "speaker": "MERCHANT",
+      "text": "There are men asking that before you.",
+      "source_line": 306,
+      "master_half_open_samples": [
+        6504000,
+        6611520
+      ],
+      "program_half_open_samples": [
+        8400000,
+        8507520
+      ],
+      "scene_id": "105",
+      "picture_id": "E01-S105-D02",
+      "original_scene_half_open_samples": [
+        376320,
+        483840
+      ],
+      "original_scene_sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626"
+    },
+    {
+      "turn_id": "105-06",
+      "speaker": "BEER MERCHANT",
+      "text": "Does it say the ships have stopped?",
+      "source_line": 309,
+      "master_half_open_samples": [
+        6611520,
+        6699840
+      ],
+      "program_half_open_samples": [
+        8507520,
+        8595840
+      ],
+      "scene_id": "105",
+      "picture_id": "E01-S105-D02",
+      "original_scene_half_open_samples": [
+        483840,
+        572160
+      ],
+      "original_scene_sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626"
+    },
+    {
+      "turn_id": "105-07",
+      "speaker": "MERCHANT",
+      "text": "No.",
+      "source_line": 314,
+      "master_half_open_samples": [
+        6776640,
+        6811200
+      ],
+      "program_half_open_samples": [
+        8672640,
+        8707200
+      ],
+      "scene_id": "105",
+      "picture_id": "E01-S105-D03",
+      "original_scene_half_open_samples": [
+        572160,
+        606720
+      ],
+      "original_scene_sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626"
+    },
+    {
+      "turn_id": "105-08",
+      "speaker": "BEER MERCHANT",
+      "text": "Then why are you standing in my door?",
+      "source_line": 317,
+      "master_half_open_samples": [
+        6811200,
+        6907200
+      ],
+      "program_half_open_samples": [
+        8707200,
+        8803200
+      ],
+      "scene_id": "105",
+      "picture_id": "E01-S105-D03",
+      "original_scene_half_open_samples": [
+        606720,
+        702720
+      ],
+      "original_scene_sha256": "d685498ae8564023115ac2f3eff41064244440641185b7c6311e3df522abd626"
+    },
+    {
+      "turn_id": "106-01",
+      "speaker": "KLAUS",
+      "text": "These are the ones he was meant to take?",
+      "source_line": 326,
+      "master_half_open_samples": [
+        7016640,
+        7097280
+      ],
+      "program_half_open_samples": [
+        8912640,
+        8993280
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D01",
+      "original_scene_half_open_samples": [
+        0,
+        80640
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-02",
+      "speaker": "BEER MERCHANT",
+      "text": "That one stays here.",
+      "source_line": 331,
+      "master_half_open_samples": [
+        7097280,
+        7177920
+      ],
+      "program_half_open_samples": [
+        8993280,
+        9073920
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D01",
+      "original_scene_half_open_samples": [
+        80640,
+        161280
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-03",
+      "speaker": "KLAUS",
+      "text": "How long have they been here?",
+      "source_line": 336,
+      "master_half_open_samples": [
+        7177920,
+        7250880
+      ],
+      "program_half_open_samples": [
+        9073920,
+        9146880
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D01",
+      "original_scene_half_open_samples": [
+        161280,
+        234240
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-04",
+      "speaker": "BEER MERCHANT",
+      "text": "Long enough to pay for the room twice.",
+      "source_line": 339,
+      "master_half_open_samples": [
+        7304640,
+        7416000
+      ],
+      "program_half_open_samples": [
+        9200640,
+        9312000
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D02",
+      "original_scene_half_open_samples": [
+        234240,
+        345600
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-05",
+      "speaker": "KLAUS",
+      "text": "Will he take them if his money comes?",
+      "source_line": 342,
+      "master_half_open_samples": [
+        7416000,
+        7512000
+      ],
+      "program_half_open_samples": [
+        9312000,
+        9408000
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D02",
+      "original_scene_half_open_samples": [
+        345600,
+        441600
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-06",
+      "speaker": "BEER MERCHANT",
+      "text": "Of course. At the price we agreed before I needed it.",
+      "source_line": 345,
+      "master_half_open_samples": [
+        7512000,
+        7665600
+      ],
+      "program_half_open_samples": [
+        9408000,
+        9561600
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D02",
+      "original_scene_half_open_samples": [
+        441600,
+        595200
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-07",
+      "speaker": "KLAUS",
+      "text": "Who needs paying first?",
+      "source_line": 350,
+      "master_half_open_samples": [
+        7736640,
+        7813440
+      ],
+      "program_half_open_samples": [
+        9632640,
+        9709440
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D03",
+      "original_scene_half_open_samples": [
+        595200,
+        672000
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-08",
+      "speaker": "BEER MERCHANT",
+      "text": "The man who gave me until this afternoon.",
+      "source_line": 353,
+      "master_half_open_samples": [
+        7813440,
+        7924800
+      ],
+      "program_half_open_samples": [
+        9709440,
+        9820800
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D03",
+      "original_scene_half_open_samples": [
+        672000,
+        783360
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-09",
+      "speaker": "BEER MERCHANT",
+      "text": "Who are you taking it to?",
+      "source_line": 358,
+      "master_half_open_samples": [
+        7924800,
+        7993920
+      ],
+      "program_half_open_samples": [
+        9820800,
+        9889920
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D03",
+      "original_scene_half_open_samples": [
+        783360,
+        852480
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-10",
+      "speaker": "KLAUS",
+      "text": "Someone who might still want beer.",
+      "source_line": 361,
+      "master_half_open_samples": [
+        8072640,
+        8184000
+      ],
+      "program_half_open_samples": [
+        9968640,
+        10080000
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D04",
+      "original_scene_half_open_samples": [
+        852480,
+        963840
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-11",
+      "speaker": "BEER MERCHANT",
+      "text": "Bring me a name before you bring me another promise.",
+      "source_line": 364,
+      "master_half_open_samples": [
+        8184000,
+        8318400
+      ],
+      "program_half_open_samples": [
+        10080000,
+        10214400
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D04",
+      "original_scene_half_open_samples": [
+        963840,
+        1098240
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "106-12",
+      "speaker": "BEER MERCHANT",
+      "text": "And bring back my jug.",
+      "source_line": 369,
+      "master_half_open_samples": [
+        8318400,
+        8391360
+      ],
+      "program_half_open_samples": [
+        10214400,
+        10287360
+      ],
+      "scene_id": "106",
+      "picture_id": "E01-S106-D04",
+      "original_scene_half_open_samples": [
+        1098240,
+        1171200
+      ],
+      "original_scene_sha256": "a3a7fae6d869cf9b6072e802a5c455a30d22e9f61dbdf2c69b06fa21619d147f"
+    },
+    {
+      "turn_id": "107-01",
+      "speaker": "ANNA",
+      "text": "That one's still to weigh.",
+      "source_line": 378,
+      "master_half_open_samples": [
+        8456640,
+        8544960
+      ],
+      "program_half_open_samples": [
+        10592640,
+        10680960
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D01",
+      "original_scene_half_open_samples": [
+        0,
+        88320
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-02",
+      "speaker": "KLAUS",
+      "text": "Beer you might want.",
+      "source_line": 383,
+      "master_half_open_samples": [
+        8544960,
+        8614080
+      ],
+      "program_half_open_samples": [
+        10680960,
+        10750080
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D01",
+      "original_scene_half_open_samples": [
+        88320,
+        157440
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-03",
+      "speaker": "ANNA",
+      "text": "Is it yours?",
+      "source_line": 386,
+      "master_half_open_samples": [
+        8614080,
+        8664000
+      ],
+      "program_half_open_samples": [
+        10750080,
+        10800000
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D01",
+      "original_scene_half_open_samples": [
+        157440,
+        207360
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-04",
+      "speaker": "KLAUS",
+      "text": "No.",
+      "source_line": 389,
+      "master_half_open_samples": [
+        8696640,
+        8727360
+      ],
+      "program_half_open_samples": [
+        10832640,
+        10863360
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D02",
+      "original_scene_half_open_samples": [
+        207360,
+        238080
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-05",
+      "speaker": "ANNA",
+      "text": "Good. Whose?",
+      "source_line": 392,
+      "master_half_open_samples": [
+        8727360,
+        8800320
+      ],
+      "program_half_open_samples": [
+        10863360,
+        10936320
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D02",
+      "original_scene_half_open_samples": [
+        238080,
+        311040
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-06",
+      "speaker": "ANNA",
+      "text": "When can the casks leave?",
+      "source_line": 399,
+      "master_half_open_samples": [
+        8800320,
+        8880960
+      ],
+      "program_half_open_samples": [
+        10936320,
+        11016960
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D02",
+      "original_scene_half_open_samples": [
+        311040,
+        391680
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-07",
+      "speaker": "KLAUS",
+      "text": "You haven't asked the price.",
+      "source_line": 402,
+      "master_half_open_samples": [
+        8936640,
+        9013440
+      ],
+      "program_half_open_samples": [
+        11072640,
+        11149440
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D03",
+      "original_scene_half_open_samples": [
+        391680,
+        468480
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-08",
+      "speaker": "ANNA",
+      "text": "I asked when they can leave.",
+      "source_line": 405,
+      "master_half_open_samples": [
+        9013440,
+        9101760
+      ],
+      "program_half_open_samples": [
+        11149440,
+        11237760
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D03",
+      "original_scene_half_open_samples": [
+        468480,
+        556800
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-09",
+      "speaker": "KLAUS",
+      "text": "You have someone for it already.",
+      "source_line": 410,
+      "master_half_open_samples": [
+        9101760,
+        9190080
+      ],
+      "program_half_open_samples": [
+        11237760,
+        11326080
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D03",
+      "original_scene_half_open_samples": [
+        556800,
+        645120
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-10",
+      "speaker": "ANNA",
+      "text": "Two tavernkeepers up the coast. If it goes on the boat I promised them.",
+      "source_line": 413,
+      "master_half_open_samples": [
+        9272640,
+        9460800
+      ],
+      "program_half_open_samples": [
+        11408640,
+        11596800
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D04",
+      "original_scene_half_open_samples": [
+        645120,
+        833280
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-11",
+      "speaker": "KLAUS",
+      "text": "And if I find you a boat today?",
+      "source_line": 416,
+      "master_half_open_samples": [
+        9460800,
+        9552960
+      ],
+      "program_half_open_samples": [
+        11596800,
+        11688960
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D04",
+      "original_scene_half_open_samples": [
+        833280,
+        925440
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-12",
+      "speaker": "ANNA",
+      "text": "Tell me what the beer costs, what carrying it costs and when it arrives.",
+      "source_line": 419,
+      "master_half_open_samples": [
+        9608640,
+        9827520
+      ],
+      "program_half_open_samples": [
+        11744640,
+        11963520
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D05",
+      "original_scene_half_open_samples": [
+        925440,
+        1144320
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-13",
+      "speaker": "KLAUS",
+      "text": "All three?",
+      "source_line": 422,
+      "master_half_open_samples": [
+        9827520,
+        9869760
+      ],
+      "program_half_open_samples": [
+        11963520,
+        12005760
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D05",
+      "original_scene_half_open_samples": [
+        1144320,
+        1186560
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "107-14",
+      "speaker": "ANNA",
+      "text": "They tend to come up.",
+      "source_line": 425,
+      "master_half_open_samples": [
+        9869760,
+        9931200
+      ],
+      "program_half_open_samples": [
+        12005760,
+        12067200
+      ],
+      "scene_id": "107",
+      "picture_id": "E01-S107-D05",
+      "original_scene_half_open_samples": [
+        1186560,
+        1248000
+      ],
+      "original_scene_sha256": "f8cbf5e8902592d9126c0fc3023d04d55b77ea5056e8c12078f71e1ebf79811a"
+    },
+    {
+      "turn_id": "108-01",
+      "speaker": "KLAUS",
+      "text": "Anna. Two taverns up the coast.",
+      "source_line": 436,
+      "master_half_open_samples": [
+        9992640,
+        10119360
+      ],
+      "program_half_open_samples": [
+        12128640,
+        12255360
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D01",
+      "original_scene_half_open_samples": [
+        0,
+        126720
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "108-02",
+      "speaker": "BEER MERCHANT",
+      "text": "She say she'd buy?",
+      "source_line": 439,
+      "master_half_open_samples": [
+        10119360,
+        10184640
+      ],
+      "program_half_open_samples": [
+        12255360,
+        12320640
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D01",
+      "original_scene_half_open_samples": [
+        126720,
+        192000
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "108-03",
+      "speaker": "KLAUS",
+      "text": "She asked when it could leave.",
+      "source_line": 442,
+      "master_half_open_samples": [
+        10184640,
+        10269120
+      ],
+      "program_half_open_samples": [
+        12320640,
+        12405120
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D01",
+      "original_scene_half_open_samples": [
+        192000,
+        276480
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "108-04",
+      "speaker": "BEER MERCHANT",
+      "text": "That's not the same thing.",
+      "source_line": 445,
+      "master_half_open_samples": [
+        10328640,
+        10397760
+      ],
+      "program_half_open_samples": [
+        12464640,
+        12533760
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D02",
+      "original_scene_half_open_samples": [
+        276480,
+        345600
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "108-05",
+      "speaker": "KLAUS",
+      "text": "What would you take today?",
+      "source_line": 448,
+      "master_half_open_samples": [
+        10397760,
+        10470720
+      ],
+      "program_half_open_samples": [
+        12533760,
+        12606720
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D02",
+      "original_scene_half_open_samples": [
+        345600,
+        418560
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "108-06",
+      "speaker": "KLAUS",
+      "text": "For all of them?",
+      "source_line": 453,
+      "master_half_open_samples": [
+        10470720,
+        10516800
+      ],
+      "program_half_open_samples": [
+        12606720,
+        12652800
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D02",
+      "original_scene_half_open_samples": [
+        418560,
+        464640
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "108-07",
+      "speaker": "BEER MERCHANT",
+      "text": "The ones with my mark. Not the leaker.",
+      "source_line": 458,
+      "master_half_open_samples": [
+        10568640,
+        10687680
+      ],
+      "program_half_open_samples": [
+        12704640,
+        12823680
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D03",
+      "original_scene_half_open_samples": [
+        464640,
+        583680
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "108-08",
+      "speaker": "KLAUS",
+      "text": "I'll speak to her.",
+      "source_line": 463,
+      "master_half_open_samples": [
+        10687680,
+        10741440
+      ],
+      "program_half_open_samples": [
+        12823680,
+        12877440
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D03",
+      "original_scene_half_open_samples": [
+        583680,
+        637440
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "108-09",
+      "speaker": "BEER MERCHANT",
+      "text": "You just did.",
+      "source_line": 466,
+      "master_half_open_samples": [
+        10741440,
+        10787520
+      ],
+      "program_half_open_samples": [
+        12877440,
+        12923520
+      ],
+      "scene_id": "108",
+      "picture_id": "E01-S108-D03",
+      "original_scene_half_open_samples": [
+        637440,
+        683520
+      ],
+      "original_scene_sha256": "f4d3b637abb7f53210fd84c583a1f3dadc348784c3aa0f96a7d7248d783e04e6"
+    },
+    {
+      "turn_id": "109-01",
+      "speaker": "KLAUS",
+      "text": "He'll take that for the marked lot. Cash today.",
+      "source_line": 487,
+      "master_half_open_samples": [
+        10856640,
+        11002560
+      ],
+      "program_half_open_samples": [
+        13568640,
+        13714560
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D01",
+      "original_scene_half_open_samples": [
+        0,
+        145920
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-02",
+      "speaker": "ANNA",
+      "text": "He told you to ask for more.",
+      "source_line": 490,
+      "master_half_open_samples": [
+        11002560,
+        11094720
+      ],
+      "program_half_open_samples": [
+        13714560,
+        13806720
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D01",
+      "original_scene_half_open_samples": [
+        145920,
+        238080
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-03",
+      "speaker": "KLAUS",
+      "text": "He told me what he'd take.",
+      "source_line": 493,
+      "master_half_open_samples": [
+        11094720,
+        11175360
+      ],
+      "program_half_open_samples": [
+        13806720,
+        13887360
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D01",
+      "original_scene_half_open_samples": [
+        238080,
+        318720
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-04",
+      "speaker": "KLAUS",
+      "text": "I can have the casks aboard before the tide turns.",
+      "source_line": 498,
+      "master_half_open_samples": [
+        11240640,
+        11382720
+      ],
+      "program_half_open_samples": [
+        13952640,
+        14094720
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D02",
+      "original_scene_half_open_samples": [
+        318720,
+        460800
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-05",
+      "speaker": "ANNA",
+      "text": "Which ship?",
+      "source_line": 501,
+      "master_half_open_samples": [
+        11382720,
+        11428800
+      ],
+      "program_half_open_samples": [
+        14094720,
+        14140800
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D02",
+      "original_scene_half_open_samples": [
+        460800,
+        506880
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-06",
+      "speaker": "KLAUS",
+      "text": "There's space on the quay.",
+      "source_line": 504,
+      "master_half_open_samples": [
+        11428800,
+        11494080
+      ],
+      "program_half_open_samples": [
+        14140800,
+        14206080
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D02",
+      "original_scene_half_open_samples": [
+        506880,
+        572160
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-07",
+      "speaker": "ANNA",
+      "text": "That's where they are now.",
+      "source_line": 507,
+      "master_half_open_samples": [
+        11576640,
+        11645760
+      ],
+      "program_half_open_samples": [
+        14288640,
+        14357760
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D03",
+      "original_scene_half_open_samples": [
+        572160,
+        641280
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-08",
+      "speaker": "KLAUS",
+      "text": "I'll find a berth.",
+      "source_line": 510,
+      "master_half_open_samples": [
+        11645760,
+        11703360
+      ],
+      "program_half_open_samples": [
+        14357760,
+        14415360
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D03",
+      "original_scene_half_open_samples": [
+        641280,
+        698880
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-09",
+      "speaker": "ANNA",
+      "text": "Then come back with one.",
+      "source_line": 513,
+      "master_half_open_samples": [
+        11703360,
+        11776320
+      ],
+      "program_half_open_samples": [
+        14415360,
+        14488320
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D03",
+      "original_scene_half_open_samples": [
+        698880,
+        771840
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-10",
+      "speaker": "KLAUS",
+      "text": "If you buy them, I don't want a fee for bringing you his name.",
+      "source_line": 518,
+      "master_half_open_samples": [
+        11816640,
+        11985600
+      ],
+      "program_half_open_samples": [
+        14816640,
+        14985600
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D04",
+      "original_scene_half_open_samples": [
+        771840,
+        940800
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-11",
+      "speaker": "KLAUS",
+      "text": "You have a buyer. Let me find the carriage. We divide what's left after that.",
+      "source_line": 523,
+      "master_half_open_samples": [
+        11985600,
+        12200640
+      ],
+      "program_half_open_samples": [
+        14985600,
+        15200640
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D04",
+      "original_scene_half_open_samples": [
+        940800,
+        1155840
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-12",
+      "speaker": "ANNA",
+      "text": "After what?",
+      "source_line": 526,
+      "master_half_open_samples": [
+        12248640,
+        12298560
+      ],
+      "program_half_open_samples": [
+        15248640,
+        15298560
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D05",
+      "original_scene_half_open_samples": [
+        1155840,
+        1205760
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-13",
+      "speaker": "KLAUS",
+      "text": "The beer. The freight.",
+      "source_line": 529,
+      "master_half_open_samples": [
+        12298560,
+        12375360
+      ],
+      "program_half_open_samples": [
+        15298560,
+        15375360
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D05",
+      "original_scene_half_open_samples": [
+        1205760,
+        1282560
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-14",
+      "speaker": "ANNA",
+      "text": "And getting them from his store to the ship?",
+      "source_line": 534,
+      "master_half_open_samples": [
+        12375360,
+        12490560
+      ],
+      "program_half_open_samples": [
+        15375360,
+        15490560
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D05",
+      "original_scene_half_open_samples": [
+        1282560,
+        1397760
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-15",
+      "speaker": "KLAUS",
+      "text": "I'll get hands.",
+      "source_line": 537,
+      "master_half_open_samples": [
+        12536640,
+        12590400
+      ],
+      "program_half_open_samples": [
+        15536640,
+        15590400
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D06",
+      "original_scene_half_open_samples": [
+        1397760,
+        1451520
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-16",
+      "speaker": "ANNA",
+      "text": "Will you pay them out of your share or mine?",
+      "source_line": 540,
+      "master_half_open_samples": [
+        12590400,
+        12713280
+      ],
+      "program_half_open_samples": [
+        15590400,
+        15713280
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D06",
+      "original_scene_half_open_samples": [
+        1451520,
+        1574400
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-17",
+      "speaker": "KLAUS",
+      "text": "We can settle that when I have the boat.",
+      "source_line": 545,
+      "master_half_open_samples": [
+        12713280,
+        12816960
+      ],
+      "program_half_open_samples": [
+        15713280,
+        15816960
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D06",
+      "original_scene_half_open_samples": [
+        1574400,
+        1678080
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-18",
+      "speaker": "ANNA",
+      "text": "We can settle all of it when you have the boat.",
+      "source_line": 548,
+      "master_half_open_samples": [
+        12872640,
+        12999360
+      ],
+      "program_half_open_samples": [
+        15872640,
+        15999360
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D07",
+      "original_scene_half_open_samples": [
+        1678080,
+        1804800
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-19",
+      "speaker": "KLAUS",
+      "text": "Someone else could take them before then.",
+      "source_line": 553,
+      "master_half_open_samples": [
+        12999360,
+        13099200
+      ],
+      "program_half_open_samples": [
+        15999360,
+        16099200
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D07",
+      "original_scene_half_open_samples": [
+        1804800,
+        1904640
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-20",
+      "speaker": "ANNA",
+      "text": "Yes.",
+      "source_line": 556,
+      "master_half_open_samples": [
+        13099200,
+        13137600
+      ],
+      "program_half_open_samples": [
+        16099200,
+        16137600
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D07",
+      "original_scene_half_open_samples": [
+        1904640,
+        1943040
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-21",
+      "speaker": "KLAUS",
+      "text": "You could lose the buyer.",
+      "source_line": 561,
+      "master_half_open_samples": [
+        13208640,
+        13277760
+      ],
+      "program_half_open_samples": [
+        16208640,
+        16277760
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D08",
+      "original_scene_half_open_samples": [
+        1943040,
+        2012160
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-22",
+      "speaker": "ANNA",
+      "text": "I could. I'd rather know when I'm taking a chance.",
+      "source_line": 564,
+      "master_half_open_samples": [
+        13277760,
+        13450560
+      ],
+      "program_half_open_samples": [
+        16277760,
+        16450560
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D08",
+      "original_scene_half_open_samples": [
+        2012160,
+        2184960
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-23",
+      "speaker": "ANNA",
+      "text": "Klaus.",
+      "source_line": 569,
+      "master_half_open_samples": [
+        13450560,
+        13496640
+      ],
+      "program_half_open_samples": [
+        16450560,
+        16496640
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D08",
+      "original_scene_half_open_samples": [
+        2184960,
+        2231040
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "109-24",
+      "speaker": "ANNA",
+      "text": "Don't tell him I've bought them.",
+      "source_line": 574,
+      "master_half_open_samples": [
+        13544640,
+        13621440
+      ],
+      "program_half_open_samples": [
+        16544640,
+        16621440
+      ],
+      "scene_id": "109",
+      "picture_id": "E01-S109-D09",
+      "original_scene_half_open_samples": [
+        2231040,
+        2307840
+      ],
+      "original_scene_sha256": "ff428d078e6c25a986b050b22792d6109a5ea8f5c66564c3ab91063474fc5349"
+    },
+    {
+      "turn_id": "110-01",
+      "speaker": "BEER MERCHANT",
+      "text": "Where is she?",
+      "source_line": 583,
+      "master_half_open_samples": [
+        13784640,
+        13819200
+      ],
+      "program_half_open_samples": [
+        16784640,
+        16819200
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D01",
+      "original_scene_half_open_samples": [
+        0,
+        34560
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-02",
+      "speaker": "KLAUS",
+      "text": "Still working. What do you owe him today?",
+      "source_line": 586,
+      "master_half_open_samples": [
+        13819200,
+        13961280
+      ],
+      "program_half_open_samples": [
+        16819200,
+        16961280
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D01",
+      "original_scene_half_open_samples": [
+        34560,
+        176640
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-03",
+      "speaker": "BEER MERCHANT",
+      "text": "You have my price.",
+      "source_line": 589,
+      "master_half_open_samples": [
+        13961280,
+        14034240
+      ],
+      "program_half_open_samples": [
+        16961280,
+        17034240
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D01",
+      "original_scene_half_open_samples": [
+        176640,
+        249600
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-04",
+      "speaker": "COOPER",
+      "text": "He hasn't asked your price.",
+      "source_line": 592,
+      "master_half_open_samples": [
+        14072640,
+        14176320
+      ],
+      "program_half_open_samples": [
+        17072640,
+        17176320
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D02",
+      "original_scene_half_open_samples": [
+        249600,
+        353280
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-05",
+      "speaker": "COOPER",
+      "text": "This much is due. The rest is next week.",
+      "source_line": 597,
+      "master_half_open_samples": [
+        14176320,
+        14347200
+      ],
+      "program_half_open_samples": [
+        17176320,
+        17347200
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D02",
+      "original_scene_half_open_samples": [
+        353280,
+        524160
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-06",
+      "speaker": "COOPER",
+      "text": "You want me to lie to the man who's paying?",
+      "source_line": 602,
+      "master_half_open_samples": [
+        14347200,
+        14475840
+      ],
+      "program_half_open_samples": [
+        17347200,
+        17475840
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D02",
+      "original_scene_half_open_samples": [
+        524160,
+        652800
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-07",
+      "speaker": "KLAUS",
+      "text": "Sell these. Keep the rest for your first buyer if his money comes.",
+      "source_line": 609,
+      "master_half_open_samples": [
+        14552640,
+        14740800
+      ],
+      "program_half_open_samples": [
+        17552640,
+        17740800
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D03",
+      "original_scene_half_open_samples": [
+        652800,
+        840960
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-08",
+      "speaker": "BEER MERCHANT",
+      "text": "They cost me the same to brew.",
+      "source_line": 612,
+      "master_half_open_samples": [
+        14740800,
+        14829120
+      ],
+      "program_half_open_samples": [
+        17740800,
+        17829120
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D03",
+      "original_scene_half_open_samples": [
+        840960,
+        929280
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-09",
+      "speaker": "KLAUS",
+      "text": "They cost you another day in here if I can't find a boat for all of them.",
+      "source_line": 615,
+      "master_half_open_samples": [
+        14888640,
+        15065280
+      ],
+      "program_half_open_samples": [
+        17888640,
+        18065280
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D04",
+      "original_scene_half_open_samples": [
+        929280,
+        1105920
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-10",
+      "speaker": "BEER MERCHANT",
+      "text": "Not at that price.",
+      "source_line": 620,
+      "master_half_open_samples": [
+        15065280,
+        15126720
+      ],
+      "program_half_open_samples": [
+        18065280,
+        18126720
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D04",
+      "original_scene_half_open_samples": [
+        1105920,
+        1167360
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-11",
+      "speaker": "BEER MERCHANT",
+      "text": "I can write my own loss.",
+      "source_line": 625,
+      "master_half_open_samples": [
+        15126720,
+        15199680
+      ],
+      "program_half_open_samples": [
+        18126720,
+        18199680
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D04",
+      "original_scene_half_open_samples": [
+        1167360,
+        1240320
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-12",
+      "speaker": "COOPER",
+      "text": "I'll come back before you close.",
+      "source_line": 630,
+      "master_half_open_samples": [
+        15272640,
+        15368640
+      ],
+      "program_half_open_samples": [
+        18272640,
+        18368640
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D05",
+      "original_scene_half_open_samples": [
+        1240320,
+        1336320
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-13",
+      "speaker": "KLAUS",
+      "text": "You could start with the loose hoop in Anna's yard.",
+      "source_line": 633,
+      "master_half_open_samples": [
+        15368640,
+        15499200
+      ],
+      "program_half_open_samples": [
+        18368640,
+        18499200
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D05",
+      "original_scene_half_open_samples": [
+        1336320,
+        1466880
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-14",
+      "speaker": "BEER MERCHANT",
+      "text": "You didn't tell him you weren't paying.",
+      "source_line": 640,
+      "master_half_open_samples": [
+        15499200,
+        15587520
+      ],
+      "program_half_open_samples": [
+        18499200,
+        18587520
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D05",
+      "original_scene_half_open_samples": [
+        1466880,
+        1555200
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-15",
+      "speaker": "KLAUS",
+      "text": "I'm trying to get you paid.",
+      "source_line": 643,
+      "master_half_open_samples": [
+        15656640,
+        15748800
+      ],
+      "program_half_open_samples": [
+        18656640,
+        18748800
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D06",
+      "original_scene_half_open_samples": [
+        1555200,
+        1647360
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "110-16",
+      "speaker": "BEER MERCHANT",
+      "text": "Then go.",
+      "source_line": 646,
+      "master_half_open_samples": [
+        15748800,
+        15794880
+      ],
+      "program_half_open_samples": [
+        18748800,
+        18794880
+      ],
+      "scene_id": "110",
+      "picture_id": "E01-S110-D06",
+      "original_scene_half_open_samples": [
+        1647360,
+        1693440
+      ],
+      "original_scene_sha256": "bd88ca4308219095608ab12868ac323bddb4357c87aaf2e2934f03e42af41976"
+    },
+    {
+      "turn_id": "111-01",
+      "speaker": "KLAUS",
+      "text": "Wait. I have a load for you.",
+      "source_line": 653,
+      "master_half_open_samples": [
+        15896640,
+        15992640
+      ],
+      "program_half_open_samples": [
+        18896640,
+        18992640
+      ],
+      "scene_id": "111",
+      "picture_id": "E01-S111-D01",
+      "original_scene_half_open_samples": [
+        0,
+        96000
+      ],
+      "original_scene_sha256": "9c4429b19e7bb8844169b7156176d3aa8d471c0fdeb4e30f22c4a3d4f2b25af9"
+    },
+    {
+      "turn_id": "111-02",
+      "speaker": "SHIPMASTER",
+      "text": "Where?",
+      "source_line": 658,
+      "master_half_open_samples": [
+        15992640,
+        16027200
+      ],
+      "program_half_open_samples": [
+        18992640,
+        19027200
+      ],
+      "scene_id": "111",
+      "picture_id": "E01-S111-D01",
+      "original_scene_half_open_samples": [
+        96000,
+        130560
+      ],
+      "original_scene_sha256": "9c4429b19e7bb8844169b7156176d3aa8d471c0fdeb4e30f22c4a3d4f2b25af9"
+    },
+    {
+      "turn_id": "111-03",
+      "speaker": "KLAUS",
+      "text": "The next store. Beer.",
+      "source_line": 661,
+      "master_half_open_samples": [
+        16027200,
+        16111680
+      ],
+      "program_half_open_samples": [
+        19027200,
+        19111680
+      ],
+      "scene_id": "111",
+      "picture_id": "E01-S111-D01",
+      "original_scene_half_open_samples": [
+        130560,
+        215040
+      ],
+      "original_scene_sha256": "9c4429b19e7bb8844169b7156176d3aa8d471c0fdeb4e30f22c4a3d4f2b25af9"
+    },
+    {
+      "turn_id": "111-04",
+      "speaker": "SHIPMASTER",
+      "text": "It was there this morning.",
+      "source_line": 664,
+      "master_half_open_samples": [
+        16136640,
+        16209600
+      ],
+      "program_half_open_samples": [
+        19136640,
+        19209600
+      ],
+      "scene_id": "111",
+      "picture_id": "E01-S111-D02",
+      "original_scene_half_open_samples": [
+        215040,
+        288000
+      ],
+      "original_scene_sha256": "9c4429b19e7bb8844169b7156176d3aa8d471c0fdeb4e30f22c4a3d4f2b25af9"
+    },
+    {
+      "turn_id": "111-05",
+      "speaker": "KLAUS",
+      "text": "I need less room than I did.",
+      "source_line": 669,
+      "master_half_open_samples": [
+        16209600,
+        16297920
+      ],
+      "program_half_open_samples": [
+        19209600,
+        19297920
+      ],
+      "scene_id": "111",
+      "picture_id": "E01-S111-D02",
+      "original_scene_half_open_samples": [
+        288000,
+        376320
+      ],
+      "original_scene_sha256": "9c4429b19e7bb8844169b7156176d3aa8d471c0fdeb4e30f22c4a3d4f2b25af9"
+    },
+    {
+      "turn_id": "111-06",
+      "speaker": "SHIPMASTER",
+      "text": "I need no room at all. I'm leaving.",
+      "source_line": 672,
+      "master_half_open_samples": [
+        16297920,
+        16416960
+      ],
+      "program_half_open_samples": [
+        19297920,
+        19416960
+      ],
+      "scene_id": "111",
+      "picture_id": "E01-S111-D02",
+      "original_scene_half_open_samples": [
+        376320,
+        495360
+      ],
+      "original_scene_sha256": "9c4429b19e7bb8844169b7156176d3aa8d471c0fdeb4e30f22c4a3d4f2b25af9"
+    },
+    {
+      "turn_id": "112-01",
+      "speaker": "KLAUS",
+      "text": "Where are you making for?",
+      "source_line": 685,
+      "master_half_open_samples": [
+        16472640,
+        16545600
+      ],
+      "program_half_open_samples": [
+        19760640,
+        19833600
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D01",
+      "original_scene_half_open_samples": [
+        0,
+        72960
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-02",
+      "speaker": "COASTING MASTER",
+      "text": "Along the coast.",
+      "source_line": 688,
+      "master_half_open_samples": [
+        16545600,
+        16607040
+      ],
+      "program_half_open_samples": [
+        19833600,
+        19895040
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D01",
+      "original_scene_half_open_samples": [
+        72960,
+        134400
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-03",
+      "speaker": "KLAUS",
+      "text": "Past the tavern landings?",
+      "source_line": 691,
+      "master_half_open_samples": [
+        16607040,
+        16683840
+      ],
+      "program_half_open_samples": [
+        19895040,
+        19971840
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D01",
+      "original_scene_half_open_samples": [
+        134400,
+        211200
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-04",
+      "speaker": "COASTING MASTER",
+      "text": "If there's something to put ashore.",
+      "source_line": 696,
+      "master_half_open_samples": [
+        16712640,
+        16791360
+      ],
+      "program_half_open_samples": [
+        20000640,
+        20079360
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D02",
+      "original_scene_half_open_samples": [
+        211200,
+        289920
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-05",
+      "speaker": "COASTING MASTER",
+      "text": "No passengers.",
+      "source_line": 701,
+      "master_half_open_samples": [
+        16791360,
+        16858560
+      ],
+      "program_half_open_samples": [
+        20079360,
+        20146560
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D02",
+      "original_scene_half_open_samples": [
+        289920,
+        357120
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-06",
+      "speaker": "KLAUS",
+      "text": "I didn't ask for passengers.",
+      "source_line": 704,
+      "master_half_open_samples": [
+        16858560,
+        16943040
+      ],
+      "program_half_open_samples": [
+        20146560,
+        20231040
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D02",
+      "original_scene_half_open_samples": [
+        357120,
+        441600
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-07",
+      "speaker": "COASTING MASTER",
+      "text": "Everyone asks afterward.",
+      "source_line": 707,
+      "master_half_open_samples": [
+        17000640,
+        17085120
+      ],
+      "program_half_open_samples": [
+        20288640,
+        20373120
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D03",
+      "original_scene_half_open_samples": [
+        441600,
+        526080
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-08",
+      "speaker": "KLAUS",
+      "text": "Beer. Dry heads, sound hoops. The buyers will meet it.",
+      "source_line": 712,
+      "master_half_open_samples": [
+        17085120,
+        17277120
+      ],
+      "program_half_open_samples": [
+        20373120,
+        20565120
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D03",
+      "original_scene_half_open_samples": [
+        526080,
+        718080
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-09",
+      "speaker": "COASTING MASTER",
+      "text": "You can walk them there.",
+      "source_line": 717,
+      "master_half_open_samples": [
+        17277120,
+        17338560
+      ],
+      "program_half_open_samples": [
+        20565120,
+        20626560
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D03",
+      "original_scene_half_open_samples": [
+        718080,
+        779520
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-10",
+      "speaker": "KLAUS",
+      "text": "You'll make the landing before she needs them?",
+      "source_line": 720,
+      "master_half_open_samples": [
+        17384640,
+        17480640
+      ],
+      "program_half_open_samples": [
+        20672640,
+        20768640
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D04",
+      "original_scene_half_open_samples": [
+        779520,
+        875520
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-11",
+      "speaker": "COASTING MASTER",
+      "text": "With this wind, if they're aboard when I said. I don't wait for your seller and I don't wait for your buyer.",
+      "source_line": 723,
+      "master_half_open_samples": [
+        17480640,
+        17776320
+      ],
+      "program_half_open_samples": [
+        20768640,
+        21064320
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D04",
+      "original_scene_half_open_samples": [
+        875520,
+        1171200
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-12",
+      "speaker": "KLAUS",
+      "text": "Put down when you leave. And what you take for carrying them.",
+      "source_line": 728,
+      "master_half_open_samples": [
+        17816640,
+        17974080
+      ],
+      "program_half_open_samples": [
+        21104640,
+        21262080
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D05",
+      "original_scene_half_open_samples": [
+        1171200,
+        1328640
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-13",
+      "speaker": "COASTING MASTER",
+      "text": "Who is promising the buyer I'll be there?",
+      "source_line": 731,
+      "master_half_open_samples": [
+        17974080,
+        18089280
+      ],
+      "program_half_open_samples": [
+        21262080,
+        21377280
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D05",
+      "original_scene_half_open_samples": [
+        1328640,
+        1443840
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "112-14",
+      "speaker": "KLAUS",
+      "text": "I am. Tell me what you can do.",
+      "source_line": 736,
+      "master_half_open_samples": [
+        18089280,
+        18189120
+      ],
+      "program_half_open_samples": [
+        21377280,
+        21477120
+      ],
+      "scene_id": "112",
+      "picture_id": "E01-S112-D05",
+      "original_scene_half_open_samples": [
+        1443840,
+        1543680
+      ],
+      "original_scene_sha256": "e9b7e2f3678074d46c4505442a0d808165c355257d9c20835569ca48cc1b08bf"
+    },
+    {
+      "turn_id": "113-01",
+      "speaker": "KLAUS",
+      "text": "You have hands to spare?",
+      "source_line": 747,
+      "master_half_open_samples": [
+        18248640,
+        18329280
+      ],
+      "program_half_open_samples": [
+        21776640,
+        21857280
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D01",
+      "original_scene_half_open_samples": [
+        0,
+        80640
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-02",
+      "speaker": "HINRIK",
+      "text": "What for?",
+      "source_line": 750,
+      "master_half_open_samples": [
+        18329280,
+        18375360
+      ],
+      "program_half_open_samples": [
+        21857280,
+        21903360
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D01",
+      "original_scene_half_open_samples": [
+        80640,
+        126720
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-03",
+      "speaker": "HINRIK",
+      "text": "Who pays?",
+      "source_line": 755,
+      "master_half_open_samples": [
+        18375360,
+        18406080
+      ],
+      "program_half_open_samples": [
+        21903360,
+        21934080
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D01",
+      "original_scene_half_open_samples": [
+        126720,
+        157440
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-04",
+      "speaker": "KLAUS",
+      "text": "Anna buys the beer.",
+      "source_line": 758,
+      "master_half_open_samples": [
+        18488640,
+        18573120
+      ],
+      "program_half_open_samples": [
+        22016640,
+        22101120
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D02",
+      "original_scene_half_open_samples": [
+        157440,
+        241920
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-05",
+      "speaker": "HINRIK",
+      "text": "I asked who pays us.",
+      "source_line": 761,
+      "master_half_open_samples": [
+        18573120,
+        18672960
+      ],
+      "program_half_open_samples": [
+        22101120,
+        22200960
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D02",
+      "original_scene_half_open_samples": [
+        241920,
+        341760
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-06",
+      "speaker": "KLAUS",
+      "text": "I arrange the loading. I pay you when they're aboard.",
+      "source_line": 766,
+      "master_half_open_samples": [
+        18672960,
+        18818880
+      ],
+      "program_half_open_samples": [
+        22200960,
+        22346880
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D02",
+      "original_scene_half_open_samples": [
+        341760,
+        487680
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-07",
+      "speaker": "HINRIK",
+      "text": "And if that master sails before the last one?",
+      "source_line": 771,
+      "master_half_open_samples": [
+        18872640,
+        18991680
+      ],
+      "program_half_open_samples": [
+        22400640,
+        22519680
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D03",
+      "original_scene_half_open_samples": [
+        487680,
+        606720
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-08",
+      "speaker": "KLAUS",
+      "text": "He won't if we start now.",
+      "source_line": 774,
+      "master_half_open_samples": [
+        18991680,
+        19080000
+      ],
+      "program_half_open_samples": [
+        22519680,
+        22608000
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D03",
+      "original_scene_half_open_samples": [
+        606720,
+        695040
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-09",
+      "speaker": "HINRIK",
+      "text": "If he does.",
+      "source_line": 777,
+      "master_half_open_samples": [
+        19080000,
+        19137600
+      ],
+      "program_half_open_samples": [
+        22608000,
+        22665600
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D03",
+      "original_scene_half_open_samples": [
+        695040,
+        752640
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-10",
+      "speaker": "KLAUS",
+      "text": "You get paid for the work you did.",
+      "source_line": 782,
+      "master_half_open_samples": [
+        19208640,
+        19308480
+      ],
+      "program_half_open_samples": [
+        23024640,
+        23124480
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D04",
+      "original_scene_half_open_samples": [
+        752640,
+        852480
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-11",
+      "speaker": "HINRIK",
+      "text": "That includes fetching them. You don't have to carry one to find out.",
+      "source_line": 787,
+      "master_half_open_samples": [
+        19308480,
+        19496640
+      ],
+      "program_half_open_samples": [
+        23124480,
+        23312640
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D04",
+      "original_scene_half_open_samples": [
+        852480,
+        1040640
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-12",
+      "speaker": "KLAUS",
+      "text": "How long?",
+      "source_line": 792,
+      "master_half_open_samples": [
+        19496640,
+        19535040
+      ],
+      "program_half_open_samples": [
+        23312640,
+        23351040
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D04",
+      "original_scene_half_open_samples": [
+        1040640,
+        1079040
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "113-13",
+      "speaker": "HINRIK",
+      "text": "From when you say they're paid for and ours to touch.",
+      "source_line": 795,
+      "master_half_open_samples": [
+        19592640,
+        19746240
+      ],
+      "program_half_open_samples": [
+        23408640,
+        23562240
+      ],
+      "scene_id": "113",
+      "picture_id": "E01-S113-D05",
+      "original_scene_half_open_samples": [
+        1079040,
+        1232640
+      ],
+      "original_scene_sha256": "3816f8e5e4d71e8b6b79896dd6620b22eacd908f0215864c3ebc349ab1496b3f"
+    },
+    {
+      "turn_id": "114-01",
+      "speaker": "ANNA",
+      "text": "Fewer casks.",
+      "source_line": 806,
+      "master_half_open_samples": [
+        19832640,
+        19917120
+      ],
+      "program_half_open_samples": [
+        23648640,
+        23733120
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D01",
+      "original_scene_half_open_samples": [
+        0,
+        84480
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-02",
+      "speaker": "KLAUS",
+      "text": "Enough to pay what's due. Enough for your buyer's arrival. The rest can wait for another boat.",
+      "source_line": 809,
+      "master_half_open_samples": [
+        19917120,
+        20197440
+      ],
+      "program_half_open_samples": [
+        23733120,
+        24013440
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D01",
+      "original_scene_half_open_samples": [
+        84480,
+        364800
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-03",
+      "speaker": "ANNA",
+      "text": "You asked him what he owes?",
+      "source_line": 812,
+      "master_half_open_samples": [
+        20197440,
+        20278080
+      ],
+      "program_half_open_samples": [
+        24013440,
+        24094080
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D01",
+      "original_scene_half_open_samples": [
+        364800,
+        445440
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-04",
+      "speaker": "KLAUS",
+      "text": "I asked what he owes today.",
+      "source_line": 815,
+      "master_half_open_samples": [
+        20312640,
+        20408640
+      ],
+      "program_half_open_samples": [
+        24128640,
+        24224640
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D02",
+      "original_scene_half_open_samples": [
+        445440,
+        541440
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-05",
+      "speaker": "ANNA",
+      "text": "This is the master's hand?",
+      "source_line": 820,
+      "master_half_open_samples": [
+        20408640,
+        20485440
+      ],
+      "program_half_open_samples": [
+        24224640,
+        24301440
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D02",
+      "original_scene_half_open_samples": [
+        541440,
+        618240
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-06",
+      "speaker": "KLAUS",
+      "text": "He already calls at those landings. He'll put yours ashore there.",
+      "source_line": 823,
+      "master_half_open_samples": [
+        20485440,
+        20658240
+      ],
+      "program_half_open_samples": [
+        24301440,
+        24474240
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D02",
+      "original_scene_half_open_samples": [
+        618240,
+        791040
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-07",
+      "speaker": "ANNA",
+      "text": "And this?",
+      "source_line": 826,
+      "master_half_open_samples": [
+        20696640,
+        20750400
+      ],
+      "program_half_open_samples": [
+        24512640,
+        24566400
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D03",
+      "original_scene_half_open_samples": [
+        791040,
+        844800
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-08",
+      "speaker": "KLAUS",
+      "text": "Loading. Hinrik's hands.",
+      "source_line": 829,
+      "master_half_open_samples": [
+        20750400,
+        20842560
+      ],
+      "program_half_open_samples": [
+        24566400,
+        24658560
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D03",
+      "original_scene_half_open_samples": [
+        844800,
+        936960
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-09",
+      "speaker": "ANNA",
+      "text": "Paid if the ship leaves without them?",
+      "source_line": 832,
+      "master_half_open_samples": [
+        20842560,
+        20928960
+      ],
+      "program_half_open_samples": [
+        24658560,
+        24744960
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D03",
+      "original_scene_half_open_samples": [
+        936960,
+        1023360
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-10",
+      "speaker": "ANNA",
+      "text": "Then that comes out before we divide anything.",
+      "source_line": 837,
+      "master_half_open_samples": [
+        20984640,
+        21130560
+      ],
+      "program_half_open_samples": [
+        24800640,
+        24946560
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D04",
+      "original_scene_half_open_samples": [
+        1023360,
+        1169280
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-11",
+      "speaker": "KLAUS",
+      "text": "It already has.",
+      "source_line": 840,
+      "master_half_open_samples": [
+        21130560,
+        21192000
+      ],
+      "program_half_open_samples": [
+        24946560,
+        25008000
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D04",
+      "original_scene_half_open_samples": [
+        1169280,
+        1230720
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-12",
+      "speaker": "ANNA",
+      "text": "Still worth doing?",
+      "source_line": 845,
+      "master_half_open_samples": [
+        21192000,
+        21249600
+      ],
+      "program_half_open_samples": [
+        25008000,
+        25065600
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D04",
+      "original_scene_half_open_samples": [
+        1230720,
+        1288320
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-13",
+      "speaker": "KLAUS",
+      "text": "Ask me when I've stopped carrying things.",
+      "source_line": 848,
+      "master_half_open_samples": [
+        21320640,
+        21424320
+      ],
+      "program_half_open_samples": [
+        25136640,
+        25240320
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D05",
+      "original_scene_half_open_samples": [
+        1288320,
+        1392000
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-14",
+      "speaker": "ANNA",
+      "text": "I'll pay the seller. My man will check the lot. You have the berth kept for us.",
+      "source_line": 855,
+      "master_half_open_samples": [
+        21424320,
+        21660480
+      ],
+      "program_half_open_samples": [
+        25240320,
+        25476480
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D05",
+      "original_scene_half_open_samples": [
+        1392000,
+        1628160
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-15",
+      "speaker": "KLAUS",
+      "text": "And my share?",
+      "source_line": 858,
+      "master_half_open_samples": [
+        21660480,
+        21704640
+      ],
+      "program_half_open_samples": [
+        25476480,
+        25520640
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D05",
+      "original_scene_half_open_samples": [
+        1628160,
+        1672320
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-16",
+      "speaker": "ANNA",
+      "text": "A small advance when they're aboard. We settle when my buyer pays. If something is lost, you bring me the master's account before you tell me whose fault it is.",
+      "source_line": 861,
+      "master_half_open_samples": [
+        21752640,
+        22207680
+      ],
+      "program_half_open_samples": [
+        25568640,
+        26023680
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D06",
+      "original_scene_half_open_samples": [
+        1672320,
+        2127360
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-17",
+      "speaker": "KLAUS",
+      "text": "All written down?",
+      "source_line": 864,
+      "master_half_open_samples": [
+        22280640,
+        22326720
+      ],
+      "program_half_open_samples": [
+        26096640,
+        26142720
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D07",
+      "original_scene_half_open_samples": [
+        2127360,
+        2173440
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "114-18",
+      "speaker": "ANNA",
+      "text": "While we're still pleased with each other.",
+      "source_line": 867,
+      "master_half_open_samples": [
+        22326720,
+        22426560
+      ],
+      "program_half_open_samples": [
+        26142720,
+        26242560
+      ],
+      "scene_id": "114",
+      "picture_id": "E01-S114-D07",
+      "original_scene_half_open_samples": [
+        2173440,
+        2273280
+      ],
+      "original_scene_sha256": "4080efb85bf14f0d970c57b4333bdcad78f4ba05937595dce799c65cb5434c6b"
+    },
+    {
+      "turn_id": "115-01",
+      "speaker": "CLERK",
+      "text": "That one stays.",
+      "source_line": 880,
+      "master_half_open_samples": [
+        22520640,
+        22582080
+      ],
+      "program_half_open_samples": [
+        26336640,
+        26398080
+      ],
+      "scene_id": "115",
+      "picture_id": "E01-S115-D01",
+      "original_scene_half_open_samples": [
+        0,
+        61440
+      ],
+      "original_scene_sha256": "dca4a2e6ab1b703bb568ee7335b707f0d6fb333337527fcbaeea74823d7e6309"
+    },
+    {
+      "turn_id": "115-02",
+      "speaker": "BEER MERCHANT",
+      "text": "I know. I moved it.",
+      "source_line": 883,
+      "master_half_open_samples": [
+        22582080,
+        22662720
+      ],
+      "program_half_open_samples": [
+        26398080,
+        26478720
+      ],
+      "scene_id": "115",
+      "picture_id": "E01-S115-D01",
+      "original_scene_half_open_samples": [
+        61440,
+        142080
+      ],
+      "original_scene_sha256": "dca4a2e6ab1b703bb568ee7335b707f0d6fb333337527fcbaeea74823d7e6309"
+    },
+    {
+      "turn_id": "115-03",
+      "speaker": "KLAUS",
+      "text": "Not that one. The ones beside the door.",
+      "source_line": 888,
+      "master_half_open_samples": [
+        22662720,
+        22785600
+      ],
+      "program_half_open_samples": [
+        26478720,
+        26601600
+      ],
+      "scene_id": "115",
+      "picture_id": "E01-S115-D01",
+      "original_scene_half_open_samples": [
+        142080,
+        264960
+      ],
+      "original_scene_sha256": "dca4a2e6ab1b703bb568ee7335b707f0d6fb333337527fcbaeea74823d7e6309"
+    },
+    {
+      "turn_id": "116-01",
+      "speaker": "HINRIK",
+      "text": "Hold.",
+      "source_line": 903,
+      "master_half_open_samples": [
+        22856640,
+        22879680
+      ],
+      "program_half_open_samples": [
+        27056640,
+        27079680
+      ],
+      "scene_id": "116",
+      "picture_id": "E01-S116-D01",
+      "original_scene_half_open_samples": [
+        0,
+        23040
+      ],
+      "original_scene_sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19"
+    },
+    {
+      "turn_id": "116-02",
+      "speaker": "KLAUS",
+      "text": "If we get that one over--",
+      "source_line": 908,
+      "master_half_open_samples": [
+        22879680,
+        22975680
+      ],
+      "program_half_open_samples": [
+        27079680,
+        27175680
+      ],
+      "scene_id": "116",
+      "picture_id": "E01-S116-D01",
+      "original_scene_half_open_samples": [
+        23040,
+        119040
+      ],
+      "original_scene_sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19"
+    },
+    {
+      "turn_id": "116-03",
+      "speaker": "HINRIK",
+      "text": "Hold it.",
+      "source_line": 911,
+      "master_half_open_samples": [
+        22975680,
+        23017920
+      ],
+      "program_half_open_samples": [
+        27175680,
+        27217920
+      ],
+      "scene_id": "116",
+      "picture_id": "E01-S116-D01",
+      "original_scene_half_open_samples": [
+        119040,
+        161280
+      ],
+      "original_scene_sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19"
+    },
+    {
+      "turn_id": "116-04",
+      "speaker": "HINRIK",
+      "text": "We need another pair.",
+      "source_line": 916,
+      "master_half_open_samples": [
+        23096640,
+        23154240
+      ],
+      "program_half_open_samples": [
+        27296640,
+        27354240
+      ],
+      "scene_id": "116",
+      "picture_id": "E01-S116-D02",
+      "original_scene_half_open_samples": [
+        161280,
+        218880
+      ],
+      "original_scene_sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19"
+    },
+    {
+      "turn_id": "116-05",
+      "speaker": "KLAUS",
+      "text": "Bring him. I'll pay him.",
+      "source_line": 921,
+      "master_half_open_samples": [
+        23154240,
+        23238720
+      ],
+      "program_half_open_samples": [
+        27354240,
+        27438720
+      ],
+      "scene_id": "116",
+      "picture_id": "E01-S116-D02",
+      "original_scene_half_open_samples": [
+        218880,
+        303360
+      ],
+      "original_scene_sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19"
+    },
+    {
+      "turn_id": "116-06",
+      "speaker": "HINRIK",
+      "text": "Your end. Down a little.",
+      "source_line": 924,
+      "master_half_open_samples": [
+        23238720,
+        23330880
+      ],
+      "program_half_open_samples": [
+        27438720,
+        27530880
+      ],
+      "scene_id": "116",
+      "picture_id": "E01-S116-D02",
+      "original_scene_half_open_samples": [
+        303360,
+        395520
+      ],
+      "original_scene_sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19"
+    },
+    {
+      "turn_id": "116-07",
+      "speaker": "COASTING MASTER",
+      "text": "How many left?",
+      "source_line": 931,
+      "master_half_open_samples": [
+        23384640,
+        23438400
+      ],
+      "program_half_open_samples": [
+        27872640,
+        27926400
+      ],
+      "scene_id": "116",
+      "picture_id": "E01-S116-D03",
+      "original_scene_half_open_samples": [
+        395520,
+        449280
+      ],
+      "original_scene_sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19"
+    },
+    {
+      "turn_id": "116-08",
+      "speaker": "HINRIK",
+      "text": "Two. We'll have them in.",
+      "source_line": 936,
+      "master_half_open_samples": [
+        23438400,
+        23511360
+      ],
+      "program_half_open_samples": [
+        27926400,
+        27999360
+      ],
+      "scene_id": "116",
+      "picture_id": "E01-S116-D03",
+      "original_scene_half_open_samples": [
+        449280,
+        522240
+      ],
+      "original_scene_sha256": "e4709ea6539be4e83e40873d5c72f3374cc8bcc7a3d3e782847830201c2bed19"
+    },
+    {
+      "turn_id": "117-01",
+      "speaker": "HINRIK",
+      "text": "That was your hurry.",
+      "source_line": 951,
+      "master_half_open_samples": [
+        23624640,
+        23693760
+      ],
+      "program_half_open_samples": [
+        29024640,
+        29093760
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D01",
+      "original_scene_half_open_samples": [
+        0,
+        69120
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "117-02",
+      "speaker": "KLAUS",
+      "text": "I noticed.",
+      "source_line": 954,
+      "master_half_open_samples": [
+        23693760,
+        23747520
+      ],
+      "program_half_open_samples": [
+        29093760,
+        29147520
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D01",
+      "original_scene_half_open_samples": [
+        69120,
+        122880
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "117-03",
+      "speaker": "ANNA",
+      "text": "Less than you thought.",
+      "source_line": 961,
+      "master_half_open_samples": [
+        23747520,
+        23820480
+      ],
+      "program_half_open_samples": [
+        29243520,
+        29316480
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D01",
+      "original_scene_half_open_samples": [
+        122880,
+        195840
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "117-04",
+      "speaker": "KLAUS",
+      "text": "Less than I said.",
+      "source_line": 964,
+      "master_half_open_samples": [
+        23864640,
+        23926080
+      ],
+      "program_half_open_samples": [
+        29360640,
+        29422080
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D02",
+      "original_scene_half_open_samples": [
+        195840,
+        257280
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "117-05",
+      "speaker": "ANNA",
+      "text": "I noticed.",
+      "source_line": 967,
+      "master_half_open_samples": [
+        23926080,
+        23983680
+      ],
+      "program_half_open_samples": [
+        29422080,
+        29479680
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D02",
+      "original_scene_half_open_samples": [
+        257280,
+        314880
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "117-06",
+      "speaker": "HINRIK",
+      "text": "Are you doing another one?",
+      "source_line": 972,
+      "master_half_open_samples": [
+        23983680,
+        24052800
+      ],
+      "program_half_open_samples": [
+        29479680,
+        29548800
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D02",
+      "original_scene_half_open_samples": [
+        314880,
+        384000
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "117-07",
+      "speaker": "KLAUS",
+      "text": "If there's one to do.",
+      "source_line": 977,
+      "master_half_open_samples": [
+        24104640,
+        24169920
+      ],
+      "program_half_open_samples": [
+        29600640,
+        29665920
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D03",
+      "original_scene_half_open_samples": [
+        384000,
+        449280
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "117-08",
+      "speaker": "ANNA",
+      "text": "Where will you be tomorrow?",
+      "source_line": 980,
+      "master_half_open_samples": [
+        24169920,
+        24250560
+      ],
+      "program_half_open_samples": [
+        29665920,
+        29746560
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D03",
+      "original_scene_half_open_samples": [
+        449280,
+        529920
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "117-09",
+      "speaker": "KLAUS",
+      "text": "Here.",
+      "source_line": 985,
+      "master_half_open_samples": [
+        24250560,
+        24277440
+      ],
+      "program_half_open_samples": [
+        29746560,
+        29773440
+      ],
+      "scene_id": "117",
+      "picture_id": "E01-S117-D03",
+      "original_scene_half_open_samples": [
+        529920,
+        556800
+      ],
+      "original_scene_sha256": "379e0ef7870ce89a8f6d9a9e89b3b7fe5ea319aa19cabb6a5ef17e36cc629c47"
+    },
+    {
+      "turn_id": "118-01",
+      "speaker": "KLAUS",
+      "text": "Do your tavernkeepers pay on time?",
+      "source_line": 998,
+      "master_half_open_samples": [
+        24344640,
+        24467520
+      ],
+      "program_half_open_samples": [
+        29840640,
+        29963520
+      ],
+      "scene_id": "118",
+      "picture_id": "E01-S118-D01",
+      "original_scene_half_open_samples": [
+        0,
+        122880
+      ],
+      "original_scene_sha256": "4bf16a79f918eea83077b00b6675c12468804035e8348194e0d489d499527dee"
+    },
+    {
+      "turn_id": "118-02",
+      "speaker": "ANNA",
+      "text": "Usually.",
+      "source_line": 1001,
+      "master_half_open_samples": [
+        24467520,
+        24505920
+      ],
+      "program_half_open_samples": [
+        29963520,
+        30001920
+      ],
+      "scene_id": "118",
+      "picture_id": "E01-S118-D01",
+      "original_scene_half_open_samples": [
+        122880,
+        161280
+      ],
+      "original_scene_sha256": "4bf16a79f918eea83077b00b6675c12468804035e8348194e0d489d499527dee"
+    },
+    {
+      "turn_id": "119-01",
+      "speaker": "CLOTH MERCHANT",
+      "text": "Come on, then. We hear you've bought a ship.",
+      "source_line": 1010,
+      "master_half_open_samples": [
+        24584640,
+        24711360
+      ],
+      "program_half_open_samples": [
+        30080640,
+        30207360
+      ],
+      "scene_id": "119",
+      "picture_id": "E01-S119-D01",
+      "original_scene_half_open_samples": [
+        0,
+        126720
+      ],
+      "original_scene_sha256": "f33bbbaae118235503b4a46e638106324aaa9a274e2a6ef768215f86d2ebede0"
+    },
+    {
+      "turn_id": "119-02",
+      "speaker": "KLAUS",
+      "text": "Bread. To take.",
+      "source_line": 1015,
+      "master_half_open_samples": [
+        24711360,
+        24799680
+      ],
+      "program_half_open_samples": [
+        30207360,
+        30295680
+      ],
+      "scene_id": "119",
+      "picture_id": "E01-S119-D01",
+      "original_scene_half_open_samples": [
+        126720,
+        215040
+      ],
+      "original_scene_sha256": "f33bbbaae118235503b4a46e638106324aaa9a274e2a6ef768215f86d2ebede0"
+    },
+    {
+      "turn_id": "119-03",
+      "speaker": "CLOTH MERCHANT",
+      "text": "What's the profit on that?",
+      "source_line": 1020,
+      "master_half_open_samples": [
+        24799680,
+        24872640
+      ],
+      "program_half_open_samples": [
+        30373680,
+        30446640
+      ],
+      "scene_id": "119",
+      "picture_id": "E01-S119-D01",
+      "original_scene_half_open_samples": [
+        215040,
+        288000
+      ],
+      "original_scene_sha256": "f33bbbaae118235503b4a46e638106324aaa9a274e2a6ef768215f86d2ebede0"
+    },
+    {
+      "turn_id": "119-04",
+      "speaker": "KLAUS",
+      "text": "Depends how far I get before I eat it.",
+      "source_line": 1023,
+      "master_half_open_samples": [
+        24920640,
+        25035840
+      ],
+      "program_half_open_samples": [
+        30494640,
+        30609840
+      ],
+      "scene_id": "119",
+      "picture_id": "E01-S119-D02",
+      "original_scene_half_open_samples": [
+        288000,
+        403200
+      ],
+      "original_scene_sha256": "f33bbbaae118235503b4a46e638106324aaa9a274e2a6ef768215f86d2ebede0"
+    },
+    {
+      "turn_id": "120-01",
+      "speaker": "CLERK",
+      "text": "They acknowledge receiving your letters.",
+      "source_line": 1040,
+      "master_half_open_samples": [
+        25160640,
+        25264320
+      ],
+      "program_half_open_samples": [
+        30734640,
+        30838320
+      ],
+      "scene_id": "120",
+      "picture_id": "E01-S120-D01",
+      "original_scene_half_open_samples": [
+        0,
+        103680
+      ],
+      "original_scene_sha256": "bc83dfbfda081639d22ba59a5c0bae86e7e47bf2abbea6a36e67bfc3770569a8"
+    },
+    {
+      "turn_id": "120-02",
+      "speaker": "ALBRECHT",
+      "text": "All of them?",
+      "source_line": 1043,
+      "master_half_open_samples": [
+        25264320,
+        25310400
+      ],
+      "program_half_open_samples": [
+        30838320,
+        30884400
+      ],
+      "scene_id": "120",
+      "picture_id": "E01-S120-D01",
+      "original_scene_half_open_samples": [
+        103680,
+        149760
+      ],
+      "original_scene_sha256": "bc83dfbfda081639d22ba59a5c0bae86e7e47bf2abbea6a36e67bfc3770569a8"
+    },
+    {
+      "turn_id": "120-03",
+      "speaker": "CLERK",
+      "text": "Not all.",
+      "source_line": 1048,
+      "master_half_open_samples": [
+        25310400,
+        25356480
+      ],
+      "program_half_open_samples": [
+        30884400,
+        30930480
+      ],
+      "scene_id": "120",
+      "picture_id": "E01-S120-D01",
+      "original_scene_half_open_samples": [
+        149760,
+        195840
+      ],
+      "original_scene_sha256": "bc83dfbfda081639d22ba59a5c0bae86e7e47bf2abbea6a36e67bfc3770569a8"
+    },
+    {
+      "turn_id": "120-04",
+      "speaker": "ALBRECHT",
+      "text": "We will write again.",
+      "source_line": 1055,
+      "master_half_open_samples": [
+        25400640,
+        25465920
+      ],
+      "program_half_open_samples": [
+        30974640,
+        31039920
+      ],
+      "scene_id": "120",
+      "picture_id": "E01-S120-D02",
+      "original_scene_half_open_samples": [
+        195840,
+        261120
+      ],
+      "original_scene_sha256": "bc83dfbfda081639d22ba59a5c0bae86e7e47bf2abbea6a36e67bfc3770569a8"
+    }
+  ],
+  "turn_count": 216,
+  "location_beds": [
+    {
+      "perspective": "Hamburg hatch and table",
+      "scenes": [
+        "101"
+      ],
+      "program_half_open_samples": [
+        0,
+        2952000
+      ],
+      "master": "tavern-hearth-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-tavern-hearth-bed-r1/master.mp3",
+        "sha256": "7550c3aed542f7135a3829e4acd6736dd1f885cec0b72c176b8a35cca346b8c7"
+      },
+      "source_sections": [
+        [
+          60000,
+          1056000
+        ],
+        [
+          59520,
+          1056000
+        ],
+        [
+          176160,
+          1056000
+        ],
+        [
+          25920,
+          192000
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 8.46,
+      "lowpass_hz": 5100,
+      "measured_rms_dbfs": -39.02
+    },
+    {
+      "perspective": "Passage behind the hatch",
+      "scenes": [
+        "102"
+      ],
+      "program_half_open_samples": [
+        2952000,
+        3480000
+      ],
+      "master": "service-passage-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-service-passage-bed-r1/master.mp3",
+        "sha256": "f63fbccfbe598e2003614e6a0f1a6337f18057b606c57f9e1c46b25b7a028512"
+      },
+      "source_sections": [
+        [
+          60000,
+          588000
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 4.18,
+      "lowpass_hz": 2400,
+      "measured_rms_dbfs": -47.1
+    },
+    {
+      "perspective": "Wismar daytime table",
+      "scenes": [
+        "103"
+      ],
+      "program_half_open_samples": [
+        3480000,
+        5496000
+      ],
+      "master": "tavern-hearth-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-tavern-hearth-bed-r1/master.mp3",
+        "sha256": "7550c3aed542f7135a3829e4acd6736dd1f885cec0b72c176b8a35cca346b8c7"
+      },
+      "source_sections": [
+        [
+          60000,
+          1056000
+        ],
+        [
+          59520,
+          1056000
+        ],
+        [
+          176160,
+          257280
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 3.48,
+      "lowpass_hz": 3800,
+      "measured_rms_dbfs": -44.03
+    },
+    {
+      "perspective": "Open water at the posts",
+      "scenes": [
+        "105"
+      ],
+      "program_half_open_samples": [
+        7656000,
+        8904000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          60000,
+          1152000
+        ],
+        [
+          59520,
+          244320
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 3.09,
+      "lowpass_hz": 5400,
+      "measured_rms_dbfs": -37.04
+    },
+    {
+      "perspective": "Warehouse water through door",
+      "scenes": [
+        "106"
+      ],
+      "program_half_open_samples": [
+        8904000,
+        10344000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          244320,
+          1152000
+        ],
+        [
+          59520,
+          620640
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": -5.15,
+      "lowpass_hz": 1450,
+      "measured_rms_dbfs": -46.03
+    },
+    {
+      "perspective": "Water behind weighing yard",
+      "scenes": [
+        "107"
+      ],
+      "program_half_open_samples": [
+        10344000,
+        12120000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          620640,
+          1152000
+        ],
+        [
+          59520,
+          1152000
+        ],
+        [
+          176160,
+          385920
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": -3.5,
+      "lowpass_hz": 2350,
+      "measured_rms_dbfs": -44.02
+    },
+    {
+      "perspective": "Warehouse water through door",
+      "scenes": [
+        "108"
+      ],
+      "program_half_open_samples": [
+        12120000,
+        13272000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          385920,
+          1152000
+        ],
+        [
+          59520,
+          474240
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": -5.1,
+      "lowpass_hz": 1450,
+      "measured_rms_dbfs": -46.06
+    },
+    {
+      "perspective": "Open water at the posts",
+      "scenes": [
+        "108A"
+      ],
+      "program_half_open_samples": [
+        13272000,
+        13560000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          474240,
+          762240
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 2.49,
+      "lowpass_hz": 5400,
+      "measured_rms_dbfs": -37.28
+    },
+    {
+      "perspective": "Water behind weighing yard",
+      "scenes": [
+        "109"
+      ],
+      "program_half_open_samples": [
+        13560000,
+        16776000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          762240,
+          1152000
+        ],
+        [
+          59520,
+          1152000
+        ],
+        [
+          176160,
+          1152000
+        ],
+        [
+          25920,
+          870240
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": -3.6,
+      "lowpass_hz": 2350,
+      "measured_rms_dbfs": -44.02
+    },
+    {
+      "perspective": "Warehouse water through door",
+      "scenes": [
+        "110"
+      ],
+      "program_half_open_samples": [
+        16776000,
+        18888000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          870240,
+          1152000
+        ],
+        [
+          59520,
+          1152000
+        ],
+        [
+          176160,
+          971520
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": -5.04,
+      "lowpass_hz": 1450,
+      "measured_rms_dbfs": -46.02
+    },
+    {
+      "perspective": "Open water at the posts",
+      "scenes": [
+        "111",
+        "112",
+        "113"
+      ],
+      "program_half_open_samples": [
+        18888000,
+        23640000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          971520,
+          1152000
+        ],
+        [
+          59520,
+          1152000
+        ],
+        [
+          176160,
+          1152000
+        ],
+        [
+          25920,
+          1152000
+        ],
+        [
+          105120,
+          1152000
+        ],
+        [
+          59520,
+          533760
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 3.04,
+      "lowpass_hz": 5400,
+      "measured_rms_dbfs": -37.03
+    },
+    {
+      "perspective": "Water behind weighing yard",
+      "scenes": [
+        "114"
+      ],
+      "program_half_open_samples": [
+        23640000,
+        26328000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          533760,
+          1152000
+        ],
+        [
+          59520,
+          1152000
+        ],
+        [
+          176160,
+          1152000
+        ],
+        [
+          25920,
+          113760
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": -3.52,
+      "lowpass_hz": 2350,
+      "measured_rms_dbfs": -44.02
+    },
+    {
+      "perspective": "Open water at the posts",
+      "scenes": [
+        "115",
+        "116"
+      ],
+      "program_half_open_samples": [
+        26328000,
+        28776000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          113760,
+          1152000
+        ],
+        [
+          59520,
+          1152000
+        ],
+        [
+          176160,
+          551040
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 2.97,
+      "lowpass_hz": 5400,
+      "measured_rms_dbfs": -37.02
+    },
+    {
+      "perspective": "Water behind the tally",
+      "scenes": [
+        "117"
+      ],
+      "program_half_open_samples": [
+        28776000,
+        29832000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          551040,
+          1152000
+        ],
+        [
+          59520,
+          543360
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": -3.84,
+      "lowpass_hz": 3700,
+      "measured_rms_dbfs": -44.04
+    },
+    {
+      "perspective": "Shore under the receding carrier",
+      "scenes": [
+        "118"
+      ],
+      "program_half_open_samples": [
+        29832000,
+        30072000
+      ],
+      "master": "wismar-water-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-wismar-water-bed-r1/master.mp3",
+        "sha256": "a63f73017cf819c512e1680d55db8babd2496b65f88409808b220eec779cb696"
+      },
+      "source_sections": [
+        [
+          543360,
+          783360
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 1.67,
+      "lowpass_hz": 4750,
+      "measured_rms_dbfs": -38.14
+    },
+    {
+      "perspective": "Wismar evening hatch",
+      "scenes": [
+        "119"
+      ],
+      "program_half_open_samples": [
+        30072000,
+        30726000
+      ],
+      "master": "tavern-hearth-bed",
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-tavern-hearth-bed-r1/master.mp3",
+        "sha256": "7550c3aed542f7135a3829e4acd6736dd1f885cec0b72c176b8a35cca346b8c7"
+      },
+      "source_sections": [
+        [
+          60000,
+          714000
+        ]
+      ],
+      "internal_seam_crossfade_samples": 28800,
+      "gain_db": 6.24,
+      "lowpass_hz": 4100,
+      "measured_rms_dbfs": -41.07
+    }
+  ],
+  "action_holds": [
+    {
+      "id": "H101-BREAD-PAYMENT",
+      "after_turn_id": "101-13",
+      "after_picture_id": null,
+      "picture_id": "E01-S101-X03",
+      "frames_at_24fps": 12,
+      "duration_samples": 24000,
+      "duration_seconds": 0.5,
+      "base_anchor_sample": 2076480,
+      "reason": "Keep the bread payment between 101-13 and 101-14 without talking over the coin action.",
+      "program_half_open_samples": [
+        2076480,
+        2100480
+      ],
+      "program_seconds": [
+        43.26,
+        43.76
+      ],
+      "audio_policy": "no dialogue; separately mixed ambience/Foley only"
+    },
+    {
+      "id": "H116-JAM-PRELINE",
+      "after_turn_id": null,
+      "after_picture_id": "E01-S116-X22A",
+      "picture_id": "E01-S116-X22",
+      "frames_at_24fps": 24,
+      "duration_samples": 48000,
+      "duration_seconds": 1.0,
+      "base_anchor_sample": 26976000,
+      "reason": "Show the cask jam before the first Hold line; dialogue resumes only after the full 24-frame action hold.",
+      "program_half_open_samples": [
+        27000000,
+        27048000
+      ],
+      "program_seconds": [
+        562.5,
+        563.5
+      ],
+      "audio_policy": "no dialogue; separately mixed ambience/Foley only"
+    },
+    {
+      "id": "H116-ROPE-AND-SHOULDER-TAIL",
+      "picture_id": "E01-S116-X22",
+      "program_half_open_samples": [
+        27217920,
+        27257920
+      ],
+      "duration_frames_at_24fps": 20,
+      "audio_policy": "no dialogue; existing dialogue guide tail only",
+      "reason": "Use the existing 1.46-second post-line tail to hold the hemp rope under load after Hold it; do not duplicate the catch.",
+      "program_seconds": [
+        567.04,
+        567.8733333333333
+      ]
+    },
+    {
+      "id": "H116-SECOND-BOARD-CONTACT",
+      "picture_id": "E01-S116-X22B",
+      "program_half_open_samples": [
+        27834000,
+        27864000
+      ],
+      "duration_frames_at_24fps": 15,
+      "reason": "Reserve the final 15 frames for the second board landing and the crew restarting.",
+      "program_seconds": [
+        579.875,
+        580.5
+      ]
+    },
+    {
+      "id": "H117-COIN-TO-TALLY",
+      "picture_id": "E01-S117-X23",
+      "program_half_open_samples": [
+        28976000,
+        29016000
+      ],
+      "duration_frames_at_24fps": 20,
+      "reason": "Keep the coin placement legible before 117-01; begin D01 only after the coin is down.",
+      "program_seconds": [
+        603.6666666666666,
+        604.5
+      ]
+    },
+    {
+      "id": "H117-LAST-HAND-PAYMENT-TALLY",
+      "after_turn_id": "117-02",
+      "after_picture_id": null,
+      "picture_id": "E01-S117-D01",
+      "frames_at_24fps": 48,
+      "duration_samples": 96000,
+      "duration_seconds": 2.0,
+      "base_anchor_sample": 29147520,
+      "reason": "After Klaus says he noticed, Hinrik pays the last hand and turns the completed tally; Anna's reply begins only after the full 48-frame action hold.",
+      "program_half_open_samples": [
+        29147520,
+        29243520
+      ],
+      "program_seconds": [
+        607.24,
+        609.24
+      ],
+      "audio_policy": "no dialogue; separately mixed ambience/Foley only",
+      "library_asset_id": "30e7b07f-ba45-4578-9070-8cd4e421ecb4",
+      "conditioning_guide_sha256": "64bf46ace7c6001f33f35205e8e1ce35434d4196820ea8979ac9a59f47ac046e"
+    },
+    {
+      "id": "H119-WRAP-AND-PAY",
+      "after_turn_id": "119-02",
+      "after_picture_id": null,
+      "picture_id": "E01-S119-D01",
+      "frames_at_24fps": 39,
+      "duration_samples": 78000,
+      "duration_seconds": 1.625,
+      "base_anchor_sample": 30223680,
+      "reason": "Keep wrapping and payment between Klaus\u2019s order and the merchant\u2019s profit question.",
+      "program_half_open_samples": [
+        30295680,
+        30373680
+      ],
+      "program_seconds": [
+        631.16,
+        632.785
+      ],
+      "audio_policy": "no dialogue; separately mixed ambience/Foley only"
+    },
+    {
+      "id": "H120-QUILL-TO-BLACK",
+      "picture_id": "E01-S120-D02",
+      "program_half_open_samples": [
+        31039920,
+        31111920
+      ],
+      "duration_frames_at_24fps": 36,
+      "black_start_sample": 31064000,
+      "black_start_offset_samples_after_line": 24080,
+      "black_start_frames_after_final_line": 12,
+      "reason": "Allow the clerk\u2019s first quill scratch to cross to black half a second after Albrecht finishes; hold black for one second.",
+      "program_seconds": [
+        646.665,
+        648.165
+      ]
+    }
+  ],
+  "foley": [
+    {
+      "scene": "101",
+      "hold": "H101-BREAD-PAYMENT",
+      "master": "coin-purse",
+      "source_seconds": [
+        0.16,
+        0.5
+      ],
+      "position": 0.35,
+      "peak_dbfs": -31,
+      "essential": true,
+      "action": "The merchant pays for the bread.",
+      "program_half_open_samples": [
+        2079768,
+        2096088
+      ],
+      "source_half_open_samples": [
+        7680,
+        24000
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-coin-purse-r1/master.mp3",
+        "sha256": "8b52a2e27812342a67ca9979afd60ceb725d664a257b66a7044843838f2a1789"
+      },
+      "gain_db": -12.46,
+      "peak_dbfs_after_gain": -31.0
+    },
+    {
+      "scene": "101",
+      "before": "101-19",
+      "master": "tavern-mug-oak",
+      "source_seconds": [
+        0.14,
+        0.45
+      ],
+      "position": 0.7,
+      "peak_dbfs": -33,
+      "action": "A small contact as the empty mug calls Klaus back to work.",
+      "program_half_open_samples": [
+        2697904,
+        2712784
+      ],
+      "source_half_open_samples": [
+        6720,
+        21600
+      ],
+      "asset": {
+        "path": "local-evidence/audio/audio-sol/sfx-tavern-mug-oak-r1/master.mp3",
+        "sha256": "ca969d91e0823145618027c5229fbcbe7bb1125332ab469775075f5d4b79c3b5"
+      },
+      "gain_db": -23.06,
+      "peak_dbfs_after_gain": -33.0
+    },
+    {
+      "scene": "102",
+      "picture": "E01-S102-D02",
+      "after": "102-05",
+      "master": "covered-footsteps",
+      "source_seconds": [
+        3.52,
+        4.35
+      ],
+      "position": 0.55,
+      "peak_dbfs": -35,
+      "action": "One distant pass toward the hatch after Klaus answers.",
+      "program_half_open_samples": [
+        3402160,
+        3442000
+      ],
+      "source_half_open_samples": [
+        168960,
+        208800
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-covered-footsteps-r1/master.mp3",
+        "sha256": "aef0993414aad3b44e57eb41491eeece688206ef95e7ad0f567e97f918969aaa"
+      },
+      "gain_db": -21.52,
+      "peak_dbfs_after_gain": -35.0
+    },
+    {
+      "scene": "103",
+      "picture": "E01-S103-X06",
+      "master": "coin-purse",
+      "source_seconds": [
+        0.16,
+        0.5
+      ],
+      "position": 0.35,
+      "peak_dbfs": -26,
+      "action": "Adult Klaus pays beside the full mug.",
+      "program_half_open_samples": [
+        3558888,
+        3575208
+      ],
+      "source_half_open_samples": [
+        7680,
+        24000
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-coin-purse-r1/master.mp3",
+        "sha256": "8b52a2e27812342a67ca9979afd60ceb725d664a257b66a7044843838f2a1789"
+      },
+      "gain_db": -7.46,
+      "peak_dbfs_after_gain": -26.0
+    },
+    {
+      "scene": "103",
+      "picture": "E01-S103-X07",
+      "master": "tavern-mug-oak",
+      "source_seconds": [
+        0.52,
+        0.95
+      ],
+      "position": 0.55,
+      "peak_dbfs": -34,
+      "action": "Klaus slides his mug across the board.",
+      "program_half_open_samples": [
+        4106848,
+        4127488
+      ],
+      "source_half_open_samples": [
+        24960,
+        45600
+      ],
+      "asset": {
+        "path": "local-evidence/audio/audio-sol/sfx-tavern-mug-oak-r1/master.mp3",
+        "sha256": "ca969d91e0823145618027c5229fbcbe7bb1125332ab469775075f5d4b79c3b5"
+      },
+      "gain_db": 12,
+      "peak_dbfs_after_gain": -41.38
+    },
+    {
+      "scene": "104",
+      "picture": "E01-S104-X08",
+      "master": "court-parchment-seal",
+      "source_seconds": [
+        0.14,
+        1.07
+      ],
+      "position": 0.38,
+      "peak_dbfs": -29,
+      "action": "The letter opens at the seal.",
+      "program_half_open_samples": [
+        5570717,
+        5615357
+      ],
+      "source_half_open_samples": [
+        6720,
+        51360
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-court-parchment-seal-r1/master.mp3",
+        "sha256": "47f04b2b45188189660a157ff3a21f3255862f37e39924cdf3b600eb4a6f7558"
+      },
+      "gain_db": 1.99,
+      "peak_dbfs_after_gain": -29.0
+    },
+    {
+      "scene": "107",
+      "picture": "E01-S107-X12",
+      "master": "stockholm-balance",
+      "source_seconds": [
+        2.05,
+        2.77
+      ],
+      "position": 0.38,
+      "peak_dbfs": -31,
+      "action": "One short chain settle as Anna checks the level.",
+      "program_half_open_samples": [
+        10422547,
+        10457107
+      ],
+      "source_half_open_samples": [
+        98400,
+        132960
+      ],
+      "asset": {
+        "path": "local-evidence/audio/audio-sol/sfx-stockholm-balance-r1/master.mp3",
+        "sha256": "f8a1280412ee59bacf395918f8103d6819a68105bc48d0d5942bc1157f8e05e5"
+      },
+      "gain_db": -17.32,
+      "peak_dbfs_after_gain": -31.0
+    },
+    {
+      "scene": "108",
+      "picture": "E01-S108-X13",
+      "master": "tavern-mug-oak",
+      "source_seconds": [
+        0.06,
+        0.48
+      ],
+      "position": 0.5,
+      "peak_dbfs": -33,
+      "action": "Klaus returns the stoneware sample jug to the dry board.",
+      "program_half_open_samples": [
+        13117920,
+        13138080
+      ],
+      "source_half_open_samples": [
+        2880,
+        23040
+      ],
+      "asset": {
+        "path": "local-evidence/audio/audio-sol/sfx-tavern-mug-oak-r1/master.mp3",
+        "sha256": "ca969d91e0823145618027c5229fbcbe7bb1125332ab469775075f5d4b79c3b5"
+      },
+      "gain_db": -24.49,
+      "peak_dbfs_after_gain": -33.0
+    },
+    {
+      "scene": "108A",
+      "picture": "E01-S108A-X14",
+      "master": "cask-gangway",
+      "source_seconds": [
+        1.92,
+        2.8
+      ],
+      "position": 0.32,
+      "peak_dbfs": -34,
+      "action": "One short roll while Klaus notices the working berth.",
+      "program_half_open_samples": [
+        13351363,
+        13393603
+      ],
+      "source_half_open_samples": [
+        92160,
+        134400
+      ],
+      "asset": {
+        "path": "local-evidence/audio/audio-sol/sfx-cask-gangway-r1/master.mp3",
+        "sha256": "f3deee312c45573bd2993a6e7a956b01b0b001955b707d465d6890a68f72ab8f"
+      },
+      "gain_db": -25.25,
+      "peak_dbfs_after_gain": -34.0
+    },
+    {
+      "scene": "111",
+      "picture": "E01-S111-X17",
+      "master": "rigging-load",
+      "source_seconds": [
+        2.92,
+        3.72
+      ],
+      "position": 0.2,
+      "peak_dbfs": -34,
+      "action": "The first boat's slack stern line comes aboard.",
+      "program_half_open_samples": [
+        19515120,
+        19553520
+      ],
+      "source_half_open_samples": [
+        140160,
+        178560
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-rigging-load-r1/master.mp3",
+        "sha256": "eca27d2d11ffefbfd0cd3ec880a201a1d21700402ccdca7dd5421df60009887f"
+      },
+      "gain_db": -7.99,
+      "peak_dbfs_after_gain": -34.0
+    },
+    {
+      "scene": "112",
+      "picture": "E01-S112-X18",
+      "master": "slate-chalk",
+      "source_seconds": [
+        1.33,
+        2.22
+      ],
+      "position": 0.47,
+      "peak_dbfs": -29,
+      "action": "The coasting master writes the freight and departure.",
+      "program_half_open_samples": [
+        21620842,
+        21663562
+      ],
+      "source_half_open_samples": [
+        63840,
+        106560
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-slate-chalk-r1/master.mp3",
+        "sha256": "f16ed61b065e64cd6b6341e0dfaabdc7fd7e3a73fc4540e48c65a892f3383f30"
+      },
+      "gain_db": -6.62,
+      "peak_dbfs_after_gain": -29.0
+    },
+    {
+      "scene": "114",
+      "after": "114-09",
+      "before": "114-10",
+      "master": "slate-chalk",
+      "source_seconds": [
+        1.47,
+        2.08
+      ],
+      "position": 0.25,
+      "peak_dbfs": -32,
+      "action": "Anna adds the loading charge before dividing the margin.",
+      "program_half_open_samples": [
+        24752560,
+        24781840
+      ],
+      "source_half_open_samples": [
+        70560,
+        99840
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-slate-chalk-r1/master.mp3",
+        "sha256": "f16ed61b065e64cd6b6341e0dfaabdc7fd7e3a73fc4540e48c65a892f3383f30"
+      },
+      "gain_db": -9.62,
+      "peak_dbfs_after_gain": -32.0
+    },
+    {
+      "scene": "116",
+      "hold": "H116-JAM-PRELINE",
+      "master": "cask-gangway",
+      "source_seconds": [
+        4.7,
+        5.34
+      ],
+      "position": 0.85,
+      "peak_dbfs": -18,
+      "essential": true,
+      "action": "The cask rolls into the gap and stops ahead of the first Hold.",
+      "program_half_open_samples": [
+        27013288,
+        27044008
+      ],
+      "source_half_open_samples": [
+        225600,
+        256320
+      ],
+      "asset": {
+        "path": "local-evidence/audio/audio-sol/sfx-cask-gangway-r1/master.mp3",
+        "sha256": "f3deee312c45573bd2993a6e7a956b01b0b001955b707d465d6890a68f72ab8f"
+      },
+      "gain_db": -17.11,
+      "peak_dbfs_after_gain": -18.0
+    },
+    {
+      "scene": "116",
+      "hold": "H116-ROPE-AND-SHOULDER-TAIL",
+      "master": "rigging-load",
+      "source_seconds": [
+        2.07,
+        2.78
+      ],
+      "position": 0.18,
+      "peak_dbfs": -26,
+      "essential": true,
+      "action": "Wet hemp takes the load in Klaus's hands. Hinrik braces the cask at the shoulder.",
+      "program_half_open_samples": [
+        27220266,
+        27254346
+      ],
+      "source_half_open_samples": [
+        99360,
+        133440
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-rigging-load-r1/master.mp3",
+        "sha256": "eca27d2d11ffefbfd0cd3ec880a201a1d21700402ccdca7dd5421df60009887f"
+      },
+      "gain_db": -1.9,
+      "peak_dbfs_after_gain": -26.0
+    },
+    {
+      "scene": "116",
+      "hold": "H116-SECOND-BOARD-CONTACT",
+      "master": "gangway-second-board",
+      "source_seconds": [
+        1.39,
+        1.85
+      ],
+      "position": 0.58,
+      "peak_dbfs": -23,
+      "essential": true,
+      "action": "The additional board settles once after the cask eases back.",
+      "program_half_open_samples": [
+        27838274,
+        27860354
+      ],
+      "source_half_open_samples": [
+        66720,
+        88800
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-gangway-second-board-r1/master.mp3",
+        "sha256": "a3a326de8060bfdab199325b4871554af0ac73fbe6369a7564250665d2e48e88"
+      },
+      "gain_db": -9.87,
+      "peak_dbfs_after_gain": -23.0
+    },
+    {
+      "scene": "116",
+      "picture": "E01-S116-X22C",
+      "master": "rigging-load",
+      "source_seconds": [
+        2.92,
+        3.72
+      ],
+      "position": 0.7,
+      "peak_dbfs": -36,
+      "action": "The held line eases as the last cask clears the board.",
+      "program_half_open_samples": [
+        28345120,
+        28383520
+      ],
+      "source_half_open_samples": [
+        140160,
+        178560
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-rigging-load-r1/master.mp3",
+        "sha256": "eca27d2d11ffefbfd0cd3ec880a201a1d21700402ccdca7dd5421df60009887f"
+      },
+      "gain_db": -9.99,
+      "peak_dbfs_after_gain": -36.0
+    },
+    {
+      "scene": "116",
+      "picture": "E01-S116-X22D",
+      "master": "cask-chock",
+      "source_seconds": [
+        1.13,
+        1.82
+      ],
+      "position": 0.44,
+      "peak_dbfs": -30,
+      "action": "A quiet wedge settle only if the coasting master's check moves it.",
+      "program_half_open_samples": [
+        28600387,
+        28633507
+      ],
+      "source_half_open_samples": [
+        54240,
+        87360
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-cask-chock-r1/master.mp3",
+        "sha256": "d87a2f8c1337ae04352a0b3692fda88906821f8f8fe0c00dc22e355dd37e9d2d"
+      },
+      "gain_db": -7.49,
+      "peak_dbfs_after_gain": -30.0
+    },
+    {
+      "scene": "117",
+      "hold": "H117-COIN-TO-TALLY",
+      "master": "coin-purse",
+      "source_seconds": [
+        0.16,
+        0.5
+      ],
+      "position": 0.82,
+      "peak_dbfs": -24,
+      "essential": true,
+      "action": "Klaus's one extra coin lands on the cask head ahead of Hinrik's reply.",
+      "program_half_open_samples": [
+        28994138,
+        29010458
+      ],
+      "source_half_open_samples": [
+        7680,
+        24000
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-coin-purse-r1/master.mp3",
+        "sha256": "8b52a2e27812342a67ca9979afd60ceb725d664a257b66a7044843838f2a1789"
+      },
+      "gain_db": -5.46,
+      "peak_dbfs_after_gain": -24.0
+    },
+    {
+      "scene": "119",
+      "hold": "H119-WRAP-AND-PAY",
+      "master": "linen-wrap-bread",
+      "source_seconds": [
+        3.79,
+        4.54
+      ],
+      "position": 0.1,
+      "peak_dbfs": -29,
+      "essential": true,
+      "action": "The server gathers cloth around an intact loaf.",
+      "program_half_open_samples": [
+        30301480,
+        30337480
+      ],
+      "source_half_open_samples": [
+        181920,
+        217920
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/new-material/sfx-linen-wrap-bread-r1/master.mp3",
+        "sha256": "07f0c6769107f1cd132e285e4f699a0053fd308dfbe437145863de517eed2244"
+      },
+      "gain_db": -0.99,
+      "peak_dbfs_after_gain": -29.0
+    },
+    {
+      "scene": "119",
+      "hold": "H119-WRAP-AND-PAY",
+      "master": "coin-purse",
+      "source_seconds": [
+        0.16,
+        0.5
+      ],
+      "position": 0.92,
+      "peak_dbfs": -31,
+      "essential": true,
+      "action": "Klaus pays after the wrap and before the cloth merchant's reply.",
+      "program_half_open_samples": [
+        30350746,
+        30367066
+      ],
+      "source_half_open_samples": [
+        7680,
+        24000
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-coin-purse-r1/master.mp3",
+        "sha256": "8b52a2e27812342a67ca9979afd60ceb725d664a257b66a7044843838f2a1789"
+      },
+      "gain_db": -12.46,
+      "peak_dbfs_after_gain": -31.0
+    },
+    {
+      "scene": "120",
+      "hold": "H120-QUILL-TO-BLACK",
+      "master": "quill-pen-end",
+      "source_seconds": [
+        0.86,
+        1.34
+      ],
+      "position": 0.38,
+      "peak_dbfs": -22,
+      "essential": true,
+      "carry_into_black": true,
+      "action": "The first scratch starts after the full last line and decays across black.",
+      "program_half_open_samples": [
+        31046240,
+        31069280
+      ],
+      "source_half_open_samples": [
+        41280,
+        64320
+      ],
+      "asset": {
+        "path": "local-evidence/audio/foley-sol/sfx-quill-pen-end-r1/master.mp3",
+        "sha256": "7166871c78a1077dbb7e20fb966b652f72fea6b820ef3618526544d466247b66"
+      },
+      "gain_db": -0.43,
+      "peak_dbfs_after_gain": -22.0
+    }
+  ],
+  "unplaced_optional_foley": [
+    {
+      "scene": "104",
+      "action": "The clerk writes briefly and Albrecht stops the nib.",
+      "available_samples": 4640,
+      "required_samples": 35040,
+      "candidate_window": [
+        7416000,
+        7424640
+      ]
+    },
+    {
+      "scene": "106",
+      "action": "A small sample is drawn behind the door.",
+      "available_samples": -4000,
+      "required_samples": 35520,
+      "candidate_window": [
+        9312000,
+        9312000
+      ]
+    },
+    {
+      "scene": "110",
+      "action": "Klaus marks a smaller lot on the slate.",
+      "available_samples": -4000,
+      "required_samples": 29280,
+      "candidate_window": [
+        17740800,
+        17740800
+      ]
+    },
+    {
+      "scene": "118",
+      "action": "A soft sail shoulder recedes while the shore stays at the listener.",
+      "available_samples": 4640,
+      "required_samples": 33600,
+      "candidate_window": [
+        29832000,
+        29840640
+      ]
+    },
+    {
+      "scene": "120",
+      "action": "A light paper rustle only if the letter moves on screen.",
+      "available_samples": 4640,
+      "required_samples": 24480,
+      "candidate_window": [
+        30726000,
+        30734640
+      ]
+    }
+  ],
+  "speech_protection": [
+    {
+      "turn_id": "101-01",
+      "dry_rms_dbfs_after_center_pan": -25.0,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.01
+    },
+    {
+      "turn_id": "101-02",
+      "dry_rms_dbfs_after_center_pan": -26.48,
+      "ambience_gain_db": -3.01,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-03",
+      "dry_rms_dbfs_after_center_pan": -24.52,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.2
+    },
+    {
+      "turn_id": "101-04",
+      "dry_rms_dbfs_after_center_pan": -26.38,
+      "ambience_gain_db": -2.12,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-05",
+      "dry_rms_dbfs_after_center_pan": -22.48,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.76
+    },
+    {
+      "turn_id": "101-06",
+      "dry_rms_dbfs_after_center_pan": -24.65,
+      "ambience_gain_db": -2.35,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-07",
+      "dry_rms_dbfs_after_center_pan": -26.28,
+      "ambience_gain_db": -1.53,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-08",
+      "dry_rms_dbfs_after_center_pan": -21.48,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.47
+    },
+    {
+      "turn_id": "101-09",
+      "dry_rms_dbfs_after_center_pan": -29.34,
+      "ambience_gain_db": -4.79,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-10",
+      "dry_rms_dbfs_after_center_pan": -22.53,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.3
+    },
+    {
+      "turn_id": "101-11",
+      "dry_rms_dbfs_after_center_pan": -27.89,
+      "ambience_gain_db": -3.29,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-12",
+      "dry_rms_dbfs_after_center_pan": -24.67,
+      "ambience_gain_db": -0.26,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-13",
+      "dry_rms_dbfs_after_center_pan": -23.88,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.01
+    },
+    {
+      "turn_id": "101-14",
+      "dry_rms_dbfs_after_center_pan": -25.23,
+      "ambience_gain_db": -0.8,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-15",
+      "dry_rms_dbfs_after_center_pan": -24.61,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.35
+    },
+    {
+      "turn_id": "101-16",
+      "dry_rms_dbfs_after_center_pan": -25.93,
+      "ambience_gain_db": -1.23,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-17",
+      "dry_rms_dbfs_after_center_pan": -28.96,
+      "ambience_gain_db": -4.26,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "101-18",
+      "dry_rms_dbfs_after_center_pan": -20.99,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.47
+    },
+    {
+      "turn_id": "101-19",
+      "dry_rms_dbfs_after_center_pan": -24.11,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.01
+    },
+    {
+      "turn_id": "102-01",
+      "dry_rms_dbfs_after_center_pan": -25.61,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.13
+    },
+    {
+      "turn_id": "102-02",
+      "dry_rms_dbfs_after_center_pan": -28.84,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.92
+    },
+    {
+      "turn_id": "102-03",
+      "dry_rms_dbfs_after_center_pan": -30.18,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.92
+    },
+    {
+      "turn_id": "102-04",
+      "dry_rms_dbfs_after_center_pan": -25.65,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.58
+    },
+    {
+      "turn_id": "102-05",
+      "dry_rms_dbfs_after_center_pan": -23.22,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.63
+    },
+    {
+      "turn_id": "103-01",
+      "dry_rms_dbfs_after_center_pan": -24.24,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.07
+    },
+    {
+      "turn_id": "103-02",
+      "dry_rms_dbfs_after_center_pan": -31.26,
+      "ambience_gain_db": -2.11,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "103-03",
+      "dry_rms_dbfs_after_center_pan": -24.61,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.27
+    },
+    {
+      "turn_id": "103-04",
+      "dry_rms_dbfs_after_center_pan": -29.48,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.09
+    },
+    {
+      "turn_id": "103-05",
+      "dry_rms_dbfs_after_center_pan": -22.2,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.07
+    },
+    {
+      "turn_id": "103-06",
+      "dry_rms_dbfs_after_center_pan": -26.67,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.49
+    },
+    {
+      "turn_id": "103-07",
+      "dry_rms_dbfs_after_center_pan": -23.57,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.76
+    },
+    {
+      "turn_id": "103-08",
+      "dry_rms_dbfs_after_center_pan": -27.71,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.95
+    },
+    {
+      "turn_id": "103-09",
+      "dry_rms_dbfs_after_center_pan": -23.77,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.57
+    },
+    {
+      "turn_id": "103-10",
+      "dry_rms_dbfs_after_center_pan": -27.2,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.07
+    },
+    {
+      "turn_id": "103-11",
+      "dry_rms_dbfs_after_center_pan": -22.7,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.98
+    },
+    {
+      "turn_id": "103-12",
+      "dry_rms_dbfs_after_center_pan": -27.03,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.8
+    },
+    {
+      "turn_id": "103-13",
+      "dry_rms_dbfs_after_center_pan": -19.85,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 24.57
+    },
+    {
+      "turn_id": "103-14",
+      "dry_rms_dbfs_after_center_pan": -23.88,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.43
+    },
+    {
+      "turn_id": "103-15",
+      "dry_rms_dbfs_after_center_pan": -26.25,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.16
+    },
+    {
+      "turn_id": "104-01",
+      "dry_rms_dbfs_after_center_pan": -23.93,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 216.07
+    },
+    {
+      "turn_id": "104-02",
+      "dry_rms_dbfs_after_center_pan": -28.67,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 211.33
+    },
+    {
+      "turn_id": "104-03",
+      "dry_rms_dbfs_after_center_pan": -28.38,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 211.62
+    },
+    {
+      "turn_id": "104-04",
+      "dry_rms_dbfs_after_center_pan": -25.42,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 214.58
+    },
+    {
+      "turn_id": "104-05",
+      "dry_rms_dbfs_after_center_pan": -28.93,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 211.07
+    },
+    {
+      "turn_id": "104-06",
+      "dry_rms_dbfs_after_center_pan": -24.02,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 215.98
+    },
+    {
+      "turn_id": "104-07",
+      "dry_rms_dbfs_after_center_pan": -27.36,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 212.64
+    },
+    {
+      "turn_id": "104-08",
+      "dry_rms_dbfs_after_center_pan": -24.35,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 215.65
+    },
+    {
+      "turn_id": "104-09",
+      "dry_rms_dbfs_after_center_pan": -28.4,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 211.6
+    },
+    {
+      "turn_id": "104-10",
+      "dry_rms_dbfs_after_center_pan": -24.4,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 215.6
+    },
+    {
+      "turn_id": "104-11",
+      "dry_rms_dbfs_after_center_pan": -25.09,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 214.91
+    },
+    {
+      "turn_id": "104-12",
+      "dry_rms_dbfs_after_center_pan": -27.27,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 212.73
+    },
+    {
+      "turn_id": "104-13",
+      "dry_rms_dbfs_after_center_pan": -22.51,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 217.49
+    },
+    {
+      "turn_id": "105-01",
+      "dry_rms_dbfs_after_center_pan": -26.43,
+      "ambience_gain_db": -4.72,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "105-02",
+      "dry_rms_dbfs_after_center_pan": -28.37,
+      "ambience_gain_db": -7.49,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "105-03",
+      "dry_rms_dbfs_after_center_pan": -26.24,
+      "ambience_gain_db": -4.52,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "105-04",
+      "dry_rms_dbfs_after_center_pan": -24.99,
+      "ambience_gain_db": -3.98,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "105-05",
+      "dry_rms_dbfs_after_center_pan": -25.05,
+      "ambience_gain_db": -3.77,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "105-06",
+      "dry_rms_dbfs_after_center_pan": -27.49,
+      "ambience_gain_db": -4.25,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "105-07",
+      "dry_rms_dbfs_after_center_pan": -27.48,
+      "ambience_gain_db": -4.8,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "105-08",
+      "dry_rms_dbfs_after_center_pan": -25.9,
+      "ambience_gain_db": -3.27,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "106-01",
+      "dry_rms_dbfs_after_center_pan": -20.66,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 25.14
+    },
+    {
+      "turn_id": "106-02",
+      "dry_rms_dbfs_after_center_pan": -26.88,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.77
+    },
+    {
+      "turn_id": "106-03",
+      "dry_rms_dbfs_after_center_pan": -23.48,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.7
+    },
+    {
+      "turn_id": "106-04",
+      "dry_rms_dbfs_after_center_pan": -26.63,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.92
+    },
+    {
+      "turn_id": "106-05",
+      "dry_rms_dbfs_after_center_pan": -23.18,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.47
+    },
+    {
+      "turn_id": "106-06",
+      "dry_rms_dbfs_after_center_pan": -27.22,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.39
+    },
+    {
+      "turn_id": "106-07",
+      "dry_rms_dbfs_after_center_pan": -23.16,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.67
+    },
+    {
+      "turn_id": "106-08",
+      "dry_rms_dbfs_after_center_pan": -26.39,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.5
+    },
+    {
+      "turn_id": "106-09",
+      "dry_rms_dbfs_after_center_pan": -27.76,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.97
+    },
+    {
+      "turn_id": "106-10",
+      "dry_rms_dbfs_after_center_pan": -23.89,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.86
+    },
+    {
+      "turn_id": "106-11",
+      "dry_rms_dbfs_after_center_pan": -26.17,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.87
+    },
+    {
+      "turn_id": "106-12",
+      "dry_rms_dbfs_after_center_pan": -26.21,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.23
+    },
+    {
+      "turn_id": "107-01",
+      "dry_rms_dbfs_after_center_pan": -26.07,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.11
+    },
+    {
+      "turn_id": "107-02",
+      "dry_rms_dbfs_after_center_pan": -21.57,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.67
+    },
+    {
+      "turn_id": "107-03",
+      "dry_rms_dbfs_after_center_pan": -25.65,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.32
+    },
+    {
+      "turn_id": "107-04",
+      "dry_rms_dbfs_after_center_pan": -23.33,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.48
+    },
+    {
+      "turn_id": "107-05",
+      "dry_rms_dbfs_after_center_pan": -27.85,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.13
+    },
+    {
+      "turn_id": "107-06",
+      "dry_rms_dbfs_after_center_pan": -27.69,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.75
+    },
+    {
+      "turn_id": "107-07",
+      "dry_rms_dbfs_after_center_pan": -23.85,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.72
+    },
+    {
+      "turn_id": "107-08",
+      "dry_rms_dbfs_after_center_pan": -25.87,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.09
+    },
+    {
+      "turn_id": "107-09",
+      "dry_rms_dbfs_after_center_pan": -22.16,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.67
+    },
+    {
+      "turn_id": "107-10",
+      "dry_rms_dbfs_after_center_pan": -26.35,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.31
+    },
+    {
+      "turn_id": "107-11",
+      "dry_rms_dbfs_after_center_pan": -21.35,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.78
+    },
+    {
+      "turn_id": "107-12",
+      "dry_rms_dbfs_after_center_pan": -26.42,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.56
+    },
+    {
+      "turn_id": "107-13",
+      "dry_rms_dbfs_after_center_pan": -21.88,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.1
+    },
+    {
+      "turn_id": "107-14",
+      "dry_rms_dbfs_after_center_pan": -28.79,
+      "ambience_gain_db": -0.05,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "108-01",
+      "dry_rms_dbfs_after_center_pan": -23.96,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.12
+    },
+    {
+      "turn_id": "108-02",
+      "dry_rms_dbfs_after_center_pan": -27.17,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.77
+    },
+    {
+      "turn_id": "108-03",
+      "dry_rms_dbfs_after_center_pan": -22.49,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.97
+    },
+    {
+      "turn_id": "108-04",
+      "dry_rms_dbfs_after_center_pan": -27.83,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.21
+    },
+    {
+      "turn_id": "108-05",
+      "dry_rms_dbfs_after_center_pan": -22.84,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.05
+    },
+    {
+      "turn_id": "108-06",
+      "dry_rms_dbfs_after_center_pan": -22.55,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 24.81
+    },
+    {
+      "turn_id": "108-07",
+      "dry_rms_dbfs_after_center_pan": -26.88,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.94
+    },
+    {
+      "turn_id": "108-08",
+      "dry_rms_dbfs_after_center_pan": -25.03,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.22
+    },
+    {
+      "turn_id": "108-09",
+      "dry_rms_dbfs_after_center_pan": -26.01,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.64
+    },
+    {
+      "turn_id": "109-01",
+      "dry_rms_dbfs_after_center_pan": -22.86,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.98
+    },
+    {
+      "turn_id": "109-02",
+      "dry_rms_dbfs_after_center_pan": -25.77,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.25
+    },
+    {
+      "turn_id": "109-03",
+      "dry_rms_dbfs_after_center_pan": -21.72,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.45
+    },
+    {
+      "turn_id": "109-04",
+      "dry_rms_dbfs_after_center_pan": -23.91,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.33
+    },
+    {
+      "turn_id": "109-05",
+      "dry_rms_dbfs_after_center_pan": -29.25,
+      "ambience_gain_db": -0.21,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "109-06",
+      "dry_rms_dbfs_after_center_pan": -23.07,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.05
+    },
+    {
+      "turn_id": "109-07",
+      "dry_rms_dbfs_after_center_pan": -25.39,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.69
+    },
+    {
+      "turn_id": "109-08",
+      "dry_rms_dbfs_after_center_pan": -23.42,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.59
+    },
+    {
+      "turn_id": "109-09",
+      "dry_rms_dbfs_after_center_pan": -26.34,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.8
+    },
+    {
+      "turn_id": "109-10",
+      "dry_rms_dbfs_after_center_pan": -21.53,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.54
+    },
+    {
+      "turn_id": "109-11",
+      "dry_rms_dbfs_after_center_pan": -21.91,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.22
+    },
+    {
+      "turn_id": "109-12",
+      "dry_rms_dbfs_after_center_pan": -29.07,
+      "ambience_gain_db": -0.44,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "109-13",
+      "dry_rms_dbfs_after_center_pan": -23.82,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.65
+    },
+    {
+      "turn_id": "109-14",
+      "dry_rms_dbfs_after_center_pan": -25.95,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.19
+    },
+    {
+      "turn_id": "109-15",
+      "dry_rms_dbfs_after_center_pan": -23.84,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.94
+    },
+    {
+      "turn_id": "109-16",
+      "dry_rms_dbfs_after_center_pan": -25.81,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.79
+    },
+    {
+      "turn_id": "109-17",
+      "dry_rms_dbfs_after_center_pan": -22.97,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.18
+    },
+    {
+      "turn_id": "109-18",
+      "dry_rms_dbfs_after_center_pan": -25.26,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.64
+    },
+    {
+      "turn_id": "109-19",
+      "dry_rms_dbfs_after_center_pan": -23.0,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.29
+    },
+    {
+      "turn_id": "109-20",
+      "dry_rms_dbfs_after_center_pan": -28.18,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.89
+    },
+    {
+      "turn_id": "109-21",
+      "dry_rms_dbfs_after_center_pan": -22.72,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.35
+    },
+    {
+      "turn_id": "109-22",
+      "dry_rms_dbfs_after_center_pan": -26.62,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.82
+    },
+    {
+      "turn_id": "109-23",
+      "dry_rms_dbfs_after_center_pan": -27.6,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.26
+    },
+    {
+      "turn_id": "109-24",
+      "dry_rms_dbfs_after_center_pan": -27.11,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.8
+    },
+    {
+      "turn_id": "110-01",
+      "dry_rms_dbfs_after_center_pan": -24.95,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.81
+    },
+    {
+      "turn_id": "110-02",
+      "dry_rms_dbfs_after_center_pan": -21.53,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 25.2
+    },
+    {
+      "turn_id": "110-03",
+      "dry_rms_dbfs_after_center_pan": -27.07,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.61
+    },
+    {
+      "turn_id": "110-04",
+      "dry_rms_dbfs_after_center_pan": -27.5,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.44
+    },
+    {
+      "turn_id": "110-05",
+      "dry_rms_dbfs_after_center_pan": -28.45,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.26
+    },
+    {
+      "turn_id": "110-06",
+      "dry_rms_dbfs_after_center_pan": -26.91,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.97
+    },
+    {
+      "turn_id": "110-07",
+      "dry_rms_dbfs_after_center_pan": -22.16,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.56
+    },
+    {
+      "turn_id": "110-08",
+      "dry_rms_dbfs_after_center_pan": -25.99,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.07
+    },
+    {
+      "turn_id": "110-09",
+      "dry_rms_dbfs_after_center_pan": -21.94,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 24.83
+    },
+    {
+      "turn_id": "110-10",
+      "dry_rms_dbfs_after_center_pan": -27.69,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.25
+    },
+    {
+      "turn_id": "110-11",
+      "dry_rms_dbfs_after_center_pan": -27.12,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.47
+    },
+    {
+      "turn_id": "110-12",
+      "dry_rms_dbfs_after_center_pan": -27.67,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.4
+    },
+    {
+      "turn_id": "110-13",
+      "dry_rms_dbfs_after_center_pan": -20.97,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 24.54
+    },
+    {
+      "turn_id": "110-14",
+      "dry_rms_dbfs_after_center_pan": -26.26,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.99
+    },
+    {
+      "turn_id": "110-15",
+      "dry_rms_dbfs_after_center_pan": -23.93,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.85
+    },
+    {
+      "turn_id": "110-16",
+      "dry_rms_dbfs_after_center_pan": -24.76,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.72
+    },
+    {
+      "turn_id": "111-01",
+      "dry_rms_dbfs_after_center_pan": -20.64,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.65
+    },
+    {
+      "turn_id": "111-02",
+      "dry_rms_dbfs_after_center_pan": -20.14,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.65
+    },
+    {
+      "turn_id": "111-03",
+      "dry_rms_dbfs_after_center_pan": -21.31,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.54
+    },
+    {
+      "turn_id": "111-04",
+      "dry_rms_dbfs_after_center_pan": -20.01,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.79
+    },
+    {
+      "turn_id": "111-05",
+      "dry_rms_dbfs_after_center_pan": -20.91,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.81
+    },
+    {
+      "turn_id": "111-06",
+      "dry_rms_dbfs_after_center_pan": -19.37,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.32
+    },
+    {
+      "turn_id": "112-01",
+      "dry_rms_dbfs_after_center_pan": -21.73,
+      "ambience_gain_db": -1.26,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-02",
+      "dry_rms_dbfs_after_center_pan": -25.58,
+      "ambience_gain_db": -1.9,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-03",
+      "dry_rms_dbfs_after_center_pan": -22.0,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.25
+    },
+    {
+      "turn_id": "112-04",
+      "dry_rms_dbfs_after_center_pan": -25.44,
+      "ambience_gain_db": -2.48,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-05",
+      "dry_rms_dbfs_after_center_pan": -27.28,
+      "ambience_gain_db": -3.81,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-06",
+      "dry_rms_dbfs_after_center_pan": -23.29,
+      "ambience_gain_db": -1.74,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-07",
+      "dry_rms_dbfs_after_center_pan": -26.07,
+      "ambience_gain_db": -4.21,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-08",
+      "dry_rms_dbfs_after_center_pan": -22.38,
+      "ambience_gain_db": -0.78,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-09",
+      "dry_rms_dbfs_after_center_pan": -25.99,
+      "ambience_gain_db": -4.06,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-10",
+      "dry_rms_dbfs_after_center_pan": -19.88,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.49
+    },
+    {
+      "turn_id": "112-11",
+      "dry_rms_dbfs_after_center_pan": -25.16,
+      "ambience_gain_db": -1.8,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-12",
+      "dry_rms_dbfs_after_center_pan": -22.03,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.32
+    },
+    {
+      "turn_id": "112-13",
+      "dry_rms_dbfs_after_center_pan": -25.88,
+      "ambience_gain_db": -4.09,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "112-14",
+      "dry_rms_dbfs_after_center_pan": -21.65,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.21
+    },
+    {
+      "turn_id": "113-01",
+      "dry_rms_dbfs_after_center_pan": -23.3,
+      "ambience_gain_db": -3.34,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "113-02",
+      "dry_rms_dbfs_after_center_pan": -24.02,
+      "ambience_gain_db": -1.01,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "113-03",
+      "dry_rms_dbfs_after_center_pan": -21.0,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.3
+    },
+    {
+      "turn_id": "113-04",
+      "dry_rms_dbfs_after_center_pan": -22.91,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.41
+    },
+    {
+      "turn_id": "113-05",
+      "dry_rms_dbfs_after_center_pan": -20.62,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.5
+    },
+    {
+      "turn_id": "113-06",
+      "dry_rms_dbfs_after_center_pan": -21.7,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.36
+    },
+    {
+      "turn_id": "113-07",
+      "dry_rms_dbfs_after_center_pan": -20.84,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.7
+    },
+    {
+      "turn_id": "113-08",
+      "dry_rms_dbfs_after_center_pan": -23.02,
+      "ambience_gain_db": -1.59,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "113-09",
+      "dry_rms_dbfs_after_center_pan": -23.42,
+      "ambience_gain_db": -1.55,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "113-10",
+      "dry_rms_dbfs_after_center_pan": -23.71,
+      "ambience_gain_db": -0.45,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "113-11",
+      "dry_rms_dbfs_after_center_pan": -21.82,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.98
+    },
+    {
+      "turn_id": "113-12",
+      "dry_rms_dbfs_after_center_pan": -25.08,
+      "ambience_gain_db": -3.01,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "113-13",
+      "dry_rms_dbfs_after_center_pan": -21.21,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.76
+    },
+    {
+      "turn_id": "114-01",
+      "dry_rms_dbfs_after_center_pan": -23.55,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.72
+    },
+    {
+      "turn_id": "114-02",
+      "dry_rms_dbfs_after_center_pan": -22.4,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.08
+    },
+    {
+      "turn_id": "114-03",
+      "dry_rms_dbfs_after_center_pan": -25.84,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.22
+    },
+    {
+      "turn_id": "114-04",
+      "dry_rms_dbfs_after_center_pan": -21.81,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.15
+    },
+    {
+      "turn_id": "114-05",
+      "dry_rms_dbfs_after_center_pan": -27.7,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.76
+    },
+    {
+      "turn_id": "114-06",
+      "dry_rms_dbfs_after_center_pan": -21.93,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.04
+    },
+    {
+      "turn_id": "114-07",
+      "dry_rms_dbfs_after_center_pan": -21.72,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.84
+    },
+    {
+      "turn_id": "114-08",
+      "dry_rms_dbfs_after_center_pan": -25.28,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.12
+    },
+    {
+      "turn_id": "114-09",
+      "dry_rms_dbfs_after_center_pan": -26.41,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.16
+    },
+    {
+      "turn_id": "114-10",
+      "dry_rms_dbfs_after_center_pan": -26.58,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.74
+    },
+    {
+      "turn_id": "114-11",
+      "dry_rms_dbfs_after_center_pan": -22.83,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 19.46
+    },
+    {
+      "turn_id": "114-12",
+      "dry_rms_dbfs_after_center_pan": -24.73,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.49
+    },
+    {
+      "turn_id": "114-13",
+      "dry_rms_dbfs_after_center_pan": -22.91,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.12
+    },
+    {
+      "turn_id": "114-14",
+      "dry_rms_dbfs_after_center_pan": -25.94,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.24
+    },
+    {
+      "turn_id": "114-15",
+      "dry_rms_dbfs_after_center_pan": -21.77,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.9
+    },
+    {
+      "turn_id": "114-16",
+      "dry_rms_dbfs_after_center_pan": -26.67,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.82
+    },
+    {
+      "turn_id": "114-17",
+      "dry_rms_dbfs_after_center_pan": -19.83,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 25.23
+    },
+    {
+      "turn_id": "114-18",
+      "dry_rms_dbfs_after_center_pan": -26.63,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.28
+    },
+    {
+      "turn_id": "115-01",
+      "dry_rms_dbfs_after_center_pan": -30.89,
+      "ambience_gain_db": -7.98,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "115-02",
+      "dry_rms_dbfs_after_center_pan": -26.1,
+      "ambience_gain_db": -3.64,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "115-03",
+      "dry_rms_dbfs_after_center_pan": -21.59,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.19
+    },
+    {
+      "turn_id": "116-01",
+      "dry_rms_dbfs_after_center_pan": -21.37,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.04
+    },
+    {
+      "turn_id": "116-02",
+      "dry_rms_dbfs_after_center_pan": -21.67,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.76
+    },
+    {
+      "turn_id": "116-03",
+      "dry_rms_dbfs_after_center_pan": -22.24,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 16.42
+    },
+    {
+      "turn_id": "116-04",
+      "dry_rms_dbfs_after_center_pan": -19.52,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.98
+    },
+    {
+      "turn_id": "116-05",
+      "dry_rms_dbfs_after_center_pan": -21.53,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 15.93
+    },
+    {
+      "turn_id": "116-06",
+      "dry_rms_dbfs_after_center_pan": -22.7,
+      "ambience_gain_db": -0.04,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "116-07",
+      "dry_rms_dbfs_after_center_pan": -25.31,
+      "ambience_gain_db": -2.65,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "116-08",
+      "dry_rms_dbfs_after_center_pan": -22.58,
+      "ambience_gain_db": -1.85,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "117-01",
+      "dry_rms_dbfs_after_center_pan": -23.66,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.76
+    },
+    {
+      "turn_id": "117-02",
+      "dry_rms_dbfs_after_center_pan": -22.78,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 23.08
+    },
+    {
+      "turn_id": "117-03",
+      "dry_rms_dbfs_after_center_pan": -27.75,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.48
+    },
+    {
+      "turn_id": "117-04",
+      "dry_rms_dbfs_after_center_pan": -22.59,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.9
+    },
+    {
+      "turn_id": "117-05",
+      "dry_rms_dbfs_after_center_pan": -26.18,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.84
+    },
+    {
+      "turn_id": "117-06",
+      "dry_rms_dbfs_after_center_pan": -21.38,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.75
+    },
+    {
+      "turn_id": "117-07",
+      "dry_rms_dbfs_after_center_pan": -21.53,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 22.65
+    },
+    {
+      "turn_id": "117-08",
+      "dry_rms_dbfs_after_center_pan": -25.72,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 18.13
+    },
+    {
+      "turn_id": "117-09",
+      "dry_rms_dbfs_after_center_pan": -20.78,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 21.48
+    },
+    {
+      "turn_id": "118-01",
+      "dry_rms_dbfs_after_center_pan": -23.75,
+      "ambience_gain_db": -0.19,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "118-02",
+      "dry_rms_dbfs_after_center_pan": -25.22,
+      "ambience_gain_db": -4.33,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "119-01",
+      "dry_rms_dbfs_after_center_pan": -27.46,
+      "ambience_gain_db": -3.24,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "119-02",
+      "dry_rms_dbfs_after_center_pan": -24.01,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 17.1
+    },
+    {
+      "turn_id": "119-03",
+      "dry_rms_dbfs_after_center_pan": -29.45,
+      "ambience_gain_db": -2.86,
+      "speech_over_bed_db": 15.0
+    },
+    {
+      "turn_id": "119-04",
+      "dry_rms_dbfs_after_center_pan": -21.67,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 20.52
+    },
+    {
+      "turn_id": "120-01",
+      "dry_rms_dbfs_after_center_pan": -26.29,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 213.71
+    },
+    {
+      "turn_id": "120-02",
+      "dry_rms_dbfs_after_center_pan": -25.37,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 214.63
+    },
+    {
+      "turn_id": "120-03",
+      "dry_rms_dbfs_after_center_pan": -25.84,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 214.16
+    },
+    {
+      "turn_id": "120-04",
+      "dry_rms_dbfs_after_center_pan": -24.64,
+      "ambience_gain_db": 0,
+      "speech_over_bed_db": 215.36
+    }
+  ],
+  "mix": {
+    "global_gain_db": 3.1000000000000014,
+    "premaster": {
+      "integrated_lufs": -21.1,
+      "loudness_range_lu": 14.5,
+      "true_peak_dbtp": -4.0
+    },
+    "graph": "volume=3.1000000000000014dB,aresample=192000,alimiter=limit=0.87:attack=4:release=80:level=0:latency=1,aresample=48000",
+    "narration": null,
+    "score": null,
+    "dialogue_gain_db_each_channel": -3
+  },
+  "verification": {
+    "entire_wavs_decode": true,
+    "dialogue_wav_matches_original_turn_slices": true,
+    "silent_guides_mixed": 0,
+    "foreground_speech_overlaps": 0,
+    "physical_contact_sync": "Set on guide windows; exact motion review pending."
+  }
+}

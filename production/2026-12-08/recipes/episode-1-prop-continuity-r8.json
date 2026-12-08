@@ -1,0 +1,2312 @@
+{
+  "state": "Offline proposal against captured graph; new cards are unselected image placeholders.",
+  "project_id": "51ed6614-8df2-4565-b5ce-36bbb306909f",
+  "knowledge_commit": "2b469e760a889dd10678b453ee235ed17035c7bc",
+  "script_path": "writing/scripts/s01e01.fountain",
+  "snapshot": {
+    "file": "episode-r7-omni-final-project.json",
+    "sha256": "e6164bb11b69187c08196cd6ba8ca29ed7fc85f1e66ac4a22410a32fcb33d2c4"
+  },
+  "intent": {
+    "file": "episode-r7-complete-reference-graph-intent-explicit-omni-valid-text.json",
+    "sha256": "8e9f2cba8c72c3d6e35a8eb8176e1fb5c97a4f44b3f749fc57c2b0bd44369c07"
+  },
+  "canvas_snapshot_revisions": {
+    "ACT-I": {
+      "id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "revision": 8
+    },
+    "ACT-III-A": {
+      "id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "revision": 7
+    },
+    "ACT-III-B": {
+      "id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "revision": 5
+    },
+    "ACT-II-A": {
+      "id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+      "revision": 4
+    },
+    "ACT-II-B": {
+      "id": "81b665c8-ecfd-497d-9bc8-02a3e75bb5ed",
+      "revision": 3
+    }
+  },
+  "review_evidence": {
+    "active_video_cards": 107,
+    "changed_picture_count": 30,
+    "unique_new_typed_cards": 8,
+    "before_edge_counts": {
+      "actor_image": 236,
+      "prop_or_scene_image": 294,
+      "audio": 80
+    },
+    "after_edge_counts": {
+      "actor_image": 236,
+      "prop_or_scene_image": 288,
+      "audio": 80
+    },
+    "exact_quoted_dialogue_occurrences": 216,
+    "ordered_quoted_dialogue_sha256": "85045056c630022cbfc494aef9f99c8027ceaecf7f3de54e4b6d6278808138ad"
+  },
+  "new_or_variant_concepts": [
+    {
+      "concept_key": "prop.wismar-trading-letter",
+      "alias": "wismar_trading_letter",
+      "name": "Wismar merchant trading letter",
+      "image_prompt": "One small folded late-fourteenth-century trading letter on a weathered oak warehouse counter, opened to irregular brown ink lines. Soft Wismar quay daylight shows the heavy paper and creases. A close three-quarter object study.",
+      "script_evidence": [
+        {
+          "line": 283,
+          "text": "EXT. WISMAR QUAY - DAY #105#"
+        },
+        {
+          "line": 289,
+          "text": "Beside the warehouse door a MERCHANT reads a trading letter to another. Klaus waits for a loaded cart to pass between them."
+        },
+        {
+          "line": 291,
+          "text": "MERCHANT"
+        },
+        {
+          "line": 292,
+          "text": "Bo Jonsson. Dead."
+        },
+        {
+          "line": 308,
+          "text": "BEER MERCHANT"
+        },
+        {
+          "line": 309,
+          "text": "Does it say the ships have stopped?"
+        },
+        {
+          "line": 311,
+          "text": "The merchant checks the letter."
+        }
+      ],
+      "typed_cards_to_create": [
+        {
+          "canvas_key": "ACT-II-A",
+          "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+          "card_id": "0f2fa204-e863-5b6d-9029-27ce70060e7f",
+          "kind": "image",
+          "scene": "c435af9f-491b-5b9c-bdba-f5ea67f93411",
+          "alias": "wismar_trading_letter",
+          "name": "[WAITING FOR SELECTED IMAGE] Wismar merchant trading letter"
+        }
+      ],
+      "reuse_note": "A plain paper stock or generic folded-envelope geometry can inform this new image. The royal death letter, its seal and the separate executors list represent earlier court documents."
+    },
+    {
+      "concept_key": "prop.castle-reply-and-ack-list",
+      "alias": "castle_reply_and_ack_list",
+      "name": "Castle reply packet and partial acknowledgment list",
+      "image_prompt": "An opened, dry folded reply packet beside a separate working acknowledgment sheet on a late-fourteenth-century oak court desk in amber candlelight. A small quill rests beside the list. Thin brown handwritten entries alternate with conspicuous blank spaces in the acknowledgment column. Close three-quarter overhead view.",
+      "script_evidence": [
+        {
+          "line": 1029,
+          "text": "INT. ALBRECHT'S CHAMBER - NIGHT #120#"
+        },
+        {
+          "line": 1031,
+          "text": "Another courier is shown in. Dry cloak this time."
+        },
+        {
+          "line": 1033,
+          "text": "Albrecht rises before the clerk has taken the packet."
+        },
+        {
+          "line": 1035,
+          "text": "His eyes go to the courier's hands. Paper. Nothing wrapped inside it."
+        },
+        {
+          "line": 1039,
+          "text": "CLERK"
+        },
+        {
+          "line": 1040,
+          "text": "They acknowledge receiving your letters."
+        },
+        {
+          "line": 1045,
+          "text": "The clerk checks the names."
+        },
+        {
+          "line": 1048,
+          "text": "Not all."
+        },
+        {
+          "line": 1050,
+          "text": "Albrecht takes the list. Several spaces are still blank."
+        },
+        {
+          "line": 1057,
+          "text": "The clerk trims his pen."
+        }
+      ],
+      "typed_cards_to_create": [
+        {
+          "canvas_key": "ACT-III-B",
+          "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+          "card_id": "80b9210f-b19e-5a77-91d0-1642e8b52769",
+          "kind": "image",
+          "scene": "3533edd5-5d8c-41c7-b1fe-2ed5a4f6bade",
+          "alias": "castle_reply_and_ack_list",
+          "name": "[WAITING FOR SELECTED IMAGE] Castle reply packet and partial acknowledgment list"
+        }
+      ],
+      "reuse_note": "A shared paper stock or plain envelope design is a visual reference. The reply packet and the incomplete acknowledgment list are later objects. The packet contains paper."
+    },
+    {
+      "concept_key": "location.wismar-tavern",
+      "alias": "wismar_tavern_day",
+      "name": "Wismar tavern, 1386 day",
+      "image_prompt": "A Wismar working tavern in 1386. Daylight reaches two neighboring oak tables beside a serving hatch. A larger cloth-trading table farther inside has room to unroll a bolt of cloth. A clear aisle connects the hatch and exit, with a hearth to one side. Eye-level interior wide showing the three tables and hatch.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 147,
+          "text": "SUPER: WISMAR, 1386"
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 1005,
+          "text": "INT. WISMAR TAVERN - EVENING #119#"
+        },
+        {
+          "line": 1007,
+          "text": "The loud table is fuller. The cloth merchant recognizes Klaus."
+        },
+        {
+          "line": 1012,
+          "text": "Klaus stops at the serving hatch."
+        }
+      ],
+      "typed_cards_to_create": [
+        {
+          "canvas_key": "ACT-I",
+          "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+          "card_id": "9599798d-9ff1-56c5-b1f9-8e605c849907",
+          "kind": "image",
+          "scene": "7fd49050-e6c9-5e5d-afd5-14b331fe6ec6",
+          "alias": "wismar_tavern_day",
+          "name": "[WAITING FOR SELECTED IMAGE] Wismar tavern, 1386 day"
+        }
+      ],
+      "reuse_note": "Check for an existing Wismar-specific layout before commissioning. Maintain the hatch, exit and cloth merchant table positions in the evening variant."
+    },
+    {
+      "concept_key": "location.wismar-tavern",
+      "alias": "wismar_tavern_evening",
+      "name": "Wismar tavern, 1386 evening",
+      "image_prompt": "The same Wismar tavern from image 1 at evening. Warm hearth and candle light reach the cloth merchant table and the near serving hatch. The aisle past the hatch to the exit stays open. Eye-level interior wide from the same side.",
+      "script_evidence": [
+        {
+          "line": 1005,
+          "text": "INT. WISMAR TAVERN - EVENING #119#"
+        },
+        {
+          "line": 1007,
+          "text": "The loud table is fuller. The cloth merchant recognizes Klaus."
+        },
+        {
+          "line": 1012,
+          "text": "Klaus stops at the serving hatch."
+        },
+        {
+          "line": 1017,
+          "text": "The server wraps it in cloth. Klaus pays."
+        },
+        {
+          "line": 1025,
+          "text": "The man laughs and makes a place at the table."
+        },
+        {
+          "line": 1027,
+          "text": "Klaus smiles, raises the wrapped bread and keeps going."
+        }
+      ],
+      "typed_cards_to_create": [
+        {
+          "canvas_key": "ACT-III-B",
+          "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+          "card_id": "41fe6cc6-4a94-5b9c-bee6-05eb9a331d98",
+          "kind": "image",
+          "scene": "82b2b8aa-63bf-43d7-9272-01d0a5a1a5ae",
+          "alias": "wismar_tavern_evening",
+          "name": "[WAITING FOR SELECTED IMAGE] Wismar tavern, 1386 evening"
+        }
+      ],
+      "source_alias": "wismar_tavern_day"
+    },
+    {
+      "concept_key": "prop.wismar-tavern-tab-slate",
+      "alias": "wismar_tab_slate",
+      "name": "Wismar tavern tab slate",
+      "image_prompt": "A small worn chalk slate on a 1386 Wismar tavern table with a handful of pale debt tally marks and a worn corner. Raking daylight shows its flat underside and chipped edge beside an earthenware mug. Close object view.",
+      "script_evidence": [
+        {
+          "line": 149,
+          "text": "A coin lands beside a full mug."
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 164,
+          "text": "She leaves him the slate. No beer."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        }
+      ],
+      "typed_cards_to_create": [
+        {
+          "canvas_key": "ACT-I",
+          "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+          "card_id": "a1df92bd-72cc-5433-9fe4-4bd2a38f4539",
+          "kind": "image",
+          "scene": "7fd49050-e6c9-5e5d-afd5-14b331fe6ec6",
+          "alias": "wismar_tab_slate",
+          "name": "[WAITING FOR SELECTED IMAGE] Wismar tavern tab slate"
+        }
+      ],
+      "reuse_note": "C16 may inform period slate materials. Use a separate tab-slate image for the server, with debt marks suitable for a tavern."
+    },
+    {
+      "concept_key": "ship.first-wismar-carrier",
+      "alias": "first_wismar_carrier",
+      "name": "First Wismar quay carrier",
+      "image_prompt": "A modest clinker-built Baltic cargo boat alongside a 1386 timber quay. Its rounded bow, pale patched square sail and dark ochre sheer strake identify the hull. One cask approaches up a low gangplank, with space left open in the shallow hold. Wide three-quarter view showing hull, hold and quay.",
+      "script_evidence": [
+        {
+          "line": 470,
+          "text": "EXT. WISMAR QUAY - CONTINUOUS #108A#"
+        },
+        {
+          "line": 472,
+          "text": "Two porters bring a cask down to a boat. Klaus can still see the seller's chalk figures through the open door."
+        },
+        {
+          "line": 474,
+          "text": "A porter passes him carrying a wedge. Klaus follows him toward the gangplank."
+        },
+        {
+          "line": 476,
+          "text": "There is room for more cargo. The master has started his departure count anyway."
+        },
+        {
+          "line": 650,
+          "text": "Klaus reaches the boat with the empty space. The gangplank has been lifted."
+        },
+        {
+          "line": 655,
+          "text": "A sailor loosens the stern line. The SHIPMASTER watches from the rail."
+        },
+        {
+          "line": 666,
+          "text": "The line comes aboard. Klaus follows the hull a few paces along the quay."
+        },
+        {
+          "line": 674,
+          "text": "The boat moves out. Klaus stops walking."
+        },
+        {
+          "line": 676,
+          "text": "A dray edges around him. He steps aside and sees another gangway farther down the quay. Only one sailor working on it. No queue of carts."
+        }
+      ],
+      "typed_cards_to_create": [
+        {
+          "canvas_key": "ACT-II-A",
+          "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+          "card_id": "cf0d3759-02d3-5dd9-8fad-939645bf8188",
+          "kind": "image",
+          "scene": "c435af9f-491b-5b9c-bdba-f5ea67f93411",
+          "alias": "first_wismar_carrier",
+          "name": "[WAITING FOR SELECTED IMAGE] First Wismar quay carrier"
+        },
+        {
+          "canvas_key": "ACT-III-A",
+          "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+          "card_id": "e9b486ac-4c40-5cc8-9244-79b14054b807",
+          "kind": "image",
+          "scene": "bbd26b21-49cd-452c-aae8-71b5b45ba952",
+          "alias": "first_wismar_carrier",
+          "name": "[WAITING FOR SELECTED IMAGE] First Wismar quay carrier"
+        }
+      ],
+      "reuse_note": "One hull identity from S108A through S111. Use the neutral design as an ordinary reference. S111 lifts the gangplank and releases the stern line. In X17 show that first hull pulling away and leave C11 for the second boat at the far gangway. The ochre strake is proposed art direction."
+    },
+    {
+      "concept_key": "C11",
+      "alias": "c11_underway",
+      "name": "C11 coastal carrier underway, loaded",
+      "image_prompt": "The small clinker-built cargo boat from image 1 clearing Wismar harbor at sunset. Its working square sail is spread and drawing in the evening breeze. The casks sit low behind their chocks in the hold, and a modest wake follows the slow hull. Three-quarter exterior wide beyond the timber landing.",
+      "script_evidence": [
+        {
+          "line": 987,
+          "text": "EXT. HARBOUR MOUTH - SUNSET #118#"
+        },
+        {
+          "line": 989,
+          "text": "The coasting boat clears the timber landing. Her working sail fills in the evening breeze."
+        },
+        {
+          "line": 991,
+          "text": "The master makes the first turn onto his ordinary route. The load stays low and secure. A modest wake opens behind the heavy hull."
+        },
+        {
+          "line": 993,
+          "text": "Klaus stands ashore with rope grime on one sleeve and fresh beer on the other."
+        },
+        {
+          "line": 995,
+          "text": "Anna is still beside him."
+        }
+      ],
+      "typed_cards_to_create": [
+        {
+          "canvas_key": "ACT-III-B",
+          "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+          "card_id": "8162287b-de63-5f78-a5d6-6731c4ab858a",
+          "kind": "image",
+          "scene": "5147ed4b-a463-40b8-b1fe-64976d0ec9dc",
+          "alias": "c11_underway",
+          "name": "[WAITING FOR SELECTED IMAGE] C11 coastal carrier underway, loaded"
+        }
+      ],
+      "source_alias": "c11",
+      "reuse_note": "Same C11 hull as S112/S116. This is a later sail and cargo state."
+    }
+  ],
+  "retained_media_intent": [
+    {
+      "concept": "prop.bo-death-letter-and-executors-list",
+      "card_id": "9971f73f-a800-5366-8941-fe14314f3b4f",
+      "intent": "Only S104 uses the death notification and the separate executors list. Keep one still showing both as separate pieces.",
+      "script_evidence": [
+        {
+          "line": 218,
+          "text": "The COURIER waits just inside the door. A CLERK takes the letter he holds and brings it to ALBRECHT, KING OF SWEDEN."
+        },
+        {
+          "line": 220,
+          "text": "Albrecht breaks the seal. He reads standing up."
+        },
+        {
+          "line": 227,
+          "text": "Albrecht reads the end of the letter again. He turns it over. Nothing on the back."
+        },
+        {
+          "line": 246,
+          "text": "The clerk opens a folded paper on the desk."
+        },
+        {
+          "line": 251,
+          "text": "Albrecht takes the paper. A list of names. He knows some of them."
+        },
+        {
+          "line": 259,
+          "text": "Albrecht puts the list beside the first letter. He presses the curled corner flat with his hand."
+        }
+      ],
+      "image_prompt": "Two distinct papers lie side by side on a fourteenth-century Swedish court desk in cold daylight: an unfolded death letter with broken sealing wax and a blank reverse folded back at one edge, and a separate loosely creased list of handwritten names with a curled corner."
+    },
+    {
+      "concept": "prop.anna-ledger",
+      "card_id": "8786d867-8844-5990-82c5-3c3688b2468d",
+      "intent": "Only S107 uses the ledger. The wooden tally can be a distinct visual-form reference.",
+      "script_evidence": [
+        {
+          "line": 380,
+          "text": "Klaus waits until Anna has checked the tally against her ledger."
+        },
+        {
+          "line": 407,
+          "text": "She hands the tally back to the porter."
+        }
+      ],
+      "image_prompt": "An open hand-bound merchant ledger lies on a weathered oak table in a 1386 weighing yard. Narrow columns of small brown ink entries fill its ruled leaves. A slim wooden tally rests beside the book in soft quay daylight."
+    },
+    {
+      "concept": "C16",
+      "card_id": "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+      "intent": "Select an actual slate, tally and chocks study. The existing candidate 196983d9-8fe0-4842-9bbe-09db76c7ab73 is a tally visual source. Maintain the same slate body through the price, freight, wages and settlement stages and vary chalk marks with each beat.",
+      "script_evidence": [
+        {
+          "line": 515,
+          "text": "Klaus leaves the slate where it is."
+        },
+        {
+          "line": 531,
+          "text": "She turns the slate around and leaves a space below the price."
+        },
+        {
+          "line": 566,
+          "text": "He collects the slate."
+        },
+        {
+          "line": 709,
+          "text": "Klaus shows him the mark on the slate."
+        },
+        {
+          "line": 738,
+          "text": "The master takes the slate, wipes a patch clean and writes."
+        },
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 763,
+          "text": "Klaus puts the slate on a cask head."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        },
+        {
+          "line": 946,
+          "text": "Anna's clerk counts the loading money onto a cask head. Klaus checks the slate while Hinrik calls each hand forward."
+        },
+        {
+          "line": 956,
+          "text": "Hinrik gives the last hand his money. He turns the tally so Klaus can check it."
+        }
+      ]
+    },
+    {
+      "concept": "C10",
+      "card_ids": [
+        "02549a6b-8869-53e5-b599-c2dd64fc8390",
+        "e2562517-7be5-5d28-aa9e-03b04f637d3b"
+      ],
+      "intent": "Same Albrecht room, day at S104 and night at S120. Use matching geometry with separate light states in existing separate cards.",
+      "script_evidence": [
+        {
+          "line": 214,
+          "text": "INT. ALBRECHT'S CHAMBER - SWEDEN - DAY #104#"
+        },
+        {
+          "line": 1029,
+          "text": "INT. ALBRECHT'S CHAMBER - NIGHT #120#"
+        }
+      ]
+    },
+    {
+      "concept": "C06",
+      "card_id": "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+      "intent": "Hamburg S101/S102 only. Inspect revised Hamburg service route. Keep same hatch and stool layout in both.",
+      "script_evidence": [
+        {
+          "line": 9,
+          "text": "INT. HAMBURG TAVERN - NIGHT #101#"
+        },
+        {
+          "line": 59,
+          "text": "Across the room, an adult SERVING WOMAN shoulders through two customers with a basket of bread. One catches her apron on his stool. She pulls it free, takes his untouched loaf and puts it back in the basket."
+        },
+        {
+          "line": 78,
+          "text": "The second merchant hooks a stool out from under the table with his boot."
+        },
+        {
+          "line": 83,
+          "text": "Klaus looks toward the serving hatch. The TAVERN KEEPER is busy with a barrel tap."
+        },
+        {
+          "line": 114,
+          "text": "INT. HAMBURG TAVERN - SERVICE PASSAGE - LATER #102#"
+        },
+        {
+          "line": 136,
+          "text": "Klaus looks through the hatch. Someone has put a coat on his stool."
+        }
+      ]
+    },
+    {
+      "concept": "C08",
+      "card_ids": [
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773",
+        "728668bb-daf9-5b24-a509-9ca56a33402d"
+      ],
+      "intent": "Keep the Wismar master geometry with a legible line from the wet-store doorway and chalk board to first berth, second gangway, and yard. Review the existing corrective-study proposal.",
+      "script_evidence": [
+        {
+          "line": 283,
+          "text": "EXT. WISMAR QUAY - DAY #105#"
+        },
+        {
+          "line": 470,
+          "text": "EXT. WISMAR QUAY - CONTINUOUS #108A#"
+        },
+        {
+          "line": 472,
+          "text": "Two porters bring a cask down to a boat. Klaus can still see the seller's chalk figures through the open door."
+        },
+        {
+          "line": 478,
+          "text": "Klaus looks from the boat to Anna's yard. He hasn't spoken to the master."
+        },
+        {
+          "line": 650,
+          "text": "Klaus reaches the boat with the empty space. The gangplank has been lifted."
+        },
+        {
+          "line": 676,
+          "text": "A dray edges around him. He steps aside and sees another gangway farther down the quay. Only one sailor working on it. No queue of carts."
+        },
+        {
+          "line": 752,
+          "text": "Klaus points out the store and the coasting boat."
+        },
+        {
+          "line": 768,
+          "text": "Hinrik looks at the two ends of the route, the rise of the gangway and the distance between."
+        },
+        {
+          "line": 987,
+          "text": "EXT. HARBOUR MOUTH - SUNSET #118#"
+        }
+      ]
+    }
+  ],
+  "disconnected_cards_to_keep_as_history": [
+    "fd1ac897-b594-5132-a882-b3d92a2826cb",
+    "7e8d7f59-6a6b-5304-ac42-76ce107b8907",
+    "b28a8c2f-a1a2-5f93-8571-bc15ae728093",
+    "5bab8d6a-d7d7-5795-a216-bf2e19097791",
+    "7445f33d-45cb-5fd3-b70c-d346a68da4ee"
+  ],
+  "picture_changes": [
+    {
+      "picture_id": "E01-S114-D01",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "9ebad935-1e1a-4b80-805b-d40c0c6afb61",
+      "remove_typed_input_ids": [
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "before_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "fd1ac897-b594-5132-a882-b3d92a2826cb",
+        "c8ef8b01-d0bc-4ff3-8a2d-5c98884d23c1"
+      ],
+      "after_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "c8ef8b01-d0bc-4ff3-8a2d-5c98884d23c1"
+      ],
+      "reason": "The account is on the same C16 slate Klaus brings from the loading place.",
+      "script_evidence": [
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 799,
+          "text": "EXT. ANNA'S YARD - AFTERNOON #114#"
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 817,
+          "text": "She checks the freight entry."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S114-D02",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "31dc44c2-bd6e-43a5-9503-6dd002924b87",
+      "remove_typed_input_ids": [
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "before_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "fd1ac897-b594-5132-a882-b3d92a2826cb",
+        "a75d9a62-992a-40e2-bdf6-070857c760b0"
+      ],
+      "after_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "a75d9a62-992a-40e2-bdf6-070857c760b0"
+      ],
+      "reason": "The account is on the same C16 slate Klaus brings from the loading place.",
+      "script_evidence": [
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 799,
+          "text": "EXT. ANNA'S YARD - AFTERNOON #114#"
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 817,
+          "text": "She checks the freight entry."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S114-D03",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "8d5f32a2-2a8d-4b5e-8bb2-ee67bacebe44",
+      "remove_typed_input_ids": [
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "before_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "fd1ac897-b594-5132-a882-b3d92a2826cb",
+        "c3934b98-eb13-46ab-be07-4c04f39973c6"
+      ],
+      "after_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "c3934b98-eb13-46ab-be07-4c04f39973c6"
+      ],
+      "reason": "The account is on the same C16 slate Klaus brings from the loading place.",
+      "script_evidence": [
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 799,
+          "text": "EXT. ANNA'S YARD - AFTERNOON #114#"
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 817,
+          "text": "She checks the freight entry."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S114-X20",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "edce2064-ab62-457e-9e94-edb089c1e486",
+      "remove_typed_input_ids": [
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "before_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "after_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "reason": "The account is on the same C16 slate Klaus brings from the loading place.",
+      "script_evidence": [
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 799,
+          "text": "EXT. ANNA'S YARD - AFTERNOON #114#"
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 817,
+          "text": "She checks the freight entry."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S114-D04",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "1bd44b94-3d62-425e-8b0a-d3ffd41f5460",
+      "remove_typed_input_ids": [
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "before_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "fd1ac897-b594-5132-a882-b3d92a2826cb",
+        "4c820207-9407-4285-bc0b-4b0a1233b992"
+      ],
+      "after_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "4c820207-9407-4285-bc0b-4b0a1233b992"
+      ],
+      "reason": "The account is on the same C16 slate Klaus brings from the loading place.",
+      "script_evidence": [
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 799,
+          "text": "EXT. ANNA'S YARD - AFTERNOON #114#"
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 817,
+          "text": "She checks the freight entry."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S114-D05",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "c3e7da0c-8866-459a-8509-56c1de04098a",
+      "remove_typed_input_ids": [
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "before_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "fd1ac897-b594-5132-a882-b3d92a2826cb",
+        "de9b9110-ca95-4bf9-b776-4d89a6b62bbc"
+      ],
+      "after_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "de9b9110-ca95-4bf9-b776-4d89a6b62bbc"
+      ],
+      "reason": "The account is on the same C16 slate Klaus brings from the loading place.",
+      "script_evidence": [
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 799,
+          "text": "EXT. ANNA'S YARD - AFTERNOON #114#"
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 817,
+          "text": "She checks the freight entry."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S114-D06",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "4b61954d-a892-47d7-ad00-95543c2b978f",
+      "remove_typed_input_ids": [
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "before_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "fd1ac897-b594-5132-a882-b3d92a2826cb",
+        "3acd196f-4ad9-4ac8-9b11-666e9d6a0a04"
+      ],
+      "after_inputs": [
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "3acd196f-4ad9-4ac8-9b11-666e9d6a0a04"
+      ],
+      "reason": "The account is on the same C16 slate Klaus brings from the loading place.",
+      "script_evidence": [
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 799,
+          "text": "EXT. ANNA'S YARD - AFTERNOON #114#"
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 817,
+          "text": "She checks the freight entry."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S114-D07",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "bd997d46-c6f0-402d-ac12-f5b198315a4c",
+      "remove_typed_input_ids": [
+        "fd1ac897-b594-5132-a882-b3d92a2826cb"
+      ],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287"
+      ],
+      "before_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "fd1ac897-b594-5132-a882-b3d92a2826cb",
+        "98b67c2a-b6ae-417c-a9c9-79125e94fc37"
+      ],
+      "after_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "aec4de91-888b-5b03-9c90-0f2653ead4b3",
+        "088bfec2-c4f8-5db1-a6b8-d50135f5fa8e",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "71c4e5c1-62b4-5e7d-9869-1670102fa287",
+        "98b67c2a-b6ae-417c-a9c9-79125e94fc37"
+      ],
+      "reason": "The account is on the same C16 slate Klaus brings from the loading place.",
+      "script_evidence": [
+        {
+          "line": 744,
+          "text": "Klaus approaches with the slate."
+        },
+        {
+          "line": 784,
+          "text": "Hinrik names his price. Klaus looks at the shrinking blank space on the slate."
+        },
+        {
+          "line": 789,
+          "text": "Klaus writes it down."
+        },
+        {
+          "line": 799,
+          "text": "EXT. ANNA'S YARD - AFTERNOON #114#"
+        },
+        {
+          "line": 801,
+          "text": "Klaus lays the slate down again. A ship, a departure and two charges now occupy the empty space."
+        },
+        {
+          "line": 817,
+          "text": "She checks the freight entry."
+        },
+        {
+          "line": 834,
+          "text": "Klaus nods. She makes a small mark beside the charge."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S105-X10",
+      "canvas_key": "ACT-II-A",
+      "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+      "video_card_id": "d2b1c7f2-be0f-5c3e-8d77-38d3d4e6ed50",
+      "remove_typed_input_ids": [
+        "9971f73f-a800-5366-8941-fe14314f3b4f"
+      ],
+      "add_typed_input_ids": [
+        "0f2fa204-e863-5b6d-9029-27ce70060e7f"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "750f0d97-3af6-5127-84a4-2d8df8275b14"
+      ],
+      "before_inputs": [
+        "c0a76aac-992b-5411-972f-5feb3a23f779",
+        "7850463f-92cf-5353-85ac-cab482a5e166",
+        "28c2ab48-24c9-501f-aa55-986bb1e6dfa6",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "9971f73f-a800-5366-8941-fe14314f3b4f"
+      ],
+      "after_inputs": [
+        "c0a76aac-992b-5411-972f-5feb3a23f779",
+        "7850463f-92cf-5353-85ac-cab482a5e166",
+        "28c2ab48-24c9-501f-aa55-986bb1e6dfa6",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "0f2fa204-e863-5b6d-9029-27ce70060e7f"
+      ],
+      "reason": "The merchants read a trading letter by the warehouse door.",
+      "script_evidence": [
+        {
+          "line": 283,
+          "text": "EXT. WISMAR QUAY - DAY #105#"
+        },
+        {
+          "line": 289,
+          "text": "Beside the warehouse door a MERCHANT reads a trading letter to another. Klaus waits for a loaded cart to pass between them."
+        },
+        {
+          "line": 311,
+          "text": "The merchant checks the letter."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S105-D01",
+      "canvas_key": "ACT-II-A",
+      "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+      "video_card_id": "92626bdd-2a51-5456-8830-05b4b79d3f7d",
+      "remove_typed_input_ids": [
+        "9971f73f-a800-5366-8941-fe14314f3b4f"
+      ],
+      "add_typed_input_ids": [
+        "0f2fa204-e863-5b6d-9029-27ce70060e7f"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "750f0d97-3af6-5127-84a4-2d8df8275b14"
+      ],
+      "before_inputs": [
+        "c0a76aac-992b-5411-972f-5feb3a23f779",
+        "7850463f-92cf-5353-85ac-cab482a5e166",
+        "034324e2-23e2-5e49-8f81-b6857824856c",
+        "28c2ab48-24c9-501f-aa55-986bb1e6dfa6",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "9971f73f-a800-5366-8941-fe14314f3b4f",
+        "a2e3cca1-6bea-541c-8d36-722f0e9f6c4c"
+      ],
+      "after_inputs": [
+        "c0a76aac-992b-5411-972f-5feb3a23f779",
+        "7850463f-92cf-5353-85ac-cab482a5e166",
+        "034324e2-23e2-5e49-8f81-b6857824856c",
+        "28c2ab48-24c9-501f-aa55-986bb1e6dfa6",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "0f2fa204-e863-5b6d-9029-27ce70060e7f",
+        "a2e3cca1-6bea-541c-8d36-722f0e9f6c4c"
+      ],
+      "reason": "The merchants read a trading letter by the warehouse door.",
+      "script_evidence": [
+        {
+          "line": 283,
+          "text": "EXT. WISMAR QUAY - DAY #105#"
+        },
+        {
+          "line": 289,
+          "text": "Beside the warehouse door a MERCHANT reads a trading letter to another. Klaus waits for a loaded cart to pass between them."
+        },
+        {
+          "line": 311,
+          "text": "The merchant checks the letter."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S105-D02",
+      "canvas_key": "ACT-II-A",
+      "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+      "video_card_id": "d26722ba-1dd3-5968-82b9-b298e846b64b",
+      "remove_typed_input_ids": [
+        "9971f73f-a800-5366-8941-fe14314f3b4f"
+      ],
+      "add_typed_input_ids": [
+        "0f2fa204-e863-5b6d-9029-27ce70060e7f"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "750f0d97-3af6-5127-84a4-2d8df8275b14"
+      ],
+      "before_inputs": [
+        "7850463f-92cf-5353-85ac-cab482a5e166",
+        "c0a76aac-992b-5411-972f-5feb3a23f779",
+        "28c2ab48-24c9-501f-aa55-986bb1e6dfa6",
+        "034324e2-23e2-5e49-8f81-b6857824856c",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "9971f73f-a800-5366-8941-fe14314f3b4f",
+        "5eb8f615-77c2-59a8-9af4-236675f05ff0"
+      ],
+      "after_inputs": [
+        "7850463f-92cf-5353-85ac-cab482a5e166",
+        "c0a76aac-992b-5411-972f-5feb3a23f779",
+        "28c2ab48-24c9-501f-aa55-986bb1e6dfa6",
+        "034324e2-23e2-5e49-8f81-b6857824856c",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "0f2fa204-e863-5b6d-9029-27ce70060e7f",
+        "5eb8f615-77c2-59a8-9af4-236675f05ff0"
+      ],
+      "reason": "The merchants read a trading letter by the warehouse door.",
+      "script_evidence": [
+        {
+          "line": 283,
+          "text": "EXT. WISMAR QUAY - DAY #105#"
+        },
+        {
+          "line": 289,
+          "text": "Beside the warehouse door a MERCHANT reads a trading letter to another. Klaus waits for a loaded cart to pass between them."
+        },
+        {
+          "line": 311,
+          "text": "The merchant checks the letter."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S105-D03",
+      "canvas_key": "ACT-II-A",
+      "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+      "video_card_id": "6d1699b4-bee3-51e7-a899-265cf911eb82",
+      "remove_typed_input_ids": [
+        "9971f73f-a800-5366-8941-fe14314f3b4f"
+      ],
+      "add_typed_input_ids": [
+        "0f2fa204-e863-5b6d-9029-27ce70060e7f"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "750f0d97-3af6-5127-84a4-2d8df8275b14"
+      ],
+      "before_inputs": [
+        "c0a76aac-992b-5411-972f-5feb3a23f779",
+        "28c2ab48-24c9-501f-aa55-986bb1e6dfa6",
+        "034324e2-23e2-5e49-8f81-b6857824856c",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "9971f73f-a800-5366-8941-fe14314f3b4f",
+        "5e12fd30-829a-5707-bc22-5d7fd71ade0a"
+      ],
+      "after_inputs": [
+        "c0a76aac-992b-5411-972f-5feb3a23f779",
+        "28c2ab48-24c9-501f-aa55-986bb1e6dfa6",
+        "034324e2-23e2-5e49-8f81-b6857824856c",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "0f2fa204-e863-5b6d-9029-27ce70060e7f",
+        "5e12fd30-829a-5707-bc22-5d7fd71ade0a"
+      ],
+      "reason": "The merchants read a trading letter by the warehouse door.",
+      "script_evidence": [
+        {
+          "line": 283,
+          "text": "EXT. WISMAR QUAY - DAY #105#"
+        },
+        {
+          "line": 289,
+          "text": "Beside the warehouse door a MERCHANT reads a trading letter to another. Klaus waits for a loaded cart to pass between them."
+        },
+        {
+          "line": 311,
+          "text": "The merchant checks the letter."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S120-D01",
+      "canvas_key": "ACT-III-B",
+      "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "video_card_id": "5aa74300-9e5d-4202-baa6-494e9fde3c10",
+      "remove_typed_input_ids": [
+        "7e8d7f59-6a6b-5304-ac42-76ce107b8907"
+      ],
+      "add_typed_input_ids": [
+        "80b9210f-b19e-5a77-91d0-1642e8b52769"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "e2562517-7be5-5d28-aa9e-03b04f637d3b"
+      ],
+      "before_inputs": [
+        "839197ea-ee66-5088-9a64-3101ebb63e1e",
+        "e4b83dee-f241-5ab7-a09d-075597caf3e9",
+        "76351f63-fc38-5ec7-a019-afdacd1f7917",
+        "e2562517-7be5-5d28-aa9e-03b04f637d3b",
+        "7e8d7f59-6a6b-5304-ac42-76ce107b8907",
+        "fc1d444e-3d70-46da-ae73-27efda6246fd"
+      ],
+      "after_inputs": [
+        "839197ea-ee66-5088-9a64-3101ebb63e1e",
+        "e4b83dee-f241-5ab7-a09d-075597caf3e9",
+        "76351f63-fc38-5ec7-a019-afdacd1f7917",
+        "e2562517-7be5-5d28-aa9e-03b04f637d3b",
+        "80b9210f-b19e-5a77-91d0-1642e8b52769",
+        "fc1d444e-3d70-46da-ae73-27efda6246fd"
+      ],
+      "reason": "The later courier brings a reply packet. The acknowledgment list has blank spaces.",
+      "script_evidence": [
+        {
+          "line": 1031,
+          "text": "Another courier is shown in. Dry cloak this time."
+        },
+        {
+          "line": 1033,
+          "text": "Albrecht rises before the clerk has taken the packet."
+        },
+        {
+          "line": 1035,
+          "text": "His eyes go to the courier's hands. Paper. Nothing wrapped inside it."
+        },
+        {
+          "line": 1045,
+          "text": "The clerk checks the names."
+        },
+        {
+          "line": 1050,
+          "text": "Albrecht takes the list. Several spaces are still blank."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S120-D02",
+      "canvas_key": "ACT-III-B",
+      "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "video_card_id": "8e5cefb6-d8a6-4f85-8221-f02879d5b664",
+      "remove_typed_input_ids": [
+        "7e8d7f59-6a6b-5304-ac42-76ce107b8907"
+      ],
+      "add_typed_input_ids": [
+        "80b9210f-b19e-5a77-91d0-1642e8b52769"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "e2562517-7be5-5d28-aa9e-03b04f637d3b"
+      ],
+      "before_inputs": [
+        "e4b83dee-f241-5ab7-a09d-075597caf3e9",
+        "839197ea-ee66-5088-9a64-3101ebb63e1e",
+        "e2562517-7be5-5d28-aa9e-03b04f637d3b",
+        "7e8d7f59-6a6b-5304-ac42-76ce107b8907",
+        "381b9eea-7d7d-4e20-97f9-340a58c497c7"
+      ],
+      "after_inputs": [
+        "e4b83dee-f241-5ab7-a09d-075597caf3e9",
+        "839197ea-ee66-5088-9a64-3101ebb63e1e",
+        "e2562517-7be5-5d28-aa9e-03b04f637d3b",
+        "80b9210f-b19e-5a77-91d0-1642e8b52769",
+        "381b9eea-7d7d-4e20-97f9-340a58c497c7"
+      ],
+      "reason": "The later courier brings a reply packet. The acknowledgment list has blank spaces.",
+      "script_evidence": [
+        {
+          "line": 1031,
+          "text": "Another courier is shown in. Dry cloak this time."
+        },
+        {
+          "line": 1033,
+          "text": "Albrecht rises before the clerk has taken the packet."
+        },
+        {
+          "line": 1035,
+          "text": "His eyes go to the courier's hands. Paper. Nothing wrapped inside it."
+        },
+        {
+          "line": 1045,
+          "text": "The clerk checks the names."
+        },
+        {
+          "line": 1050,
+          "text": "Albrecht takes the list. Several spaces are still blank."
+        }
+      ],
+      "visual_prompt_replacement": {
+        "find": "list of unanswered letters",
+        "replace": "acknowledgment list with blank spaces"
+      }
+    },
+    {
+      "picture_id": "E01-S103-D01",
+      "canvas_key": "ACT-I",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "video_card_id": "61510bd5-bbf0-5c57-82e1-cfaf126c5392",
+      "remove_typed_input_ids": [
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791"
+      ],
+      "add_typed_input_ids": [
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "before_inputs": [
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "0522e82a-5ce2-5593-9108-cfdda5c67bad",
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791",
+        "6ae81033-9bbf-4c18-ae91-3ae59482300d"
+      ],
+      "after_inputs": [
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "0522e82a-5ce2-5593-9108-cfdda5c67bad",
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "6ae81033-9bbf-4c18-ae91-3ae59482300d"
+      ],
+      "reason": "Wismar day interior and, where visible, the server's tab slate. The stoppered beer-sampling kit enters the story in the store.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 149,
+          "text": "A coin lands beside a full mug."
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 164,
+          "text": "She leaves him the slate. No beer."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 355,
+          "text": "Klaus reaches for a stoppered sample jug. The merchant puts his hand over its mouth."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S103-D02",
+      "canvas_key": "ACT-I",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "video_card_id": "9e2c6770-6b81-5d7c-924e-3a55e9e7d990",
+      "remove_typed_input_ids": [
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791"
+      ],
+      "add_typed_input_ids": [
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "before_inputs": [
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791",
+        "68d57dcb-05b6-47af-902c-a778f9ba62d5"
+      ],
+      "after_inputs": [
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "68d57dcb-05b6-47af-902c-a778f9ba62d5"
+      ],
+      "reason": "Wismar day interior and, where visible, the server's tab slate. The stoppered beer-sampling kit enters the story in the store.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 149,
+          "text": "A coin lands beside a full mug."
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 164,
+          "text": "She leaves him the slate. No beer."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 355,
+          "text": "Klaus reaches for a stoppered sample jug. The merchant puts his hand over its mouth."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S103-D03",
+      "canvas_key": "ACT-I",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "video_card_id": "a8568121-15cb-5986-be0a-1303e63b3389",
+      "remove_typed_input_ids": [
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791"
+      ],
+      "add_typed_input_ids": [
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "before_inputs": [
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791",
+        "b8989ea9-64d3-4d29-9257-4874bb8b8b09"
+      ],
+      "after_inputs": [
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "b8989ea9-64d3-4d29-9257-4874bb8b8b09"
+      ],
+      "reason": "Wismar day interior and, where visible, the server's tab slate. The stoppered beer-sampling kit enters the story in the store.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 149,
+          "text": "A coin lands beside a full mug."
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 164,
+          "text": "She leaves him the slate. No beer."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 355,
+          "text": "Klaus reaches for a stoppered sample jug. The merchant puts his hand over its mouth."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S103-D04",
+      "canvas_key": "ACT-I",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "video_card_id": "11900779-00e0-52d8-9860-4ea491c09529",
+      "remove_typed_input_ids": [
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791"
+      ],
+      "add_typed_input_ids": [
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "before_inputs": [
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791",
+        "96143766-4cfb-4440-8e2f-1df3a83ab0ff"
+      ],
+      "after_inputs": [
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "96143766-4cfb-4440-8e2f-1df3a83ab0ff"
+      ],
+      "reason": "Wismar day interior and, where visible, the server's tab slate. The stoppered beer-sampling kit enters the story in the store.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 149,
+          "text": "A coin lands beside a full mug."
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 164,
+          "text": "She leaves him the slate. No beer."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 355,
+          "text": "Klaus reaches for a stoppered sample jug. The merchant puts his hand over its mouth."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S103-D05",
+      "canvas_key": "ACT-I",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "video_card_id": "dae94368-dd29-5133-b45f-474d5b311a1a",
+      "remove_typed_input_ids": [
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791"
+      ],
+      "add_typed_input_ids": [
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "before_inputs": [
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "5bab8d6a-d7d7-5795-a216-bf2e19097791",
+        "f4e1a2c1-be0c-4af8-a1b7-d94ff8aecc34"
+      ],
+      "after_inputs": [
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4",
+        "f4e1a2c1-be0c-4af8-a1b7-d94ff8aecc34"
+      ],
+      "reason": "Wismar day interior and, where visible, the server's tab slate. The stoppered beer-sampling kit enters the story in the store.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 149,
+          "text": "A coin lands beside a full mug."
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 164,
+          "text": "She leaves him the slate. No beer."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 355,
+          "text": "Klaus reaches for a stoppered sample jug. The merchant puts his hand over its mouth."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S103-X06",
+      "canvas_key": "ACT-I",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "video_card_id": "8dbc5317-b6b7-5e18-86ab-d3e08ae32973",
+      "remove_typed_input_ids": [
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a"
+      ],
+      "add_typed_input_ids": [
+        "9599798d-9ff1-56c5-b1f9-8e605c849907"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "before_inputs": [
+        "0522e82a-5ce2-5593-9108-cfdda5c67bad",
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "after_inputs": [
+        "0522e82a-5ce2-5593-9108-cfdda5c67bad",
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "reason": "Wismar day interior and, where visible, the server's tab slate. The stoppered beer-sampling kit enters the story in the store.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 149,
+          "text": "A coin lands beside a full mug."
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 164,
+          "text": "She leaves him the slate. No beer."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 355,
+          "text": "Klaus reaches for a stoppered sample jug. The merchant puts his hand over its mouth."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S103-X07",
+      "canvas_key": "ACT-I",
+      "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+      "video_card_id": "a999e240-cd24-5118-8c03-53ff821f1579",
+      "remove_typed_input_ids": [
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a"
+      ],
+      "add_typed_input_ids": [
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "before_inputs": [
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "0522e82a-5ce2-5593-9108-cfdda5c67bad",
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "7798be79-fc61-57a6-9ad7-a2baeb2d565a",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "after_inputs": [
+        "28eeb812-871c-5905-ac7a-27b406273ed4",
+        "0522e82a-5ce2-5593-9108-cfdda5c67bad",
+        "0bdb7d5a-7ee1-5358-a40a-5fbe24751d77",
+        "9599798d-9ff1-56c5-b1f9-8e605c849907",
+        "a1df92bd-72cc-5433-9fe4-4bd2a38f4539",
+        "b0cae1a8-ea49-54b6-99e8-85d554ff21e4"
+      ],
+      "reason": "Wismar day interior and, where visible, the server's tab slate. The stoppered beer-sampling kit enters the story in the store.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 149,
+          "text": "A coin lands beside a full mug."
+        },
+        {
+          "line": 153,
+          "text": "At the next table a BEER MERCHANT turns his purse upside down. A small coin sticks in the seam. The server looks at it, then at the marks on his slate."
+        },
+        {
+          "line": 164,
+          "text": "She leaves him the slate. No beer."
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 355,
+          "text": "Klaus reaches for a stoppered sample jug. The merchant puts his hand over its mouth."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S119-D01",
+      "canvas_key": "ACT-III-B",
+      "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "video_card_id": "206eeab4-82e3-43e8-bba9-4dedded8361e",
+      "remove_typed_input_ids": [
+        "b28a8c2f-a1a2-5f93-8571-bc15ae728093"
+      ],
+      "add_typed_input_ids": [
+        "41fe6cc6-4a94-5b9c-bee6-05eb9a331d98"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "1f31f0ff-37fa-5b90-8012-d13a21bc93f1"
+      ],
+      "before_inputs": [
+        "0ec930fa-95ab-5533-b9fb-316c630011df",
+        "d2a97037-707c-5f1a-8c14-3f187216bec0",
+        "3906307f-50da-55bf-9ddc-72b2d978247f",
+        "b28a8c2f-a1a2-5f93-8571-bc15ae728093",
+        "1f31f0ff-37fa-5b90-8012-d13a21bc93f1",
+        "93e89a7d-87de-4f3f-b3b1-4c9dca06f1b5"
+      ],
+      "after_inputs": [
+        "0ec930fa-95ab-5533-b9fb-316c630011df",
+        "d2a97037-707c-5f1a-8c14-3f187216bec0",
+        "3906307f-50da-55bf-9ddc-72b2d978247f",
+        "41fe6cc6-4a94-5b9c-bee6-05eb9a331d98",
+        "1f31f0ff-37fa-5b90-8012-d13a21bc93f1",
+        "93e89a7d-87de-4f3f-b3b1-4c9dca06f1b5"
+      ],
+      "reason": "Wismar tavern in the evening uses the S103 Wismar layout.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 1005,
+          "text": "INT. WISMAR TAVERN - EVENING #119#"
+        },
+        {
+          "line": 1007,
+          "text": "The loud table is fuller. The cloth merchant recognizes Klaus."
+        },
+        {
+          "line": 1012,
+          "text": "Klaus stops at the serving hatch."
+        },
+        {
+          "line": 1017,
+          "text": "The server wraps it in cloth. Klaus pays."
+        },
+        {
+          "line": 1027,
+          "text": "Klaus smiles, raises the wrapped bread and keeps going."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S119-D02",
+      "canvas_key": "ACT-III-B",
+      "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "video_card_id": "e82c5787-5bc8-45cb-a5e1-228cdb62c791",
+      "remove_typed_input_ids": [
+        "b28a8c2f-a1a2-5f93-8571-bc15ae728093"
+      ],
+      "add_typed_input_ids": [
+        "41fe6cc6-4a94-5b9c-bee6-05eb9a331d98"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "1f31f0ff-37fa-5b90-8012-d13a21bc93f1"
+      ],
+      "before_inputs": [
+        "d2a97037-707c-5f1a-8c14-3f187216bec0",
+        "0ec930fa-95ab-5533-b9fb-316c630011df",
+        "b28a8c2f-a1a2-5f93-8571-bc15ae728093",
+        "1f31f0ff-37fa-5b90-8012-d13a21bc93f1",
+        "6d92dfb6-d46b-4876-b96c-fe56becded55"
+      ],
+      "after_inputs": [
+        "d2a97037-707c-5f1a-8c14-3f187216bec0",
+        "0ec930fa-95ab-5533-b9fb-316c630011df",
+        "41fe6cc6-4a94-5b9c-bee6-05eb9a331d98",
+        "1f31f0ff-37fa-5b90-8012-d13a21bc93f1",
+        "6d92dfb6-d46b-4876-b96c-fe56becded55"
+      ],
+      "reason": "Wismar tavern in the evening uses the S103 Wismar layout.",
+      "script_evidence": [
+        {
+          "line": 145,
+          "text": "INT. WISMAR TAVERN - DAY #103#"
+        },
+        {
+          "line": 202,
+          "text": "At the largest table, a trader unrolls a strip of cloth for two customers. The server takes them a jug first. Klaus turns the slate face down."
+        },
+        {
+          "line": 1005,
+          "text": "INT. WISMAR TAVERN - EVENING #119#"
+        },
+        {
+          "line": 1007,
+          "text": "The loud table is fuller. The cloth merchant recognizes Klaus."
+        },
+        {
+          "line": 1012,
+          "text": "Klaus stops at the serving hatch."
+        },
+        {
+          "line": 1017,
+          "text": "The server wraps it in cloth. Klaus pays."
+        },
+        {
+          "line": 1027,
+          "text": "Klaus smiles, raises the wrapped bread and keeps going."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S108A-X14",
+      "canvas_key": "ACT-II-A",
+      "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+      "video_card_id": "e7590a0f-2bce-5002-9133-439d25218e02",
+      "remove_typed_input_ids": [
+        "7445f33d-45cb-5fd3-b70c-d346a68da4ee"
+      ],
+      "add_typed_input_ids": [
+        "cf0d3759-02d3-5dd9-8fad-939645bf8188"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "4cda10af-41e2-5e97-9a66-21b40e67d025"
+      ],
+      "before_inputs": [
+        "034324e2-23e2-5e49-8f81-b6857824856c",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "7445f33d-45cb-5fd3-b70c-d346a68da4ee",
+        "4cda10af-41e2-5e97-9a66-21b40e67d025"
+      ],
+      "after_inputs": [
+        "034324e2-23e2-5e49-8f81-b6857824856c",
+        "750f0d97-3af6-5127-84a4-2d8df8275b14",
+        "cf0d3759-02d3-5dd9-8fad-939645bf8188",
+        "4cda10af-41e2-5e97-9a66-21b40e67d025"
+      ],
+      "reason": "The first carrier is loading and will depart without Klaus's beer.",
+      "script_evidence": [
+        {
+          "line": 470,
+          "text": "EXT. WISMAR QUAY - CONTINUOUS #108A#"
+        },
+        {
+          "line": 472,
+          "text": "Two porters bring a cask down to a boat. Klaus can still see the seller's chalk figures through the open door."
+        },
+        {
+          "line": 474,
+          "text": "A porter passes him carrying a wedge. Klaus follows him toward the gangplank."
+        },
+        {
+          "line": 476,
+          "text": "There is room for more cargo. The master has started his departure count anyway."
+        },
+        {
+          "line": 650,
+          "text": "Klaus reaches the boat with the empty space. The gangplank has been lifted."
+        },
+        {
+          "line": 674,
+          "text": "The boat moves out. Klaus stops walking."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S111-D01",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "a1dda53f-d685-482c-9a47-e8a8510099b8",
+      "remove_typed_input_ids": [
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b"
+      ],
+      "add_typed_input_ids": [
+        "e9b486ac-4c40-5cc8-9244-79b14054b807"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773"
+      ],
+      "before_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "f4a9ca77-0175-5018-bba2-fb347528dc61",
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "fd48daf5-f899-4a03-b006-86ed1358c572"
+      ],
+      "after_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "f4a9ca77-0175-5018-bba2-fb347528dc61",
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773",
+        "e9b486ac-4c40-5cc8-9244-79b14054b807",
+        "fd48daf5-f899-4a03-b006-86ed1358c572"
+      ],
+      "reason": "The first boat departs while the beer is still in the next store. The second gangway is revealed in X17.",
+      "script_evidence": [
+        {
+          "line": 648,
+          "text": "EXT. WISMAR WATERFRONT - AFTERNOON #111#"
+        },
+        {
+          "line": 650,
+          "text": "Klaus reaches the boat with the empty space. The gangplank has been lifted."
+        },
+        {
+          "line": 655,
+          "text": "A sailor loosens the stern line. The SHIPMASTER watches from the rail."
+        },
+        {
+          "line": 660,
+          "text": "KLAUS"
+        },
+        {
+          "line": 661,
+          "text": "The next store. Beer."
+        },
+        {
+          "line": 666,
+          "text": "The line comes aboard. Klaus follows the hull a few paces along the quay."
+        },
+        {
+          "line": 674,
+          "text": "The boat moves out. Klaus stops walking."
+        },
+        {
+          "line": 676,
+          "text": "A dray edges around him. He steps aside and sees another gangway farther down the quay. Only one sailor working on it. No queue of carts."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S111-D02",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "ebc8b370-b06a-4401-bacc-f6b4f6e9eaf5",
+      "remove_typed_input_ids": [
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b"
+      ],
+      "add_typed_input_ids": [
+        "e9b486ac-4c40-5cc8-9244-79b14054b807"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773"
+      ],
+      "before_inputs": [
+        "f4a9ca77-0175-5018-bba2-fb347528dc61",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773",
+        "af615ecc-bb79-592e-9f2e-d75c3e52787b",
+        "1f1f8662-0fb4-4a3f-acf1-c9d919c08258"
+      ],
+      "after_inputs": [
+        "f4a9ca77-0175-5018-bba2-fb347528dc61",
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773",
+        "e9b486ac-4c40-5cc8-9244-79b14054b807",
+        "1f1f8662-0fb4-4a3f-acf1-c9d919c08258"
+      ],
+      "reason": "The first boat departs while the beer is still in the next store. The second gangway is revealed in X17.",
+      "script_evidence": [
+        {
+          "line": 648,
+          "text": "EXT. WISMAR WATERFRONT - AFTERNOON #111#"
+        },
+        {
+          "line": 650,
+          "text": "Klaus reaches the boat with the empty space. The gangplank has been lifted."
+        },
+        {
+          "line": 655,
+          "text": "A sailor loosens the stern line. The SHIPMASTER watches from the rail."
+        },
+        {
+          "line": 660,
+          "text": "KLAUS"
+        },
+        {
+          "line": 661,
+          "text": "The next store. Beer."
+        },
+        {
+          "line": 666,
+          "text": "The line comes aboard. Klaus follows the hull a few paces along the quay."
+        },
+        {
+          "line": 674,
+          "text": "The boat moves out. Klaus stops walking."
+        },
+        {
+          "line": 676,
+          "text": "A dray edges around him. He steps aside and sees another gangway farther down the quay. Only one sailor working on it. No queue of carts."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S111-X17",
+      "canvas_key": "ACT-III-A",
+      "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+      "video_card_id": "d3a4ccdb-5aa5-4d5f-91dd-1f5e9108bcfa",
+      "remove_typed_input_ids": [],
+      "add_typed_input_ids": [
+        "e9b486ac-4c40-5cc8-9244-79b14054b807"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773",
+        "f08eb9a6-c99b-5abc-af70-a835b812c9ad"
+      ],
+      "before_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "f4a9ca77-0175-5018-bba2-fb347528dc61",
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773",
+        "f08eb9a6-c99b-5abc-af70-a835b812c9ad"
+      ],
+      "after_inputs": [
+        "090de3ff-d05d-5324-afc2-5782c08a4cb8",
+        "f4a9ca77-0175-5018-bba2-fb347528dc61",
+        "960f3c9a-d246-5a84-bf9b-65c09ffab773",
+        "f08eb9a6-c99b-5abc-af70-a835b812c9ad",
+        "e9b486ac-4c40-5cc8-9244-79b14054b807"
+      ],
+      "reason": "The first boat departs while the beer is still in the next store. The second gangway is revealed in X17.",
+      "script_evidence": [
+        {
+          "line": 648,
+          "text": "EXT. WISMAR WATERFRONT - AFTERNOON #111#"
+        },
+        {
+          "line": 650,
+          "text": "Klaus reaches the boat with the empty space. The gangplank has been lifted."
+        },
+        {
+          "line": 655,
+          "text": "A sailor loosens the stern line. The SHIPMASTER watches from the rail."
+        },
+        {
+          "line": 660,
+          "text": "KLAUS"
+        },
+        {
+          "line": 661,
+          "text": "The next store. Beer."
+        },
+        {
+          "line": 666,
+          "text": "The line comes aboard. Klaus follows the hull a few paces along the quay."
+        },
+        {
+          "line": 674,
+          "text": "The boat moves out. Klaus stops walking."
+        },
+        {
+          "line": 676,
+          "text": "A dray edges around him. He steps aside and sees another gangway farther down the quay. Only one sailor working on it. No queue of carts."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S118-D01",
+      "canvas_key": "ACT-III-B",
+      "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "video_card_id": "22d76d33-4019-467e-8ecc-91a1daaf4295",
+      "remove_typed_input_ids": [
+        "6367df60-6d35-5e97-a507-fb6e22c257b4"
+      ],
+      "add_typed_input_ids": [
+        "8162287b-de63-5f78-a5d6-6731c4ab858a"
+      ],
+      "confirmed_existing_typed_input_ids": [
+        "728668bb-daf9-5b24-a509-9ca56a33402d"
+      ],
+      "before_inputs": [
+        "d2a97037-707c-5f1a-8c14-3f187216bec0",
+        "141b7304-a797-5314-a11c-4e1b3c81bba1",
+        "728668bb-daf9-5b24-a509-9ca56a33402d",
+        "6367df60-6d35-5e97-a507-fb6e22c257b4",
+        "a3e9f642-2b71-48c1-98a2-a635468ef61f"
+      ],
+      "after_inputs": [
+        "d2a97037-707c-5f1a-8c14-3f187216bec0",
+        "141b7304-a797-5314-a11c-4e1b3c81bba1",
+        "728668bb-daf9-5b24-a509-9ca56a33402d",
+        "8162287b-de63-5f78-a5d6-6731c4ab858a",
+        "a3e9f642-2b71-48c1-98a2-a635468ef61f"
+      ],
+      "reason": "The C11 hull sails with its working sail drawing and cargo secured low.",
+      "script_evidence": [
+        {
+          "line": 987,
+          "text": "EXT. HARBOUR MOUTH - SUNSET #118#"
+        },
+        {
+          "line": 989,
+          "text": "The coasting boat clears the timber landing. Her working sail fills in the evening breeze."
+        },
+        {
+          "line": 991,
+          "text": "The master makes the first turn onto his ordinary route. The load stays low and secure. A modest wake opens behind the heavy hull."
+        }
+      ]
+    },
+    {
+      "picture_id": "E01-S107-X12",
+      "canvas_key": "ACT-II-A",
+      "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+      "video_card_id": "0a68a99d-a020-53a8-8ec6-893a1c9e9113",
+      "remove_typed_input_ids": [],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "d492601e-625a-5ed9-878b-b662fc188435",
+        "9744f988-aef0-546c-b6a4-0d83e12537c6",
+        "8786d867-8844-5990-82c5-3c3688b2468d"
+      ],
+      "before_inputs": [
+        "943f3ca5-630b-5cee-b9b9-8dab88a93693",
+        "d492601e-625a-5ed9-878b-b662fc188435",
+        "9744f988-aef0-546c-b6a4-0d83e12537c6",
+        "8786d867-8844-5990-82c5-3c3688b2468d"
+      ],
+      "after_inputs": [
+        "943f3ca5-630b-5cee-b9b9-8dab88a93693",
+        "d492601e-625a-5ed9-878b-b662fc188435",
+        "9744f988-aef0-546c-b6a4-0d83e12537c6",
+        "8786d867-8844-5990-82c5-3c3688b2468d"
+      ],
+      "reason": "Anna has both her weighing tally and ledger.",
+      "script_evidence": [
+        {
+          "line": 373,
+          "text": "A hanging balance comes level."
+        },
+        {
+          "line": 375,
+          "text": "ANNA watches a PORTER lift a parcel off the pan. Another porter reaches for the next one."
+        },
+        {
+          "line": 380,
+          "text": "Klaus waits until Anna has checked the tally against her ledger."
+        },
+        {
+          "line": 407,
+          "text": "She hands the tally back to the porter."
+        }
+      ],
+      "visual_prompt_replacement": {
+        "find": "checks the tally before",
+        "replace": "checks the tally against her open ledger before"
+      }
+    },
+    {
+      "picture_id": "E01-S117-X23",
+      "canvas_key": "ACT-III-B",
+      "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+      "video_card_id": "7e089ed1-992a-4170-9ebe-f07c70f6962d",
+      "remove_typed_input_ids": [],
+      "add_typed_input_ids": [],
+      "confirmed_existing_typed_input_ids": [
+        "cada7ae6-bdf0-5d51-b9c1-d83351110dce"
+      ],
+      "before_inputs": [
+        "d2a97037-707c-5f1a-8c14-3f187216bec0",
+        "021e3f84-7df6-50c3-9416-d07d62c40216",
+        "728668bb-daf9-5b24-a509-9ca56a33402d",
+        "be4243c2-bcbb-5f77-9566-d003c707e37f",
+        "cada7ae6-bdf0-5d51-b9c1-d83351110dce"
+      ],
+      "after_inputs": [
+        "d2a97037-707c-5f1a-8c14-3f187216bec0",
+        "021e3f84-7df6-50c3-9416-d07d62c40216",
+        "728668bb-daf9-5b24-a509-9ca56a33402d",
+        "be4243c2-bcbb-5f77-9566-d003c707e37f",
+        "cada7ae6-bdf0-5d51-b9c1-d83351110dce"
+      ],
+      "reason": "Klaus checks his slate. Hinrik turns the loading tally in the subsequent exchange.",
+      "script_evidence": [
+        {
+          "line": 944,
+          "text": "The seller gets his payment. He breaks away at once to catch the cooper before he leaves."
+        },
+        {
+          "line": 946,
+          "text": "Anna's clerk counts the loading money onto a cask head. Klaus checks the slate while Hinrik calls each hand forward."
+        },
+        {
+          "line": 948,
+          "text": "The extra hand and board have added a cost. Klaus sets his own small coin beside the rest."
+        },
+        {
+          "line": 956,
+          "text": "Hinrik gives the last hand his money. He turns the tally so Klaus can check it."
+        }
+      ],
+      "visual_prompt_replacement": {
+        "find": "checks the extra cost on the loading tally",
+        "replace": "checks the extra cost on his chalk slate"
+      }
+    }
+  ]
+}
