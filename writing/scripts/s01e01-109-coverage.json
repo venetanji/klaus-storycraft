@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "scene": "S01E01-109",
+  "screenplay": "writing/scripts/s01e01.fountain",
+  "source_pr14": "3e1523a6ac935a5086280e311213366cbdf9f538",
+  "status": "draft / audio unbound / timing estimates / not ready to submit",
+  "ready_to_submit": false,
+  "fps": 24,
+  "planned_frames": 576,
+  "timing_basis": "provisional reading estimates; replace from selected Eleven v4 Text to Dialogue timestamps",
+  "audio": {
+    "model": "eleven_v4",
+    "speaker_voice_map": "private verified voice map required",
+    "take_id": null,
+    "library_asset_id": null,
+    "timing_verified": false,
+    "max_characters": 5000,
+    "max_turns": 40,
+    "tags": []
+  },
+  "axis": {
+    "klaus": [
+      -1,
+      0
+    ],
+    "anna": [
+      1,
+      0
+    ],
+    "camera_half_plane": "y < 0, harbour side",
+    "camera_A": [
+      0.7,
+      -2.4
+    ],
+    "camera_B": [
+      -0.7,
+      -2.4
+    ],
+    "light": "harbour daylight from consistent physical side",
+    "prop_state": "fork-marked cask stays closed beside Klaus; slate changes hands only after the last reply"
+  },
+  "references": {
+    "klaus": {
+      "kind": "image",
+      "asset_id": "fabebaaa-e1c1-44a4-a006-3a1d5506a528",
+      "role": "direct reviewed character sheet"
+    },
+    "anna": {
+      "kind": "image",
+      "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+      "role": "direct reviewed character sheet"
+    },
+    "quay": {
+      "kind": "image",
+      "asset_id": "f22c6f81-9981-4fe9-9f57-64ed04eecf35",
+      "role": "reviewed empty set geography; mixed grain props replaced for beer study"
+    },
+    "beer": {
+      "kind": "image",
+      "asset_id": "c0cc7b8f-bf31-41da-91f0-3d08394cb53f",
+      "world_id": "cargo.wismar-beer",
+      "role": "new cask design; review required"
+    },
+    "dialogue": {
+      "kind": "audio",
+      "asset_id": null,
+      "role": "selected performed scene / exact shot audio slice required"
+    }
+  },
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "klaus",
+      "text": "I can have the casks aboard before the tide turns.",
+      "estimated_start_frame": 24,
+      "estimated_end_frame": 156
+    },
+    {
+      "id": "L02",
+      "speaker": "anna",
+      "text": "Which ship?",
+      "estimated_start_frame": 168,
+      "estimated_end_frame": 192
+    },
+    {
+      "id": "L03",
+      "speaker": "klaus",
+      "text": "There's space on the quay.",
+      "estimated_start_frame": 204,
+      "estimated_end_frame": 264
+    },
+    {
+      "id": "L04",
+      "speaker": "anna",
+      "text": "That's where they are now.",
+      "estimated_start_frame": 276,
+      "estimated_end_frame": 324
+    },
+    {
+      "id": "L05",
+      "speaker": "klaus",
+      "text": "I'll find a berth.",
+      "estimated_start_frame": 336,
+      "estimated_end_frame": 384
+    },
+    {
+      "id": "L06",
+      "speaker": "anna",
+      "text": "Then come back with one.",
+      "estimated_start_frame": 396,
+      "estimated_end_frame": 456
+    }
+  ],
+  "shots": [
+    {
+      "id": "M01",
+      "view": "master",
+      "in_frame": 0,
+      "out_frame": 24,
+      "line_ids": [],
+      "request_seconds": 5,
+      "required_cast": [
+        "klaus",
+        "anna"
+      ],
+      "reference_names": [
+        "klaus",
+        "anna",
+        "quay",
+        "beer",
+        "dialogue"
+      ],
+      "mode": "references",
+      "start_frame": false,
+      "model": "flux-3-omni",
+      "resolution": "uhd",
+      "speed": "quality",
+      "prompt": "@klaus puts the price slate down beside @anna. Quiet harbour water and cloth; no speech or music.",
+      "camera": "Held medium two-shot, Klaus left and Anna right.",
+      "operation_id": "7db97f8d-6f71-59e3-a77b-62bce7d0a260"
+    },
+    {
+      "id": "A01",
+      "view": "klaus",
+      "in_frame": 24,
+      "out_frame": 162,
+      "line_ids": [
+        "L01"
+      ],
+      "request_seconds": 8,
+      "required_cast": [
+        "klaus",
+        "anna"
+      ],
+      "reference_names": [
+        "klaus",
+        "anna",
+        "quay",
+        "beer",
+        "dialogue"
+      ],
+      "mode": "references",
+      "start_frame": false,
+      "model": "flux-3-omni",
+      "resolution": "uhd",
+      "speed": "quality",
+      "prompt": "@klaus says, \"I can have the casks aboard before the tide turns.\" @anna listens. Harbour water beneath his ordinary speaking voice; no music.",
+      "camera": "Over Anna's near shoulder on Klaus, looking screen right. Camera stays on the harbour side of the table.",
+      "operation_id": "ff2aa8c5-ab7b-5c81-b9ec-6a2245cfecbf"
+    },
+    {
+      "id": "B01",
+      "view": "anna",
+      "in_frame": 162,
+      "out_frame": 198,
+      "line_ids": [
+        "L02"
+      ],
+      "request_seconds": 5,
+      "required_cast": [
+        "klaus",
+        "anna"
+      ],
+      "reference_names": [
+        "klaus",
+        "anna",
+        "quay",
+        "beer",
+        "dialogue"
+      ],
+      "mode": "references",
+      "start_frame": false,
+      "model": "flux-3-omni",
+      "resolution": "uhd",
+      "speed": "quality",
+      "prompt": "@anna asks @klaus, \"Which ship?\" She waits with her hand on the slate. Harbour water; no music.",
+      "camera": "Reverse over Klaus's near shoulder on Anna, looking screen left. Same harbour side of the axis.",
+      "operation_id": "5631aa56-da4a-559a-b0d1-d32a339e5107"
+    },
+    {
+      "id": "A02",
+      "view": "klaus",
+      "in_frame": 198,
+      "out_frame": 270,
+      "line_ids": [
+        "L03"
+      ],
+      "request_seconds": 5,
+      "required_cast": [
+        "klaus",
+        "anna"
+      ],
+      "reference_names": [
+        "klaus",
+        "anna",
+        "quay",
+        "beer",
+        "dialogue"
+      ],
+      "mode": "references",
+      "start_frame": false,
+      "model": "flux-3-omni",
+      "resolution": "uhd",
+      "speed": "quality",
+      "prompt": "@klaus tells @anna, \"There's space on the quay.\" His hand rests on the price slate. Harbour water; no music.",
+      "camera": "Same Klaus angle and eyeline as A01; quiet held composition.",
+      "operation_id": "f8570eb9-8550-5571-9086-4245498217e4"
+    },
+    {
+      "id": "B02",
+      "view": "anna",
+      "in_frame": 270,
+      "out_frame": 330,
+      "line_ids": [
+        "L04"
+      ],
+      "request_seconds": 5,
+      "required_cast": [
+        "klaus",
+        "anna"
+      ],
+      "reference_names": [
+        "klaus",
+        "anna",
+        "quay",
+        "beer",
+        "dialogue"
+      ],
+      "mode": "references",
+      "start_frame": false,
+      "model": "flux-3-omni",
+      "resolution": "uhd",
+      "speed": "quality",
+      "prompt": "@anna answers @klaus, \"That's where they are now.\" She slides the slate a little toward him. Harbour water; no music.",
+      "camera": "Same Anna reverse and eyeline as B01, slightly closer.",
+      "operation_id": "d9b61b70-5d80-54c1-9e1e-61a6b934cbd0"
+    },
+    {
+      "id": "A03",
+      "view": "klaus",
+      "in_frame": 330,
+      "out_frame": 390,
+      "line_ids": [
+        "L05"
+      ],
+      "request_seconds": 5,
+      "required_cast": [
+        "klaus",
+        "anna"
+      ],
+      "reference_names": [
+        "klaus",
+        "anna",
+        "quay",
+        "beer",
+        "dialogue"
+      ],
+      "mode": "references",
+      "start_frame": false,
+      "model": "flux-3-omni",
+      "resolution": "uhd",
+      "speed": "quality",
+      "prompt": "@klaus tells @anna, \"I'll find a berth.\" His hand stops on the slate. Harbour water; no music.",
+      "camera": "Same Klaus angle, held through his admission.",
+      "operation_id": "f17a0bd4-d8be-5be0-a227-18c7d29f2bc4"
+    },
+    {
+      "id": "B03",
+      "view": "anna",
+      "in_frame": 390,
+      "out_frame": 468,
+      "line_ids": [
+        "L06"
+      ],
+      "request_seconds": 6,
+      "required_cast": [
+        "klaus",
+        "anna"
+      ],
+      "reference_names": [
+        "klaus",
+        "anna",
+        "quay",
+        "beer",
+        "dialogue"
+      ],
+      "mode": "references",
+      "start_frame": false,
+      "model": "flux-3-omni",
+      "resolution": "uhd",
+      "speed": "quality",
+      "prompt": "@anna tells @klaus, \"Then come back with one.\" She gives him the slate. Harbour water; no music.",
+      "camera": "Same Anna reverse; both hands remain at the lower edge of frame.",
+      "operation_id": "2a88f6f5-391f-5a14-9565-ef85409ab8a4"
+    },
+    {
+      "id": "R01",
+      "view": "klaus-listener",
+      "in_frame": 468,
+      "out_frame": 576,
+      "line_ids": [],
+      "request_seconds": 6,
+      "required_cast": [
+        "klaus",
+        "anna"
+      ],
+      "reference_names": [
+        "klaus",
+        "anna",
+        "quay",
+        "beer",
+        "dialogue"
+      ],
+      "mode": "references",
+      "start_frame": false,
+      "model": "flux-3-omni",
+      "resolution": "uhd",
+      "speed": "quality",
+      "prompt": "@klaus takes the slate from @anna and checks the figures. His mouth stays closed. Harbour water and distant work; no speech or music.",
+      "camera": "Clean close-up of Klaus from the established harbour side. Anna's sleeve remains at the edge.",
+      "operation_id": "ef06cd6f-1217-52a5-b939-9aef933ac5d9"
+    }
+  ],
+  "limits": [
+    "No new dialogue audio or lip-sync take generated yet.",
+    "Current cast sheets are layout prototypes; the 1386 dated variants need casting review.",
+    "No inferred voice cloning or automatic voice lock.",
+    "Final conform uses performed audio, actual generated picture, review and edit handles; planned frame ranges are not measured alignment."
+  ]
+}
