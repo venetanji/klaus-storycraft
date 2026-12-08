@@ -5,6 +5,10 @@ Scene outline D02, aligned with the merged season bible at
 Companion: [opening screenplay](s01e01-opening.fountain), [season treatment](../season-one.md)
 and [writing status / continuity questions](README.md).
 
+This D02 planning outline is retained as a development reference. The
+[D03 full screenplay](s01e01.fountain) now drafts scenes 101-120 plus 108A;
+the drafted/outlined split and next-pass note below describe the D02 stage.
+
 **Episode action:** Klaus finds a buyer for Wismar beer, promises access to a ship he
 has not booked, then has to make a smaller, workable bargain. Bo Jonsson's death
 changes what people will risk. Albrecht wants control of castles; Klaus needs

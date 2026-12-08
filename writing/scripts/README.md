@@ -7,14 +7,18 @@ and [dialogue guide](../dialogue-and-performance.md) supply the development base
 
 | Episode | Material | Status |
 | --- | --- | --- |
-| S01E01 - Who Holds the Keys? | [Forty-minute scene outline](s01e01-outline.md) and [opening screenplay](s01e01-opening.fountain) | D02: beer deal; scenes 101-108A drafted; scenes 109-120 outlined |
-| S01E02-S01E08 | [Existing episode treatments](../season-one.md) | Screenplays not started |
+| S01E01 - Who Holds the Keys? | [Full screenplay](s01e01.fountain), [D02 scene outline](s01e01-outline.md) and [retained D02 opening](s01e01-opening.fountain) | D03: scenes 101-120 plus 108A drafted; runtime unmeasured |
+| S01E03 and S01E04 | [Selected dialogue scenes](episode-dialogue-scenes.fountain) | Scene pack D01; full screenplays not started |
+| S01E02 and S01E05-S01E08 | [Existing episode treatments](../season-one.md) | Screenplays not started |
 
 The screenplay uses plain-text Fountain so dialogue and action can be reviewed
 without an app or a new dependency. The scene outline holds source notes,
 proposed timing and continuity questions. The screenplay holds the performance.
-Forty minutes is a planning target; the opening has not been table-read or timed.
+Forty minutes is a planning target; the full draft has not been table-read or timed.
 This is a text draft, not a shot list, an EDL or a ready-to-submit generation pack.
+
+[Dialogue coverage and prop development](dialogue-coverage-props.md) links the
+performance cues, shot/reverse-shot workflow and provisional scene 109 plan.
 
 ## Art and concept backlog
 
