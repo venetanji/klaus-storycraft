@@ -154,7 +154,7 @@ assert.equal(sound.stems.files.length, lanes.length);
 
 const projectDir = join(out, 'FilmCraft');
 for (const d of ['project', 'edit-media', 'data']) await mkdir(join(projectDir, d), {recursive: true});
-const stagedProject = join(projectDir, 'project', basename(originalProject));
+const stagedProject = join(projectDir, 'project', 'source-baseline.fcproj');
 await copyFile(originalProject, stagedProject, fsConstants.COPYFILE_EXCL);
 for (const source of c.baseMedia)
   await copyFile(source.path, join(projectDir, 'edit-media', source.name), fsConstants.COPYFILE_EXCL);

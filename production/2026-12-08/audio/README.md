@@ -34,7 +34,9 @@ reopens the session. It verifies decoded sample counts, 24-bit format, the
 dialogue's lead/tail silence and that the master equals the aligned stems
 within two PCM24 least-significant bits.
 
-FilmCraft receives a private copy of the empty-video two-audio-track template.
+FilmCraft receives a private copy of the empty-video two-audio-track template
+named `source-baseline.fcproj`, distinct from the revision's Save As output
+even when the original project already has that output filename.
 Before taking its baseline snapshot, the runner extends the existing ambience
 from the exact native duration ticks to the 452,000-sample guide clock, then
 checks exact ticks, frame rate, sample rate and every empty video track. It
@@ -55,6 +57,10 @@ reported as 144 frames. The runner extended from that exact sample end by
 165,000 samples, then froze the 452,000-sample/226-frame baseline before A3.
 Separate preflight runs rejected a traversal filename and duplicate staging
 names before creating output directories or launching either MCP.
+An independent native run also used an original project with the exact Save As
+filename. Its original and staged baseline hashes stayed unchanged, the separate
+A3 project reopened at 226 frames, and the master and three stems each retained
+452,000 samples with a one-LSB maximum sum error.
 
 ## Verified run
 
