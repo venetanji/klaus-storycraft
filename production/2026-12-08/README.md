@@ -153,6 +153,9 @@ reference roles, receipts and preview decisions. Prominent invented dates and
 headings were rejected. The final image edits clear those margins; their full
 originals and lettering still need review before selection.
 
+[Cask contact studies](cask-contact/README.md) record the CPU crossing guide
+and three ready FLUX receipts selected for comparison playback.
+
 ## Bounded assembly
 
 [The assembly qualification](recipes/bounded-assembly-qualification.json) pins
