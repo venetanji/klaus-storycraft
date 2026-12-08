@@ -25,6 +25,11 @@ For boat shots and ship-reference selection, also read
   final mix uses the accepted picture clock. FLUX audio stays muted scratch
   unless a specific excerpt is reviewed and selected. Verify actual export mute
   behavior; a "no music" prompt is not sufficient.
+- Every new video shot requires its mixed audio guide in that scene's Canvas,
+  directly connected to the video node and named by its real audio alias in
+  the effective prompt. This includes shots without dialogue. Mix intended
+  ambience and Foley with any speech before submission; do not leave a silent
+  placeholder attached where scene sound is intended. Preserve dry layers.
 - `selected-cut/reviewed-prompts.json` is current authoring. `generation.json`,
   the original project, prompt integrity files and older revisions are historical
   evidence. Explicit historical replay is for reproduction, not new defaults.

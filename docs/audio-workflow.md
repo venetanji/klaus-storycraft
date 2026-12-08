@@ -15,16 +15,25 @@ or that Storycraft already implements an automatic Foley editor or mixer.
 Generate the approved actor performances with ElevenLabs. Preserve each dry
 performance, voice/model provenance, complete words, pauses and cue timings.
 Keep the narrator consistent and place narration outside character speech.
-Prepare external location beds and the important action sounds too. For a
-speech-free shot, record whether its guide contains an effects bed or whether
-silence is an intentional choice; absence of dialogue is not a reason to rely
-on the video model for final sound.
+Prepare external location beds and the important action sounds too. Every new
+video shot needs its mixed audio guide as an actual card in that scene's
+Canvas, connected directly to the video and named by its real audio alias in
+the effective prompt. This is mandatory for speech-free shots as well as
+dialogue. Record whether the guide contains an effects bed or explicit
+intentional silence. A missing guide, disconnected card, unbound audio asset,
+or alias in prose without its actual attachment leaves the shot incomplete.
 
 Make a per-shot guide from those sources. Include the complete exchange and
 enough lead and tail for the action. Keep dialogue intelligible above wind,
 water and rigging. Omit score from the guide by default, so it cannot become
 unwanted on-scene music. Keep narration out of on-camera dialogue guides unless
 that specific off-screen performance is an intended conditioning input.
+
+This extends the existing voice-reference path: mix the intended Foley and
+ambience with the voice guide, then attach that result through the same Canvas
+audio mechanism. An establishing shot follows the same path with no voice
+layer. Keep the underlying sources and mix recipe; do not create an independent
+SFX submission pipeline or rely on the video model to fill missing sound.
 
 Upload the actual audio file and attach the exact selected Library asset with
 the audio role. Check both the media kind and the frozen input role. Preserve
