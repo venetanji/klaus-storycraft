@@ -95,6 +95,81 @@
       "path": "native-export-audio-conform-r1.json",
       "sha256": "f8a3b1e0d9050111c0ce6570b84c60180974022ab355598215e7866387c22a8a",
       "bytes": 9540
+    },
+    {
+      "path": "episode-1-cast-continuity-audit-r1.json",
+      "sha256": "18c98fc3a3c7a97406e80fec27dad46f657ac5416732f03a70502044cba1c8d9",
+      "bytes": 4329
+    },
+    {
+      "path": "episode-1-guide-mix-audit-r1.json",
+      "sha256": "026acad4cda3a5f0ef616e7c602165d2ff099ceea74c055fbbfd295b3d926006",
+      "bytes": 37869
+    },
+    {
+      "path": "episode-1-sound-edl-r8.json",
+      "sha256": "1e3f03a9b2e07d7e7daa28aeecf04c8ce2c253bbb676129f197692c51b2e02c7",
+      "bytes": 191652
+    },
+    {
+      "path": "knowledge-native-media-receipts-r1.json",
+      "sha256": "6773e8e737925893eb9970074e56c9385c8f894766cc6d97a2852c13a4bc3749",
+      "bytes": 8586
+    },
+    {
+      "path": "production-canvas-index-r1.json",
+      "sha256": "4913f6fc0f42c7fe639089b6b158b3e0a7441e357d621f2e3d0c6bcfc40a957d",
+      "bytes": 19695
+    },
+    {
+      "path": "production-selected-canvas-index-r2.json",
+      "sha256": "5b7c3cfac49b5ba52e9f8e6e48082e9cb471b9650b87e5896a2213c3c33e74a1",
+      "bytes": 77635
+    },
+    {
+      "path": "episode-1-selected-source-receipts-r2.json",
+      "sha256": "ce14470e5fa1098e12bd57a4611637602744f30ccbae26ab0213db660b1e7c1c",
+      "bytes": 461984
+    },
+    {
+      "path": "trailer-selected-source-receipts-r4.json",
+      "sha256": "1c1a06da13def20736ce532fdcf11c624dec1ef46bb639b7709c237222f7ac22",
+      "bytes": 228987
+    },
+    {
+      "path": "complete-four-review-delivery-r1.json",
+      "sha256": "c1a4a77f6d4ff667f6af243cdb9fd76a3e58bbedfd68c1481a884a8758b2e2fc",
+      "bytes": 8590
+    },
+    {
+      "path": "episode-1-complete-review-edl-r1.json",
+      "sha256": "f7a0959d91d443a41bf8d123745a4d6ba44001376a7d32bd3b1305c71049fed2",
+      "bytes": 218204
+    },
+    {
+      "path": "trailer-additional-reference-hashes-r1.json",
+      "sha256": "a01528105b1434038c6b42a854d82eb214fc825fe66c0fc32e4fed35a2be912f",
+      "bytes": 2921
+    },
+    {
+      "path": "complete-four-review-delivery-r2.json",
+      "sha256": "65ae4b70fd2f43fc725084f7c5e09d136cc23fdad070681443fb31f228b5bd0e",
+      "bytes": 11485
+    },
+    {
+      "path": "episode-1-uhd-presentation-r1.json",
+      "sha256": "b953c59947e26d9ee8dfbf3e0b6962bfe448e1a3456048a53a9ed6015956ff5d",
+      "bytes": 92601
+    },
+    {
+      "path": "episode-1-quill-ending-audition-r1.json",
+      "sha256": "c5d54aa8ea41c6bc2938cd498a677e343e52d39ca0d2e8c15acee5012a5f9be6",
+      "bytes": 5137
+    },
+    {
+      "path": "episode-1-sampled-review-r1.json",
+      "sha256": "e1955477e1e8762aa9ca3f69f8908fbfcb4ba1b84298963f6222b5ddb8372029",
+      "bytes": 3330
     }
   ]
 }

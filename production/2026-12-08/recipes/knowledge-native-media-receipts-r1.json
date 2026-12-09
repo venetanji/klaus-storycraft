@@ -1,0 +1,196 @@
+{
+  "complete": true,
+  "policy": "Exact already-used image bytes attached to previously empty native concepts. All other nodes, descriptions, shots and Canvas cache deeply unchanged.",
+  "receipts": [
+    {
+      "concept_id": "deb0df86-3af9-4bd7-85a1-63d8e0b1a21e",
+      "title": "Beer merchant",
+      "native_asset_id": "fdf68946-be44-4585-bc4a-0a5cae8b3a43",
+      "library_asset_id": "0b99869c-a2ab-48b1-85fe-615f40f76f95",
+      "sha256": "61cb22a0cb985285d1304c5b29dec514399b574143f6e8919f1d49df66d6d7a0",
+      "bytes": 26008829,
+      "reused_native_asset": false,
+      "import_operation_id": "e71609ac-4a5d-5221-addd-efa02775c0ed",
+      "attach_operation_id": "c6cc211b-5aa8-5643-a7bd-cceb24339589",
+      "source_generation": [
+        {
+          "canvas_id": "631b7df5-b021-4b09-92a4-e5da61278471",
+          "node_id": "fc9c9d2c-d487-47c6-9160-da28bcf43e3f",
+          "asset_id": "0b99869c-a2ab-48b1-85fe-615f40f76f95",
+          "run_id": "18227105-157d-40ba-b8cf-7d0b1dae5ded",
+          "request_id": "70b83690-f8ca-4be0-ab48-06532346c02c",
+          "revision": 8
+        }
+      ]
+    },
+    {
+      "concept_id": "cec19c05-84cd-4a13-bcea-05d622f4e23f",
+      "title": "Hamburg tavern, 1376",
+      "native_asset_id": "1b1626ad-f7d8-4c55-b630-9c2d93a50e05",
+      "library_asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+      "sha256": "79fc8eacac044c51db758dc5294cd9478edb0d5d3a6f373e2a454c6d25e44d69",
+      "bytes": 24743433,
+      "reused_native_asset": false,
+      "import_operation_id": "e409cc79-7ddd-574b-8c1b-5140a576fd6f",
+      "attach_operation_id": "5914e458-68dd-55b3-921e-66ac2e9415d8",
+      "source_generation": [
+        {
+          "canvas_id": "631b7df5-b021-4b09-92a4-e5da61278471",
+          "node_id": "f23ec6cb-0432-4da2-b2dd-0ace3acbb9fc",
+          "asset_id": "e8071f32-7868-437b-be32-f3e5a935539f",
+          "run_id": "d6a526cc-55b7-4101-9dbe-28ded5372ba0",
+          "request_id": "3431b8d0-467e-4c44-9696-cf8ff3f194ed",
+          "revision": 8
+        }
+      ]
+    },
+    {
+      "concept_id": "7ed5396c-4557-4333-b15e-6f2496d80caa",
+      "title": "E1 production | Serving work props",
+      "native_asset_id": "a8c0a480-b09a-4769-a180-3468fee108cb",
+      "library_asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+      "sha256": "592e7944cfcf35cbe980834818d0304e17a365558543a3808985df5cf6fc0093",
+      "bytes": 26062546,
+      "reused_native_asset": false,
+      "import_operation_id": "4f4b69c4-7763-5078-8c54-d4d8527640b2",
+      "attach_operation_id": "aff1d582-6a24-5b1e-a337-6829df376cd3",
+      "source_generation": [
+        {
+          "canvas_id": "5764fe27-391a-461f-ae06-da54aa0fbea3",
+          "node_id": "5d470cf2-080c-404c-9ae5-327b86a1252a",
+          "asset_id": "f2621cde-fc5f-44cc-9c3e-05aaaca1759a",
+          "run_id": "4f4e9cd4-6d9d-40b9-89a4-d7b838310be0",
+          "request_id": "e0ef5dd9-4730-4912-af26-a13688df52a6",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "concept_id": "a4f359c7-c967-44ec-a273-2c1b418751af",
+      "title": "E1 production | Portable counting slate",
+      "native_asset_id": "2e33dbb8-da90-431d-bbad-4af58d1e3065",
+      "library_asset_id": "fe9bf5b0-e1ed-4706-9b33-3cf2ed07213f",
+      "sha256": "8eb213495ac5fe039889c91457dc6f0ce25382525544f99214a1228d0b500b89",
+      "bytes": 27625771,
+      "reused_native_asset": false,
+      "import_operation_id": "2370af28-93d6-53a9-be45-c6643f873b54",
+      "attach_operation_id": "b893e3fe-ec21-51f7-a9b7-5369f77374a7",
+      "source_generation": [
+        {
+          "canvas_id": "5764fe27-391a-461f-ae06-da54aa0fbea3",
+          "node_id": "aa9906b9-0366-442d-b7bc-d349862a6818",
+          "asset_id": "fe9bf5b0-e1ed-4706-9b33-3cf2ed07213f",
+          "run_id": "b4e81885-8d9e-4eb6-a591-f9989144cf71",
+          "request_id": "4d637efa-9bd7-4aa4-8397-76ae01c7d7df",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "concept_id": "535c6fa9-8ca9-42ee-8426-212342186886",
+      "title": "E1 production | Wismar beer store",
+      "native_asset_id": "9b539aee-2dde-4114-b89b-baa1ce496258",
+      "library_asset_id": "1de6efaa-c2e4-41fa-a8c1-85159fc07b7b",
+      "sha256": "8cdcdad130320cd0717b9236970834b71605d11e3470e63015449c67fb66e2d6",
+      "bytes": 25481959,
+      "reused_native_asset": false,
+      "import_operation_id": "8a611bc4-e0a8-513b-ae45-ad9643116dd3",
+      "attach_operation_id": "f64a477d-1f83-547e-9482-159dbeaa6b1e",
+      "source_generation": [
+        {
+          "canvas_id": "5764fe27-391a-461f-ae06-da54aa0fbea3",
+          "node_id": "8d900f91-44d0-48d5-998d-54fa850d5d12",
+          "asset_id": "1de6efaa-c2e4-41fa-a8c1-85159fc07b7b",
+          "run_id": "1fbdaa89-a29f-44f3-8c4a-9974e53b8305",
+          "request_id": "feb0efa8-11ef-494b-9142-11a0ba7932f3",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "concept_id": "481ee718-a77e-40b3-85b6-d01ae89ceb0c",
+      "title": "E1 production | Anna weighing yard",
+      "native_asset_id": "6a64dfe1-797d-45cf-a6d5-278786721951",
+      "library_asset_id": "d216b8be-38ee-43e0-a0d2-486ed80c9070",
+      "sha256": "5314ffcbd1fcbac96cc6534699dd60a33bf7ee247d01e04a6471d79f64125ec5",
+      "bytes": 26323302,
+      "reused_native_asset": false,
+      "import_operation_id": "6d4d0b0d-bb2c-5f6a-b79d-52a993a681a1",
+      "attach_operation_id": "38c2132c-a0cb-546e-b727-41f63b87953e",
+      "source_generation": [
+        {
+          "canvas_id": "5764fe27-391a-461f-ae06-da54aa0fbea3",
+          "node_id": "dd0835ae-1cad-4cc1-b24d-7ccea506850c",
+          "asset_id": "d216b8be-38ee-43e0-a0d2-486ed80c9070",
+          "run_id": "cb995c70-907d-48af-ad70-19f198fda187",
+          "request_id": "54aeb27d-b3ea-4f03-bcac-87bdfd9eaa02",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "concept_id": "94cf8cdc-731d-46a6-a6ff-c804143551bc",
+      "title": "E1 production | Keyless royal chamber",
+      "native_asset_id": "f60f3665-c0c4-450b-8e4e-f1595383e124",
+      "library_asset_id": "23b51f3f-dc89-40dd-93c6-7772de21c99d",
+      "sha256": "d45b432d50aed255b4e15d9fc91ac38d59cf965e46350c63408501fc29c38600",
+      "bytes": 26840807,
+      "reused_native_asset": false,
+      "import_operation_id": "aa5fc16a-671d-5970-ba2f-bca439631aad",
+      "attach_operation_id": "2e28d69a-b9f5-5e3c-a69f-486ccbee50d6",
+      "source_generation": [
+        {
+          "canvas_id": "5764fe27-391a-461f-ae06-da54aa0fbea3",
+          "node_id": "40a3c9bb-ff79-4a34-aea8-ca0e973eeac7",
+          "asset_id": "23b51f3f-dc89-40dd-93c6-7772de21c99d",
+          "run_id": "78be7ce0-aac0-4ce0-864e-6a7180c521ff",
+          "request_id": "27741f2c-9bfa-4048-92b4-c10f83cf48e8",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "concept_id": "3f6ddc50-19c4-4667-9624-112890163b7a",
+      "title": "E1 production | Wismar daytime tavern",
+      "native_asset_id": "0b07a31a-4925-4505-9d51-5e116702c3bc",
+      "library_asset_id": "36eab8a3-ac1b-417f-9ba8-b616152a51ff",
+      "sha256": "0a42bebe654d58bd20e5c490429c000977fb32d413ef6b3f950a138cd72301db",
+      "bytes": 26719536,
+      "reused_native_asset": false,
+      "import_operation_id": "0283ce89-c48a-55c1-b8a7-2f2d3fcf3a7c",
+      "attach_operation_id": "a093e9d5-e523-5cc1-b47a-b39eb64732fc",
+      "source_generation": [
+        {
+          "canvas_id": "5764fe27-391a-461f-ae06-da54aa0fbea3",
+          "node_id": "eb2fa35a-bacd-45dd-8798-90173e312ad4",
+          "asset_id": "36eab8a3-ac1b-417f-9ba8-b616152a51ff",
+          "run_id": "9136a963-e077-430d-be5d-9a71055c4ce7",
+          "request_id": "45dd61a6-6832-40e2-93e7-90184c4a60e1",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "concept_id": "2ef26e6c-8884-4849-89a5-847af9dbb769",
+      "title": "E1 production | Second coasting boat",
+      "native_asset_id": "7998a367-1024-46cc-9fac-53cbb5f542db",
+      "library_asset_id": "7bde455b-4e16-4571-9c37-538210bc520c",
+      "sha256": "0312369bfaf44ae9c6de5641a48e8a31970d45ec0edbb088f33aceb0bfd30d13",
+      "bytes": 25041294,
+      "reused_native_asset": false,
+      "import_operation_id": "e5d13103-cbdc-5136-b5c3-287057f5013a",
+      "attach_operation_id": "847c6dbf-2589-51c7-8a9d-e55cd4c829c1",
+      "source_generation": [
+        {
+          "canvas_id": "5764fe27-391a-461f-ae06-da54aa0fbea3",
+          "node_id": "a305b882-9b61-4faa-95f9-7304e0b2c902",
+          "asset_id": "7bde455b-4e16-4571-9c37-538210bc520c",
+          "run_id": "d49b19a2-1876-4113-8e44-b384ac4e7872",
+          "request_id": "1ac65050-6288-4789-9ef1-b51448821cd1",
+          "revision": 2
+        }
+      ]
+    }
+  ],
+  "provider_calls": 0
+}

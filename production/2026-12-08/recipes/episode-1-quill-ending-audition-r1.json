@@ -1,0 +1,127 @@
+{
+  "schema": "klaus.optional-quill-ending-audition.v1",
+  "status": "Separate unselected audition of 49 frames; full movies and EDL unchanged",
+  "selected_for_baseline": false,
+  "source_asset": {
+    "asset_id": "858856ae-4e99-4961-9188-06e987fcd484",
+    "sha256": "c432d4e15f59693541e3a6d1a5e4969218f44e88d3d6511a092d0b3ff3494603",
+    "bytes": 29940098
+  },
+  "generation": {
+    "canvas_id": "e9ecb9fb-c479-4def-a345-5057b6c1bad2",
+    "node_id": "727fdb3d-765e-442a-9412-6682a6c585e1",
+    "run_id": "17ccb3b9-01ae-4114-be9e-e8651ffdd9d2",
+    "request_id": "9d29fc58-2a9f-48f2-b36b-360a5b21a439"
+  },
+  "frozen_prompt": "Albrecht's chamber, night, 1386. Only @court_clerk's fingers, the pale goose-feather quill and parchment are in frame by candlelight. His fingers hold one intact quill, and its cut tip draws one fresh dark line on the parchment. @albrecht says offscreen, \"We will write again.\" No music. Dialogue and scene sound from @aud-e01-s120-d02-r2.",
+  "camera": "Hold a steady oblique desk-height macro. Keep the clerk's fingertips gripping the connected feather shaft and its cut nib together in the same focus as the point touches the parchment.",
+  "settings": {
+    "model": "flux-3-omni",
+    "duration": 5,
+    "aspect": "16:9",
+    "resolution": "uhd",
+    "mode": "references",
+    "sound": true,
+    "speed": "quality"
+  },
+  "direct_references": [
+    {
+      "alias": "albrecht",
+      "kind": "image",
+      "asset_id": "26ca94b0-20a5-42a4-8032-2c63169b40e1",
+      "sha256": "a4f2c6452757e148db23cfc4f89d22a0b38082251cf9093511ab8a906ca29fcc",
+      "bytes": 26345580,
+      "verification": "verified-local-original"
+    },
+    {
+      "alias": "court_clerk",
+      "kind": "image",
+      "asset_id": "3cd9a6a3-7907-4ce5-af69-7397e3c1d41d",
+      "sha256": "592541ec0f5176f61a9eaa9ee9c96fdcc229c57bcf7c96aac2f508a0b28f58ae",
+      "bytes": 26761447,
+      "verification": "verified-local-original"
+    },
+    {
+      "alias": "c10",
+      "kind": "image",
+      "asset_id": "23b51f3f-dc89-40dd-93c6-7772de21c99d",
+      "sha256": "d45b432d50aed255b4e15d9fc91ac38d59cf965e46350c63408501fc29c38600",
+      "bytes": 26840807,
+      "verification": "verified-local-original"
+    },
+    {
+      "alias": "castle_reply_and_ack_list",
+      "kind": "image",
+      "asset_id": "8d790389-55ce-4c17-ba8a-5d94302f4d07",
+      "sha256": "6a4dea3d176e5691d8adf0b318ae5b899f321ff0a0fc2afb6e8c72d2c2f60e1d",
+      "bytes": 21477709,
+      "verification": "verified-local-original"
+    },
+    {
+      "alias": "aud-e01-s120-d02-r2",
+      "kind": "audio",
+      "asset_id": "ff12433b-c0b4-4c44-b165-6d8e972f237d",
+      "sha256": "61db644f314bc9f6daa6d558d84d2b949d32812c263fa87a783ed46c7229968b",
+      "bytes": 121580,
+      "verification": "verified-local-upload-and-completion",
+      "upload_completion_sha256": "ce2b92e48c413e965c98626aaf78c4acb0a97c4291bbbf19b754dd9ba2c58699"
+    }
+  ],
+  "bound_readback_sha256": "06dd724d8b84221132cf1888c2842be941ac41744c57b3128a891790250189da",
+  "baseline_program_frames": [
+    15483,
+    15532
+  ],
+  "program_audio_samples": [
+    30966000,
+    31064000
+  ],
+  "master_parent_sha256": "decaa18a9d85994bf100d0a24e213a169ef1cc3a542f060fc0c459fa163b9fab",
+  "picture_patch": {
+    "unchanged_baseline_before_frame": 15520,
+    "replacement_program_frames": [
+      15520,
+      15532
+    ],
+    "macro_original_source_frames": [
+      39,
+      51
+    ],
+    "macro_source_crop_xywh": [
+      0,
+      8,
+      3840,
+      2160
+    ]
+  },
+  "audition": {
+    "sha256": "2265a0de4826f1cfc4ba71ad83c54cf59dd1fc029c1c67ebb4807612953282eb",
+    "bytes": 5070389,
+    "frames": 49,
+    "fps": 24,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "audio_decoded_samples_per_channel": 98000,
+    "sample_rate": 48000,
+    "audio_channels": 2,
+    "full_decode_exit": 0,
+    "native_project_sha256": "d22873cbdf422340bea567ea26b4b74bfdc45f4216134871eb73db6cda57a1d0",
+    "master_sha256": "4e232e7013224a2433567b4fbcf0abe32be68744e43de7708f0bbd124d73ae46",
+    "audio_comparison": {
+      "zero_lag_correlation": 0.9999707011629777,
+      "rms_gain_db": -0.009196692682584797
+    }
+  },
+  "observations": [
+    "The clerk-like cream cuff and actual finger grip remain visible. The nib reaches the parchment around source 40-42 and clearly leaves a fresh ink line by 43-45.",
+    "Source frame 42 maps to program 15523 near the R7 quill cue onset at 15523.12. Ink extends through the last program frame.",
+    "The macro sheet is visibly blanker and brighter than the written table page in the wide, and the candle is repositioned in the macro. Confirm whether the cut reads as a fresh reply sheet."
+  ],
+  "limits": [
+    "Separate 49-frame audition with the complete last R8 line and no provider scratch audio. The clip ends at the fixed program black boundary.",
+    "The brighter, blanker page in the macro can read as a fresh reply sheet. Exact paper and candle position differ from the adjoining wide.",
+    "Nib shape and period appearance remain a visual-review point. Full-frame sample review shows grip/contact/ink; no full-scene motion approval is implied."
+  ]
+}
