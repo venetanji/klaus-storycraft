@@ -90,6 +90,10 @@ trailer inputs have local hashes under their stated provenance.
 Technical decode, frame counts, input hashes and master comparisons do not
 establish continuous motion, appearance fidelity, acting, lip sync or human
 listening approval. Sampled picture/contact checks remain explicitly limited.
+The [independent sampled edit review](recipes/episode-1-sampled-review-r1.json)
+records ten inspected timestamps and root adjudication against D03. Its initial
+X04/scene-102 interpretation was rejected: the stool insert belongs to scene
+101, while its actual capacity-fit/performance limitations remain.
 
 - Opening steering linkage, wake, concealed weapons and some rope/sack contacts
   remain provisional in the trailers.
@@ -103,8 +107,15 @@ listening approval. Sampled picture/contact checks remain explicitly limited.
 - The S105 quay opening around 02:42 shows an invented warehouse sign and a
   modern-looking downpipe. Period setting and background lettering remain
   review points.
+- Around 06:40, a still may read as Klaus aboard the departing ship while D03
+  leaves him ashore. This is a lower-confidence framing flag requiring playback.
+- Around 08:40, an early coin pile differs from adjoining negotiation coverage;
+  existing slate coverage is a possible cutaway for a later edit.
 - The baseline S120 close does not prove fresh quill ink. Its separate newly
-  generated macro is an unselected study and does not change this cut.
+  generated macro has a [verified 49-frame audition](recipes/episode-1-quill-ending-audition-r1.json)
+  preserving the complete final line and R8 sound. A 12-frame replacement shows
+  grip, contact and fresh ink, but its brighter page/candle position differ.
+  It remains unselected and does not change the full Episode.
 - Six chosen crop repairs improve local framing but cannot restore detail
   beyond their recorded source crop sizes. They do not imply motion approval.
 

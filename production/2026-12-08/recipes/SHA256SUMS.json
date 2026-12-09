@@ -160,6 +160,16 @@
       "path": "episode-1-uhd-presentation-r1.json",
       "sha256": "b953c59947e26d9ee8dfbf3e0b6962bfe448e1a3456048a53a9ed6015956ff5d",
       "bytes": 92601
+    },
+    {
+      "path": "episode-1-quill-ending-audition-r1.json",
+      "sha256": "c5d54aa8ea41c6bc2938cd498a677e343e52d39ca0d2e8c15acee5012a5f9be6",
+      "bytes": 5137
+    },
+    {
+      "path": "episode-1-sampled-review-r1.json",
+      "sha256": "e1955477e1e8762aa9ca3f69f8908fbfcb4ba1b84298963f6222b5ddb8372029",
+      "bytes": 3330
     }
   ]
 }

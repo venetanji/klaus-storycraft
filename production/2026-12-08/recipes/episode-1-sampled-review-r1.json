@@ -1,0 +1,79 @@
+{
+  "schema": "klaus.episode-sampled-creative-review.v1",
+  "reviewed_movie": "Episode-1-full-contact-sync-FHD-r2.mp4",
+  "reviewed_movie_sha256": "2dcb98271320afa90f3d824af09edd6e82541bc7b87f7f8d4d57753c5ace7fec",
+  "source_screenplay": "writing/scripts/s01e01.fountain",
+  "source_screenplay_sha256": "be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f",
+  "sampled_seconds": [
+    15,
+    45,
+    74.5,
+    130,
+    162,
+    280,
+    400,
+    520,
+    610,
+    646.875
+  ],
+  "basis": "Still frames at requested timestamps only; no motion, lip-sync, audio, or full-cut approval.",
+  "findings": [
+    {
+      "time_seconds": 45,
+      "slot": "E01-S101-X04",
+      "timeline_seconds": [
+        43.75,
+        46.0833333333
+      ],
+      "issue": "The source range remains capacity-fit/unapproved; initial stool extraction and adjacent tray content continuity are not fully established.",
+      "scope_correction": "The reviewer linked this insert to scene102 coat/spoon action. D03 places X04 in scene101 boot/stool action, so missing coat/spoon is not accepted as a defect in this insert.",
+      "confidence": "Original capacity/performance flag retained; incorrect scene102 interpretation rejected.",
+      "no_generation_remedy": "Review existing wider stool/tray coverage before choosing any shorter alternate."
+    },
+    {
+      "time_seconds": 162,
+      "slot": "E01-S105-X10",
+      "timeline_seconds": [
+        159.5,
+        165.5
+      ],
+      "issue": "Warehouse sign visibly reads malformed text, \u2018Gerrerd Store.\u2019",
+      "severity": "moderate",
+      "no_generation_remedy": "Crop/mask sign or use an existing angle that avoids it.",
+      "status_note": "The UHD conform already includes the exact D03 Wismar date super."
+    },
+    {
+      "time_seconds": 400,
+      "slot": "E01-S111-D02",
+      "timeline_seconds": [
+        398.5,
+        405.5
+      ],
+      "issue": "Sampled composition reads as Klaus aboard the departing vessel, while D03 scene 111 leaves him ashore as it departs.",
+      "severity": "moderate",
+      "no_generation_remedy": "Use existing quay-side coverage or trim around the potentially misleading frame.",
+      "confidence": "Lower confidence: still composition only; inspect the full action before accepting a continuity error."
+    },
+    {
+      "time_seconds": 520,
+      "slot": "E01-S114-D04",
+      "timeline_seconds": [
+        519.7083333333,
+        523.5
+      ],
+      "issue": "Visible coin pile appears during written-term negotiation, before D03 has Anna open her purse; pile is absent from adjoining X20.",
+      "severity": "moderate",
+      "no_generation_remedy": "Cut to existing slate close-up or crop the wide to exclude coins."
+    }
+  ],
+  "evidence": {
+    "raw_local_review_sha256": "58cb6bda31dc046f26045809477f816e5d6a88d2068c4861a4e1e004f1fe7fc6",
+    "contact_sheet_sha256": "aa2e8fb00330841d969d8bf24977c75f500b0a4299ef6335d2116578e7b8460d",
+    "contact_sheet_locator": "planning/filmcraft-captions-root/Episode-1-final-sampled-review-r1/contact-sheet.png"
+  },
+  "limits": [
+    "Still samples do not establish motion, lip sync, audio or full-cut approval.",
+    "UHD retains the same original frames/clock and adds three date/location supers.",
+    "No cuts or generations changed as a result of these notes."
+  ]
+}
