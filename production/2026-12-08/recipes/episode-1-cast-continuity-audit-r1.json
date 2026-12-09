@@ -1,0 +1,116 @@
+{
+  "policy": "Full original hash and exact Library ID are stable per required actor alias across every selected source. Separate young_klaus and klaus aliases preserve intended age change. This does not prove rendered appearance fidelity.",
+  "selected_events": 107,
+  "cast": [
+    {
+      "alias": "albrecht",
+      "asset_id": "26ca94b0-20a5-42a4-8032-2c63169b40e1",
+      "sha256": "a4f2c6452757e148db23cfc4f89d22a0b38082251cf9093511ab8a906ca29fcc"
+    },
+    {
+      "alias": "anna",
+      "asset_id": "d9a24ef6-a0cf-45ec-b40a-fadfaff3877b",
+      "sha256": "22fb776b29fe082f225b598ffe20f210419a31e911831b657a03be86c722d373"
+    },
+    {
+      "alias": "annas_clerk",
+      "asset_id": "74bae34d-c74a-4276-bdf7-460699146d89",
+      "sha256": "ee642a54ffba2702d1edd3069b4e11a2ef4611079d86bb1359e43a3943710f72"
+    },
+    {
+      "alias": "beer_merchant",
+      "asset_id": "0b99869c-a2ab-48b1-85fe-615f40f76f95",
+      "sha256": "61cb22a0cb985285d1304c5b29dec514399b574143f6e8919f1d49df66d6d7a0"
+    },
+    {
+      "alias": "cloth_merchant",
+      "asset_id": "e6d9ade3-2d5e-473b-bd0d-31806ee71828",
+      "sha256": "c99bd7647da47550738d790f5672ed0cafe9afde04344df1bd933f8fd6057b3b"
+    },
+    {
+      "alias": "coasting_master",
+      "asset_id": "676f60cb-14c1-4720-af3d-f86eecaa8069",
+      "sha256": "7073fe28bc12927a87f62ed32a2521326cfd5d280c220fd891d41afb38811564"
+    },
+    {
+      "alias": "cooper",
+      "asset_id": "f6a5c929-0119-4215-b5ba-b02dbd0a6211",
+      "sha256": "3c29691a5b6696fe3c66f71b0382057665729d2d51ac268d230296006cef45d8"
+    },
+    {
+      "alias": "courier",
+      "asset_id": "72a6290d-45e6-4552-93d2-bd5141153359",
+      "sha256": "aa181ee48f24d7fc640cf2c182361b88a26ef4d7fb8642e9d5f1ee7f6cf1cc79"
+    },
+    {
+      "alias": "court_clerk",
+      "asset_id": "3cd9a6a3-7907-4ce5-af69-7397e3c1d41d",
+      "sha256": "592541ec0f5176f61a9eaa9ee9c96fdcc229c57bcf7c96aac2f508a0b28f58ae"
+    },
+    {
+      "alias": "hamburg_merchant",
+      "asset_id": "5faddca1-7eaf-4be7-8a1d-3d58c53e48be",
+      "sha256": "ee7fbdbbc258d7339670691bc8f614e79aa798f9768c22373a096a9a8cfa5b8a"
+    },
+    {
+      "alias": "hinrik",
+      "asset_id": "1ed3a994-84c0-49e4-8963-1fed16de6359",
+      "sha256": "7b7c9411dcd6454595a23f401838afbeecd0d8d1ef3de7ab419c28e60823da99"
+    },
+    {
+      "alias": "klaus",
+      "asset_id": "772cefe4-42e4-4040-9ff9-311e0fd437b2",
+      "sha256": "0857d24c3e5d9213c2e5bc4ac0d3d5ff20838bd10e07e1a0e6740ed968c195a9"
+    },
+    {
+      "alias": "night_courier",
+      "asset_id": "7d1b4bfd-6a15-4c12-ad77-44ce2521346f",
+      "sha256": "1427b1d53970d147fee2fe42aadc1c9c3d7a47c4b28711b9314e134293a3a5cf"
+    },
+    {
+      "alias": "other_merchant",
+      "asset_id": "9b213a33-6595-4410-b49c-c4e2afebac27",
+      "sha256": "3e7a0f0e2ba78067137a5ae5ca813a56540bb3fc219505e3c219c5a62f14f1f6"
+    },
+    {
+      "alias": "quay_merchant",
+      "asset_id": "8df4bff4-aa29-40ce-95ca-c250dc9338f1",
+      "sha256": "096b304b81cff780244588ef30c167e92c014681095a81931c421a7fbd93c7d5"
+    },
+    {
+      "alias": "second_merchant",
+      "asset_id": "071b8475-1f14-4d17-9bcb-61632745bc7a",
+      "sha256": "aa3ef618b1b1ef77bd796f83e82a6f7ced3e37e28cfd7f8fb3ef761424b5503c"
+    },
+    {
+      "alias": "server",
+      "asset_id": "d4c984b6-9d43-4980-9ae0-bd379f2b9904",
+      "sha256": "c1c187324a3d1100f59feaee0e7bd2075716546dac79854e33829d80ed631c42"
+    },
+    {
+      "alias": "serving_woman",
+      "asset_id": "ff28dcf3-217f-4f07-90d0-1a4b59a7e242",
+      "sha256": "259c18ae1254c7e1e57cfb511bb275f7e384fd9f4d8c17f5c4396709429dc55c"
+    },
+    {
+      "alias": "shipmaster",
+      "asset_id": "acc9cbeb-0421-42e4-a90a-4b531e592ba8",
+      "sha256": "ed30cc4c8204cb302fb1655257dce60ca7c74f13bb5dc4f1cc3dbd229f1158b9"
+    },
+    {
+      "alias": "tavern_keeper",
+      "asset_id": "635305da-976c-4185-84b8-b444eee2e2df",
+      "sha256": "d6533b3ba2a09e06fd14dc23119fb9c893179bbb5133b7e4ef1990fac5deeee9"
+    },
+    {
+      "alias": "third_merchant",
+      "asset_id": "11ff8634-3b77-4899-afc3-0e8bc8c10ea1",
+      "sha256": "4c0b8d15064e69b0f7d96364260756fb93c645a6510c789e53e1193fe8829998"
+    },
+    {
+      "alias": "young_klaus",
+      "asset_id": "c23061bf-ff16-481a-965d-07134dbdbdca",
+      "sha256": "a2a4957f71ef74938686bd1fdec9bdc1b8d7658d336cfd422635b2a13b26ce9e"
+    }
+  ]
+}

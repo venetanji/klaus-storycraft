@@ -1,0 +1,862 @@
+{
+  "source_guide_manifest_sha256": "84534218adfe47837a337b8cf0b1eb287b87ef8ef7107d6b5abc9382b4bd288a",
+  "events": [
+    {
+      "picture_id": "E01-S101-X01",
+      "guide_sha256": "5be659f5dfe638d456ea6c28bfa5fea0566a623ee8ab36223de2366abb527747",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -13.063211792540672,
+      "rms_dbfs": -38.019959407785635,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-X02",
+      "guide_sha256": "39ea2ad88f87855dc74ddc3c109feee1a41a6d83153801a601c50efff9961fd3",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -28.226808481138477,
+      "rms_dbfs": -39.72190550211883,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-D01",
+      "guide_sha256": "4aad6c5ab876384d34d42011de8f782fc9347289a3be83323b73714045fc4436",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -4.6160540340322225,
+      "rms_dbfs": -26.322677325901328,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-D02",
+      "guide_sha256": "fc509133ebd271c17a16176181389ca9751cbc40a7b20938b7031f06d97787b0",
+      "guide_samples": 432000,
+      "sample_peak_dbfs": -4.455135488893449,
+      "rms_dbfs": -25.527661139465934,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-D03",
+      "guide_sha256": "9122cfa81d98b1655162e28fffb256631762858c14a03b1808d2b5001bd417c5",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -6.515712958238916,
+      "rms_dbfs": -25.721345477882608,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-D04",
+      "guide_sha256": "2baccd3cf811f8eefebd20ff6b315e060d158de7d158732a06c43780a842b80f",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -5.04618581818948,
+      "rms_dbfs": -25.390612368331222,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-X03",
+      "guide_sha256": "14305c3880a8b49bb316548a06e0be7c251fed555cdee264c0f45d2e5819fdeb",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -24.819942192957576,
+      "rms_dbfs": -39.57201713786952,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-X04",
+      "guide_sha256": "add596cc0abd7761f06b4538ebcbd8994d0749ac8f17f491c322861c8fceeb8b",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -14.877105498396526,
+      "rms_dbfs": -36.286252692718655,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-D05",
+      "guide_sha256": "88d34cfe2ff092fc24748869e1200a23210b7fd7fb6fbe69f8c3c8ee5f985d7c",
+      "guide_samples": 480000,
+      "sample_peak_dbfs": -6.522155594908962,
+      "rms_dbfs": -26.082527771980185,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-D06",
+      "guide_sha256": "770f453abf37d4a8f975630b2368789842f0543471eae4f3d1a4895dd02e962a",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -8.14612682362852,
+      "rms_dbfs": -23.8310651430174,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S101-D07",
+      "guide_sha256": "b4ce68af7357f9547e6a232440d1da2a614b8c634c0cda70a88d1d99ebdb3a2f",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -9.661893452798214,
+      "rms_dbfs": -29.841132659037108,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S102-D01",
+      "guide_sha256": "9b4e69d4ef931b4eae5614ddfcdf10ef6903f9cf42f5df682d5e4738ea8abff2",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -4.833870656512217,
+      "rms_dbfs": -28.01291956873898,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S102-D02",
+      "guide_sha256": "44c6584f5efad6df8da14d42be325ea53b0d4a2eee805e43724a8b6bfa68a833",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -9.127331696848923,
+      "rms_dbfs": -28.49336427147998,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S103-X06",
+      "guide_sha256": "60f0c80070f1ee0da58e2b6c21f132c7987a9b5e4ffbb502362c2cd94acd269c",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -18.037331613369485,
+      "rms_dbfs": -42.77978566867255,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S103-D01",
+      "guide_sha256": "c9739c62b2ab6659b275c2c47abfbea7143968b433262b19401f98499e5d93e0",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -9.617713099385458,
+      "rms_dbfs": -27.91503129758306,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S103-X07",
+      "guide_sha256": "0a5ba3a5b0c83f2dd08d8bf6ae1618be83ebc1f6f0328906c15a8a34498f1690",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -23.11968551904803,
+      "rms_dbfs": -44.48697117280393,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S103-D02",
+      "guide_sha256": "6c4af056de290d4bd8f1a39c9a57c3c97a34e700042caa603f4378c9ebb85abf",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -7.732109179319676,
+      "rms_dbfs": -25.900545776597795,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S103-D03",
+      "guide_sha256": "c5cac1490afe2d10983c380021188202567c9e04a6fc32ec20696efe8cc7414c",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -8.075836845626439,
+      "rms_dbfs": -25.002107807359472,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S103-D04",
+      "guide_sha256": "c356c8b4b91f580ec7a4a7750e378d8cece5f48045197581cd1f152bbc379507",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -6.1148205528851385,
+      "rms_dbfs": -26.466642639208825,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S103-D05",
+      "guide_sha256": "f975ddb98d91927c88df667724baa6cbff83f0ab516b5ab7a5efcdb4d54af41d",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -7.527937199361027,
+      "rms_dbfs": -23.952736364682345,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S104-X08",
+      "guide_sha256": "2a053c732266ee94a97ad3ba9e03beee3868367219a1aee62d3a0a157dceae95",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -27.737050934609968,
+      "rms_dbfs": -44.440139118989734,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S104-D01",
+      "guide_sha256": "94a909bc468d4dcdde7e4ebe6d6d94c87da1ee27498eeecab0c6843527a3142e",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -7.618213567000625,
+      "rms_dbfs": -28.060155311314517,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S104-D02",
+      "guide_sha256": "3b981efededbe9d380b4ca83fa935ce30f029f05d015fa6521532c8a4f369d7b",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -4.707037819198502,
+      "rms_dbfs": -25.92990151366226,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S104-D03",
+      "guide_sha256": "5c4a73aee6e88234fd69ac4d94ffb7bd3b97593456d04497f7f058fed9b901ec",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -5.153325579412492,
+      "rms_dbfs": -27.53329046457806,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S104-X09",
+      "guide_sha256": "9cd64e600b60df968e70d9f64d8364b06fb01e4ae002b9fa452ca6f37bdf93dd",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -32.25298603794764,
+      "rms_dbfs": -45.10725656005606,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S104-D04",
+      "guide_sha256": "71bdcb5553659f612c404c8493042c49027918df920fd472f79f97b9d9dc87fc",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -4.672923184155861,
+      "rms_dbfs": -26.100396152667642,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S104-D05",
+      "guide_sha256": "f66651381937ddf2cf6ce747789f348e045af3c784bc1997362d804bf67e4b01",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -4.143016393418475,
+      "rms_dbfs": -28.337715113756158,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S105-X10",
+      "guide_sha256": "c907ed941bdf7eba4e6089841fca89cf4bc474b39c3e76d2a2d82de8363963d7",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -17.92601477676399,
+      "rms_dbfs": -37.33803893431815,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S105-D01",
+      "guide_sha256": "3bf040a97f4fbccc4fce904e42446fbecb46116192d77afa89e4ad9533317bc1",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -9.012093039874056,
+      "rms_dbfs": -27.746083109763163,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S105-D02",
+      "guide_sha256": "1cff95b28da313648122704d1ff72c312cde4cd7acf5d4e9e71f0418c0141dd4",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -8.698112915372056,
+      "rms_dbfs": -26.640171863011453,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S105-D03",
+      "guide_sha256": "6c179274d4388f3a8a2fa5b814b967f3cdcfaab7f242ed2f8fb70c86965d0237",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -9.915602382407155,
+      "rms_dbfs": -28.77778326965764,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S106-D01",
+      "guide_sha256": "9d7d7eae460ba0df5d3decf94a97a471e01619112eb66f608cf0d26ef60a44c5",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -5.713765831881503,
+      "rms_dbfs": -24.09133852929135,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S106-D02",
+      "guide_sha256": "faf4eada62a99cf0f8817dff8c918309ab3799d6f2552a91241470983bd459be",
+      "guide_samples": 432000,
+      "sample_peak_dbfs": -7.490436124051524,
+      "rms_dbfs": -26.59047501443521,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S106-D03",
+      "guide_sha256": "5b486e520ac639943b3a6d0842ea56d047205d0e7e4a5ceaf3ad6cca70170f26",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -8.491062243061148,
+      "rms_dbfs": -26.773258545938916,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S106-D04",
+      "guide_sha256": "d2d4f23f5aed019f0d882895590c4f20e3586f9df612802368760854e3910d60",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -7.7597133755290315,
+      "rms_dbfs": -26.265035674354102,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S107-X12",
+      "guide_sha256": "c51649d3f8c7b666d493c4a1c7a91639f18151900a0533526dac3662bba369dc",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -17.6426995441896,
+      "rms_dbfs": -43.20717336703902,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S107-D01",
+      "guide_sha256": "cca4cb6c439c64d61535816fc0e2cbf538d9eaa00687d6803a0879b03ac8bd08",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -8.19352134178409,
+      "rms_dbfs": -24.815823591296393,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S107-D02",
+      "guide_sha256": "5389b97a522c3e373983485f510e769099daf106e774553b89b6fe51487fb719",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -9.617802741182404,
+      "rms_dbfs": -27.940795900855818,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S107-D03",
+      "guide_sha256": "11c308bdeb99914df6657259863b140538e69cb0261ac99420463219d0fa38b8",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -7.507171029338896,
+      "rms_dbfs": -25.09927414962988,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S107-D04",
+      "guide_sha256": "8230083181eba77a5c8fcc9ead98e8026e0860cdacc8b24f3bcf2f7a08f3dafd",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -9.22130391526215,
+      "rms_dbfs": -25.006878226230363,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S107-D05",
+      "guide_sha256": "ce3d8610a63348510fd38fa27ca1b05139846d2be77ff8304577a4a3cbe07c62",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -9.8105630504609,
+      "rms_dbfs": -26.716929241121182,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S108-D01",
+      "guide_sha256": "f817b9e84d972c6bace80520418c6c4a3f9dc62670c39ad9d6718371994fd8f0",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -6.952724853932968,
+      "rms_dbfs": -25.04170923158034,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S108-D02",
+      "guide_sha256": "06c5d504900a47578fefa404f86f627af3693104825503e415c967824402e627",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -9.803565844489885,
+      "rms_dbfs": -25.29144377466118,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S108-D03",
+      "guide_sha256": "d09b4bafde4484e0fd5adeef48298b0c5e5e0e48868944c70626eea430b062c2",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -6.668094134643146,
+      "rms_dbfs": -27.581823833437213,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S108-X13",
+      "guide_sha256": "4538970f1615e12a509f53fb70a6f193a7cbc27c9428d3ec1026ce4921a0d92b",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -25.187240174625227,
+      "rms_dbfs": -45.90563548766096,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S108A-X14",
+      "guide_sha256": "6f652eeb7ec4f2cda2fecd7c6cc87e404dee221c9ed5029844d6989c2913fb80",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -11.923472530137097,
+      "rms_dbfs": -37.271538145601596,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D01",
+      "guide_sha256": "73def2a33268ade9132d2159e03dfe9ffb10ecf865cdbf018ff4ca77659e3cff",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -5.256176544336524,
+      "rms_dbfs": -24.188049201578604,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D02",
+      "guide_sha256": "1561cd6b94046492937fb9e5ce3caf9c50de41afaca9348c28f7caf62e0cedd6",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -7.0233033732171,
+      "rms_dbfs": -25.651014330516844,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D03",
+      "guide_sha256": "60f129afd349987d4961c36e52c1f3559d54d05451ff91aecd63580d2c4be205",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -6.976435200040038,
+      "rms_dbfs": -25.986289773718333,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-X15",
+      "guide_sha256": "53e873d644e27c09316408b167d3e04103d408046c044d1d5ba27cdeef75952e",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -17.742369777311847,
+      "rms_dbfs": -43.67734013557541,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D04",
+      "guide_sha256": "be6401903cbfe3badf9796f771f32d281fd3a4e01aa9a31d0e0d160460e6804f",
+      "guide_samples": 432000,
+      "sample_peak_dbfs": -6.388391081090473,
+      "rms_dbfs": -22.484368893649723,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D05",
+      "guide_sha256": "a113b25eb6d1c39156a4b27a99c13271aaddc6400916dc2fd01309538772f16e",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -4.952270195307089,
+      "rms_dbfs": -26.491369692820665,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D06",
+      "guide_sha256": "1b119cb88ded808481155e72d0dd78275c58791b34d1c819134048c79e0b8d76",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -7.831170593328405,
+      "rms_dbfs": -25.188328755101843,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D07",
+      "guide_sha256": "821d3bd9ddd485d8f7261a90700ff79ef58d351a4ccc178ad17ab73503ea7963",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -7.602406212746057,
+      "rms_dbfs": -25.75492501342465,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D08",
+      "guide_sha256": "11fc86cceafc2b579abf483acbda0cec1695e4f512962a5e02f84fefb12a6a7e",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -8.686277826732514,
+      "rms_dbfs": -26.27315575021873,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S109-D09",
+      "guide_sha256": "ac71e7805fb5d365ab8f47f267323aa181ee814c343aa024723179368d2b1741",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -13.434190327979675,
+      "rms_dbfs": -32.01051210101283,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S110-D01",
+      "guide_sha256": "915578638e5aa43fb4b7572a59552cb4f453b282fff8fed87b237ac14e1d227d",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -6.627133167676492,
+      "rms_dbfs": -23.85549083194295,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S110-D02",
+      "guide_sha256": "3916837e8c910fb37835162c8e1088b540cbda680b84121e49d68238c28fb4c6",
+      "guide_samples": 480000,
+      "sample_peak_dbfs": -10.620349101362788,
+      "rms_dbfs": -28.608798014260543,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S110-D03",
+      "guide_sha256": "01cae437f38d7104b6f6e3c2f0a652b5c2e829f6fded1042d1b5e0f6b7c647e6",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -5.828181657471286,
+      "rms_dbfs": -24.146742063019975,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S110-D04",
+      "guide_sha256": "af78760f3cec3a9b45cfb69735f5107e885ff7118f8dcad12411de7d775e07b8",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -7.57017326802933,
+      "rms_dbfs": -24.69743366215015,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S110-D05",
+      "guide_sha256": "31ea75a8a0d41b43eda7d224bd37be27fab9d0faed8ca09b8add361cf10829a5",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -7.212824753590286,
+      "rms_dbfs": -24.549811653811837,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S110-D06",
+      "guide_sha256": "dca1a5e76f81aeeff40903f016507f084d1028e3c3d0c191c6c0ef43eedda06e",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -8.095514686380037,
+      "rms_dbfs": -26.800187060955704,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S111-D01",
+      "guide_sha256": "9a8529a3351cee6cdfd9ae1e934593fede63595621349533c1e4ca364a22de8f",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -4.58165076430432,
+      "rms_dbfs": -21.42167396753896,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S111-D02",
+      "guide_sha256": "781eac1a9b299f0d1ad1463f2eff6dd6408fd50ddfb48fadbf2d3607e5f8f544",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -4.468672687418403,
+      "rms_dbfs": -20.917156757825076,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S111-X17",
+      "guide_sha256": "9f507635e10088a22e5b5fbfa8086be5d4b98b59a51800f73bcb37d9cc04a385",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -11.37132951766353,
+      "rms_dbfs": -36.3504051188883,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S112-D01",
+      "guide_sha256": "81f7ad5d657730e42142d1b7990618374469f9b59963c33843365068753ff45e",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -6.166344384936843,
+      "rms_dbfs": -23.333888686598527,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S112-D02",
+      "guide_sha256": "aca12cc9fe744fe21c57890ce9837acc9a87a267760708083c7be53474be6296",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -6.2063288959275065,
+      "rms_dbfs": -25.89434003970321,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S112-D03",
+      "guide_sha256": "a2190781455917a2ed78ca0552d9b946871bd688738b23cae3c7ab523c720f13",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -5.559085998355894,
+      "rms_dbfs": -24.233829628931108,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S112-D04",
+      "guide_sha256": "e276f2611421b66ebb4c5a410ad289c726bfccec5140fd9ad88df8ce88be245c",
+      "guide_samples": 432000,
+      "sample_peak_dbfs": -5.1045967665696725,
+      "rms_dbfs": -23.731822208257746,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S112-D05",
+      "guide_sha256": "f66957ba13537af28ed8721b88d23783a0aa905076fc2194ba1d198b661795c0",
+      "guide_samples": 432000,
+      "sample_peak_dbfs": -4.35937011503899,
+      "rms_dbfs": -23.537935771953748,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S112-X18",
+      "guide_sha256": "93299ab35d7b8134284a5e9e6b1b3d5b3b0743f5580ed60102497fda20ac3305",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -11.37132951766353,
+      "rms_dbfs": -36.31658108960681,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S113-D01",
+      "guide_sha256": "3a4e67751649f8b13c7876f97a656662a93e544aaef5ca3a905032a5445fedba",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -6.864139197435608,
+      "rms_dbfs": -24.83503661359762,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S113-D02",
+      "guide_sha256": "09374853a07fa635582b1dceecac007408d7bc0e46d138c8678bdf773ce41959",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -6.79778102305815,
+      "rms_dbfs": -22.388126691362224,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S113-D03",
+      "guide_sha256": "44db4915d3e165715b1c10223c6828d2fff3fca0cbf8fd2923a5089e634838ad",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -5.142464456999676,
+      "rms_dbfs": -23.108311070537823,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S113-X19",
+      "guide_sha256": "bc0de3e252ac28afa54375ae540f74e9f76d12b1f899face0c1157a5426bda0b",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -10.485862163365105,
+      "rms_dbfs": -36.61154017094041,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S113-D04",
+      "guide_sha256": "1fb93f4b3db01db3f3fe2ba811cc17c786209c248a46051b0f412b750b2a3e7a",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -6.279775562505906,
+      "rms_dbfs": -23.43928638693572,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S113-D05",
+      "guide_sha256": "07015e34777d09ded6ae9782bba7d014a4bc16f52df2d22c7f26b89f4f4a81cf",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -4.5908802290885244,
+      "rms_dbfs": -23.210063316747977,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S114-D01",
+      "guide_sha256": "4c9783543764ae9272f7abc6ee9a74914639add880cadea9f140c2dd773f9d0d",
+      "guide_samples": 480000,
+      "sample_peak_dbfs": -5.844481178053648,
+      "rms_dbfs": -23.62334431485863,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S114-D02",
+      "guide_sha256": "52639d52b00cafcd9d0353dd6a8bc7da468b3bd2d5a6081ade54ab0ebae71c23",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -7.79001821992607,
+      "rms_dbfs": -23.337876051319366,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S114-D03",
+      "guide_sha256": "f8fdd65acec1c0af767db6f2a4ba19c7e496767fda8fff3af87d41875a2855d4",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -6.126363246572032,
+      "rms_dbfs": -25.606884707581045,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S114-D04",
+      "guide_sha256": "9d53ab9c6c58a4c41b138d3f6fb36c8ee19677f809f902767098d86285f7c861",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -6.450593563224811,
+      "rms_dbfs": -26.238596542445535,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S114-D05",
+      "guide_sha256": "7267aa2439b9fc681017409cac4792f71fe64ee854ab4797f5e3ea09377ab5be",
+      "guide_samples": 432000,
+      "sample_peak_dbfs": -7.315722127080369,
+      "rms_dbfs": -25.024075565720082,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S114-D06",
+      "guide_sha256": "8ea55a9df53211ba7f64499d9410366bd6508c619ee47ea6258c8e48e0477644",
+      "guide_samples": 528000,
+      "sample_peak_dbfs": -8.523586588142972,
+      "rms_dbfs": -27.47868045793371,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S114-D07",
+      "guide_sha256": "19e5163b4215299179956ea69632c9ef8387fb73dd8f838aa94946162410a5d5",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -7.0286119742821445,
+      "rms_dbfs": -25.578548838819696,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S115-D01",
+      "guide_sha256": "8f4b9e1ad1004dd2c7b6213a88c96096767fa7dba15c811bf623d2055fc69465",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -6.613940550662488,
+      "rms_dbfs": -24.883454156051222,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S116-X22A",
+      "guide_sha256": "ed02450c754068521e29201ae012eff4ed63ea07fd620fef27be8dd012bc6185",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -11.446952749214109,
+      "rms_dbfs": -36.42685525385477,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S116-D01",
+      "guide_sha256": "82485ed0802148505bd4ba369c2119d86d116cdb19f6c1fb2d3974839ea06d91",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -5.857328458828704,
+      "rms_dbfs": -23.59584036870678,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S116-D02",
+      "guide_sha256": "2ca490b649e58c0cccd62d5a7ee3398044c2c7cdd67a706fdae5832192fd6384",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -6.829034727405929,
+      "rms_dbfs": -22.33961573728845,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S116-X22B",
+      "guide_sha256": "ba62fed183891631e704b66e0e9907e6f4be0784c2fa50f6fd22113e1f452934",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -10.51471988796926,
+      "rms_dbfs": -36.50902543720457,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S116-D03",
+      "guide_sha256": "b1030da188d155f3d85f8be476cc02cd0159797b25ea9ed04c08c0ee033a52f0",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -6.275864468957542,
+      "rms_dbfs": -26.203806651211607,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S116-X22C",
+      "guide_sha256": "72a75a0eaf275b57f228c66630177ff9e5d9d4e119e854e63ce927b97bc99cb1",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -17.945502660076148,
+      "rms_dbfs": -38.08335177383669,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S116-X22D",
+      "guide_sha256": "4997e9e36d1bbc00456a5409eb30b2efda059bc9da459a0b9923fe955892c008",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -10.51471988796926,
+      "rms_dbfs": -36.496377176774544,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S117-X23",
+      "guide_sha256": "6fc982c2fa1e2cb82f143afe71618bbaef591525168b2e0d47222a4a8b51ffd9",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -18.8908919160172,
+      "rms_dbfs": -43.53512601869014,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S117-D01",
+      "guide_sha256": "8179f46919ff55316c6b7fa5af55ada3b5b1b05664fa72276c36a91c29845386",
+      "guide_samples": 336000,
+      "sample_peak_dbfs": -6.665658974625815,
+      "rms_dbfs": -27.233746841985536,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S117-D02",
+      "guide_sha256": "87618aff6f2818c5b6e81038c50a345796834d0756eaba249d4804829d62de52",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -6.5345667007168124,
+      "rms_dbfs": -24.098698697697564,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S117-D03",
+      "guide_sha256": "0123e82848801215cdb33aebf0c2ff2baf1dd0e1b568d7c7384f6aa9f7939dc6",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -6.632569654794107,
+      "rms_dbfs": -24.478425056782974,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S118-D01",
+      "guide_sha256": "4b67f354886072fbe12c95242c2236a7a88f0eb05e1ec6aa7f0c83005f4e5de8",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -8.0284123420707,
+      "rms_dbfs": -25.905589456417104,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S119-D01",
+      "guide_sha256": "e78bd91bed7e00c15a484db4f9c63fde04d5e42b12b0355e9066ebb4ccceeb5a",
+      "guide_samples": 432000,
+      "sample_peak_dbfs": -7.461034503079462,
+      "rms_dbfs": -28.474487462955956,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S119-D02",
+      "guide_sha256": "57790eb786ef391690ba2bc014c54768a29dbf0aa99bc32dafc2f25ea5a84693",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -7.725982180837344,
+      "rms_dbfs": -25.0290851202338,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S120-D01",
+      "guide_sha256": "534d2bc955a81dc9155f26b555cf3510efddb05ca61cbf3d31040e41ef27ce74",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -10.016292454596439,
+      "rms_dbfs": -27.037089608641022,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S120-D02",
+      "guide_sha256": "61db644f314bc9f6daa6d558d84d2b949d32812c263fa87a783ed46c7229968b",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -6.911805509724781,
+      "rms_dbfs": -30.36561875558567,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S102-X05",
+      "guide_sha256": "5308418449a059654c151f2d67938629d03131ee6e8c872fb7dab317d32d6d01",
+      "guide_samples": 288000,
+      "sample_peak_dbfs": -33.90332709865354,
+      "rms_dbfs": -46.83327695398113,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S106-X11",
+      "guide_sha256": "5738bdaffd448d83a688855aa4b0b92bec3521f3a20c803ca89a0b73e2134ae3",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -13.916359508682492,
+      "rms_dbfs": -44.056891483712725,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S110-X16",
+      "guide_sha256": "c9a43e7676f410a8010232c6ce825f5786abee9d55cc67031bdab2fd206d7ac6",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -20.576371676107037,
+      "rms_dbfs": -45.56515216364759,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S114-X20",
+      "guide_sha256": "179efc8ad63ec9e744c5ff2de44a1e3217a9d4ef9b9511bac176d248d1b441b0",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -17.66057259681848,
+      "rms_dbfs": -43.27473321939047,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S115-X21",
+      "guide_sha256": "e3563e88469bda8f459c149409997b68dd07752cb088e24b43cb2e420787241f",
+      "guide_samples": 240000,
+      "sample_peak_dbfs": -14.00416993212528,
+      "rms_dbfs": -39.426319103147755,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    },
+    {
+      "picture_id": "E01-S116-X22",
+      "guide_sha256": "3e997dd447c779c2ec4e5d3603c3972e9fa70d266429a91c9f9af8cda9232d77",
+      "guide_samples": 384000,
+      "sample_peak_dbfs": -10.715637992959879,
+      "rms_dbfs": -36.991159764828375,
+      "speech_and_effects": "no edit, time stretch, gain change, or re-encode before final MP3"
+    }
+  ],
+  "verification": "Exact selected guide hashes match nonzero verified mixed conditioning masters; selected references are trueaudio. This reuses recorded PCM measurements, no new generation or claim of listening approval."
+}

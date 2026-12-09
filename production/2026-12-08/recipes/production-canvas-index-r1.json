@@ -1,0 +1,558 @@
+{
+  "policy": "Current native document readback through qualified Storycraft MCP. No provider reads or mutations. This verifies production-project and Canvas links, not motion quality.",
+  "native_source": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+  "projects": [
+    {
+      "cut": "trailer-a",
+      "project_id": "0b83a14b-4dcf-46f3-ac6c-cb411548fbc0",
+      "title": "Klaus | Trailer A - The Promise",
+      "shots": 27,
+      "boards": [
+        {
+          "canvas_id": "95208b21-85a3-495e-b65a-ccf5a2c8976c",
+          "title": "Klaus 12h | Trailer A - The Promise",
+          "revision": 19,
+          "cards": 82
+        },
+        {
+          "canvas_id": "5f5adfc1-be73-4397-bec2-02dc4ccf41bf",
+          "title": "Klaus Trailer A | corrected wide opening R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "7aedd154-ff07-4f81-937e-b1545d11b016",
+          "title": "Klaus R2 | A | A-F15 to A-F17",
+          "revision": 2,
+          "cards": 11
+        },
+        {
+          "canvas_id": "ea987fd4-1a9d-4fd3-bf4c-fbd266935813",
+          "title": "Klaus R2 | A | A-F18 to A-F21",
+          "revision": 2,
+          "cards": 13
+        },
+        {
+          "canvas_id": "fb2278c0-05e9-43b3-9fd8-a85721eb12c6",
+          "title": "Klaus Trailer A | F08 intended alternate angle R2",
+          "revision": 2,
+          "cards": 4
+        },
+        {
+          "canvas_id": "9c33d450-b9e0-421d-b5c2-93b62397b378",
+          "title": "Klaus Trailer A | A-F05-weather intended alternate angle R2",
+          "revision": 2,
+          "cards": 4
+        }
+      ],
+      "evidence": "calls/completion-native-project-trailer-a-result.json"
+    },
+    {
+      "cut": "trailer-b",
+      "project_id": "02c0270c-b7d8-45d6-9e34-216cccc60918",
+      "title": "Klaus | Trailer B - The Price",
+      "shots": 27,
+      "boards": [
+        {
+          "canvas_id": "cf610e04-98ee-48ca-98b1-4aeaf17fae1b",
+          "title": "Klaus 12h | Trailer B - The Price",
+          "revision": 22,
+          "cards": 89
+        },
+        {
+          "canvas_id": "3713e549-d015-4804-9687-10d6c8f1328e",
+          "title": "Klaus Trailer B | corrected wide opening R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "06d840d4-c36f-48e0-b03e-f1b531670b06",
+          "title": "Klaus Trailer B | B-F07 intended alternate angle R2",
+          "revision": 2,
+          "cards": 3
+        },
+        {
+          "canvas_id": "86b06b6c-fe9a-4b25-9a55-c22a2173d686",
+          "title": "Klaus Trailer B | deliberate elevated-angle opening study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "97e125f5-4734-4fb3-9da0-73be24157088",
+          "title": "Klaus B | Selected cut r1 source choices",
+          "revision": 2,
+          "cards": 8
+        }
+      ],
+      "evidence": "calls/completion-native-project-trailer-b-result.json"
+    },
+    {
+      "cut": "trailer-c",
+      "project_id": "f377577e-3eda-4a4d-9488-f02759a8b086",
+      "title": "Klaus | Trailer C - Equal Shares",
+      "shots": 28,
+      "boards": [
+        {
+          "canvas_id": "5fea9c82-edb5-4862-ba31-cb2587b579a5",
+          "title": "Klaus 12h | Trailer C - Equal Shares",
+          "revision": 21,
+          "cards": 88
+        },
+        {
+          "canvas_id": "832ed64e-222e-40a9-9212-5beb5a06269c",
+          "title": "Klaus Trailer C | corrected wide opening R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "59770acc-5656-4d96-b250-7608e8b6edc2",
+          "title": "Klaus Trailer C | C-F06-landing intended alternate angle R2",
+          "revision": 2,
+          "cards": 3
+        },
+        {
+          "canvas_id": "56e9c7d2-6277-494f-95f3-ab718905ed37",
+          "title": "Klaus Trailer C | C-F06-landing high-angle landing study R2",
+          "revision": 2,
+          "cards": 3
+        }
+      ],
+      "evidence": "calls/completion-native-project-trailer-c-result.json"
+    },
+    {
+      "cut": "episode-1",
+      "project_id": "51ed6614-8df2-4565-b5ce-36bbb306909f",
+      "title": "Klaus | Episode 1 - Who Holds the Keys - production",
+      "shots": 107,
+      "boards": [
+        {
+          "canvas_id": "08926d54-94d9-44c0-b2f6-9af09b378c5b",
+          "title": "Klaus 12h | Episode 1 - Act I - The Room",
+          "revision": 14,
+          "cards": 74
+        },
+        {
+          "canvas_id": "6fd059b0-3cbf-4b00-859a-ffb1a369d532",
+          "title": "Klaus 12h | Episode 1 - Act II - The Bargain",
+          "revision": 10,
+          "cards": 93
+        },
+        {
+          "canvas_id": "91200f02-731d-4eda-b901-3e9c7c8c6674",
+          "title": "Klaus 12h | Episode 1 - Act III - A Deal That Ships",
+          "revision": 6,
+          "cards": 68
+        },
+        {
+          "canvas_id": "bf9d884e-06bb-4804-ba3d-e9aed1c4b03c",
+          "title": "Klaus 12h | Episode 1 | Act III A | Scenes 110-115 | split from 91200f02 rev6",
+          "revision": 12,
+          "cards": 99
+        },
+        {
+          "canvas_id": "73e81724-d723-4642-b3f9-f37f40001311",
+          "title": "Klaus 12h | Episode 1 | Act III B | Scenes 116-120 | split from 91200f02 rev6",
+          "revision": 12,
+          "cards": 79
+        },
+        {
+          "canvas_id": "15f967f0-db64-41c3-ad2f-20dcf410c578",
+          "title": "Klaus 12h | Episode 1 | Act II A | Scenes 104-108A | split from preserved Act II rev10",
+          "revision": 11,
+          "cards": 92
+        },
+        {
+          "canvas_id": "81b665c8-ecfd-497d-9bc8-02a3e75bb5ed",
+          "title": "Klaus 12h | Episode 1 | Act II B | Scene 109 | split from preserved Act II rev10",
+          "revision": 8,
+          "cards": 53
+        },
+        {
+          "canvas_id": "0e3de22c-84a5-4820-a2fc-52aadcbae012",
+          "title": "Klaus R2 | EPISODE | E01-S110-D06 to E01-S112-D01",
+          "revision": 2,
+          "cards": 23
+        },
+        {
+          "canvas_id": "70842e51-4262-43d8-a34e-98424d6d0368",
+          "title": "Klaus R2 | EPISODE | E01-S102-D02 to E01-S103-D04",
+          "revision": 2,
+          "cards": 20
+        },
+        {
+          "canvas_id": "17e7f7f0-fc09-4786-bffc-10ca6ead6c1d",
+          "title": "Klaus Episode R2 | Alternate coverage 1 | E01-S101-D01",
+          "revision": 2,
+          "cards": 15
+        },
+        {
+          "canvas_id": "578ffd7e-ebdc-4e45-862c-cc28b129c045",
+          "title": "Klaus Episode R2 | Alternate coverage 2 | E01-S101-D05",
+          "revision": 2,
+          "cards": 14
+        },
+        {
+          "canvas_id": "3bf52996-bec4-454b-a7d1-d04b906b1fbc",
+          "title": "Klaus Episode R2 | Alternate coverage 3 | E01-S110-D01",
+          "revision": 2,
+          "cards": 14
+        },
+        {
+          "canvas_id": "8a527362-40fb-4f7f-9373-024988865612",
+          "title": "Klaus Episode R2 | Alternate coverage 4 | E01-S105-D02",
+          "revision": 2,
+          "cards": 16
+        },
+        {
+          "canvas_id": "b9ca961a-343c-4488-8651-91c0ce719c9f",
+          "title": "Klaus R2 | EPISODE | E01-S104-D01 to E01-S104-X08",
+          "revision": 2,
+          "cards": 17
+        },
+        {
+          "canvas_id": "fbac162a-66f4-4b76-b1e1-fd0a9ac4e8b5",
+          "title": "Klaus R2 | EPISODE | E01-S103-D05 to E01-S103-X07",
+          "revision": 2,
+          "cards": 12
+        },
+        {
+          "canvas_id": "2440d190-cb66-4b9c-b5c0-5d82b87a1aa7",
+          "title": "Klaus R2 | EPISODE | E01-S112-D02 to E01-S113-D01",
+          "revision": 2,
+          "cards": 19
+        },
+        {
+          "canvas_id": "eb0e4d45-6bf9-461b-9f02-99e7090d6528",
+          "title": "Klaus R2 | EPISODE | E01-S120-D01 to E01-S116-X22D",
+          "revision": 2,
+          "cards": 20
+        },
+        {
+          "canvas_id": "04cb1966-f5f7-4719-a2bc-e7904e63544f",
+          "title": "Klaus R2 | EPISODE | E01-S113-D02 to E01-S114-D01",
+          "revision": 2,
+          "cards": 19
+        },
+        {
+          "canvas_id": "37da331a-2da5-4ff6-a281-33924a4e54bb",
+          "title": "Klaus Episode 1 | E01-S103-D03 intended alternate angle R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "7ca20fa3-bd39-4ee4-a746-4eaf3cc3bcab",
+          "title": "Klaus Episode 1 | E01-S102-D01 intended alternate angle R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "444b3038-ef74-4a37-97a9-748273445a47",
+          "title": "Klaus R2 | EPISODE | E01-S105-X10 to E01-S107-D02",
+          "revision": 2,
+          "cards": 19
+        },
+        {
+          "canvas_id": "953fec2d-44ab-4df6-97f9-741859794c8d",
+          "title": "Klaus R2 | EPISODE | E01-S114-D02 to E01-S114-D07",
+          "revision": 2,
+          "cards": 17
+        },
+        {
+          "canvas_id": "5c2f5393-c7a1-410d-8038-3604c897ce32",
+          "title": "Klaus R2 | EPISODE | E01-S106-D02 to E01-S107-D05",
+          "revision": 2,
+          "cards": 21
+        },
+        {
+          "canvas_id": "7f35606c-7f0f-4110-ab2d-89d718a71090",
+          "title": "Klaus R2 | EPISODE | E01-S114-X20 to E01-S115-X21",
+          "revision": 2,
+          "cards": 14
+        },
+        {
+          "canvas_id": "c3272818-b873-404e-b410-9d1afe0a5223",
+          "title": "Klaus R2 | EPISODE | E01-S107-X12 to E01-S108A-X14",
+          "revision": 2,
+          "cards": 24
+        },
+        {
+          "canvas_id": "6b6e92ac-1ba7-41a2-84f5-0494f65c5b0e",
+          "title": "Klaus Episode 1 | E01-S103-D04 intended alternate angle R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "57ba1f3a-0ba5-4a4b-a401-832b49a73395",
+          "title": "Klaus Episode 1 | E01-S112-D03 intended alternate angle R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "d5ea9422-db95-41d6-8602-357680565c70",
+          "title": "Klaus Episode 1 | E01-S114-D02 intended alternate angle R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "ccee315b-df13-46ad-b154-6981973387af",
+          "title": "Klaus Episode 1 | E01-S111-D01 intended alternate angle R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "897dd145-0fb5-45d6-b682-06deda2fd70c",
+          "title": "Klaus R2 | EPISODE | E01-S120-D02 to E01-S120-D02",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "18a1d154-3956-4da1-b43d-d76d80debf88",
+          "title": "Klaus R2 | EPISODE | E01-S104-X09 to E01-S104-X09",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "6ceae631-15e3-433c-b886-f04941bbf0ba",
+          "title": "Klaus Episode 1 | E01-S103-D01 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "70ca2388-d1da-424d-b28d-09044bd341d9",
+          "title": "Klaus Episode 1 | E01-S110-D05 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "924c8714-0260-4535-8e88-5bac6b4061a5",
+          "title": "Klaus Episode 1 | E01-S110-X16 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "8cd1d270-e976-43c7-a109-67d567c4f605",
+          "title": "Klaus Episode 1 | E01-S113-D01 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "dab915c4-e822-4ae0-9a17-23293364b0a1",
+          "title": "Klaus Episode 1 | E01-S113-D03 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "c901ffec-605d-47c3-8bca-dc1695ff3b93",
+          "title": "Klaus Episode 1 | E01-S114-D01 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "d53abd00-0640-471a-95af-8c4f99d06b43",
+          "title": "Klaus Episode 1 | E01-S101-D03 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "a3c0c28a-7c8a-49b3-8a7b-b4268f2c522c",
+          "title": "Klaus Episode 1 | E01-S101-D04 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "0d599da6-a7a2-4cdb-8df3-d3f02781822d",
+          "title": "Klaus Episode 1 | E01-S101-D05 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "8ef8a538-370e-46dc-89d2-f697445de95d",
+          "title": "Klaus Episode 1 | E01-S101-X03 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "d16858b1-79d6-454f-86cb-ff44b4ec0e92",
+          "title": "Klaus Episode 1 | E01-S101-X04 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "88613247-7f76-4e13-9e2b-18abe3857205",
+          "title": "Klaus Episode 1 | E01-S104-D02 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "0c10e2ea-dc8e-4235-a857-e227a4e09327",
+          "title": "Klaus Episode 1 | E01-S105-X10 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "6b4ba666-1a47-4c06-866b-f0db07b5d127",
+          "title": "Klaus Episode 1 | E01-S109-D04 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "187d40d0-9681-4dbc-b76b-261470160d49",
+          "title": "Klaus Episode 1 | E01-S110-D02 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "7a74455b-0377-4969-9cb2-742c80c591af",
+          "title": "Klaus Episode 1 | E01-S111-D01 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "8f6d534c-396f-4714-becf-caf099bc4e62",
+          "title": "Klaus Episode 1 | E01-S112-D03 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "f8024265-05d5-43f7-bde6-fb41ee7d8a02",
+          "title": "Klaus Episode 1 | E01-S112-D04 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "f46e4e25-62ac-4733-a1f5-dee3af825d9f",
+          "title": "Klaus Episode 1 | E01-S114-D04 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "6b4a81c5-95dc-47ac-ba1a-343fd7fc57ff",
+          "title": "Klaus Episode 1 | E01-S114-D06 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "5076d028-7b7e-4d51-b479-6111b35430c8",
+          "title": "Klaus Episode 1 | E01-S114-X20 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "58b6d282-3b55-4628-aa80-b678585ceed8",
+          "title": "Klaus Episode 1 | E01-S116-D02 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "aee935d2-fac0-4832-8497-559ecafb8317",
+          "title": "Klaus Episode 1 | E01-S116-X22 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "223b2efd-c26a-4828-992f-cd50be723197",
+          "title": "Klaus Episode 1 | E01-S117-D03 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "567d9ad3-50ad-4b19-8412-335485631ee3",
+          "title": "Klaus Episode 1 | E01-S117-X23 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "3772c615-65f0-45f4-a207-7f45114ce90c",
+          "title": "Klaus Episode 1 | E01-S118-D01 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "aa841b2f-3bb4-4301-a2d4-7f6ef6be6291",
+          "title": "Klaus Episode 1 | E01-S120-D02 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "c862d9a9-17c4-4823-a9c4-4bb91be487e7",
+          "title": "Klaus Episode 1 | E01-S116-X22A complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "e829e6c1-7a05-4a67-897f-7590247d92b5",
+          "title": "Klaus Episode 1 | E01-S116-X22D complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "19f033b0-7dea-44eb-a4b2-c4d4e554825a",
+          "title": "Klaus Episode 1 | E01-S114-D02 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "c8139808-2f14-4b95-96e9-7b6e45f429e9",
+          "title": "Klaus Episode 1 | E01-S109-D02 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "7e8f1715-7d09-468e-85b6-e497942be0a6",
+          "title": "Klaus Episode 1 | E01-S109-D05 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "c61b5e30-2a11-4f5a-8b73-a044c4fa4d09",
+          "title": "Klaus Episode 1 | E01-S105-D02 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "212ff209-8fe0-4208-a8ad-a116920e9812",
+          "title": "Klaus Episode 1 | E01-S105-D01 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "9f615b32-e01d-4865-b79d-532d89b3b428",
+          "title": "Klaus Episode 1 | E01-S107-D04 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "8bf634fe-3e00-40b2-8e02-7507777538fa",
+          "title": "Klaus Episode 1 | E01-S107-D05 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "008d9af6-a369-4f40-aba7-e29c0c3115aa",
+          "title": "Klaus Episode 1 | E01-S108-D01 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 8
+        },
+        {
+          "canvas_id": "a9abd584-1dc0-41fe-a985-4ae1fabacc24",
+          "title": "Klaus Episode 1 | E01-S108A-X14 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 6
+        },
+        {
+          "canvas_id": "bbcd0b70-3b13-4e96-83a4-596e184b55e3",
+          "title": "Klaus Episode 1 | E01-S109-D06 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        },
+        {
+          "canvas_id": "2f07dbd5-9745-4523-9ae3-e149246f9db0",
+          "title": "Klaus Episode 1 | E01-S113-D04 complementary recovery camera study R2",
+          "revision": 2,
+          "cards": 7
+        }
+      ],
+      "evidence": "calls/completion-native-project-episode-1-result.json"
+    }
+  ]
+}

@@ -5,11 +5,12 @@ Production development against Klaus knowledge-base commit
 `writing/scripts/s01e01.fountain` (SHA-256
 `be0e3c25c4492097ac9af491aaaae2800598a9a3fc89cd6309c1e1c96038902f`).
 
-The recipes in this directory describe reviewed drafts and their dependencies.
-They are not completed movies or a ready-to-submit generation batch. Required
-reference hashes and selections remain explicit dependencies until verified.
-Local media, voice-account bindings, credentials and signed download links are
-excluded from this source repository.
+The [complete delivery record](DELIVERY.md) describes the three playable UHD
+trailers and complete Episode 1 review, with exact source receipts, cast/audio
+audits and selected production canvases. Earlier recipes and review states
+remain historical checkpoints; they are not a batch to resubmit. Local media,
+voice-account bindings, credentials and signed download links are excluded
+from this source repository.
 
 ## Editorial directions
 
@@ -60,7 +61,8 @@ places the coin before the stool and the tray after the merchant's full line.
 It uses the existing 650.125-second [R7 sound clock](recipes/episode-1-sound-edl-r7.json),
 including the two-second final payment and tally hold. The
 [R7 picture EDL](recipes/episode-1-provisional-edl-r7.json) retains the earlier
-picture-order record. Final picture runtime remains undetermined. Separate
+picture-order record. These frozen EDLs predate the measured 650.125-second
+complete review. Separate
 [A](recipes/trailer-a-sound-edl-r3.json),
 [B](recipes/trailer-b-sound-edl-r3.json) and
 [C](recipes/trailer-c-sound-edl-r3.json) sound edits preserve source hashes,
@@ -110,8 +112,11 @@ retain all 69 editorial spans, their actual generation receipts, direct typed
 references and original hashes. B deliberately shares seven seconds of A's
 corrected wide while retaining its own other 22 pictures and sound treatment.
 The movies remain provisional for continuous motion, performance, physical
-contact and listening review. Episode 1 is still in production; these records
-do not imply a complete Episode movie. Media remains outside this repository.
+contact and listening review. That trailer-only record predates Episode's
+completion. The later [delivery record](DELIVERY.md) and
+[complete Episode EDL](recipes/episode-1-complete-review-edl-r1.json) now record
+all 107 actual sources, 124 picture clips and 216 complete dialogue turns at
+650.125 seconds. Media remains outside this repository.
 
 [The native audio-end conform](tools/README.md) preserves encoded FilmCraft
 picture and writes the reviewed external PCM master with exact end metadata.

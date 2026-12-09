@@ -1,0 +1,53 @@
+{
+  "schema": "klaus.additional-selected-reference-hashes.v1",
+  "supplements": "trailer-selected-source-receipts-r4.json",
+  "receipt_index_sha256": "1c1a06da13def20736ce532fdcf11c624dec1ef46bb639b7709c237222f7ac22",
+  "references": [
+    {
+      "alias": "lund-council",
+      "asset_id": "7a740709-3304-4193-bc2a-b25c05a61a0e",
+      "original_sha256": "d185ab91d0600aedaea71e7221949368ea98343e5aaf441394a2b0178c8f8e8a",
+      "original_bytes": 597200,
+      "verification": "verified-local-upload-and-completion",
+      "upload_intent_sha256": "404ae7b956c42a60508d56bb12f01967dd0208789e949178d81089e12d0d9254",
+      "upload_completion_sha256": "cb2d64fda25482df2d44b47567022cb453ddc2ee30a7a354c4b3ae29d37554f7",
+      "provenance": "Local CPU Blender spatial guide; core video is FLUX. No original Library redownload claimed.",
+      "upload_completion_evidence": {
+        "root": "native Storycraft production workspace",
+        "path": "studio-library-uploads/c85b2e3f-2569-5653-a88e-bb60e1b2fa4b/completed.json"
+      },
+      "upload_intent_evidence": {
+        "root": "native Storycraft production workspace",
+        "path": "studio-library-uploads/c85b2e3f-2569-5653-a88e-bb60e1b2fa4b/creating.json"
+      }
+    },
+    {
+      "alias": "lund-council",
+      "asset_id": "5eec512b-abf1-4c81-91bb-f9ec3f89f8d9",
+      "original_sha256": "0d0072fb740e93d79bbb0275d9a0fc54fa647ce8639db347e093e5ff54728235",
+      "original_bytes": 594724,
+      "verification": "verified-local-upload-and-completion",
+      "upload_intent_sha256": "f3364d60fa19b76270eaaa550b8eaf1b02eb93b59bd574c6559e640352a72fbb",
+      "upload_completion_sha256": "26f7bbe670d04305a939a04e79a25653835f22ac3ebcc78b5cd679491114479d",
+      "provenance": "Local CPU Blender spatial guide; core video is FLUX. No original Library redownload claimed.",
+      "upload_completion_evidence": {
+        "root": "native Storycraft production workspace",
+        "path": "studio-library-uploads/4a117a95-4083-51a2-b37a-6b5c6dee49cb/completed.json"
+      },
+      "upload_intent_evidence": {
+        "root": "native Storycraft production workspace",
+        "path": "studio-library-uploads/4a117a95-4083-51a2-b37a-6b5c6dee49cb/creating.json"
+      }
+    },
+    {
+      "alias": "tavern",
+      "asset_id": "cde3b8f2-290f-4e69-b825-103bd244a352",
+      "original_sha256": "ae0aa1286c020f044a27ad4de8121be51bc7ba0766e68474e09140040df40801",
+      "original_bytes": 5895597,
+      "verification": "verified-retained-original-and-selected-ID-map",
+      "retained_map_sha256": "53e2468fa4c732371aca07896a5a903562f9e3721f066ade024b936eaf5171a2",
+      "provenance": "Reused exact retained original; accepted current reference map binds Library ID. No new Library download claimed."
+    }
+  ],
+  "verification": "All remaining location references have exact local hashes under the recorded provenance. The original R4 index and all movies stay unchanged."
+}
