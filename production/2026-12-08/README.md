@@ -113,6 +113,16 @@ The movies remain provisional for continuous motion, performance, physical
 contact and listening review. Episode 1 is still in production; these records
 do not imply a complete Episode movie. Media remains outside this repository.
 
+[The native audio-end conform](tools/README.md) preserves encoded FilmCraft
+picture and writes the reviewed external PCM master with exact end metadata.
+It corrects the observed AAC padding in non-block-aligned short exports.
+[Qualification](recipes/native-export-audio-conform-r1.json) records nine actual
+short auditions, unchanged encoded-picture payloads, eighteen exact picture
+clock checks, decoded audio counts and external-master comparisons. Eleven CPU
+regressions cover timing and preservation of existing media/proofs. This is an
+export step for the current mix; a later FilmCraft remix needs its own reviewed
+PCM master. The short auditions are separate from full Episode delivery.
+
 The three trailer boards now have nine additional supplied image gates and ten
 direct edges for the Danish ship, Lund room and Albrecht. The old text notes
 remain as history. Albrecht's four required direct attachments and the Danish
