@@ -1,18 +1,22 @@
 # Four complete Klaus reviews
 
 Three 120-second UHD trailers and a complete Episode 1 review have been
-assembled. Episode 1 runs 650.125 seconds, with all 216 D03 dialogue turns,
+assembled in UHD. Episode 1 runs 650.125 seconds, with all 216 D03 dialogue turns,
 107 selected generated sources and 124 picture clips. These are playable
 creative-review drafts, with performance and contact limitations retained.
 Movies, native FilmCraft projects, original sources and sound remain outside
 Git; the records here contain text and hashes.
 
-The [four-movie technical record](recipes/complete-four-review-delivery-r1.json)
+The [four-movie technical record](recipes/complete-four-review-delivery-r2.json)
 records output/project hashes, dimensions, full decode, frame/sample counts
 and external-master comparisons. The [complete Episode EDL](recipes/episode-1-complete-review-edl-r1.json)
 retains every original source interval, crop and the 216 complete timed turns.
-The three trailers are UHD; the first complete Episode review is FHD. An
-additional UHD Episode export is in progress from actual original UHD sources.
+All four primary reviews are 3840 x 2160 at 24 fps. Episode's original FHD
+reviews remain preserved. Its [UHD presentation](recipes/episode-1-uhd-presentation-r1.json)
+uses actual UHD originals and retains the same source ranges and R8 audio
+clock, with three editable screenplay date/location supers. Sampled output
+checks confirm their readability; this does not establish continuous playback
+or a phone-size review.
 
 ## Selected sources and production canvases
 
@@ -96,6 +100,9 @@ listening approval. Sampled picture/contact checks remain explicitly limited.
   remains authoritative, with lip motion unapproved.
 - S110-X16 does not prove a deliberate tally reduction. Several S116 cask
   arrangements and hand positions remain continuity/action flags.
+- The S105 quay opening around 02:42 shows an invented warehouse sign and a
+  modern-looking downpipe. Period setting and background lettering remain
+  review points.
 - The baseline S120 close does not prove fresh quill ink. Its separate newly
   generated macro is an unselected study and does not change this cut.
 - Six chosen crop repairs improve local framing but cannot restore detail

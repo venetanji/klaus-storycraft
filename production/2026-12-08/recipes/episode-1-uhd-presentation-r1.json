@@ -1,0 +1,3769 @@
+{
+  "schema": "klaus.episode-uhd-presentation.v1",
+  "editorial_edl": "episode-1-complete-review-edl-r1.json",
+  "editorial_edl_sha256": "f7a0959d91d443a41bf8d123745a4d6ba44001376a7d32bd3b1305c71049fed2",
+  "render_manifest_sha256": "08bcc8604acdc22c23585de41fd4037e8caa436426c30592a805394263d49ffe",
+  "source_map_sha256": "1a54ed80fadcf1b685ed74ec47d006c5a5f0bcd0202d8461a58cfa1d01e4465d",
+  "clock": {
+    "frames": 15603,
+    "fps": 24,
+    "samples_per_channel": 31206000,
+    "sample_rate": 48000
+  },
+  "captions": [
+    {
+      "text": "HAMBURG, 1376",
+      "frames": [
+        12,
+        120
+      ]
+    },
+    {
+      "text": "WISMAR, 1386",
+      "frames": [
+        1752,
+        1848
+      ]
+    },
+    {
+      "text": "WISMAR - SOME DAYS LATER",
+      "frames": [
+        3840,
+        3936
+      ]
+    }
+  ],
+  "caption_style": {
+    "native_editable_text": true,
+    "font": "DejaVu Serif",
+    "font_style": "Book",
+    "dark_caption_backing": true
+  },
+  "picture_clips": [
+    {
+      "slot": "E01-S101-X01",
+      "program_frames": [
+        0,
+        144
+      ],
+      "source_asset_id": "60ef7da9-688d-46f8-8227-398b88316742",
+      "source_sha256": "d9d5d04c8809dffa4c21a8f3a3835e01b0689d69abceb3c66d724d0a58f70e78",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "198e537d36c77d392291992d23df565e18fc579b73ab10faab9b96746a41c381",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-X02",
+      "program_frames": [
+        144,
+        264
+      ],
+      "source_asset_id": "cde50fbf-cbad-4ca4-8801-72332ab1cc15",
+      "source_sha256": "dce2b6f79f3ee7d113249204ab2c09bc56763afba9129688cc1a0c9fc07f40e7",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "46f52ccfeff101c52f29159157b59f5b73bc47edd88479d8c9d2fbcbeae6fd83",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-D01",
+      "program_frames": [
+        264,
+        408
+      ],
+      "source_asset_id": "7a0d4ceb-d245-41fd-9527-f89983fe2bed",
+      "source_sha256": "9a6a8dfc0b8cfbfa7df0fd8e15c86c14604f6ef57ff8ddd1d4a576c1dc565374",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "d017d224aee77b1baa4067b2b93f9022d0513dd889bee2a53e32cff791efbaca",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-D02",
+      "program_frames": [
+        408,
+        624
+      ],
+      "source_asset_id": "88929d1a-b0ab-4bf3-8855-4b37d9fca3ed",
+      "source_sha256": "0fe7ce9769f91994ab20bae5c969ab93b9cffea6e82c4f4fb54d77137d2cde09",
+      "original_source_frames": [
+        0,
+        216
+      ],
+      "normalized_source_frames": [
+        0,
+        216
+      ],
+      "normalized_picture_sha256": "c9516a6b7ac01afa6a86193230eda97347ecabacd5b61093323f430f304232c0",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-D03",
+      "program_frames": [
+        624,
+        792
+      ],
+      "source_asset_id": "522235c5-0eac-4483-90ba-0e1755e8a18b",
+      "source_sha256": "dcaa13bc9dc00f736bdfe5f9aeb5fc565207ab747010ddae8e0f5503c16468cb",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "b8d6577a603b8ead985676f7f1cb27657eb871252d6743af84bf2603466ff316",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-D04",
+      "program_frames": [
+        792,
+        984
+      ],
+      "source_asset_id": "fec4470a-b5a8-4146-a0e7-2c72aea88683",
+      "source_sha256": "8aadb83ec187cdf4304d8c7e7432bb4c525356f8b0fecc45bbf7aae1269da5b7",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "4715f97c39b854320a965d4730030b270a638ec085af8b8081744dd65980bf8a",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-D05",
+      "program_frames": [
+        984,
+        1038
+      ],
+      "source_asset_id": "d7619cbb-c757-4ea4-a394-3fbe0a96f801",
+      "source_sha256": "5f4f27d9fc759a26e8c1c1ebc69dc25cf4b32650b79abee43c344f2cca965d15",
+      "original_source_frames": [
+        0,
+        54
+      ],
+      "normalized_source_frames": [
+        0,
+        54
+      ],
+      "normalized_picture_sha256": "b3b7aecb9cc3e13101ce9ad04643dd43b56590e804dba51ff5a758138bae184f",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-X03",
+      "program_frames": [
+        1038,
+        1050
+      ],
+      "source_asset_id": "867f047a-dc65-4673-a59f-9075f8435cd7",
+      "source_sha256": "90c161169a511e1e50b7be611f215e99ddc26326dd62d6a9b8d2b4bf31bf8086",
+      "original_source_frames": [
+        54,
+        66
+      ],
+      "normalized_source_frames": [
+        0,
+        12
+      ],
+      "normalized_picture_sha256": "aa65046179d1dfcdbbe3c0a2bfa3fae39ac2af873a301506e393e6e8bb181529",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-X04",
+      "program_frames": [
+        1050,
+        1106
+      ],
+      "source_asset_id": "d021940e-1725-420f-89a6-a1b167d13344",
+      "source_sha256": "09b493d68ea0708202b8c840600aa9d492e809d63bcb6177be54dd9523f4834a",
+      "original_source_frames": [
+        0,
+        56
+      ],
+      "normalized_source_frames": [
+        0,
+        56
+      ],
+      "normalized_picture_sha256": "cadc91907a0f70f98d518ae13fc9c1e5f5ab846891abeac82496d193a7fb53b9",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-D05",
+      "program_frames": [
+        1106,
+        1212
+      ],
+      "source_asset_id": "d7619cbb-c757-4ea4-a394-3fbe0a96f801",
+      "source_sha256": "5f4f27d9fc759a26e8c1c1ebc69dc25cf4b32650b79abee43c344f2cca965d15",
+      "original_source_frames": [
+        122,
+        228
+      ],
+      "normalized_source_frames": [
+        0,
+        106
+      ],
+      "normalized_picture_sha256": "33a6c18d951770c8ca12f5aea295762d672ffca724853b981136d6ea6a3ca7b5",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-D06",
+      "program_frames": [
+        1212,
+        1356
+      ],
+      "source_asset_id": "c5a9dc67-b9a2-4839-8750-08d7aaed7596",
+      "source_sha256": "a9e34544ae368d62949d3a5f62f735dbc99e5a7d20a6f8e0f07d29d7565c28c5",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "e3abed4bc03617841e08e3dcd15d5738f38e61112d68befaa1bc888c57a1ab08",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S101-D07",
+      "program_frames": [
+        1356,
+        1476
+      ],
+      "source_asset_id": "3605e91b-7a4a-4daa-9ffc-3e3ff42d1cf2",
+      "source_sha256": "9c73a8bcd3de79c1308c28a92ceeecd436af9e48c6c59657a7ce4c1ac34b073a",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "b540c3e07de917c7daaa911facb3157d31b04b7b737cb4b5fb9cecee1e70fb7f",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S102-D01-selected-repair-00",
+      "program_frames": [
+        1476,
+        1572
+      ],
+      "source_asset_id": "3f426b9d-79be-4241-8ff0-09935e2dcab6",
+      "source_sha256": "f60f09ee3a5e067d7a85f9f090c40af62f846078f929ff186616689ef06c82fc",
+      "original_source_frames": [
+        0,
+        96
+      ],
+      "normalized_source_frames": [
+        0,
+        96
+      ],
+      "normalized_picture_sha256": "5f34f3f69044dc33aed8c628b19e9f760e41f6572ed344e770d3ebaf9d3e839a",
+      "crop_transform": "center crop 8 source rows from top and bottom; native 3840x2160 output",
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S102-D01-selected-repair-01",
+      "program_frames": [
+        1572,
+        1620
+      ],
+      "source_asset_id": "3f426b9d-79be-4241-8ff0-09935e2dcab6",
+      "source_sha256": "f60f09ee3a5e067d7a85f9f090c40af62f846078f929ff186616689ef06c82fc",
+      "original_source_frames": [
+        96,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        48
+      ],
+      "normalized_picture_sha256": "900474b7511488f8889cfe8ea2933d1f0c7a7e361e0f4cdce366f11554369b40",
+      "crop_transform": "source crop [1050, 910, 2240, 1260]; scale to 3840x2160 (no FHD intermediate)",
+      "effective_source_resolution": [
+        2240,
+        1260
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        1050,
+        910,
+        2240,
+        1260
+      ]
+    },
+    {
+      "slot": "E01-S102-D02",
+      "program_frames": [
+        1620,
+        1663
+      ],
+      "source_asset_id": "02d36ee8-eef8-4cb4-a595-d9d567fb0c35",
+      "source_sha256": "9ada2ba67f56431519c9e9e21096fbb3b4b3e0b35c20a29a225cf94e8675771b",
+      "original_source_frames": [
+        0,
+        43
+      ],
+      "normalized_source_frames": [
+        0,
+        43
+      ],
+      "normalized_picture_sha256": "a8f2faf9744eaf9c1a5d6fc3c045eb9318fe8ce5f92e23c62183e13115d41f49",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S102-X05",
+      "program_frames": [
+        1663,
+        1678
+      ],
+      "source_asset_id": "5cc9cc22-07e9-40c6-af1e-a17073708795",
+      "source_sha256": "4cf69226c01c326b81a3757d9a6951d1cdb294fce32258bda9043d9adff84550",
+      "original_source_frames": [
+        0,
+        15
+      ],
+      "normalized_source_frames": [
+        0,
+        15
+      ],
+      "normalized_picture_sha256": "fe702bec179cf5fe5ff31ccda8965eca603faab8d20e03fd2c7ac4be95aa9f6b",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S102-D02",
+      "program_frames": [
+        1678,
+        1740
+      ],
+      "source_asset_id": "02d36ee8-eef8-4cb4-a595-d9d567fb0c35",
+      "source_sha256": "9ada2ba67f56431519c9e9e21096fbb3b4b3e0b35c20a29a225cf94e8675771b",
+      "original_source_frames": [
+        58,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        62
+      ],
+      "normalized_picture_sha256": "962dc9160f4ad0b83a2195bb8f83f6134d4e79f8991193cd86cb33463ed56f96",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S103-X06",
+      "program_frames": [
+        1740,
+        1860
+      ],
+      "source_asset_id": "17b66839-16be-48e2-98a6-ed75c01668af",
+      "source_sha256": "4989500f8a62e9ecb03c94a9aa31b006c4dcb58ac05f10319edf71cb4d017e32",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "4ba21acbe8d282b924e6af5dc06a2177b7c7e05975c4e07c6a18607cfb1063d7",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S103-D01",
+      "program_frames": [
+        1860,
+        1980
+      ],
+      "source_asset_id": "1edb3a3f-9896-4461-8132-2463e66a4f39",
+      "source_sha256": "f8a0d97691b4c2483b793f305cce54dd34e3679d78d551d7301475c50064f1d6",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "7b023d643b1b36eb5180798bd690a3a410da99e837ef77c34a9ffd42af787c8c",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S103-X07",
+      "program_frames": [
+        1980,
+        2124
+      ],
+      "source_asset_id": "81b4eeac-b586-4894-9fcc-6ff5e9f502b1",
+      "source_sha256": "dbf3a025d915725fb906a44c2c549721e1f6bd5a2b7d1db8a4a195efc27321b0",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "4c0a7e0176460f9aec7054ebda0a043ad65ffa56c2827510f804780f2646b1ce",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S103-D02",
+      "program_frames": [
+        2124,
+        2268
+      ],
+      "source_asset_id": "b88ab68b-57ef-4572-8c7e-f90239248ef2",
+      "source_sha256": "353ff4f684f7874d713f83b21a055c46020be67f66c019159c048b5dd8defbda",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "2337a2f32abe95648c582c5a095ef24a8e43645723c9d52c3d475f3c3aedec08",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S103-D03",
+      "program_frames": [
+        2268,
+        2460
+      ],
+      "source_asset_id": "106e2dae-c734-4431-b6d2-a8f0cf5731fd",
+      "source_sha256": "2cba01e8e63c28cb0fcdcb450725ef6dede555d24d5d27ff6233a92674927653",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "439a48acf2c277edcc0d8cce63453917d1917e61288bf23d47635569f51b9b24",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S103-D04",
+      "program_frames": [
+        2460,
+        2628
+      ],
+      "source_asset_id": "80255178-8474-403b-86e0-94135e51c95a",
+      "source_sha256": "4c02c1690eb6edf42f22e0c74ef113627c20e9cafba728f0bb02126f90f13439",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "c643b2a60e2087c3ef8dbf8f337815fa4204a1c1e53ec8006834343c7d0c88ea",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S103-D05",
+      "program_frames": [
+        2628,
+        2748
+      ],
+      "source_asset_id": "f571e416-a5cd-4465-8abd-62ddf26f7412",
+      "source_sha256": "03bbfa964d23ef09f08fc7e2d72d41769ff6f911a1a8e149fe7c6b3acca09099",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "76cce2cf88878519c8af1fb1215114376e0b033fd8462479069b13180f995ad4",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S104-X08",
+      "program_frames": [
+        2748,
+        2868
+      ],
+      "source_asset_id": "1cea2a63-44d8-4f1d-93b7-6a34f668cc83",
+      "source_sha256": "4fff4e85a9841e0a1da4ae03b700902015e2a510d82125d1324af5e5ca3fb5d6",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "99c4a311b128a3b5dc4f104f51dc2f7b15a27aa085048b88cbb949ee33d5c70e",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S104-D01",
+      "program_frames": [
+        2868,
+        3036
+      ],
+      "source_asset_id": "a320f06b-df99-4501-8a01-f96e509ba7a2",
+      "source_sha256": "91b72190585f256f2a75d6dbb6d6020d34f1533cc6f5b5f4bc81244c4a4d364c",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "594f9a7cd95789ae71482980ff7ae4b8f93d56cdd61a57396825a73c828f237f",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S104-D02",
+      "program_frames": [
+        3036,
+        3228
+      ],
+      "source_asset_id": "e6346c78-7b30-4f34-829e-7fc6b6c1d40a",
+      "source_sha256": "6afe14afbe520d84a398a374616bb8e50de408fa1db85f892f51b50ec28f5c13",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "d13fb34d5dff485f29acf229a994ab4920cd9f8495954a5264529976caf1bcf0",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S104-D03-selected-repair-00",
+      "program_frames": [
+        3228,
+        3341
+      ],
+      "source_asset_id": "589abbb0-ceea-4c2b-90d4-6e2cd387fe12",
+      "source_sha256": "00560c023c3cd043544e0bd5855be2f59268afcc6cbee54c256984d79a078872",
+      "original_source_frames": [
+        0,
+        113
+      ],
+      "normalized_source_frames": [
+        0,
+        113
+      ],
+      "normalized_picture_sha256": "c032de05d8fb097b87c57485b4110e0953f3193226e762a2d135b99d617d2e36",
+      "crop_transform": "center crop 8 source rows from top and bottom; native 3840x2160 output",
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S104-D03-selected-repair-01",
+      "program_frames": [
+        3341,
+        3372
+      ],
+      "source_asset_id": "589abbb0-ceea-4c2b-90d4-6e2cd387fe12",
+      "source_sha256": "00560c023c3cd043544e0bd5855be2f59268afcc6cbee54c256984d79a078872",
+      "original_source_frames": [
+        113,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        31
+      ],
+      "normalized_picture_sha256": "178beb21e2bf1bb9d5fcff13e03e567326ac0b66fc23de74a7489f25068bfbb6",
+      "crop_transform": "source crop [1450, 910, 2240, 1260]; scale to 3840x2160 (no FHD intermediate)",
+      "effective_source_resolution": [
+        2240,
+        1260
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        1450,
+        910,
+        2240,
+        1260
+      ]
+    },
+    {
+      "slot": "E01-S104-X09",
+      "program_frames": [
+        3372,
+        3516
+      ],
+      "source_asset_id": "d51837e0-996f-4036-af55-fbcffdd5f474",
+      "source_sha256": "abbc85cc27554abbb4c3ed57a9ed75c535a6358ef88d876b3a109a994c768081",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "5a8b0202ac3d9492f1c8fae40c1a5ec1e04d8a908b00877039ec8a6c19eadf86",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S104-D04",
+      "program_frames": [
+        3516,
+        3708
+      ],
+      "source_asset_id": "b048ddca-2865-455a-ba29-399917e1197c",
+      "source_sha256": "38e930cf4569b818f95f583c2c5c1641f8d04cc90244b82b7d0786b88cc0919b",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "5e3db10b2781742bb19518983a4f35dc4598450ac39400dca81b26420f8d940b",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S104-D05",
+      "program_frames": [
+        3708,
+        3828
+      ],
+      "source_asset_id": "9259dcdd-c9a7-4de5-a1c9-994d62ab2609",
+      "source_sha256": "1af5d4456856004c8d8ef33ffdabd4654a4c1f3c02f4bacdc873d45e53e2df4c",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "2eeccaa7be3498fdfcbcf204fa4556a53ea6654a4d787098dbdbaa8a611678b2",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S105-X10",
+      "program_frames": [
+        3828,
+        3972
+      ],
+      "source_asset_id": "65902c89-1396-4176-9f66-ae6a2ca77f08",
+      "source_sha256": "f1b1eb338c26287ae607b917c05de8059ad4aaebebe4637862cff7e98fdb77c4",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "c3b9d6df7c6c9cb334262a20270b6347ce2121bb72bd98723f537f334d28466e",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S105-D01",
+      "program_frames": [
+        3972,
+        4140
+      ],
+      "source_asset_id": "cb6034c6-81a6-45e6-9591-31a64d20d3ba",
+      "source_sha256": "a3982ebfc7a474c7470cc178b1f66532022259ef41b0b62b7790826e7609d508",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "ae77fb5135911e3db58ab525b082c8af3c331f8a9d8e5acc36333241e25ab79a",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S105-D02",
+      "program_frames": [
+        4140,
+        4332
+      ],
+      "source_asset_id": "19a8c572-93ae-4963-b55e-7ab25ef80ff1",
+      "source_sha256": "f4fc49a3eec66781feb8f791586cf93a4836cdaf3d40c42ca9956219473f1ffc",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "5e15c42cbb25f816abd064e9fb822553d5dcf3d8a75560e487ed2737a65bcb4c",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S105-D03-selected-repair-00",
+      "program_frames": [
+        4332,
+        4409
+      ],
+      "source_asset_id": "3b5e4a3d-9544-4ace-949e-24000d8d8efc",
+      "source_sha256": "04e6d278dd9f9ca4c96bf7299c7c1e5feaf1d532b9301dd074b82b6bf954c6b1",
+      "original_source_frames": [
+        0,
+        77
+      ],
+      "normalized_source_frames": [
+        0,
+        77
+      ],
+      "normalized_picture_sha256": "59100bf90801ad1041344651d0a68e8c0cccf8ed33d60cec7b345eb6d801ea4c",
+      "crop_transform": "center crop 8 source rows from top and bottom; native 3840x2160 output",
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S105-D03-selected-repair-01",
+      "program_frames": [
+        4409,
+        4452
+      ],
+      "source_asset_id": "3b5e4a3d-9544-4ace-949e-24000d8d8efc",
+      "source_sha256": "04e6d278dd9f9ca4c96bf7299c7c1e5feaf1d532b9301dd074b82b6bf954c6b1",
+      "original_source_frames": [
+        77,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        43
+      ],
+      "normalized_picture_sha256": "50c62dad642a176cc95207a9e367e47b2dc687f4e04076b2e85fa61fddd279d8",
+      "crop_transform": "source crop [478, 1096, 1920, 1080]; scale to 3840x2160 (no FHD intermediate)",
+      "effective_source_resolution": [
+        1920,
+        1080
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        478,
+        1096,
+        1920,
+        1080
+      ]
+    },
+    {
+      "slot": "E01-S106-D01",
+      "program_frames": [
+        4452,
+        4537
+      ],
+      "source_asset_id": "064ea96c-6dd2-45c1-867c-48e2813ecc92",
+      "source_sha256": "1684d9fd257ac7617383f5b25c5697bbcaf35b81bb4bf1e806ee40f0f56b412f",
+      "original_source_frames": [
+        0,
+        85
+      ],
+      "normalized_source_frames": [
+        0,
+        85
+      ],
+      "normalized_picture_sha256": "da532f63f5b47bb2d89e0446b656578cc091336ece4564725de3b307b7bc2623",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S106-X11",
+      "program_frames": [
+        4537,
+        4573
+      ],
+      "source_asset_id": "f6470c0e-53dd-4b9c-a65e-6f0c9f87b83e",
+      "source_sha256": "b42db4075d2e8156e53e210c761a40a3a9c50f3674640d67e5c8667c5c506288",
+      "original_source_frames": [
+        85,
+        121
+      ],
+      "normalized_source_frames": [
+        0,
+        36
+      ],
+      "normalized_picture_sha256": "9d60b1bd6d0156016af62c0b2fe7c5c60b1b44999984eeb662b91de47437ad46",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S106-D01",
+      "program_frames": [
+        4573,
+        4596
+      ],
+      "source_asset_id": "064ea96c-6dd2-45c1-867c-48e2813ecc92",
+      "source_sha256": "1684d9fd257ac7617383f5b25c5697bbcaf35b81bb4bf1e806ee40f0f56b412f",
+      "original_source_frames": [
+        121,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        23
+      ],
+      "normalized_picture_sha256": "ccc5ee41917cd5f886f71cb7d20d99cbc6b810b6b94eb608a2f03e666debdabe",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S106-D02",
+      "program_frames": [
+        4596,
+        4812
+      ],
+      "source_asset_id": "3e27092e-f47e-4f17-ae19-4518aa701f9a",
+      "source_sha256": "c081c28264f7971510adcd59240a2cc399f4fcf2a50ed8118352209fed47d110",
+      "original_source_frames": [
+        0,
+        216
+      ],
+      "normalized_source_frames": [
+        0,
+        216
+      ],
+      "normalized_picture_sha256": "d86bbe259e2a173b57784ce6e2574a93f01a91e97147416244555af8596e0fe2",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S106-D03",
+      "program_frames": [
+        4812,
+        4980
+      ],
+      "source_asset_id": "d3841e68-61b5-4fd9-8057-c9cbf974039e",
+      "source_sha256": "36f50427982b89e5fd48291644322c7dfeda2c9e40cfe2a039741a82527cb30a",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "ab4b3f16eaabc9607e063ff8bf49f94b91d02273ac94376b3ced99bd7f1ba930",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S106-D04",
+      "program_frames": [
+        4980,
+        5172
+      ],
+      "source_asset_id": "5b7ddbb2-3de4-4be7-bf66-cfb4e25fe13d",
+      "source_sha256": "c48739dd038733058043efd38d1dea87153b8143793432c7aa7850fede4ac39a",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "0a3e8fa0adcad88fdc82d5c7fa40b4b3f55092cae4ed373274c3932563103c02",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S107-X12",
+      "program_frames": [
+        5172,
+        5292
+      ],
+      "source_asset_id": "e50b3404-51fe-417f-b1ce-5bf2d36265bf",
+      "source_sha256": "f6eed68f7f877a3cb41784d88c1e465d8f46184b27faf3c2edfa95327b0d04cd",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "887b7ec86750b41fe26ccf3f7ca6917f6a28c519de2e10d4792b3523f8315df8",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S107-D01",
+      "program_frames": [
+        5292,
+        5412
+      ],
+      "source_asset_id": "4f62d193-36a1-46ed-bbc7-a846094469fe",
+      "source_sha256": "8c067614e0870e80e4852a15bb47fd88bb575046300ea2ec786627aefa2c18cd",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "2f4ae7eb02bd3d8bb6ea877fefb4bb3082a6a585a43ac179fe456d33e029f7e6",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S107-D02-selected-repair-00",
+      "program_frames": [
+        5412,
+        5431
+      ],
+      "source_asset_id": "330ac686-253b-45b7-9796-7d5ab9c54d1c",
+      "source_sha256": "4ccdd6158bafc71e4a74d37f0128a2f5d69a99e83f8da8b59ca9cf9aaa974982",
+      "original_source_frames": [
+        0,
+        19
+      ],
+      "normalized_source_frames": [
+        0,
+        19
+      ],
+      "normalized_picture_sha256": "0ff0b217321201187d6095c1c528427703add9287477f8d82e06de965dfcab85",
+      "crop_transform": "source crop [840, 910, 2240, 1260]; scale to 3840x2160 (no FHD intermediate)",
+      "effective_source_resolution": [
+        2240,
+        1260
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        840,
+        910,
+        2240,
+        1260
+      ]
+    },
+    {
+      "slot": "E01-S107-D02-selected-repair-01",
+      "program_frames": [
+        5431,
+        5467
+      ],
+      "source_asset_id": "330ac686-253b-45b7-9796-7d5ab9c54d1c",
+      "source_sha256": "4ccdd6158bafc71e4a74d37f0128a2f5d69a99e83f8da8b59ca9cf9aaa974982",
+      "original_source_frames": [
+        19,
+        55
+      ],
+      "normalized_source_frames": [
+        0,
+        36
+      ],
+      "normalized_picture_sha256": "4ffd3312511904ba249a183e741b7f2dac785498f075a4c03d8a3ef979d8ea78",
+      "crop_transform": "center crop 8 source rows from top and bottom; native 3840x2160 output",
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S107-D02-selected-repair-02",
+      "program_frames": [
+        5467,
+        5532
+      ],
+      "source_asset_id": "330ac686-253b-45b7-9796-7d5ab9c54d1c",
+      "source_sha256": "4ccdd6158bafc71e4a74d37f0128a2f5d69a99e83f8da8b59ca9cf9aaa974982",
+      "original_source_frames": [
+        55,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        65
+      ],
+      "normalized_picture_sha256": "2bb460e8e89bb7906b8ac020734fe0c343829b27828e3da71a6b0607e9a46ad7",
+      "crop_transform": "source crop [840, 910, 2240, 1260]; scale to 3840x2160 (no FHD intermediate)",
+      "effective_source_resolution": [
+        2240,
+        1260
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        840,
+        910,
+        2240,
+        1260
+      ]
+    },
+    {
+      "slot": "E01-S107-D03",
+      "program_frames": [
+        5532,
+        5700
+      ],
+      "source_asset_id": "8782aeea-e24e-4aab-8bf4-21f86508862d",
+      "source_sha256": "60661a55ef3ba551d712cb86b92f5e860199aa6cb87f5a92ffee9558a411bc62",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "9f5a29a9f67d33761c35669749b22c5ccd645d7614072108fcf40164dac3ae66",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S107-D04",
+      "program_frames": [
+        5700,
+        5868
+      ],
+      "source_asset_id": "f9c07459-5fc1-4877-8ba4-0ab7cf203fa0",
+      "source_sha256": "0531d710a12f497fbe098f9cd98ba5f6f7f589ef1374084eb15b66d8beeff4e5",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "9250773bb8c54fac34e4085f7ffcec06d8b4e08b6b2a1b2a900bac769f03322e",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S107-D05",
+      "program_frames": [
+        5868,
+        6060
+      ],
+      "source_asset_id": "1950fd3c-b640-49cb-b6a7-fe54c2a97750",
+      "source_sha256": "d2de97c1a8197dc91b5e5ad29c49a56e761c454bb1c7094ecc11525e89be48d9",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "b9a9d3818c08e05a2d88512194c0548866e5e2d0ecc8404033b080b36cb8220b",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S108-D01",
+      "program_frames": [
+        6060,
+        6228
+      ],
+      "source_asset_id": "76fb2a4f-accd-479f-8e15-a1dd36ecddd4",
+      "source_sha256": "b2211472a9246ff774d338236bb26e95a1c72b5978fda108bd3dc43dc7694697",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "69336b70af4ab75fb6e1ab99f264dff8b06b1bb98d1a9f354706e9a1d3de5f58",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S108-D02",
+      "program_frames": [
+        6228,
+        6348
+      ],
+      "source_asset_id": "23f63241-d285-49b3-bca8-1bc492ff19c4",
+      "source_sha256": "ff624f6563df7e2352eabee626c429005be23bf7e26199f6faaaf4994b766832",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "71460e0c199401d84e8703b5aff961349579b9ba89b1aff8685137013b455b08",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S108-D03",
+      "program_frames": [
+        6348,
+        6492
+      ],
+      "source_asset_id": "05f27d6e-f914-42ff-be1d-16eb6e0bf38c",
+      "source_sha256": "a30df7e8b11c729b3dbae4e2bfa1c6a414cddb105b4576f42d577609e5e76933",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "0ed5695b2887bb3fa7ae65a57cea9bddc3a3a084e4796a79e9f0239aaefa7cbf",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S108-X13",
+      "program_frames": [
+        6492,
+        6636
+      ],
+      "source_asset_id": "a3e9bf88-177f-4ea2-b7f8-fbe05c1d2e41",
+      "source_sha256": "2778a286f9809b2d65c1c51854b8be8628fef27af1c71b587d5963de55a14376",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "84cd3a8c4ed290029a673fc58db51b4f3ec90eb0bc31bf57259ce2f5b8926fa1",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S108A-X14",
+      "program_frames": [
+        6636,
+        6780
+      ],
+      "source_asset_id": "4114bfc1-09d1-482a-b21f-53f7361bcfb0",
+      "source_sha256": "5d42f006455e0011a597acbd351a7eeb055b71ab6468d0e7757fafacca89e765",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "3fc2a63eb6c79e635d0d6d0776589082d9f103aa65f65ac5cc3aff539511960f",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D01",
+      "program_frames": [
+        6780,
+        6972
+      ],
+      "source_asset_id": "1c419f7c-a040-41e2-a379-261245358797",
+      "source_sha256": "2ca4afe219a0e3997b74d62d42cd02aa536f835d28ad0d821bd830ddf11036a9",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "f6f310276eb7b39874cba655137ec3037d50df18b85d4f4e42b57e22710c5986",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D02",
+      "program_frames": [
+        6972,
+        7140
+      ],
+      "source_asset_id": "36946ee6-41dc-4ec8-8f3b-b3477cfd392e",
+      "source_sha256": "39967cc2843f6ab72faead38755096b660ec2c00978ab3ab1d87a5a207d27ec8",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "aee6a13ea687e97c8e3eb19c053e0583a7bbd74c47bedf60cbd19784db94e103",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D03",
+      "program_frames": [
+        7140,
+        7260
+      ],
+      "source_asset_id": "dfc0c718-ee50-42f7-8594-80c9758d41c6",
+      "source_sha256": "73f30f8aef6b23a819ce9636903d545377a93de9d02958a59154a41f24a101c2",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "fc06c433ef817c035f503370a61cf95eda847e9601cae60c74ea9723135e80d1",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-X15",
+      "program_frames": [
+        7260,
+        7404
+      ],
+      "source_asset_id": "7e789457-8ccd-4e74-87e4-fc8842d1d548",
+      "source_sha256": "f02149fc40108a65b33de0011fcef81d6218f6f8499be13de1da23a7bd3b7c5a",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "2852b5429b8dc4656d9f34a0a1d8c0e39802a0ff71d3bcd306867e37f45ae3ef",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D04",
+      "program_frames": [
+        7404,
+        7620
+      ],
+      "source_asset_id": "b249ab62-de28-4140-83e1-19d192dfffbd",
+      "source_sha256": "06ecba19dc63d64423671b53fb64f5fd95074e68e62dbba29a9240e1e288653a",
+      "original_source_frames": [
+        0,
+        216
+      ],
+      "normalized_source_frames": [
+        0,
+        216
+      ],
+      "normalized_picture_sha256": "2ba76e545639cca7864e7e897320f2a2be5716cb5313d5e663ac74042940e4df",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D05",
+      "program_frames": [
+        7620,
+        7764
+      ],
+      "source_asset_id": "f79774d9-9a3e-4215-aeb4-1f13cabf7d2f",
+      "source_sha256": "7e788013705d711eea3fc42e76bb928d50c678398e03315e8db60d58669ba24d",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "40190eff7241ad6f396d8f91d5b07d3b6c10595bfce4cbf9df064afcc993c128",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D06",
+      "program_frames": [
+        7764,
+        7932
+      ],
+      "source_asset_id": "33e5b91d-69b8-405e-97b0-65444e09ac6d",
+      "source_sha256": "ac549d37e809112222ca0a672786025470f6268676654e4a9f7eefc1ce095220",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "a71d009d59a98b56c5833ae28c054dddb2c2e29c3329a337d673092744cb87cc",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D07",
+      "program_frames": [
+        7932,
+        8100
+      ],
+      "source_asset_id": "9d380e80-76e1-4d44-9f15-06af1884f1a4",
+      "source_sha256": "6020468fb473b8763df8910235223197805d5fd11d466d16cd70c6d413b7a54f",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "4f5d5a67bcdc687ec0385866541aa0f13e110f7fcb9e4c5a38536fc990c1c073",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D08",
+      "program_frames": [
+        8100,
+        8268
+      ],
+      "source_asset_id": "d82d57ad-9b6e-485b-8234-760cafd05d2a",
+      "source_sha256": "b61be6018140f0aa431a9fc09b0183aa58f6384e1b925f2cf803a4efedad23c2",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "682b83ca2072bd3acd48d08cc9ab26395bf49084310d5f752c75312a5ba3207a",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S109-D09",
+      "program_frames": [
+        8268,
+        8388
+      ],
+      "source_asset_id": "3fb9008e-570c-4abe-8bac-4fcc428aeb52",
+      "source_sha256": "6524a116ee4d1feaebfb9a96efaff7192b02aaa3c50c50e7cf6f7bd0a26e676d",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "3fa5731a72901613eda1cfea78c3776a4921fc80beee2e2d51824d19732cd2cf",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S110-D01",
+      "program_frames": [
+        8388,
+        8532
+      ],
+      "source_asset_id": "2d876bf6-fcc6-476d-a591-ecae180505d1",
+      "source_sha256": "ce0467ad4162301bc05703d7902780b4f3148be4f292fef9ef4cad614539a395",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "427d34b9ae57f92ec648d57ee21ca60903769893319ae464591cc37681bd450d",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S110-D02",
+      "program_frames": [
+        8532,
+        8772
+      ],
+      "source_asset_id": "e5a1f349-cbcc-4ace-8bfd-67f22eab7001",
+      "source_sha256": "02fb81f24fe6e3b47a4a91fb120102a2f7816503a73ee445569e454bc1f2590d",
+      "original_source_frames": [
+        0,
+        240
+      ],
+      "normalized_source_frames": [
+        0,
+        240
+      ],
+      "normalized_picture_sha256": "ba016c43aaaa836633ea59609b55dfe25287bec5d558497d9ce4a42497a5f28e",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S110-D03",
+      "program_frames": [
+        8772,
+        8870
+      ],
+      "source_asset_id": "d817044e-f7b0-47cc-904d-041834ceade5",
+      "source_sha256": "eba0569222cab8945ec95c1b3c4d2ee3844b3db867d7b823abf41684c620333d",
+      "original_source_frames": [
+        0,
+        98
+      ],
+      "normalized_source_frames": [
+        0,
+        98
+      ],
+      "normalized_picture_sha256": "3f0fd0190932b2062f648f9e63b154e06b3ab1707ad22a111ea2a2119f1d53dd",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S110-X16",
+      "program_frames": [
+        8870,
+        8915
+      ],
+      "source_asset_id": "e1979a66-8d55-48ec-aa22-74025ce4af31",
+      "source_sha256": "75ba42f3ab493a8f39e980df90632b5ec5cd6a36a006c65376563ce71ac90b7c",
+      "original_source_frames": [
+        37,
+        82
+      ],
+      "normalized_source_frames": [
+        0,
+        45
+      ],
+      "normalized_picture_sha256": "fb5f44a8b084e797020a006fd3de4302ce896474b413cb842e0e39fce6db182d",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S110-D03",
+      "program_frames": [
+        8915,
+        8940
+      ],
+      "source_asset_id": "d817044e-f7b0-47cc-904d-041834ceade5",
+      "source_sha256": "eba0569222cab8945ec95c1b3c4d2ee3844b3db867d7b823abf41684c620333d",
+      "original_source_frames": [
+        143,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        25
+      ],
+      "normalized_picture_sha256": "5e7369238c7406072cfbd073071a16b49d10d0f95a52191d53335e4d56bd535a",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S110-D04",
+      "program_frames": [
+        8940,
+        9132
+      ],
+      "source_asset_id": "a182d825-bf8c-4841-807a-0bf3887eef8a",
+      "source_sha256": "d5f5cac5327adb32cdcff85c69c9d96176bfc5d019a726e2c6fc1166b8d92560",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "e4d1b588dec3d12d0b40497129cb2404f280df7a23a8abc23670cce262466b03",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S110-D05",
+      "program_frames": [
+        9132,
+        9324
+      ],
+      "source_asset_id": "7eef6a03-9506-4204-8cec-7464215cd9a6",
+      "source_sha256": "8f50a9fc1846592d439faa427bbcf395095d2cbc1a948bb0e796704fc0f4a263",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "65eed981391176004ba38407b87642c4c10fb1f6afc8eb705ea08f8174a6dcbe",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S110-D06",
+      "program_frames": [
+        9324,
+        9444
+      ],
+      "source_asset_id": "03807dd9-59a5-4c4d-a1e8-d15ee70a18b6",
+      "source_sha256": "8f9b305a5eef8a5161dc7d8a91b62d8c67de22b699655e9bc6082c6d338879ce",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "fc07dabb86490f5f9398cc032669ccb806a0bd5fbffcd409e69c699b4e06b0a2",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S111-D01",
+      "program_frames": [
+        9444,
+        9564
+      ],
+      "source_asset_id": "88a80062-dcd9-472a-8928-9de81151269f",
+      "source_sha256": "5d5a88f3f522414ec3bf620b00d058c5708af22a4766ee3293f3a205eb2c77e8",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "b5a2d2df20e3a3642361d1c34d02c8a4bf6edb39ca09ecd3ff41febfe95f2b72",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S111-D02",
+      "program_frames": [
+        9564,
+        9732
+      ],
+      "source_asset_id": "de31a821-441d-45d5-b005-7fbaf28fee45",
+      "source_sha256": "41f09ad1a1f1e4f8d0ee297c35ffb3b750844bfb8d77b83c645a18189b85771e",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "fd2eb368a05194df2de2aaa0c218fd1e0f3804a7d4c8bb499c21fb549fdd0118",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S111-X17",
+      "program_frames": [
+        9732,
+        9876
+      ],
+      "source_asset_id": "1d1104be-a55f-4c0a-a93c-11e460d9ee10",
+      "source_sha256": "bf24149a263b81e0b00ac86348ee4dc2555b4f64211fe2038a07dfe2861f1ea8",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "a231f1ea13a40e240a97fedc6613a39a7643bb3e9c59c521881a2e4a2d301b64",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S112-D01",
+      "program_frames": [
+        9876,
+        9996
+      ],
+      "source_asset_id": "b50f3bed-a134-442f-9d23-91bf2651b376",
+      "source_sha256": "499284c908d278b1a1f0cf858353155a30640d60e0eba3611389fe194b206b5c",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "9081a0aba737e6f7b93aa507c9178ff9aeb902564d5a7ec19893d0d175f2acdf",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S112-D02",
+      "program_frames": [
+        9996,
+        10140
+      ],
+      "source_asset_id": "6f8cb131-1d4a-4197-ba68-ac9c9306a0fd",
+      "source_sha256": "71c5a678493761a3adc37bd0e2dbad2c0e49f6f63f72376851e8fcc34766d7ca",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "373a50734b9c34ea06aa961725a3092a8dd12d85c3fabca51257bfb83f1042e1",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S112-D03",
+      "program_frames": [
+        10140,
+        10332
+      ],
+      "source_asset_id": "96551d77-dd9c-4c71-b900-87cb0a8c01de",
+      "source_sha256": "05e6411475b6c1b12e02fdf5cd0fc9f61c062aba3a558e4cdac42b28f0737ce2",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "7bab3cc6e1a6c127bad7edc6f1f4456553be54a668288037f1ba50cb44ff1300",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S112-D04",
+      "program_frames": [
+        10332,
+        10548
+      ],
+      "source_asset_id": "9ff16673-9062-4a0d-b11d-a718ddd796e6",
+      "source_sha256": "6a4d5ce9e28d8f1142db4a13b1c23fab3e1fff27fd7d34ffd5af72d942efe6a5",
+      "original_source_frames": [
+        0,
+        216
+      ],
+      "normalized_source_frames": [
+        0,
+        216
+      ],
+      "normalized_picture_sha256": "2542cb2aa03409cf6d64cb7f01d6eaafb9fcd04649886110faf142a222d6d597",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S112-D05",
+      "program_frames": [
+        10548,
+        10764
+      ],
+      "source_asset_id": "24f5de4f-cf8d-4deb-9fa2-7bc7e815961c",
+      "source_sha256": "4a7813dde3039288d87a02161691c081bbb11ff61667d8a31216610cd372494b",
+      "original_source_frames": [
+        0,
+        216
+      ],
+      "normalized_source_frames": [
+        0,
+        216
+      ],
+      "normalized_picture_sha256": "a31c7301af573296613767710982fa93eaca25e7799c82142ef1e6f24385c4bd",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S112-X18",
+      "program_frames": [
+        10764,
+        10884
+      ],
+      "source_asset_id": "05e05aee-ec97-4e0b-8495-b9b8736bba0f",
+      "source_sha256": "c362beda04b4bf17f59f787bcf055c09bf21f43898122aef6e6d29179f2cb6cb",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "720e3b7e1b4942a89050714d31415e06c7875ff1696af5b2f18b3f8686a4b0c2",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S113-D01",
+      "program_frames": [
+        10884,
+        11004
+      ],
+      "source_asset_id": "447a6e93-31cb-4e78-968d-cc7ca2af1191",
+      "source_sha256": "fb99a8e451f39a8c9384c2e38c0c5a9615be9a1dabb80b1b0a2fb9c9f35804df",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "5267c6059bea24818a8697a1085b720860724b8b4b28a5b5c5d9dbe30e7c1cce",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S113-D02",
+      "program_frames": [
+        11004,
+        11196
+      ],
+      "source_asset_id": "db8c528b-3834-4124-96a4-0f0446d5bb1b",
+      "source_sha256": "3f2a5144383a5b31407c27fb73627df8c7c720c0a25cf480bdd484041f46bf13",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "cfc550f4231215943f86de6eab2387349da644536d25c2f6c2f62c2e41130d1e",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S113-D03",
+      "program_frames": [
+        11196,
+        11364
+      ],
+      "source_asset_id": "037d02a4-8dea-4079-bcb9-239c9415c0ea",
+      "source_sha256": "8cd535b58d5e3da5eec71e8d6f2a1f7f9fb89723f5e1219096aec07a81738f94",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "3bb2dda8c97df8ebeb1f83db4318062b99f597e4f7e617df9bf50436943a410d",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S113-X19",
+      "program_frames": [
+        11364,
+        11508
+      ],
+      "source_asset_id": "be64fa0b-2a6f-49b7-ada2-236e902310e1",
+      "source_sha256": "e71784c2db34a78da44303059e1783acbf07647d67595d022f0c263911d3e320",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "ffe7e00a7974648f41a58e1811e543da881747f13e7f8a241ba6b7840598385f",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S113-D04",
+      "program_frames": [
+        11508,
+        11700
+      ],
+      "source_asset_id": "303d7e92-d22f-40d4-bc01-130902535c69",
+      "source_sha256": "d8be9211eed7d3e31f830d63be2a9b93f0e95c8fd92284eabfb31a0fd58291ba",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "64cb6cc2f4ff7221034124d8b75e6b005491e8172d14dd1b1cd7d078e8dc5452",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S113-D05",
+      "program_frames": [
+        11700,
+        11820
+      ],
+      "source_asset_id": "a5c1e695-01c2-46b6-8bdd-c98898d92380",
+      "source_sha256": "2f8dd376ad4d91fc36cb02a2719d7370a94d15d3588fd0b74ce815d5dfc704f1",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "17fb22bd8a6e171f73740954c85035667794866c70ba1d8d428b8c8eb99d3604",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D01",
+      "program_frames": [
+        11820,
+        12060
+      ],
+      "source_asset_id": "fa647bdc-79b9-48c6-93af-4278989ff335",
+      "source_sha256": "2708d3be91fa1ab9e987a700a6fa6b58ec19d002f91ce4b92c2bdd9d44ef3a3a",
+      "original_source_frames": [
+        0,
+        240
+      ],
+      "normalized_source_frames": [
+        0,
+        240
+      ],
+      "normalized_picture_sha256": "12f43a50ee7874d4ea9e7c67b994b8f7b963c1d65097acb3785df60cbcb5fa39",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D02",
+      "program_frames": [
+        12060,
+        12252
+      ],
+      "source_asset_id": "20b8d050-e1e0-4cfe-ba47-403fc28e72ca",
+      "source_sha256": "a7e3eb06b8dc6b9f7fbc80e4b2831437a847d92342390a7d03533f55e5702368",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "562819e273068dc52b1bb6c661bd1d07c446e80ea3589a747af2b38d3e0586ab",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D03",
+      "program_frames": [
+        12252,
+        12396
+      ],
+      "source_asset_id": "c0af8a87-5be2-46c6-a34e-560a50c3129c",
+      "source_sha256": "5c28b323008d5c2467a21ee9263b8802670be2cd7f5aa7582754777278055c9c",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "0a5ba326b04603666777895c12b9b5829be015ff74f27abe60d789a7b81c7895",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D04",
+      "program_frames": [
+        12396,
+        12400
+      ],
+      "source_asset_id": "a1c79590-dbe3-4bcf-876b-0c0ee6b6b349",
+      "source_sha256": "4facf9543db0bc7ee79e34a4c8da656a084eaf992d6726780484e055c510cd51",
+      "original_source_frames": [
+        0,
+        4
+      ],
+      "normalized_source_frames": [
+        0,
+        4
+      ],
+      "normalized_picture_sha256": "a3ea0e96c35bbd5665a52924e9b7160cf6fe25d18d7481b8e009a6c8721efce0",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-X20",
+      "program_frames": [
+        12400,
+        12473
+      ],
+      "source_asset_id": "7ba598a1-16d5-4ff0-943e-5c2205093c41",
+      "source_sha256": "b2e507e9cb7f0ec5c01aec5cb185c660be5f588558b468c2cb0173e81991dcbf",
+      "original_source_frames": [
+        12,
+        85
+      ],
+      "normalized_source_frames": [
+        0,
+        73
+      ],
+      "normalized_picture_sha256": "678954a6bc2a4a897c4319af801d395f837d6a3fca5b3ca43811feb00bf8b93d",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D04",
+      "program_frames": [
+        12473,
+        12564
+      ],
+      "source_asset_id": "a1c79590-dbe3-4bcf-876b-0c0ee6b6b349",
+      "source_sha256": "4facf9543db0bc7ee79e34a4c8da656a084eaf992d6726780484e055c510cd51",
+      "original_source_frames": [
+        77,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        91
+      ],
+      "normalized_picture_sha256": "f041f18c4db62aa41041b831d5d2b64cc9a729a47bc9c98b6a5722f3d0df488a",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D05",
+      "program_frames": [
+        12564,
+        12780
+      ],
+      "source_asset_id": "fd3ad10b-a15c-41f2-bc06-00bfbf5637e3",
+      "source_sha256": "e7934bd8a17ed21b03799758482d2ea3a3c6b8662d2e1c07a0ade878f2ffad5f",
+      "original_source_frames": [
+        0,
+        216
+      ],
+      "normalized_source_frames": [
+        0,
+        216
+      ],
+      "normalized_picture_sha256": "abd6485050aa6f6be908c90c6edc099214703bebdcfb968d02f74805096fc6a8",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D06",
+      "program_frames": [
+        12780,
+        13044
+      ],
+      "source_asset_id": "d7993a70-f0a1-4075-abb2-bef3f4d8d85a",
+      "source_sha256": "f8d7a2bc0f43550927369115907af5395fd9ea2b28001578aab7e545d953ff24",
+      "original_source_frames": [
+        0,
+        264
+      ],
+      "normalized_source_frames": [
+        0,
+        264
+      ],
+      "normalized_picture_sha256": "ad27648ea48379d1a5d7f6a67ec50056fb4a3e0288b2cc3d9853c5daf7b9a61a",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D07-selected-repair-00",
+      "program_frames": [
+        13044,
+        13071
+      ],
+      "source_asset_id": "7710fcb3-bb51-4de9-9d2e-1ea6221b6373",
+      "source_sha256": "e813489a38aa8eca34175a46b5c9d5122953e01b5afe912d2e51c568c4617a4a",
+      "original_source_frames": [
+        0,
+        27
+      ],
+      "normalized_source_frames": [
+        0,
+        27
+      ],
+      "normalized_picture_sha256": "fbc8452bbc73749daf10029fd036324773da77bc0b037beeb2efbb1c468db84f",
+      "crop_transform": "center crop 8 source rows from top and bottom; native 3840x2160 output",
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S114-D07-selected-repair-01",
+      "program_frames": [
+        13071,
+        13152
+      ],
+      "source_asset_id": "7710fcb3-bb51-4de9-9d2e-1ea6221b6373",
+      "source_sha256": "e813489a38aa8eca34175a46b5c9d5122953e01b5afe912d2e51c568c4617a4a",
+      "original_source_frames": [
+        27,
+        108
+      ],
+      "normalized_source_frames": [
+        0,
+        81
+      ],
+      "normalized_picture_sha256": "1700c23a25f38eb4a94caf1b0a50b274db5a358e87523b44e81db90008bea2e8",
+      "crop_transform": "source crop [948, 880, 2304, 1296]; scale to 3840x2160 (no FHD intermediate)",
+      "effective_source_resolution": [
+        2304,
+        1296
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        948,
+        880,
+        2304,
+        1296
+      ]
+    },
+    {
+      "slot": "E01-S114-D07-selected-repair-02",
+      "program_frames": [
+        13152,
+        13164
+      ],
+      "source_asset_id": "7710fcb3-bb51-4de9-9d2e-1ea6221b6373",
+      "source_sha256": "e813489a38aa8eca34175a46b5c9d5122953e01b5afe912d2e51c568c4617a4a",
+      "original_source_frames": [
+        108,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        12
+      ],
+      "normalized_picture_sha256": "39df7940523b6ff8dab00fe3727976604fa619f5b7acff3d4ccdeecb2ce665b0",
+      "crop_transform": "center crop 8 source rows from top and bottom; native 3840x2160 output",
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S115-D01",
+      "program_frames": [
+        13164,
+        13199
+      ],
+      "source_asset_id": "22899f1e-e2f2-4c2d-8ae4-39a0f828891d",
+      "source_sha256": "24e19a8797c1910c0bbecc80eb3f34dc9ef6c6314cd094d62bdb2cd863e7e0ed",
+      "original_source_frames": [
+        0,
+        35
+      ],
+      "normalized_source_frames": [
+        0,
+        35
+      ],
+      "normalized_picture_sha256": "2b7f18168a24ad7a0b68986c26580732ddfb84c6c28d042f2103536432652004",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S115-X21",
+      "program_frames": [
+        13199,
+        13239
+      ],
+      "source_asset_id": "19717f28-4ff0-46a2-aa74-f5a300f1b5fa",
+      "source_sha256": "6b8a69969b8e83632d1c079828487fc7ebc7294917326829674cf24081b89d53",
+      "original_source_frames": [
+        60,
+        100
+      ],
+      "normalized_source_frames": [
+        0,
+        40
+      ],
+      "normalized_picture_sha256": "3cf0a16645a622354f47e4bcb72a866bfbdaee2113262ac7fede1a661c102f9c",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S115-D01",
+      "program_frames": [
+        13239,
+        13332
+      ],
+      "source_asset_id": "22899f1e-e2f2-4c2d-8ae4-39a0f828891d",
+      "source_sha256": "24e19a8797c1910c0bbecc80eb3f34dc9ef6c6314cd094d62bdb2cd863e7e0ed",
+      "original_source_frames": [
+        75,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        93
+      ],
+      "normalized_picture_sha256": "9f5e00fe3b46478b714e43689a10390f1cbe87e985b3c4f01fd24d5375a061e7",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S116-X22A",
+      "program_frames": [
+        13332,
+        13500
+      ],
+      "source_asset_id": "8c1ce185-5e2e-4570-a44c-812e3c8bccf1",
+      "source_sha256": "fdc6fa3a90e85a9f18e8e04e9804b34bdc850e5e2cc6969d45eefa6ca99e3a0f",
+      "original_source_frames": [
+        0,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        168
+      ],
+      "normalized_picture_sha256": "5d1601f547b137e61a5a01f9e3e73f429d38a5729230f96fd7239c2eee7abbc3",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S116-X22",
+      "program_frames": [
+        13500,
+        13629
+      ],
+      "source_asset_id": "db42dad4-be86-4967-b1de-bb07f48b5be1",
+      "source_sha256": "d3b0a38e69f1bcd97cbb89adba8b8f6daabc1739972e14a41353c0e14502232f",
+      "original_source_frames": [
+        0,
+        129
+      ],
+      "normalized_source_frames": [
+        0,
+        129
+      ],
+      "normalized_picture_sha256": "9c98a4bc1527d41dbc189a6656f851107c78136dbd4b926fbca9074c5c990c26",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S116-D01",
+      "program_frames": [
+        13629,
+        13644
+      ],
+      "source_asset_id": "ae22cac9-0477-4aba-8945-67e28cb1f662",
+      "source_sha256": "9ae19779f757109d2a9fdfbeee5cfd98433ae9380b44ff888efc4c1c1777d232",
+      "original_source_frames": [
+        105,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        15
+      ],
+      "normalized_picture_sha256": "af07e439168c0358f659ba5ee077f8855371023c18d2f2d9383d668199799064",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S116-D02",
+      "program_frames": [
+        13644,
+        13788
+      ],
+      "source_asset_id": "7a8753dc-b7a1-4824-8dbc-1ac14629c17f",
+      "source_sha256": "34b094ffd4a509fba33038488baa2ecb22557e1f5f14b1a347b21816f0ceccbf",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "798f9bf0c731353fbc3f555f62215f94fdbe8cfb53c5225d8f5616ee12d69340",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S116-X22B",
+      "program_frames": [
+        13788,
+        13932
+      ],
+      "source_asset_id": "2198c883-f5ee-4517-9615-4cb2e5b11d59",
+      "source_sha256": "cf97ad5e1d562b5d6a7c89294fa71b1a583da5c8659dfe42150d81abaecd5fed",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "7c22d3e251e7a5d73f09248514cf329ac163b2d79f19d0710dc7375b44e22c19",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S116-D03",
+      "program_frames": [
+        13932,
+        14052
+      ],
+      "source_asset_id": "53443ec0-139e-44c7-990c-56fbcf386a47",
+      "source_sha256": "043555e63cfa427b6a2ac588829dfebed9943bb23e401c30e0c7e75e3b40de0c",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "92a7187fe05b4c26b84d1eb284faac5381c171cc10aeab889860b2b538f7340c",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S116-X22C",
+      "program_frames": [
+        14052,
+        14244
+      ],
+      "source_asset_id": "31febc56-8940-4c2f-bac0-22cf1d1c2495",
+      "source_sha256": "f651212d3f50ea9b7bc8ab5b930812f206e7a91d189303f52a34f3952598547e",
+      "original_source_frames": [
+        0,
+        192
+      ],
+      "normalized_source_frames": [
+        0,
+        192
+      ],
+      "normalized_picture_sha256": "34e4fcea78ec3a599ade458ac237194280d030c74543ef40b06ccaca9bcb553a",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S116-X22D",
+      "program_frames": [
+        14244,
+        14388
+      ],
+      "source_asset_id": "7c555b9d-56c9-425a-9aeb-af27a06b0fb2",
+      "source_sha256": "aeae84f4d6119ef320ba4e78360fae24f0bf95280dd55c797ec71984a4678b94",
+      "original_source_frames": [
+        0,
+        144
+      ],
+      "normalized_source_frames": [
+        0,
+        144
+      ],
+      "normalized_picture_sha256": "777f7aeb47a9e678a20607b50419e2316c02a0a31c551b9940bc239d89e19f5f",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S117-X23",
+      "program_frames": [
+        14388,
+        14508
+      ],
+      "source_asset_id": "9600c37d-88a3-47a8-a55b-b5575d178120",
+      "source_sha256": "594170e56dbf558aa153b39845531c2174411391062cb8b33586a279779391c6",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "0e466b915080c8cb9e0290aa11d294a8b5515fcb46a4333e08847c869313e8b3",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S117-D01-selected-repair-00",
+      "program_frames": [
+        14508,
+        14562
+      ],
+      "source_asset_id": "bb01e84e-55ea-48d6-bc65-4f2b0d909d8b",
+      "source_sha256": "2b0e5c7be37e0d738b3b29bd5d4af04ef7a25e2607e3e9383c7b1d83adee8ec6",
+      "original_source_frames": [
+        0,
+        54
+      ],
+      "normalized_source_frames": [
+        0,
+        54
+      ],
+      "normalized_picture_sha256": "07596c8d88fe50fdfb71d74c69c3b320ef5798c5e594b5563eb8bdd3ac0cb2c9",
+      "crop_transform": "center crop 8 source rows from top and bottom; native 3840x2160 output",
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S117-D01-selected-repair-01",
+      "program_frames": [
+        14562,
+        14574
+      ],
+      "source_asset_id": "bb01e84e-55ea-48d6-bc65-4f2b0d909d8b",
+      "source_sha256": "2b0e5c7be37e0d738b3b29bd5d4af04ef7a25e2607e3e9383c7b1d83adee8ec6",
+      "original_source_frames": [
+        54,
+        66
+      ],
+      "normalized_source_frames": [
+        0,
+        12
+      ],
+      "normalized_picture_sha256": "b23bf1abca96647d11e2d6d1d574462c903b8f666f5bd54e9602447fd02e6200",
+      "crop_transform": "source crop [1800, 64, 1920, 1080]; scale to 3840x2160 (no FHD intermediate)",
+      "effective_source_resolution": [
+        1920,
+        1080
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        1800,
+        64,
+        1920,
+        1080
+      ]
+    },
+    {
+      "slot": "E01-S117-D01-selected-repair-02",
+      "program_frames": [
+        14574,
+        14622
+      ],
+      "source_asset_id": "bb01e84e-55ea-48d6-bc65-4f2b0d909d8b",
+      "source_sha256": "2b0e5c7be37e0d738b3b29bd5d4af04ef7a25e2607e3e9383c7b1d83adee8ec6",
+      "original_source_frames": [
+        54,
+        102
+      ],
+      "normalized_source_frames": [
+        0,
+        48
+      ],
+      "normalized_picture_sha256": "36345f7cde3bbfc14b10f9773ac113f038cab1c8c50b7842530f02dfdf1a7d11",
+      "crop_transform": "center crop 8 source rows from top and bottom; native 3840x2160 output",
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S117-D01-selected-repair-03",
+      "program_frames": [
+        14622,
+        14676
+      ],
+      "source_asset_id": "bb01e84e-55ea-48d6-bc65-4f2b0d909d8b",
+      "source_sha256": "2b0e5c7be37e0d738b3b29bd5d4af04ef7a25e2607e3e9383c7b1d83adee8ec6",
+      "original_source_frames": [
+        114,
+        168
+      ],
+      "normalized_source_frames": [
+        0,
+        54
+      ],
+      "normalized_picture_sha256": "f8f1fb8fc051045837a9a992b05a8fde484315af9c6590fb74215fb076b40052",
+      "crop_transform": "source crop [1152, 1080, 1920, 1080]; scale to 3840x2160 (no FHD intermediate)",
+      "effective_source_resolution": [
+        1920,
+        1080
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        1152,
+        1080,
+        1920,
+        1080
+      ]
+    },
+    {
+      "slot": "E01-S117-D02",
+      "program_frames": [
+        14676,
+        14796
+      ],
+      "source_asset_id": "4082cb45-3898-46dd-85cd-a343d1d95564",
+      "source_sha256": "d62652e9fef6140537f7c49b22ca02e2935f5350476a41f8a222e3d5c099f2a6",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "f6cc2a4258c9634c93c9e12584f49ba54d95b7d81ebf6fb41ded8cf2fc4e6019",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S117-D03",
+      "program_frames": [
+        14796,
+        14916
+      ],
+      "source_asset_id": "1a325faa-f33b-4c67-b209-77958ff701d3",
+      "source_sha256": "1d9a181c3101bfba8dd312d061037c6717f704f284101dcf88ace7d266477bff",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "8e7efc465c42e62ca5c38300623fda311068ef89ea82545a965c8dbfdd948aec",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S118-D01",
+      "program_frames": [
+        14916,
+        15036
+      ],
+      "source_asset_id": "0282681c-5efb-4891-8437-05db8c04d7bf",
+      "source_sha256": "a7b2040a00a3f2f7e28b1bf02f3228afabaa82c39f6ebabae7a389b84caedacb",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "9b9a1f6236b95fa45d2abfcc78e9228f1e087cbf0542743cb78b49ddb429ee63",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S119-D01",
+      "program_frames": [
+        15036,
+        15243
+      ],
+      "source_asset_id": "d86467ab-5b38-47d1-b4db-8dd100c38928",
+      "source_sha256": "d35c54a725ba7e2a3f200b3a189aef095848f41cdc6eb0636eda80304184cb99",
+      "original_source_frames": [
+        0,
+        207
+      ],
+      "normalized_source_frames": [
+        0,
+        207
+      ],
+      "normalized_picture_sha256": "45fa774327874c4260091796769ede7370317baedaac94bc0e34f1ddd209f090",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S119-D02",
+      "program_frames": [
+        15243,
+        15363
+      ],
+      "source_asset_id": "ca82721d-a58a-48e2-9ddd-314dd55b863b",
+      "source_sha256": "72ebf28bcd54cce3a892ce57f8a4f5634ebfdda84c551382af8dcc54dec84b43",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "c8a053d45039203b4bdd019389181823aaed77f04b1574f283e4205a1a05f25c",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S120-D01",
+      "program_frames": [
+        15363,
+        15483
+      ],
+      "source_asset_id": "56702c13-bcfe-46fd-ba89-4b10edc35d8b",
+      "source_sha256": "273d571a53a754f6b6defca24f95bf51f55118bea47a8a9e84e5d33bca023e16",
+      "original_source_frames": [
+        0,
+        120
+      ],
+      "normalized_source_frames": [
+        0,
+        120
+      ],
+      "normalized_picture_sha256": "09f0a62c4963d5248e6fb8b7ef0f938fd75cfc7183da10ddc82538e2054910ae",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "E01-S120-D02",
+      "program_frames": [
+        15483,
+        15532
+      ],
+      "source_asset_id": "55981772-cbe0-425e-b48b-8045daf27e3b",
+      "source_sha256": "85f482adb08d3bb4c34e6b1900adcba53221f45b7304b317b028cac3cc9efbbe",
+      "original_source_frames": [
+        0,
+        49
+      ],
+      "normalized_source_frames": [
+        0,
+        49
+      ],
+      "normalized_picture_sha256": "f908a3f2bf55b0ded7309e99a17c0a908c9fe8f92dc18ecd5851f1b9106c03df",
+      "crop_transform": null,
+      "effective_source_resolution": [
+        3840,
+        2160
+      ],
+      "intentional_black": false,
+      "source_crop_xywh": [
+        0,
+        8,
+        3840,
+        2160
+      ]
+    },
+    {
+      "slot": "EPISODE-1-R7-BLACK",
+      "program_frames": [
+        15532,
+        15603
+      ],
+      "source_asset_id": null,
+      "source_sha256": "db68d927d41558d87175a7186ca9ff607cb893e4f2d9f6ec2c1d37a191f3998a",
+      "original_source_frames": [
+        0,
+        71
+      ],
+      "normalized_source_frames": [
+        0,
+        71
+      ],
+      "normalized_picture_sha256": "db68d927d41558d87175a7186ca9ff607cb893e4f2d9f6ec2c1d37a191f3998a",
+      "crop_transform": null,
+      "effective_source_resolution": null,
+      "intentional_black": true,
+      "source_crop_xywh": null
+    }
+  ],
+  "verification": {
+    "same_full216turns_and_R8_master": true,
+    "all_picture_silent_3840x2160_24fps": true,
+    "native_project_fonts_missing": false,
+    "source_master_and_remix_stems_separate": true,
+    "same_generated_source_assets_and_ranges_as_fhd_review": true
+  },
+  "limits": [
+    "Normal spans use UHD originals with 8-row top/bottom crop; no FHD full-cut upscale.",
+    "Recorded editorial crop dimensions limit effective detail.",
+    "S101-X04 capacity-fit exception and all other performance/contact/motion/lip-sync/listening flags remain.",
+    "Three exact screenplay supers are the only intended presentation text additions."
+  ]
+}

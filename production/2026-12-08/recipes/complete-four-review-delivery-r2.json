@@ -1,0 +1,224 @@
+{
+  "schema": "klaus.complete-four-review-delivery.v1",
+  "status": "Four complete playable UHD provisional reviews, plus preserved contact-sync FHD Episode review",
+  "movies": [
+    {
+      "status": "complete-playable-provisional-UHD-trailer-A",
+      "title": "The Price of a Promise",
+      "bytes": 304710815,
+      "sha256": "2fcb5d9b3bd5e3a2531869bcf430d861e2d5d9def4e423bbaba5030c17e33ff6",
+      "seconds": 120,
+      "frames": 2880,
+      "fps": 24,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "observed_video_bit_rate": 19990339,
+      "audio_decoded_samples_per_channel": 5760000,
+      "sample_rate": 48000,
+      "audio_channels": 2,
+      "full_decode_exit": 0,
+      "native_project_sha256": "876ab8e59dd43fac45f9125188abb52b5ac254663763ded88f672779594a2751",
+      "picture_clips": 23,
+      "editable_titles": 10,
+      "muted_remix_stems": 4,
+      "master_sha256": "13445d9f2e049359db6e7fbebf10b8a94569f638196352221c6eb3d4a2f855e8",
+      "audio_comparison": {
+        "zero_lag_correlation": 0.9997368664675175,
+        "rms_gain_db": -0.008695918885048785
+      },
+      "source_manifest_sha256": "60c38ab31aba77d40767ca927274a4dafa677faf67770aa5bc4152414089fd3b",
+      "limits": [
+        "Complete provisional UHD picture, continuous motion/lip-sync/listening review remains.",
+        "Fast historical montage comprehension and small-screen warm-wood caption contrast remain creative review notes.",
+        "Opening steering linkage/wake/concealment are provisional.",
+        "Original source stems are muted remix sources; exact final mix processing remains in retained audio recipes."
+      ],
+      "movie": "A-full-UHD-editable-r1.mp4",
+      "native_project": "A-full-UHD-editable-r1.fcproj",
+      "technical_proof_sha256": "9154489fa698a96daad15abcc679639301940da0e2c467613b75a1a99a0809d4",
+      "render_manifest_sha256": "f1cdab65fab09cc4e6cac12f03688404e172b90447736a38d58f9e11b1e8fe83"
+    },
+    {
+      "status": "complete-playable-provisional-trailer-B",
+      "title": "The Two Ledgers | complete provisional picture and editable audio sources",
+      "bytes": 304802725,
+      "sha256": "c2bc586a0a687e8fdd9a4a838953b98693cf0c5e6bb6a98e0d9c4880ac2bd7d1",
+      "seconds": 120.0,
+      "frames": 2880,
+      "fps": 24,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "observed_video_bit_rate": 19996476,
+      "audio_decoded_samples_per_channel": 5760000,
+      "sample_rate": 48000,
+      "audio_channels": 2,
+      "full_decode_exit": 0,
+      "native_project_sha256": "42e6b64872c5b926c19894f541c035aa3de48c1273b89cf1d91e408cbb1db437",
+      "picture_clips": 23,
+      "editable_titles": 12,
+      "muted_remix_stems": 4,
+      "master_sha256": "316d4b4be51cfff7e641d49d6af37ac88aa0883def65c3ff2db54533ead50064",
+      "audio_comparison": {
+        "zero_lag_correlation": 0.9997400223776245,
+        "rms_gain_db": -0.008403052641546371
+      },
+      "source_manifest_sha256": "543cf654ff6718133caf2040de05ffc474810ea7bf6195ec8d2d3fa1b09e3a62",
+      "limits": [
+        "Complete provisional picture; sampled review does not establish continuous motion, lip sync or listening approval.",
+        "Muted source stems need the retained mix processing recipe for exact remix.",
+        "Opening steering linkage, wake and concealment remain provisional."
+      ],
+      "movie": "B-full-shared-opening-UHD-r2.mp4",
+      "native_project": "B-full-shared-opening-UHD-r2.fcproj",
+      "technical_proof_sha256": "533363924e74ce0036f7ebd8f7ae627472c59c0e96f1c2cb2b308d886bb03322",
+      "render_manifest_sha256": "031bcb4be36678517a3f6efaeb26be26a35419e36a6e1563bf6812b8333be731"
+    },
+    {
+      "status": "complete-playable-provisional-trailer-C",
+      "title": "Hold Fast | complete provisional picture and editable audio sources",
+      "bytes": 304681215,
+      "sha256": "1eabb313f047e85a95a80d7e77b87b78e97d5423f4381711cd9023a33f830892",
+      "seconds": 120.0,
+      "frames": 2880,
+      "fps": 24,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "observed_video_bit_rate": 19988366,
+      "audio_decoded_samples_per_channel": 5760000,
+      "sample_rate": 48000,
+      "audio_channels": 2,
+      "full_decode_exit": 0,
+      "native_project_sha256": "3b5ac9b0ccd649dbdc1fd681ac8a12239cd916d348916609b6415abd9f4e5b20",
+      "picture_clips": 23,
+      "editable_titles": 10,
+      "muted_remix_stems": 4,
+      "master_sha256": "7333c5e820acf0cd8403895ab59ab53fd08e2dc0df53f3461d81793f29e3bc7b",
+      "audio_comparison": {
+        "zero_lag_correlation": 0.9997260020196685,
+        "rms_gain_db": -0.008062548827441582
+      },
+      "source_manifest_sha256": "00196a0b225f5ce1d99f2c0bee19ff59ecf58675e343e2771dc5c43f7c27f64d",
+      "limits": [
+        "Complete provisional picture; sampled review does not establish continuous motion, lip sync or listening approval.",
+        "Muted source stems need the retained mix processing recipe for exact remix.",
+        "Opening steering linkage, wake and concealment remain provisional."
+      ],
+      "movie": "C-full-UHD-editable-r2.mp4",
+      "native_project": "C-full-UHD-editable-r2.fcproj",
+      "technical_proof_sha256": "8ba40737db6fc932481c4cf8571005945574fa83dde59eca9c573bd1666ff9fc",
+      "render_manifest_sha256": "28fb47f00d04bdbafc1298edd410475b08dcf34dc3537eefd3f9f44ed29080db"
+    },
+    {
+      "status": "complete-playable-provisional-episode-1-uhd",
+      "title": "Klaus | Episode 1 | UHD complete review",
+      "bytes": 1639315086,
+      "sha256": "8362c355ee2418b397e94aa7118d8b382f4e20cef715a58b569baf777976b9b1",
+      "seconds": 650.125,
+      "frames": 15603,
+      "fps": 24,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "observed_video_bit_rate": 19917706,
+      "audio_decoded_samples_per_channel": 31206000,
+      "sample_rate": 48000,
+      "audio_channels": 2,
+      "full_decode_exit": 0,
+      "native_project_sha256": "488f675afd92e3beb2e03cc45da73d53f626a132b6cb7e9d8c26cb13c8ab617e",
+      "picture_clips": 124,
+      "editable_titles": 3,
+      "muted_remix_stems": 3,
+      "master_sha256": "decaa18a9d85994bf100d0a24e213a169ef1cc3a542f060fc0c459fa163b9fab",
+      "audio_comparison": {
+        "zero_lag_correlation": 0.9999838106304724,
+        "rms_gain_db": -0.006022929119636765
+      },
+      "source_manifest_sha256": "1a54ed80fadcf1b685ed74ec47d006c5a5f0bcd0202d8461a58cfa1d01e4465d",
+      "limits": [
+        "Complete provisional review, with all107 selected actual sources and216 complete dialogue turns. Continuous motion, lip sync, performance and listening flags remain.",
+        "Six selected picture repairs are explicitly recorded; source crops carry detail limits.",
+        "Only the intentional final 71 frames are black. Earlier intervals use verified in-bounds original frames; S101-X04 remains an explicitly unapproved capacity-fit exception. No missing-picture filling.",
+        "External R8 master is active. Its sole change from R7 is measured S117-X23 coin cue placement; dry dialogue, ambience,216turn positions and full650.125s clock unchanged. FLUXscratch is muted.",
+        "S101-X04 draft capacity-fit range and measured weak source speech remain unapproved; external complete master does not establish matching lip motion.",
+        "Full-frame shots use actual UHD originals, cropped 8 rows top and bottom. No full FHD cut was upscaled.",
+        "Editorial insert crops are scaled to the UHD canvas; their recorded crop dimensions limit actual detail.",
+        "Three screenplay date/location supers are editable native text. Other picture ranges and the full R8 audio clock match the FHD contact-sync review."
+      ],
+      "native_project": "Episode-1-full-review-UHD-r1.fcproj",
+      "render_manifest_sha256": "08bcc8604acdc22c23585de41fd4037e8caa436426c30592a805394263d49ffe",
+      "movie": "Episode-1-full-review-UHD-r1.mp4",
+      "technical_proof_sha256": "a02c810491c7e74cc4f2bb11d9d110fa73c14a11ee29223d2648ecc26539765e"
+    }
+  ],
+  "storycraft": {
+    "native_source": "e408f726f58fdfcec6c34ac9000039296de2fd91",
+    "adapter_base": "5713d5b78f4a241664f44d35b94ec11639348e66",
+    "qualified_overlay_sources": [
+      "b6f5b260aa7b09ec289ca86eb68cd535feec518e",
+      "835480b6c5d147290669d8580f6f4aee4c36ccc5",
+      "fbb2d3ad9ebebffd05e5d7a1db53fc7a26373cf7"
+    ]
+  },
+  "source_records": [
+    "trailer-selected-source-receipts-r4.json",
+    "trailer-additional-reference-hashes-r1.json",
+    "episode-1-selected-source-receipts-r2.json",
+    "episode-1-complete-review-edl-r1.json",
+    "production-selected-canvas-index-r2.json",
+    "episode-1-uhd-presentation-r1.json"
+  ],
+  "limits": [
+    "Original media and native projects must be provisioned separately. No media/credentials/signed URLs are included in Git.",
+    "Four complete reviews do not establish creative performance, continuous motion, lip sync, physical contact or human listening approval.",
+    "Old ambiguous attempts and their durable intents remain preserved. No paid calls may be inferred from this delivery record."
+  ],
+  "additional_episode_reviews": [
+    {
+      "status": "complete-playable-provisional-episode-1",
+      "title": "Klaus | Episode 1 | complete contact-sync review",
+      "bytes": 1639072255,
+      "sha256": "2dcb98271320afa90f3d824af09edd6e82541bc7b87f7f8d4d57753c5ace7fec",
+      "seconds": 650.125,
+      "frames": 15603,
+      "fps": 24,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "observed_video_bit_rate": 19914720,
+      "audio_decoded_samples_per_channel": 31206000,
+      "sample_rate": 48000,
+      "audio_channels": 2,
+      "full_decode_exit": 0,
+      "native_project_sha256": "136f2c6ae02c25fb607b98b5cd7229989d89513a47cb58368aeaa54028251250",
+      "picture_clips": 124,
+      "editable_titles": 0,
+      "muted_remix_stems": 3,
+      "master_sha256": "decaa18a9d85994bf100d0a24e213a169ef1cc3a542f060fc0c459fa163b9fab",
+      "audio_comparison": {
+        "zero_lag_correlation": 0.9999838106304724,
+        "rms_gain_db": -0.006022929119636765
+      },
+      "source_manifest_sha256": "1a54ed80fadcf1b685ed74ec47d006c5a5f0bcd0202d8461a58cfa1d01e4465d",
+      "limits": [
+        "Complete provisional review, with all107 selected actual sources and216 complete dialogue turns. Continuous motion, lip sync, performance and listening flags remain.",
+        "Six selected picture repairs are explicitly recorded; source crops carry detail limits.",
+        "Only the intentional final 71 frames are black. Earlier intervals use verified in-bounds original frames; S101-X04 remains an explicitly unapproved capacity-fit exception. No missing-picture filling.",
+        "External R8 master is active. Its sole change from R7 is measured S117-X23 coin cue placement; dry dialogue, ambience,216turn positions and full650.125s clock unchanged. FLUXscratch is muted.",
+        "S101-X04 draft capacity-fit range and measured weak source speech remain unapproved; external complete master does not establish matching lip motion."
+      ],
+      "movie": "Episode-1-full-contact-sync-FHD-r2.mp4",
+      "native_project": "Episode-1-full-contact-sync-FHD-r2.fcproj",
+      "technical_proof_sha256": "c8f1de7c42a3ad11eabdfe08151b8e69533ad46a08e7c2afb836dca4b307f42a",
+      "render_manifest_sha256": "f9840f8d478364fabfda4704e74bd1bf311aa2b51874ef43c3fc53be75a0480e"
+    }
+  ],
+  "prior_delivery_record_sha256": "c1a4a77f6d4ff667f6af243cdb9fd76a3e58bbedfd68c1481a884a8758b2e2fc"
+}

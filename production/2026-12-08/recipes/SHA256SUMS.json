@@ -150,6 +150,16 @@
       "path": "trailer-additional-reference-hashes-r1.json",
       "sha256": "a01528105b1434038c6b42a854d82eb214fc825fe66c0fc32e4fed35a2be912f",
       "bytes": 2921
+    },
+    {
+      "path": "complete-four-review-delivery-r2.json",
+      "sha256": "65ae4b70fd2f43fc725084f7c5e09d136cc23fdad070681443fb31f228b5bd0e",
+      "bytes": 11485
+    },
+    {
+      "path": "episode-1-uhd-presentation-r1.json",
+      "sha256": "b953c59947e26d9ee8dfbf3e0b6962bfe448e1a3456048a53a9ed6015956ff5d",
+      "bytes": 92601
     }
   ]
 }
