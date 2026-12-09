@@ -1,0 +1,173 @@
+{
+  "schema": "klaus.native-export-audio-conform-qualification.v1",
+  "status": "Qualified for observed native H.264 picture and reviewed stereo PCM master; Episode1 assembly remains incomplete",
+  "helper": "../tools/conform_export_audio.py",
+  "helper_sha256": "31cee788474f0901d92fa7dfd9c98500217aacc9de6ffa8e68ff9c46fd38452e",
+  "source_scope": "Keep existing native export/project and original masters. The helper changes only the audio encode/mux, copies encoded picture and verifies the exact full 24 fps PTS sequence before/after. No generation, browser or auth calls.",
+  "native_binary": {
+    "version": "FilmCraft 0.21.0-linux-x86_64",
+    "sha256": "4dbedbae3d5261066aa87c503b02c7d52a0cb5898014cb38ad11b2f659a5ddb9"
+  },
+  "ffmpeg": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "real_short_auditions": [
+    {
+      "label": "episode-repair-auditions-r1/01-E01-S102-D01",
+      "frames": 144,
+      "native_audio_duration_samples": 288768,
+      "conformed_audio_samples_per_channel": 288000,
+      "encoded_picture_payload_sha256": "SHA256=bebdb1cdc52c169eb0f8bfc929b7aa7324b3181912db10348c4fc5d8cd6bad4e",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "f6da99c31f8bc83843e890100df5d3c3a0ddd2d7fda386a9603fc455f99ed811",
+      "native_export_sha256": "21ea7ec9e47e83e22e7bf728ee19656c61960db23ea68b526d58b73bd00dddf3",
+      "master_sha256": "3a15513ae8a991320fe2d90e17ee7791e058679be13439ce8f32ba6517a549ac",
+      "master_correlation": 0.9999915073721525,
+      "master_rms_gain_db": -0.005601325754523934
+    },
+    {
+      "label": "episode-repair-auditions-r1/02-E01-S104-D03",
+      "frames": 144,
+      "native_audio_duration_samples": 288768,
+      "conformed_audio_samples_per_channel": 288000,
+      "encoded_picture_payload_sha256": "SHA256=023a9e5d0754894e22593fc98a48d5b2830625001fe3907777f9d41e96f067c9",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "689cfd0dc6e363f8e74abc168e1b6ed16e478e2800a27c39f81f7afa8eafffa1",
+      "native_export_sha256": "a928d7ca9ca409ee89d92f3b00a6c1c5598bd8898776f5319c4ff944f40c9f69",
+      "master_sha256": "5735d333530731dd5050216f719199dc6295fd2e09511ce2774a5cfee9057ec4",
+      "master_correlation": 0.9999841399274583,
+      "master_rms_gain_db": -0.00867981643728445
+    },
+    {
+      "label": "episode-repair-auditions-r1/03-E01-S105-D03",
+      "frames": 120,
+      "native_audio_duration_samples": 240624,
+      "conformed_audio_samples_per_channel": 240000,
+      "encoded_picture_payload_sha256": "SHA256=33a3a07d99ed8d4595c59888d184035f1f97aabb5f411cd8c86b73ea59201511",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "ef4f490c494d5ee4b96191f6440c48dbb3ead4a01039946d6d12d45184eae7db",
+      "native_export_sha256": "51e68930acc5ffd48c1e94b713e885eb7d3c04ab62e19942ced125352bd85517",
+      "master_sha256": "15e4b58347c08b47971dc543fff7973271ad36a657cb7cf21dfeabf53fc3013c",
+      "master_correlation": 0.9999833153972129,
+      "master_rms_gain_db": -0.005007106186981615
+    },
+    {
+      "label": "episode-repair-auditions-r1/04-E01-S107-D02",
+      "frames": 120,
+      "native_audio_duration_samples": 240624,
+      "conformed_audio_samples_per_channel": 240000,
+      "encoded_picture_payload_sha256": "SHA256=c6dc4298bbb3f51fe358faf9d3e1e5fb8c8a9d066b8182d77cecdcd41ca5fbe2",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "78bcbc27124714fc93a19cbbc3b43de6b5c7869e3f6a0af06f8659daead36b6a",
+      "native_export_sha256": "99052ffc25b6839b19bb853ac58a5fa23b8aede43c26dc69d33d8b3772bed393",
+      "master_sha256": "9cd3b63c2d7798c82ff59d5b9e94fd49ff8ccf4161bea1ea842efe34fbee449a",
+      "master_correlation": 0.9999866695128024,
+      "master_rms_gain_db": -0.006222138939990759
+    },
+    {
+      "label": "episode-repair-auditions-r1/05-E01-S114-D07",
+      "frames": 120,
+      "native_audio_duration_samples": 240624,
+      "conformed_audio_samples_per_channel": 240000,
+      "encoded_picture_payload_sha256": "SHA256=94b606c05b2bd7f5ce943a817d1a4e7b5d97fc0195a5877cc9e8593dcd7abe58",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "bd189f988dac75badc3128a9651d85772f4a66e13d1aeb6f228e46722b37f421",
+      "native_export_sha256": "ef4859fd9db091e7bb3112ce2d0cf0a63342c2a6762a6f1305c60565a6797d0f",
+      "master_sha256": "10a06aa5813b0cc2116f2bddbd25cbe1dd9b7e531b7d0d64f78d5775009c3fe2",
+      "master_correlation": 0.999990087208382,
+      "master_rms_gain_db": -0.004753209830505835
+    },
+    {
+      "label": "episode-repair-auditions-r1/06-E01-S117-D01",
+      "frames": 168,
+      "native_audio_duration_samples": 336864,
+      "conformed_audio_samples_per_channel": 336000,
+      "encoded_picture_payload_sha256": "SHA256=3099ea9a58adcfd71a661601a9370083fa99d3825620ce074cb476ef88a7bb0e",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "da08aad44932d6ba6577fe759b72cc7822d80bfd14693c56d7ddc277c2be7cd5",
+      "native_export_sha256": "1ec6799b59c0d16fd2e822b4be6df3c499b98105c7ef1c888fe18adb1ae9b2f0",
+      "master_sha256": "a80edbbfbaa22b215e097b6b4c4c50ddcd08047434463c52b3a78633343ceb25",
+      "master_correlation": 0.9999836017332808,
+      "master_rms_gain_db": -0.005234679428097549
+    },
+    {
+      "label": "episode-repair-auditions-r1/07-E01-S117-D01",
+      "frames": 168,
+      "native_audio_duration_samples": 336864,
+      "conformed_audio_samples_per_channel": 336000,
+      "encoded_picture_payload_sha256": "SHA256=841a3d7a8820c4fb8a652e5c0bcf383353d1e1394b68783e6ad759a3b2b6e7ee",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "7eb275e832c8c29ccc67f59704820adb7df7672b8bbe40ff8f6a6a9004fe7edc",
+      "native_export_sha256": "dce1c0b6cb4bb15086f0d67103e4511fcc71fddbd0511c41bca2eac657c16036",
+      "master_sha256": "a80edbbfbaa22b215e097b6b4c4c50ddcd08047434463c52b3a78633343ceb25",
+      "master_correlation": 0.9999836017332808,
+      "master_rms_gain_db": -0.005234679428097549
+    },
+    {
+      "label": "episode-repair-auditions-r2/01-E01-S102-D01",
+      "frames": 144,
+      "native_audio_duration_samples": 288768,
+      "conformed_audio_samples_per_channel": 288000,
+      "encoded_picture_payload_sha256": "SHA256=81c6449ac3cbead060edacc7503e332aebf8c0f39e91ff018f382b6fe131c91e",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "5449b5af5549c793f11c7ecc9c6ce4da591f0293cea53136523b1d3c8521b4aa",
+      "native_export_sha256": "ad9efb2ac5e404c4e0f40e859486adba83174f5e5fb46d6eea6143d208a6c630",
+      "master_sha256": "3a15513ae8a991320fe2d90e17ee7791e058679be13439ce8f32ba6517a549ac",
+      "master_correlation": 0.9999915073721525,
+      "master_rms_gain_db": -0.005601325754523934
+    },
+    {
+      "label": "episode-repair-auditions-r2/04-E01-S107-D02",
+      "frames": 120,
+      "native_audio_duration_samples": 240624,
+      "conformed_audio_samples_per_channel": 240000,
+      "encoded_picture_payload_sha256": "SHA256=2575ec798b8f5304773f786b4e8c9439b86b19b04d51096382e82bf600c5748a",
+      "picture_payload_unchanged": true,
+      "full_decode_exit": 0,
+      "output_sha256": "38b4ae27b50b119bbf348c77bbb37c98e9d3f73f932c34e72ce354e0b1f2e143",
+      "native_export_sha256": "22c834b54228e1afe4b2736a62aa5b0c1553d0214c0a4d9ce1f915bc4dd2d122",
+      "master_sha256": "9cd3b63c2d7798c82ff59d5b9e94fd49ff8ccf4161bea1ea842efe34fbee449a",
+      "master_correlation": 0.9999866695128024,
+      "master_rms_gain_db": -0.006222138939990759
+    }
+  ],
+  "positive_verification": {
+    "actual_auditions": 9,
+    "actual_native_and_conformed_uniform_picture_clocks": 18,
+    "all_full_decode_exit_zero": true,
+    "minimum_master_correlation": 0.9999833153972129,
+    "external_master_samples_changed": 0,
+    "native_picture_reencoded": false
+  },
+  "regressions": [
+    "Non-AAC-block-aligned exact program count and external master correlation",
+    "Wrong reviewed hash including optimized Python",
+    "Existing output or proof preservation",
+    "Concurrent output or proof creation without replacement",
+    "Dangling output or proof symlink preservation",
+    "Single shifted picture PTS refused despite nominal24fps/frame count",
+    "Manifest-relative master path outside caller directory"
+  ],
+  "review": "Independent source re-review and all 11 focused CPU tests pass after preserving proof/media destinations and adding full PTS checks.",
+  "limits": [
+    "Nine short picture-repair auditions are not a complete Episode movie or a lip-sync/continuous-motion/listening approval.",
+    "Native project must retain the reviewed master; after a remix render/review a new PCM master and update path/hash.",
+    "Media/proof publication is not an atomic pair. Caller requires successful exit and proof output hash matching actual media.",
+    "Requires a local filesystem with hard links. Output picture remains the native codec/quality."
+  ],
+  "final_helper_actual_requalification": {
+    "input_audition": "episode-repair-auditions-r2/01-E01-S102-D01",
+    "helper_sha256": "31cee788474f0901d92fa7dfd9c98500217aacc9de6ffa8e68ff9c46fd38452e",
+    "output_sha256": "5449b5af5549c793f11c7ecc9c6ce4da591f0293cea53136523b1d3c8521b4aa",
+    "byte_identical_to_existing_audition": true,
+    "uniform_picture_pts_verified": true,
+    "decoded_audio_samples_per_channel": 288000,
+    "full_decode_exit": 0
+  }
+}
