@@ -1,0 +1,1837 @@
+{
+  "schema": "klaus.canvas-anchor-video-lab.v1",
+  "status": "authored-layout-not-a-rendered-cut",
+  "canvas_id": "91acacbb-3e9b-4e0c-84d1-d69cc74eb86a",
+  "agent_saved_revision": 110,
+  "native_project_id": "95f3f49a-4bc9-4101-b878-f1187347a7d5",
+  "counts": {
+    "total_canvas_cards": 100,
+    "scene_groups": 20,
+    "anchor_video_pairs": 29,
+    "retained_anchor_prompt_text_boxes": 9,
+    "inline_anchor_prompts": 20,
+    "reference_cards": 29
+  },
+  "notes": [
+    "Snapshot after user edits and revision-checked compaction; does not restore cards deleted by the user.",
+    "All 19 removed redundant prompt boxes were copied verbatim into their own editable image prompts before removal.",
+    "Generate and select an anchor before generating its connected video; A/B/C alternatives are separate takes, not a film sequence.",
+    "Each video receives the anchor as an ordinary image reference and each named cast portrait directly; no explicit first frame.",
+    "Shared look connects directly to every anchor and video; the two user-authored opening style experiments retain their additional text connections.",
+    "Existing Maren A/B drafts remain; Hinrik at the helm is an additional compact-crew comparison, not a canon deletion.",
+    "This lab follows the user-authorized native FLUX audio experiment; it adds no external audio guide or narrator and does not change the normal production audio workflow.",
+    "Creating and verifying this layout submitted no generation.",
+    "Studio outline omits scene geometry; existing native cached group geometry is retained for display and is not written back to Studio.",
+    "User-supplied vintage style text remains verbatim; its fluorescent-practical wording is an experimental input requiring period-content review."
+  ],
+  "shared_look_text_node": "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+  "text_nodes": [
+    {
+      "id": "15a22b87-64fe-499c-9758-197f6d8a47f9",
+      "name": "Text",
+      "text": "Authentic mid-1980s American narrative cinema, photographed on vintage 35mm color negative film with period-appropriate spherical lenses. Soft optical resolution, gentle analog film grain, reduced microcontrast, subtle halation and creamy highlight bloom. Warm peach skin tones, honey-colored midtones, muted pastel primary colors. Lifted blacks, soft shadows, compressed dynamic range and natural photographic color reproduction. Diffused ambient lighting mixed with cool fluorescent practical illumination. Classical cinematic composition, natural perspective, candid expressions and understated photographic realism. Subtle chromatic bleeding and vintage film-transfer softness. Nostalgic, intimate, emotionally authentic atmosphere. Authentic archival movie frame rather than a contemporary recreation of the 1980s."
+    },
+    {
+      "id": "daf9f7fa-3333-4b4a-9a3c-4e23d062a8e9",
+      "name": "START HERE | editable trailer anchor lab",
+      "text": "COMPACT ANCHOR -> VIDEO LAYOUT\nGenerate an anchor image first, then its connected VIDEO node. Image/video prompts are editable inside each node; nine key anchor prompts remain in the prompt bank below the reference cards. SHARED LOOK is connected to both stages. The extra Hinrik-at-the-helm pair below the prompt bank is an alternative; existing Maren tests are preserved. Videos use FLUX 3.1 reference mode with the anchor and direct cast portraits. No video has been submitted by this setup.\n\nEarlier lab notes, retained:\nTRAILER ANCHOR LAB \u2014 IMAGES ONLY\nEdit the text box beside an image, then generate that image. A and B are alternative frames, not consecutive video shots. Shared LOOK text controls photographic finish; each scene box owns period, action and framing. Character cards show one person in one view. Maren is the pilot; Anna is the merchant. Maren A/B are casting alternatives for the same person: use one. Change the selected image on a central reference card to try another casting option. Set/prop designs remain candidates for period review. Original canvas experiments are preserved on the left. Video generation remains paused."
+    },
+    {
+      "id": "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+      "name": "SHARED LOOK | edit the photographic finish",
+      "text": "Live-action late-medieval adventure photographed on soft 35mm colour negative. Gentle grain and halation, low microcontrast, lifted shadows, warm peach skin and creamy highlights. Strong pastel colour remains clearly visible in the wool and linen. Natural daylight or flame light, tactile wood, stone and hand-worked objects."
+    },
+    {
+      "id": "b8e2ecfc-9032-4a66-af7e-4717c6b03fb6",
+      "name": "F03 A | EDIT THIS PROMPT",
+      "text": "Wismar, around 1391. @anna and @klaus face each other across the oak table in @counting-room. She holds his gaze with one hand on the account; he considers her terms. Her blue gown and keys remain clear. Eye-level two-shot."
+    },
+    {
+      "id": "bdf33eb1-8f00-413c-8ec9-66b517dfc066",
+      "name": "F03 B | EDIT THIS PROMPT",
+      "text": "Wismar, around 1391. Close on @anna in @counting-room, with @klaus at the near edge of the frame. Her hand rests on the parchment account. Soft window light reveals her dark braid, blue wool and iron keys."
+    },
+    {
+      "id": "ed88f7d5-caa9-4b20-914d-79b3bf46f173",
+      "name": "F05-weather A | EDIT THIS PROMPT",
+      "text": "Baltic Sea, around 1391. @maren braces the stern tiller of @boat-storm as a steep wave lifts the heavy hull. Her green wool is dark with rain. Shortened square sail pulls in the strong wind. Wide working-deck frame."
+    },
+    {
+      "id": "003e7264-9f2d-4cae-99a3-e33fb90875df",
+      "name": "F05 A | EDIT THIS PROMPT",
+      "text": "Aboard @boat-storm in a Baltic squall, around 1391. @gese confronts @klaus beside the working sail. Rain beads on her ochre wool and red shoulder patch. They lean close enough to hear each other over the sea. Tight eye-level two-shot."
+    },
+    {
+      "id": "2547f1a8-6e47-4f7c-b877-f4416d3dea1f",
+      "name": "F08 A | EDIT THIS PROMPT",
+      "text": "A northern court chamber around 1391, with the oak and limewashed stone of @council-room. @johan pushes a folded parchment toward @klaus. Johan watches him quietly; Klaus has not yet touched it. A restrained two-shot across the table."
+    },
+    {
+      "id": "178f079f-b00b-453c-8999-2df5ecc7275c",
+      "name": "F11 A | EDIT THIS PROMPT",
+      "text": "A private Danish chamber in 1387. In @bedchamber, @margaret sits on the oak bed and holds @oluf beneath a blue wool coverlet. Her plain ivory veil frames her face; the crown rests beside the bed. Limewashed walls and soft window light surround the intimate mother-and-son frame."
+    },
+    {
+      "id": "8cebd172-5593-472a-85c6-7e42a58613ec",
+      "name": "F12 A | EDIT THIS PROMPT",
+      "text": "Lund, late 1380s. @margaret stands at the oak table in @council-room, one palm on a folded declaration. Her crimson gown, ivory mantle and crown form a clear regal silhouette. Silent councillors remain soft at the edge of the frame."
+    },
+    {
+      "id": "2fef90d0-b458-4b59-bb1d-021dbf1c3585",
+      "name": "F17 A | EDIT THIS PROMPT",
+      "text": "A Baltic tavern around 1391, with the oak benches and hearth of @tavern. @klaus sets @stein on the table. The enormous four-litre stoneware jug dominates the foreground beside an ordinary wooden cup. His crooked nose, dark hair and red wool remain clear."
+    },
+    {
+      "id": "256f45e8-c9b4-4832-b5cf-85e38f00fe40",
+      "name": "F19 A | EDIT THIS PROMPT",
+      "text": "Wismar around 1391. On @quay at sunset, @anna draws @klaus close and rests her forehead against his. The soft warmth catches her dark braid, blue gown and keys against his red wool. A quiet, intimate two-shot with Baltic water beyond."
+    },
+    {
+      "id": "138316a2-7583-47c8-93aa-4409d4dd16e2",
+      "name": "Text",
+      "text": "Authentic mid-1980s American narrative cinema, photographed on vintage 35mm color negative film with period-appropriate spherical lenses. Soft optical resolution, gentle analog film grain, reduced microcontrast, subtle halation and creamy highlight bloom. Warm peach skin tones, honey-colored midtones, muted pastel primary colors. Lifted blacks, soft shadows, compressed dynamic range and natural photographic color reproduction. Diffused ambient lighting mixed with cool fluorescent practical illumination. Classical cinematic composition, natural perspective, candid expressions and understated photographic realism. Subtle chromatic bleeding and vintage film-transfer softness. Nostalgic, intimate, emotionally authentic atmosphere. Authentic archival movie frame rather than a contemporary recreation of the 1980s."
+    }
+  ],
+  "references": [
+    {
+      "alias": "klaus",
+      "name": "Klaus | short red cote",
+      "canvas_node_id": "65f5b950-5535-478e-94ab-1cf3d87c8709",
+      "library_asset_id": "c4e07979-c6f5-4cfe-885d-5bf3cf4a126d",
+      "sha256": "a1e3133d5ad355ad98b10a91c6245048403e8359a185bf21254af1c26514978f",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "anna",
+      "name": "Anna | merchant | blue and keys",
+      "canvas_node_id": "6214676f-fe4c-477a-b069-39bfeb8ad151",
+      "library_asset_id": "5151c13e-79ea-4dda-af58-ae341cf8fa74",
+      "sha256": "462830f0cc5023d186b2b9ee17ae03e8f195124660f30578ca8b61f4badfb829",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "maren",
+      "name": "Maren | pilot | option A",
+      "canvas_node_id": "0d6985f0-5bee-46b3-b105-045e7f2a2a9b",
+      "library_asset_id": "b668a178-502a-4c2b-8a95-14445cfa07c1",
+      "sha256": "34b09d113ec357edf27bf6381223c0867011b3ff5f2c87e53796e95f9bdeeb93",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "gese",
+      "name": "Gese | sail mender | patched shoulder",
+      "canvas_node_id": "866f2971-6a2b-436e-b41b-9f7fd0da66cc",
+      "library_asset_id": "caad9889-4e26-423b-a904-a530fb458502",
+      "sha256": "0b78ef2bc53d27425585efe6821b368cc9736cfce841b96581eb74c18117dd82",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "hinrik",
+      "name": "Hinrik | slate blue",
+      "canvas_node_id": "a78c3175-47b5-4b9e-b415-72e85539b22a",
+      "library_asset_id": "3eb27d9a-2b8c-4eda-ae9b-e0ec835b8eee",
+      "sha256": "b5faa501da6092c350cb2b4ceebb17f2f4e0d8611fda0f7672277ac66a1362f7",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "cord",
+      "name": "Cord | apprentice",
+      "canvas_node_id": "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+      "library_asset_id": "0d67268b-67f9-4fd8-9b38-d9b90dee8a6a",
+      "sha256": "eb95a3f8e7c02dc2928c010bc9206fd4d4583b08f52a540c61a89dccfa66c236",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "margaret",
+      "name": "Margaret | crimson and ivory",
+      "canvas_node_id": "3e313842-098d-4c35-aba6-79ff2f2f61d7",
+      "library_asset_id": "f7a28014-73fd-4cdf-b86a-c604cd926a5b",
+      "sha256": "74d7b398f4e187717acb5b3aa645f50eedec7c642ced6ee5eef7f33ce46242d9",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "oluf",
+      "name": "Oluf | royal son",
+      "canvas_node_id": "9e808986-9c64-4e1c-aa6a-573907a3b4a8",
+      "library_asset_id": "5dfbf186-eb04-4a7a-aaca-0eb705c2824b",
+      "sha256": "b887f5ee521a2ac45ce129d5dbb9819d75c71b00fb48fe8709766074dd6fb2de",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "johan",
+      "name": "Johan | green mantle",
+      "canvas_node_id": "b6b89580-c0bd-4a48-97ce-bd422381467a",
+      "library_asset_id": "1ba1a96b-5636-43ff-a71b-ad6b76e011a5",
+      "sha256": "7036d702f68086c7f3c63727c1c162f8733898371e0c63047287d991a7a48dd4",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "albrecht",
+      "name": "Albrecht | king",
+      "canvas_node_id": "8e1c02d6-42ac-48c2-b9a6-764bd5ae700a",
+      "library_asset_id": "042ad787-be0c-47cd-8125-ce36b6403f93",
+      "sha256": "899382ca63629e8efa2f6aed234377ce1b3572f10b679095f46626fd01cec40a",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "erik",
+      "name": "Erik | adult prince",
+      "canvas_node_id": "30e871ea-44ad-4d15-9bde-02ab5b0317a2",
+      "library_asset_id": "963505be-bdc1-4293-b079-143329250978",
+      "sha256": "e8dd84746a656057f1ac0910b2e402a154f1481e5ba5995367ff7f0f31e49648",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "counting-room",
+      "name": "SET | Anna counting room | period candidate",
+      "canvas_node_id": "d9959577-f9b5-419a-83a7-dc1fe1f03cf5",
+      "library_asset_id": "bf2cd64e-a443-4480-9570-2a9180616b6d",
+      "sha256": "cdbd854144ea416d201567ec04c2ebf52bdae5e0e10f8196759b36f2c02dd1d4",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "quay",
+      "name": "SET | Wismar quay | period candidate",
+      "canvas_node_id": "68006249-2e39-427b-adfb-3fae9ccd2464",
+      "library_asset_id": "38b8093d-df31-42e4-b881-b701fd945cdd",
+      "sha256": "1f7f86a67fe49bde0d3c9d6a40f8eb0ca7fe727f9ac7d41ffa66c2200ad73491",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "tavern",
+      "name": "SET | tavern | glazing review needed",
+      "canvas_node_id": "9e4c9a88-3132-405f-ba7a-e856524b530a",
+      "library_asset_id": "43b19324-2f80-4528-a00d-e997b6ad1290",
+      "sha256": "9364f682dc97b6fd435c8d187784f8cf92ff4b811abd10567db89d8d07662e9c",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "council-room",
+      "name": "SET | northern council room | candidate",
+      "canvas_node_id": "60c6d8fb-067a-415e-831c-44e8431b58a1",
+      "library_asset_id": "417c5ad6-d9f3-4ff1-95c9-988e01810602",
+      "sha256": "2a3aa4667e56d00486474edda46f21709d26ab576834922d846d4ad354e9372b",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "stein",
+      "name": "PROP | four-litre stoneware jug",
+      "canvas_node_id": "2b4e156a-c862-425b-b1c5-3babfada09df",
+      "library_asset_id": "04850e18-66dd-42f0-ac87-079d93cb2490",
+      "sha256": "664095335e5867ed6903592a00ce1981e65dc0c242df30e7349c8e0b08ebd5b2",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "cargo-cask",
+      "name": "PROP | hand-coopered cask",
+      "canvas_node_id": "18b7c35a-0aa3-42fa-9102-8deb48c481ef",
+      "library_asset_id": "bb154b6c-dd8f-4e84-b095-7cbda91cbee3",
+      "sha256": "d1dee230be1b43915273a364006d60636b02e6592b014a2e00ecdd85c619de8a",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "balance",
+      "name": "PROP | balance | construction review needed",
+      "canvas_node_id": "eb21cc0e-2c7b-480c-b738-cce876a7b42e",
+      "library_asset_id": "95b055a3-a4ae-433a-81ba-69683d6ebc1a",
+      "sha256": "e6473394a434dee3f769d674b58e2932e9a3200dd7be78f154f4f6edab12cacc",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "maren-option-b",
+      "name": "ALTERNATE | Maren pilot | option B",
+      "canvas_node_id": "f192d60a-d9b2-49e5-9a70-48ae509c0738",
+      "library_asset_id": "8513452c-1323-4f06-bbba-2f980a39d198",
+      "sha256": "3bdc28fe259089d96a0ccebcf1ac3ec7cf6b745be9838c79b76844c3d8d6e87e",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "elin",
+      "name": "EXTRA CAST | Elin | quay accounts",
+      "canvas_node_id": "caf5d604-f36d-4e3b-b027-8013e0920a7e",
+      "library_asset_id": "f573aa43-31ff-4a35-a42c-9ab6dc28adbd",
+      "sha256": "850a6717829c879085d8998e30ac752d9b8899a2a4540f79260329277c56d449",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "maria",
+      "name": "EXTRA CAST | Maria | separate from Margaret",
+      "canvas_node_id": "92b53b26-bffc-403a-9d00-3cc1a43d71b9",
+      "library_asset_id": "55cbb1b2-ac3c-4a56-92c9-1948e3081a5d",
+      "sha256": "debd7fde091cd39d9a41418bc60b8d8b6798ad9abea6191f86fc16549c50c84f",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "klaus-option-a",
+      "name": "ALTERNATE | Klaus | long cote review",
+      "canvas_node_id": "0a76122d-f2fb-4d52-8881-a4783646cbef",
+      "library_asset_id": "09e538fe-3ba6-4542-b97d-9d7084eed168",
+      "sha256": "66043ca53dc86a48cc71c7036447791160a2f74fc1a6a7a518b9bed7d9241e7f",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "boat-exterior",
+      "name": "GEOMETRY | large cog | working square sail",
+      "canvas_node_id": "8826cc42-4b75-4a81-a16f-9623cde34603",
+      "library_asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+      "sha256": "be60b0b3e94833e11f693e35bcf08791a16c7388db82fd589161b803434de1ce",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "boat-deck",
+      "name": "GEOMETRY | same cog | deck framing",
+      "canvas_node_id": "7005263b-72b6-44e8-b480-2bb583daddc1",
+      "library_asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+      "sha256": "be60b0b3e94833e11f693e35bcf08791a16c7388db82fd589161b803434de1ce",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "danish-cog",
+      "name": "GEOMETRY | Danish merchant ship",
+      "canvas_node_id": "ea24e535-7927-4034-b3f2-f03d22453aac",
+      "library_asset_id": "5d43b7fd-bb5c-4ba5-9550-b37460471ddc",
+      "sha256": "0e99945d8cb59456ee1319b648507f3b5b0d569a00fb2e1e9ca4a3fd857bcdc4",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "boat-storm",
+      "name": "GEOMETRY | same cog | storm state",
+      "canvas_node_id": "26d9539c-5cfa-4aa5-a33f-9b86e5bdc919",
+      "library_asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+      "sha256": "1c0154bf83a10e9356f162cbb29ea9cb16c6bb5c2612d1e29eeaeba54a6a7c67",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "stockholm",
+      "name": "PLACE | Stockholm city and harbour",
+      "canvas_node_id": "0a5da10d-2e0e-4989-b868-e2870a277de3",
+      "library_asset_id": "e8b78f35-27b5-4094-b015-fc9307a89b0e",
+      "sha256": "2200d0ce741d15075d2348d34eb32bafe4c64650dc6da3d6f44e00e289249a83",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "battlefield",
+      "name": "PLACE | Asle field | 1389",
+      "canvas_node_id": "d97b93eb-fe50-410c-8cc1-0b812494e3c0",
+      "library_asset_id": "94311047-3406-4eaf-ae8e-dac743fe9049",
+      "sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "bedchamber",
+      "name": "SET | empty bedside chamber",
+      "canvas_node_id": "7a19e6b6-3d9d-4f46-96fd-79d78a014fa6",
+      "library_asset_id": "1541bdac-f7ca-465c-a574-912d9ec14e3a",
+      "sha256": "c46845f68b1da2d8dd87de1597474c645042d1f834b8617e95f303f060f3795a",
+      "status": "retained_geometry_or_location_reference"
+    }
+  ],
+  "chains": [
+    {
+      "beat": "F01",
+      "variant": "A",
+      "anchor": {
+        "id": "9bdb2e02-2fdd-4500-b7b8-19d8f79e6272",
+        "name": "F01 A | anchor image",
+        "alias": "f01-a",
+        "prompt": "Baltic Sea, around 1391. @klaus watches @danish-cog in the distance from the rail of @boat-exterior. The large square sail draws gently in a light breeze; the crew keeps low and quiet. Pale fog, slow water, concealed weapons. Wide rail-height frame.",
+        "inputs": [
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "8826cc42-4b75-4a81-a16f-9623cde34603",
+          "ea24e535-7927-4034-b3f2-f03d22453aac",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+          "15a22b87-64fe-499c-9758-197f6d8a47f9"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "b540e951-6c10-40bc-97da-e2cd4aa6c456",
+        "name": "F01 A | VIDEO | FLUX 3.1",
+        "alias": "video-f01-a",
+        "prompt": "In @f01-a, @klaus watches the distant Danish ship and says quietly, \"Easy. Bring us closer.\" The square sail draws gently through pale fog and the heavy hull leaves a low wake. Creaking oak, soft water, no music.",
+        "camera": "Slow track along the rail.",
+        "inputs": [
+          "9bdb2e02-2fdd-4500-b7b8-19d8f79e6272",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+          "15a22b87-64fe-499c-9758-197f6d8a47f9"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 10,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+        "15a22b87-64fe-499c-9758-197f6d8a47f9"
+      ]
+    },
+    {
+      "beat": "F01",
+      "variant": "B",
+      "anchor": {
+        "id": "76adecc2-a6fa-4ce8-9d01-dc3493b88100",
+        "name": "F01 B | anchor image",
+        "alias": "f01-b",
+        "prompt": "Baltic Sea, around 1391. Close on @klaus at the rail of @boat-exterior, watching @danish-cog through the fog. His hands rest still on the oak rail. A quietly drawing sail and a low wake make the slow approach visible.",
+        "inputs": [
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "8826cc42-4b75-4a81-a16f-9623cde34603",
+          "ea24e535-7927-4034-b3f2-f03d22453aac",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+          "138316a2-7583-47c8-93aa-4409d4dd16e2"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "e0314620-6cdd-44d0-b1cf-f6782c6499ef",
+        "name": "F01 B | VIDEO | FLUX 3.1",
+        "alias": "video-f01-b",
+        "prompt": "In @f01-b, @klaus watches the distant Danish ship and says quietly, \"Easy. Bring us closer.\" The square sail draws gently through pale fog and the heavy hull leaves a low wake. Creaking oak, soft water, no music.",
+        "camera": "Slow track along the rail.",
+        "inputs": [
+          "76adecc2-a6fa-4ce8-9d01-dc3493b88100",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+          "138316a2-7583-47c8-93aa-4409d4dd16e2"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 10,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+        "138316a2-7583-47c8-93aa-4409d4dd16e2"
+      ]
+    },
+    {
+      "beat": "F02",
+      "variant": "A",
+      "anchor": {
+        "id": "ad8d4e39-1fd1-4752-b0d5-fcd55db41585",
+        "name": "F02 A | anchor image",
+        "alias": "f02-a",
+        "prompt": "Aboard @boat-deck in pale Baltic fog, around 1391. @hinrik folds worn canvas over an axe while @cord tucks a short blade beneath it. The men work low beside the rail, their faces visible. Close working two-shot, quiet anticipation.",
+        "inputs": [
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+          "7005263b-72b6-44e8-b480-2bb583daddc1",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "21f67724-a65c-49b2-bf02-6d166614f26c",
+        "name": "F02 A | VIDEO | FLUX 3.1",
+        "alias": "video-f02-a",
+        "prompt": "On the deck in @f02-a, @hinrik folds canvas over an axe while @cord conceals his blade beside it. The men keep low and quiet as the cog approaches through fog. Cloth, rope and soft water, no music.",
+        "camera": "Close working two-shot.",
+        "inputs": [
+          "ad8d4e39-1fd1-4752-b0d5-fcd55db41585",
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 6,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "a78c3175-47b5-4b9e-b415-72e85539b22a",
+        "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F03-ledger",
+      "variant": "A",
+      "anchor": {
+        "id": "eb0fcfbb-90d3-4f3d-98b9-da2b97c99ff3",
+        "name": "F03-ledger A | anchor image",
+        "alias": "f03-ledger-a",
+        "prompt": "Wismar, around 1391. In @counting-room, @anna opens a parchment account beside @klaus. Her finger stops at a buyer's mark. An oak table, a quill and a linen-wrapped cloth bolt fill the near edge. Intimate over-table frame.",
+        "inputs": [
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "d9959577-f9b5-419a-83a7-dc1fe1f03cf5",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "a6cd7cf0-c4a3-4a20-ae50-fc7458283f0d",
+        "name": "F03-ledger A | VIDEO | FLUX 3.1",
+        "alias": "video-f03-ledger-a",
+        "prompt": "In @f03-ledger-a, @anna opens the parchment account beside @klaus and stops her finger at a buyer's mark. He leans closer to read it. Paper, wool and quiet harbour sounds, no music.",
+        "camera": "A small move toward the account.",
+        "inputs": [
+          "eb0fcfbb-90d3-4f3d-98b9-da2b97c99ff3",
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 6,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "6214676f-fe4c-477a-b069-39bfeb8ad151",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F03",
+      "variant": "A",
+      "anchor": {
+        "id": "d0a058c4-121d-4572-8bce-dac053ecbfb2",
+        "name": "F03 A | anchor image",
+        "alias": "f03-a",
+        "prompt": "",
+        "inputs": [
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "d9959577-f9b5-419a-83a7-dc1fe1f03cf5",
+          "b8e2ecfc-9032-4a66-af7e-4717c6b03fb6",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "b8e2ecfc-9032-4a66-af7e-4717c6b03fb6"
+      ],
+      "video": {
+        "id": "c50769f5-2f49-4212-8867-4674fb019802",
+        "name": "F03 A | VIDEO | FLUX 3.1",
+        "alias": "video-f03-a",
+        "prompt": "In @f03-a, @anna tells @klaus, \"Salt and provisions for Stockholm. You deliver to the buyers I name.\" He answers, \"I can get it there.\" Her hand stays on the account as she weighs his answer. Quiet room and harbour sounds, no music.",
+        "camera": "Eye-level two-shot, held through the exchange.",
+        "inputs": [
+          "d0a058c4-121d-4572-8bce-dac053ecbfb2",
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 10,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "6214676f-fe4c-477a-b069-39bfeb8ad151",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F03",
+      "variant": "B",
+      "anchor": {
+        "id": "7ce314b6-0c64-4a82-afd4-9afe14296743",
+        "name": "F03 B | anchor image",
+        "alias": "f03-b",
+        "prompt": "",
+        "inputs": [
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "d9959577-f9b5-419a-83a7-dc1fe1f03cf5",
+          "bdf33eb1-8f00-413c-8ec9-66b517dfc066",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "bdf33eb1-8f00-413c-8ec9-66b517dfc066"
+      ],
+      "video": {
+        "id": "a4a9b3f2-1621-40be-83da-475ba4901cb7",
+        "name": "F03 B | VIDEO | FLUX 3.1",
+        "alias": "video-f03-b",
+        "prompt": "In @f03-b, @anna tells @klaus, \"Salt and provisions for Stockholm. You deliver to the buyers I name.\" He answers, \"I can get it there.\" Her hand stays on the account as she weighs his answer. Quiet room and harbour sounds, no music.",
+        "camera": "Eye-level two-shot, held through the exchange.",
+        "inputs": [
+          "7ce314b6-0c64-4a82-afd4-9afe14296743",
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 10,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "6214676f-fe4c-477a-b069-39bfeb8ad151",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F04",
+      "variant": "A",
+      "anchor": {
+        "id": "5e1a8387-604d-4d0a-9afa-d66589fd9711",
+        "name": "F04 A | anchor image",
+        "alias": "f04-a",
+        "prompt": "Wismar, around 1391. On @quay, @hinrik guides a linen salt sack toward the landing while @klaus checks a scratched wooden tally. Hemp lifting gear takes the weight above them. Medium working frame with red-brick warehouses beyond.",
+        "inputs": [
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "68006249-2e39-427b-adfb-3fae9ccd2464",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "4e012eab-27b3-42f5-bde2-f04e95cb175e",
+        "name": "F04 A | VIDEO | FLUX 3.1",
+        "alias": "video-f04-a",
+        "prompt": "At the landing in @f04-a, @hinrik guides the linen salt sack aboard while @klaus checks the wooden tally. Hemp tightens as the sling takes the load. Footsteps on oak, rope strain and water, no music.",
+        "camera": "Follow the weight of the lifted sack.",
+        "inputs": [
+          "5e1a8387-604d-4d0a-9afa-d66589fd9711",
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 6,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "a78c3175-47b5-4b9e-b415-72e85539b22a",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F05-weather",
+      "variant": "A",
+      "anchor": {
+        "id": "e8b6206b-ae85-450a-80b1-68d6c099b624",
+        "name": "F05-weather A | anchor image",
+        "alias": "f05-weather-a",
+        "prompt": "",
+        "inputs": [
+          "0d6985f0-5bee-46b3-b105-045e7f2a2a9b",
+          "26d9539c-5cfa-4aa5-a33f-9b86e5bdc919",
+          "ed88f7d5-caa9-4b20-914d-79b3bf46f173",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "ed88f7d5-caa9-4b20-914d-79b3bf46f173"
+      ],
+      "video": {
+        "id": "78ae102d-525f-483f-80ae-bce41ceeb081",
+        "name": "F05-weather A | VIDEO | FLUX 3.1",
+        "alias": "video-f05-weather-a",
+        "prompt": "In @f05-weather-a, @maren braces the stern tiller as a steep wave lifts the heavy cog. She shouts over the wind, \"The deep channel is watched! We take the shoals!\" Shortened square sail pulls hard; waves strike the hull. No music.",
+        "camera": "Deck-height view moving with the hull.",
+        "inputs": [
+          "e8b6206b-ae85-450a-80b1-68d6c099b624",
+          "0d6985f0-5bee-46b3-b105-045e7f2a2a9b",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "0d6985f0-5bee-46b3-b105-045e7f2a2a9b"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F05-weather",
+      "variant": "B",
+      "anchor": {
+        "id": "45e7aee9-98b2-4ef0-b624-172303b2a386",
+        "name": "F05-weather B | anchor image",
+        "alias": "f05-weather-b",
+        "prompt": "Baltic Sea, around 1391. Close on @maren holding the tiller of @boat-storm through a gust. Rain lashes her face and the timber rail behind her tilts with the swell. A forceful, concentrated expression, hands firm on the oak.",
+        "inputs": [
+          "0d6985f0-5bee-46b3-b105-045e7f2a2a9b",
+          "26d9539c-5cfa-4aa5-a33f-9b86e5bdc919",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "161b8a33-a45b-47e1-a039-b9082a32d4a5",
+        "name": "F05-weather B | VIDEO | FLUX 3.1",
+        "alias": "video-f05-weather-b",
+        "prompt": "In @f05-weather-b, @maren braces the stern tiller as a steep wave lifts the heavy cog. She shouts over the wind, \"The deep channel is watched! We take the shoals!\" Shortened square sail pulls hard; waves strike the hull. No music.",
+        "camera": "Deck-height view moving with the hull.",
+        "inputs": [
+          "45e7aee9-98b2-4ef0-b624-172303b2a386",
+          "0d6985f0-5bee-46b3-b105-045e7f2a2a9b",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "0d6985f0-5bee-46b3-b105-045e7f2a2a9b"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F05",
+      "variant": "A",
+      "anchor": {
+        "id": "b895f1da-ee16-4f9b-b75e-dac719605edc",
+        "name": "F05 A | anchor image",
+        "alias": "f05-a",
+        "prompt": "",
+        "inputs": [
+          "866f2971-6a2b-436e-b41b-9f7fd0da66cc",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "26d9539c-5cfa-4aa5-a33f-9b86e5bdc919",
+          "003e7264-9f2d-4cae-99a3-e33fb90875df",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "003e7264-9f2d-4cae-99a3-e33fb90875df"
+      ],
+      "video": {
+        "id": "cdd828ad-21df-461a-adf0-1e5b4d3a39c6",
+        "name": "F05 A | VIDEO | FLUX 3.1",
+        "alias": "video-f05-a",
+        "prompt": "In @f05-a, @gese shouts at @klaus over the squall, \"What did you promise us?\" He shouts back, \"A share!\" She answers, \"Then keep us alive to spend it!\" Rain lashes their faces; water and rigging fill the pauses. No music.",
+        "camera": "Close two-shot in the rain.",
+        "inputs": [
+          "b895f1da-ee16-4f9b-b75e-dac719605edc",
+          "866f2971-6a2b-436e-b41b-9f7fd0da66cc",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 11,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "866f2971-6a2b-436e-b41b-9f7fd0da66cc",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F06",
+      "variant": "A",
+      "anchor": {
+        "id": "5a422d36-9c16-41ba-b97d-84ff08b4101f",
+        "name": "F06 A | anchor image",
+        "alias": "f06-a",
+        "prompt": "Baltic storm, around 1391. On @boat-storm, @cord has slipped toward the rail. @klaus catches his wrist while @hinrik braces Klaus from behind. The tilted oak deck and rain show the weight pulling against them. One legible rescue composition.",
+        "inputs": [
+          "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "26d9539c-5cfa-4aa5-a33f-9b86e5bdc919",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "2723a252-0b0e-4a86-8bdf-737273a8aa85",
+        "name": "F06 A | VIDEO | FLUX 3.1",
+        "alias": "video-f06-a",
+        "prompt": "On the tilting deck in @f06-a, @cord slips toward the rail. @klaus catches his wrist and @hinrik braces Klaus from behind. Their weight pulls against the wet oak as the hull rolls. Boots scrape, a sharp breath and crashing water; no music.",
+        "camera": "Hold the rescue in one readable view.",
+        "inputs": [
+          "5a422d36-9c16-41ba-b97d-84ff08b4101f",
+          "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 6,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709",
+        "a78c3175-47b5-4b9e-b415-72e85539b22a"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F07",
+      "variant": "A",
+      "anchor": {
+        "id": "d4027d5b-519f-469d-b12c-87bdeeaa0c74",
+        "name": "F07 A | anchor image",
+        "alias": "f07-a",
+        "prompt": "Stockholm harbour, around 1391. @cord checks the final linen salt sack on a timber landing beneath @stockholm. A scratched tally and an empty lifting sling sit beside him. Wide enough to see the water, quay and completed cargo.",
+        "inputs": [
+          "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+          "0a5da10d-2e0e-4989-b868-e2870a277de3",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "ff6ce8a6-a157-4327-a000-96f3368181bf",
+        "name": "F07 A | VIDEO | FLUX 3.1",
+        "alias": "video-f07-a",
+        "prompt": "In @f07-a, @cord checks the last salt sack on the Stockholm landing and finishes his tally. He looks from the empty lifting sling to the delivered cargo. Harbour work and water, no music.",
+        "camera": "Small track beside the completed cargo.",
+        "inputs": [
+          "d4027d5b-519f-469d-b12c-87bdeeaa0c74",
+          "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F08",
+      "variant": "A",
+      "anchor": {
+        "id": "cbce3c81-32a8-47d2-8e64-c2b64835a58a",
+        "name": "F08 A | anchor image",
+        "alias": "f08-a",
+        "prompt": "",
+        "inputs": [
+          "b6b89580-c0bd-4a48-97ce-bd422381467a",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "60c6d8fb-067a-415e-831c-44e8431b58a1",
+          "2547f1a8-6e47-4f7c-b877-f4416d3dea1f",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "2547f1a8-6e47-4f7c-b877-f4416d3dea1f"
+      ],
+      "video": {
+        "id": "64f0e2b4-42fd-47c0-8422-657ea7012285",
+        "name": "F08 A | VIDEO | FLUX 3.1",
+        "alias": "video-f08-a",
+        "prompt": "In @f08-a, @johan pushes the folded parchment toward @klaus. \"You will raid Margaret's ships. Under my protection.\" Klaus studies Johan before touching the paper. Quiet cloth and paper sounds, no music.",
+        "camera": "A patient two-shot across the table.",
+        "inputs": [
+          "cbce3c81-32a8-47d2-8e64-c2b64835a58a",
+          "b6b89580-c0bd-4a48-97ce-bd422381467a",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 13,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "b6b89580-c0bd-4a48-97ce-bd422381467a",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F09",
+      "variant": "A",
+      "anchor": {
+        "id": "916b6771-d6d1-438c-b74f-8d58cb34be6f",
+        "name": "F09 A | anchor image",
+        "alias": "f09-a",
+        "prompt": "Baltic Sea around 1391. @boat-exterior draws close alongside @danish-cog under working square sails. Both large hulls rise on the same heavy swell. A thrown hemp line arcs across the narrowing water. Wide view of the two distinct ships, the clash still ahead.",
+        "inputs": [
+          "8826cc42-4b75-4a81-a16f-9623cde34603",
+          "ea24e535-7927-4034-b3f2-f03d22453aac",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "efe6c87b-2845-4e2b-b98b-e26eb5c30670",
+        "name": "F09 A | VIDEO | FLUX 3.1",
+        "alias": "video-f09-a",
+        "prompt": "The two large ships in @f09-a rise on the same heavy swell as they draw alongside under working sails. An unnamed sailor throws a hemp line across the narrowing water; it pulls taut. Wind, hull creaks and shouted work calls. The clash is still ahead. No music.",
+        "camera": "Wide view holding both hulls.",
+        "inputs": [
+          "916b6771-d6d1-438c-b74f-8d58cb34be6f",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F10",
+      "variant": "A",
+      "anchor": {
+        "id": "b23c3349-955f-4294-b0a4-dcd78365e87e",
+        "name": "F10 A | anchor image",
+        "alias": "f10-a",
+        "prompt": "Inside the oak-ribbed hold of @danish-cog around 1391, an unnamed sailor lifts the wooden lid of @cargo-cask to show salted herring. Linen-wrapped Flemish cloth lies beside the cask. Narrow hatchlight falls across the hand-worked cargo. A close material-rich frame.",
+        "inputs": [
+          "ea24e535-7927-4034-b3f2-f03d22453aac",
+          "18b7c35a-0aa3-42fa-9102-8deb48c481ef",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "9ea54aad-42e8-41a2-875a-4a4554470013",
+        "name": "F10 A | VIDEO | FLUX 3.1",
+        "alias": "video-f10-a",
+        "prompt": "In the oak-ribbed hold in @f10-a, an unnamed sailor lifts the wooden cask lid to reveal salted herring beside wrapped Flemish cloth. Hatchlight shifts with the ship's roll. Wood, cloth and muffled sea sounds, no music.",
+        "camera": "Close on the revealed cargo.",
+        "inputs": [
+          "b23c3349-955f-4294-b0a4-dcd78365e87e",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F11",
+      "variant": "A",
+      "anchor": {
+        "id": "a4e83c73-f26e-4764-a0bc-cb946a38e3e5",
+        "name": "F11 A | anchor image",
+        "alias": "f11-a",
+        "prompt": "",
+        "inputs": [
+          "3e313842-098d-4c35-aba6-79ff2f2f61d7",
+          "9e808986-9c64-4e1c-aa6a-573907a3b4a8",
+          "7a19e6b6-3d9d-4f46-96fd-79d78a014fa6",
+          "178f079f-b00b-453c-8999-2df5ecc7275c",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "178f079f-b00b-453c-8999-2df5ecc7275c"
+      ],
+      "video": {
+        "id": "54b65528-1a19-44cd-9180-2150a3d538c1",
+        "name": "F11 A | VIDEO | FLUX 3.1",
+        "alias": "video-f11-a",
+        "prompt": "In @f11-a, @margaret holds @oluf beneath the blue wool coverlet. His breathing fades and she draws him closer, her ivory veil falling beside his face. Quiet breath, linen and distant room sounds. No dialogue or music.",
+        "camera": "Slow move toward mother and son.",
+        "inputs": [
+          "a4e83c73-f26e-4764-a0bc-cb946a38e3e5",
+          "3e313842-098d-4c35-aba6-79ff2f2f61d7",
+          "9e808986-9c64-4e1c-aa6a-573907a3b4a8",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "3e313842-098d-4c35-aba6-79ff2f2f61d7",
+        "9e808986-9c64-4e1c-aa6a-573907a3b4a8"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F12",
+      "variant": "A",
+      "anchor": {
+        "id": "93e8f727-df13-465a-8382-59bfc42e9fcf",
+        "name": "F12 A | anchor image",
+        "alias": "f12-a",
+        "prompt": "",
+        "inputs": [
+          "3e313842-098d-4c35-aba6-79ff2f2f61d7",
+          "60c6d8fb-067a-415e-831c-44e8431b58a1",
+          "8cebd172-5593-472a-85c6-7e42a58613ec",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "8cebd172-5593-472a-85c6-7e42a58613ec"
+      ],
+      "video": {
+        "id": "26692e87-4190-432e-ae5e-912e7c38e87c",
+        "name": "F12 A | VIDEO | FLUX 3.1",
+        "alias": "video-f12-a",
+        "prompt": "In @f12-a, @margaret rests her palm on the declaration and tells the silent room firmly, \"You will answer to me.\" She holds their gaze. Paper and a small movement of wool in the quiet chamber, no music.",
+        "camera": "Slow, restrained push toward her.",
+        "inputs": [
+          "93e8f727-df13-465a-8382-59bfc42e9fcf",
+          "3e313842-098d-4c35-aba6-79ff2f2f61d7",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 7,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "3e313842-098d-4c35-aba6-79ff2f2f61d7"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F13",
+      "variant": "A",
+      "anchor": {
+        "id": "7c185960-81f2-490c-b808-eefafb4315f5",
+        "name": "F13 A | anchor image",
+        "alias": "f13-a",
+        "prompt": "\u00c5sle, 1389. Across @battlefield, cavalry drives through a gap in a muddy shield line. A lowered lance meets a raised wooden shield while the leading horse is still moving forward. Wet earth, wool and mail, a sustained wide battlefield composition.",
+        "inputs": [
+          "d97b93eb-fe50-410c-8cc1-0b812494e3c0",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "789b61db-c148-4bf1-aea4-5502066b5878",
+        "name": "F13 A | VIDEO | FLUX 3.1",
+        "alias": "video-f13-a",
+        "prompt": "The cavalry in @f13-a gallops straight through the gap in the muddy shield line. A lowered lance strikes a raised wooden shield while the horses keep driving forward. Foot soldiers scramble aside. Hooves, mud, impacts and battle shouts, no music.",
+        "camera": "Track beside the riders as they pass the shield line.",
+        "inputs": [
+          "7c185960-81f2-490c-b808-eefafb4315f5",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F13",
+      "variant": "B",
+      "anchor": {
+        "id": "ef05de00-fa94-4b4d-9a62-c162aea50be6",
+        "name": "F13 B | anchor image",
+        "alias": "f13-b",
+        "prompt": "\u00c5sle, 1389. A low side view across @battlefield catches the leading horse and rider already passing the broken shield line. Mud flies from the hooves and a shield turns under the lance. A single clear moment of forward momentum.",
+        "inputs": [
+          "d97b93eb-fe50-410c-8cc1-0b812494e3c0",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "03bd1713-5f80-444f-906a-3590ed95caa3",
+        "name": "F13 B | VIDEO | FLUX 3.1",
+        "alias": "video-f13-b",
+        "prompt": "The cavalry in @f13-b gallops straight through the gap in the muddy shield line. A lowered lance strikes a raised wooden shield while the horses keep driving forward. Foot soldiers scramble aside. Hooves, mud, impacts and battle shouts, no music.",
+        "camera": "Track beside the riders as they pass the shield line.",
+        "inputs": [
+          "ef05de00-fa94-4b4d-9a62-c162aea50be6",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F14",
+      "variant": "A",
+      "anchor": {
+        "id": "509fc7a6-1a66-4b80-b706-0ae219706d96",
+        "name": "F14 A | anchor image",
+        "alias": "f14-a",
+        "prompt": "After \u00c5sle, 1389. @albrecht and his adult son @erik stand bareheaded under guard on @battlefield, their wool and fine cloth wet with mud. Albrecht turns toward a distant voice while Erik watches his father. A still, close two-shot after the violence.",
+        "inputs": [
+          "8e1c02d6-42ac-48c2-b9a6-764bd5ae700a",
+          "30e871ea-44ad-4d15-9bde-02ab5b0317a2",
+          "d97b93eb-fe50-410c-8cc1-0b812494e3c0",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "a2e569af-dab9-4d72-b6e3-eef692606ec6",
+        "name": "F14 A | VIDEO | FLUX 3.1",
+        "alias": "video-f14-a",
+        "prompt": "In @f14-a, @albrecht and his adult son @erik stand under guard on the muddy field. Albrecht turns toward a distant voice; Erik watches his father's response. Wind, breathing and distant men gathering equipment, no music.",
+        "camera": "Still close two-shot after the battle.",
+        "inputs": [
+          "509fc7a6-1a66-4b80-b706-0ae219706d96",
+          "8e1c02d6-42ac-48c2-b9a6-764bd5ae700a",
+          "30e871ea-44ad-4d15-9bde-02ab5b0317a2",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 7,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "8e1c02d6-42ac-48c2-b9a6-764bd5ae700a",
+        "30e871ea-44ad-4d15-9bde-02ab5b0317a2"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F15",
+      "variant": "A",
+      "anchor": {
+        "id": "f69fcf82-3fc8-4557-a3d6-c08d4abf745d",
+        "name": "F15 A | anchor image",
+        "alias": "f15-a",
+        "prompt": "Stockholm in the siege winter of 1393\u201394. Small grain boats row beneath @stockholm toward a timber landing. Civilians scramble into shelter as one castle gun fires from the wall. Grey smoke above cold water, a wide readable view of city, boats and castle.",
+        "inputs": [
+          "0a5da10d-2e0e-4989-b868-e2870a277de3",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "899d5838-f018-4973-8a0b-69451435960e",
+        "name": "F15 A | VIDEO | FLUX 3.1",
+        "alias": "video-f15-a",
+        "prompt": "In @f15-a, grain boats row toward the timber landing beneath besieged Stockholm. Civilians scramble into shelter as one castle gun fires from the wall. Grey smoke drifts over cold water. Oars, running feet and the single report, no music.",
+        "camera": "Wide view keeping the city and relief boats visible.",
+        "inputs": [
+          "f69fcf82-3fc8-4557-a3d6-c08d4abf745d",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F16",
+      "variant": "A",
+      "anchor": {
+        "id": "9359dcbe-7d2d-479b-b789-78088d253e5c",
+        "name": "F16 A | anchor image",
+        "alias": "f16-a",
+        "prompt": "A Stockholm timber quay in the winter of 1393\u201394. An unnamed clerk weighs grain with @balance while a household pools its few coins. Wrapped sacks, pottery and rough wool fill the small working space; @stockholm rises beyond. An intimate view of the ordinary cost of the siege.",
+        "inputs": [
+          "0a5da10d-2e0e-4989-b868-e2870a277de3",
+          "eb21cc0e-2c7b-480c-b738-cce876a7b42e",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "e6d61153-ba51-4d34-9608-e76882b6b7da",
+        "name": "F16 A | VIDEO | FLUX 3.1",
+        "alias": "video-f16-a",
+        "prompt": "On the winter quay in @f16-a, an unnamed clerk pours grain into the balance while a household pools its coins. They watch the pan settle before the sack is closed. Grain, small metal weights and cold harbour wind, no music.",
+        "camera": "A gentle move from the coins toward the weighing.",
+        "inputs": [
+          "9359dcbe-7d2d-479b-b789-78088d253e5c",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 10,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F17",
+      "variant": "A",
+      "anchor": {
+        "id": "1122707f-66c2-4542-96b5-09cdcb93458a",
+        "name": "F17 A | anchor image",
+        "alias": "f17-a",
+        "prompt": "",
+        "inputs": [
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "2b4e156a-c862-425b-b1c5-3babfada09df",
+          "9e4c9a88-3132-405f-ba7a-e856524b530a",
+          "2fef90d0-b458-4b59-bb1d-021dbf1c3585",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "2fef90d0-b458-4b59-bb1d-021dbf1c3585"
+      ],
+      "video": {
+        "id": "29489379-dc41-482c-a9e5-6388fed1a2aa",
+        "name": "F17 A | VIDEO | FLUX 3.1",
+        "alias": "video-f17-a",
+        "prompt": "In @f17-a, @klaus sets the enormous four-litre stoneware jug on the oak table beside an ordinary wooden cup. He releases its broad handle and lets out a small amused breath. A heavy stoneware thump, a low room murmur and hearth crackle, no music.",
+        "camera": "Close enough to feel the jug's scale.",
+        "inputs": [
+          "1122707f-66c2-4542-96b5-09cdcb93458a",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "2b4e156a-c862-425b-b1c5-3babfada09df",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 6,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F18",
+      "variant": "A",
+      "anchor": {
+        "id": "b7dbc036-994a-4405-af1a-3486232cc5f8",
+        "name": "F18 A | anchor image",
+        "alias": "f18-a",
+        "prompt": "A Baltic tavern around 1391. At an oak table in @tavern, @hinrik breaks a plain loaf and passes half to @cord. Both men watch the bread rather than the camera. Warm hearthlight, wooden cups and linen, a relaxed two-shot.",
+        "inputs": [
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+          "9e4c9a88-3132-405f-ba7a-e856524b530a",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "2e723862-3e99-4d43-ae2a-04429dc1519d",
+        "name": "F18 A | VIDEO | FLUX 3.1",
+        "alias": "video-f18-a",
+        "prompt": "At the table in @f18-a, @hinrik breaks the loaf and hands half to @cord. Cord takes it, meets his eye and smiles before eating. Bread, wooden cups, wool and a low tavern murmur, no music.",
+        "camera": "Relaxed eye-level two-shot.",
+        "inputs": [
+          "b7dbc036-994a-4405-af1a-3486232cc5f8",
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 6,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "a78c3175-47b5-4b9e-b415-72e85539b22a",
+        "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F19",
+      "variant": "A",
+      "anchor": {
+        "id": "3ba6ccb1-20bd-475a-afc4-a35ac1263cf7",
+        "name": "F19 A | anchor image",
+        "alias": "f19-a",
+        "prompt": "",
+        "inputs": [
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "68006249-2e39-427b-adfb-3fae9ccd2464",
+          "256f45e8-c9b4-4832-b5cf-85e38f00fe40",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [
+        "256f45e8-c9b4-4832-b5cf-85e38f00fe40"
+      ],
+      "video": {
+        "id": "d615049f-fc2d-4e16-a860-933acc9eb2ad",
+        "name": "F19 A | VIDEO | FLUX 3.1",
+        "alias": "video-f19-a",
+        "prompt": "On the sunset quay in @f19-a, @anna draws @klaus close. They kiss and rest their foreheads together, their hands settling at each other's waist. Soft water, cloth and natural breath. No dialogue or music.",
+        "camera": "A small intimate move, keeping both faces clear.",
+        "inputs": [
+          "3ba6ccb1-20bd-475a-afc4-a35ac1263cf7",
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 7,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "6214676f-fe4c-477a-b069-39bfeb8ad151",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F19",
+      "variant": "B",
+      "anchor": {
+        "id": "ff2937ca-b5fa-47f2-b5a3-864397e77e54",
+        "name": "F19 B | anchor image",
+        "alias": "f19-b",
+        "prompt": "Wismar around 1391. Close on @anna and @klaus kissing at the edge of @quay. Their hands rest naturally at each other's waist; the water behind them glows peach and pale blue. Their faces and different clothing colours remain clear.",
+        "inputs": [
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "68006249-2e39-427b-adfb-3fae9ccd2464",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "e700c700-8324-4e2c-9102-9314b306760c",
+        "name": "F19 B | VIDEO | FLUX 3.1",
+        "alias": "video-f19-b",
+        "prompt": "On the sunset quay in @f19-b, @anna draws @klaus close. They kiss and rest their foreheads together, their hands settling at each other's waist. Soft water, cloth and natural breath. No dialogue or music.",
+        "camera": "A small intimate move, keeping both faces clear.",
+        "inputs": [
+          "ff2937ca-b5fa-47f2-b5a3-864397e77e54",
+          "6214676f-fe4c-477a-b069-39bfeb8ad151",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 7,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "6214676f-fe4c-477a-b069-39bfeb8ad151",
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F20",
+      "variant": "A",
+      "anchor": {
+        "id": "006fbb88-40f9-47cb-969a-316a895dbbe0",
+        "name": "F20 A | anchor image",
+        "alias": "f20-a",
+        "prompt": "Baltic Sea around 1391. A dark view of @danish-cog emerges off the bow of @boat-storm. @klaus grips a working line as spray crosses the narrow water between the hulls. A wide frame that holds both ship scale and his response, before impact.",
+        "inputs": [
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "26d9539c-5cfa-4aa5-a33f-9b86e5bdc919",
+          "ea24e535-7927-4034-b3f2-f03d22453aac",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "5c1546fd-a31c-4cc9-8443-6c2ba6b4271f",
+        "name": "F20 A | VIDEO | FLUX 3.1",
+        "alias": "video-f20-a",
+        "prompt": "In @f20-a, the dark ship emerges off the bow as @klaus grips a working line. Spray crosses the narrowing water between the heavy hulls. He braces as the ships rise on the swell. Wind, rope and water, no music; the impact remains ahead.",
+        "camera": "Hold ship scale and the captain's response together.",
+        "inputs": [
+          "006fbb88-40f9-47cb-969a-316a895dbbe0",
+          "65f5b950-5535-478e-94ab-1cf3d87c8709",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 7,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "65f5b950-5535-478e-94ab-1cf3d87c8709"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F21",
+      "variant": "A",
+      "anchor": {
+        "id": "344ca680-9566-48e5-9ea4-b04a4ad1b48b",
+        "name": "F21 A | anchor image",
+        "alias": "f21-a",
+        "prompt": "Dark Baltic water under a final trace of reflected twilight. A thin line of foam crosses the lower edge and fades into deep blue-black. Soft film grain and a large quiet area of water for a later editorial title.",
+        "inputs": [
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "79314bf8-f6ac-46ff-885b-8babb4d40a96",
+        "name": "F21 A | VIDEO | FLUX 3.1",
+        "alias": "video-f21-a",
+        "prompt": "The thin foam line in @f21-a drifts across dark Baltic water and fades into the last reflected twilight. Gentle water and low wind, no speech or music.",
+        "camera": "A quiet fixed view of the water.",
+        "inputs": [
+          "344ca680-9566-48e5-9ea4-b04a4ad1b48b",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 6,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    },
+    {
+      "beat": "F05-hinrik",
+      "variant": "C",
+      "anchor": {
+        "id": "3775c999-e309-4fac-a67a-b2d4027721bb",
+        "name": "F05 C | Hinrik at the helm | alternative anchor",
+        "alias": "f05-hinrik-c",
+        "prompt": "Baltic Sea, around 1391. @hinrik braces the oak stern tiller of @boat-storm as a steep wave lifts the heavy hull. His slate-blue wool is dark with rain and the shortened square sail pulls in the strong wind. Medium deck-height view of his hands and the working helm.",
+        "inputs": [
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "26d9539c-5cfa-4aa5-a33f-9b86e5bdc919",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "imageSettings": {
+          "model": "flux-3-1-image",
+          "aspect": "16:9",
+          "resolution": "4k",
+          "quality": "quality"
+        }
+      },
+      "anchor_prompt_text_nodes": [],
+      "video": {
+        "id": "0b6ba773-5452-4c3f-9f2c-b72f3fec95d0",
+        "name": "F05 C | Hinrik at the helm | VIDEO",
+        "alias": "video-f05-hinrik-c",
+        "prompt": "In @f05-hinrik-c, @hinrik braces the oak stern tiller as a steep wave lifts the cog. He shouts, \"Ease the sheet! She's coming round!\" His slate-blue wool is dark with rain and the shortened square sail pulls in the gust. Crashing water and rigging, no music.",
+        "camera": "Deck-height view of his hands and the helm.",
+        "inputs": [
+          "3775c999-e309-4fac-a67a-b2d4027721bb",
+          "a78c3175-47b5-4b9e-b415-72e85539b22a",
+          "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+        ],
+        "videoSettings": {
+          "model": "flux-3-omni",
+          "duration": 8,
+          "aspect": "16:9",
+          "resolution": "uhd",
+          "mode": "references",
+          "sound": true,
+          "speed": "quality"
+        }
+      },
+      "required_character_reference_nodes": [
+        "a78c3175-47b5-4b9e-b415-72e85539b22a"
+      ],
+      "style_text_nodes": [
+        "06e88a7a-99dd-4680-89da-6b0de8c69b5b"
+      ]
+    }
+  ],
+  "removed_redundant_prompt_text_nodes": [
+    "90df3383-9bca-433b-b31a-6c62323424f7",
+    "037c2c70-5e33-4aec-96f3-b0d94af138d4",
+    "b44c44c7-ca97-41e2-8350-84d19d315479",
+    "f4363d7f-d888-4702-bc55-44d79a343da0",
+    "0cb177c5-7c86-4ad9-9a95-628e6d1f8cde",
+    "eb7b2adb-6110-4917-8b24-35e01543020e",
+    "02cbc9fb-38d6-4392-a181-ac4be3af3abc",
+    "3d09489e-0f1e-4cdd-8088-2c71c5937ac8",
+    "ecd7903e-199b-491c-ba7a-b91881efe9e5",
+    "76258eed-2aa4-472f-af2d-c5ab54100e3e",
+    "c1dfefcd-668b-4731-961d-7d773f1b77d7",
+    "3075dbf9-837a-4a38-b4f9-f682b85c6902",
+    "d2b27511-ec46-4f2c-b50b-11cb53f79f64",
+    "ab0afc80-614a-4843-81e6-90ea37f24f8c",
+    "bbe44196-7fb7-4dae-8a2a-848fb91bc104",
+    "ae3944cd-011c-4905-814e-ea54fcbb415c",
+    "84388b05-eff8-471e-8949-4ae6c26dab99",
+    "221b66c4-4514-4bc4-aed0-a0380a264f9b",
+    "39aa099b-7e36-4917-a346-861fd8a5f311"
+  ],
+  "verification": {
+    "source_revision": 106,
+    "final_revision": 110,
+    "all_character_reference_edges_verified": true,
+    "all_style_edges_verified": true,
+    "original_selected_media_preserved": true,
+    "prompt_text_preserved": true,
+    "native_cache_verified": true,
+    "generation_submitted": false
+  }
+}
