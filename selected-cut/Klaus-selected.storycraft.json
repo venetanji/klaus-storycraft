@@ -68,7 +68,7 @@
         "title": "02b albrecht keys",
         "unit": "file-25",
         "duration": 17,
-        "description": "At his oak desk, Albrecht flattens an opened letter and looks toward the messenger: \"Who has the keys?\" The messenger replies, \"His executors.\" Albrecht reaches toward two iron keys, stops, then asks more quietly, \"Where will he be buried?\" He waits with his hand on the paper. A controlled low king's voice and a respectful mid-register reply; paper, cloth and wind at the window, no music.",
+        "description": "At his oak desk, Albrecht listens as an off-screen clerk says, \"Sire. The Swedish garrisons are taking orders from his executors.\" Albrecht presses the opened letter flat and replies quietly, \"Then send them mine.\" His hand stays on the parchment as the clerk withdraws. Respectful conversational speech and a restrained low reply; paper, cloth and wind at the window, no music.",
         "camera": "Slow push across the desk toward Albrecht's face.",
         "anchor_prompt": "",
         "use_anchor": false,
@@ -188,7 +188,7 @@
         "title": "Margaret - Swedish claim and Stockholm resolve",
         "unit": "file-9",
         "duration": 10,
-        "description": "Margaret plants her palm on the declaration and faces the lords across the oak table. In a mature, low voice with quiet authority she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" The room falls still under her gaze. Cloth, a bench creak and room air beneath her speech; no music.",
+        "description": "Margaret looks up from the sealed declaration and tells an officer just beyond the frame, \"Tell Denmark's captains to make ready. Albrecht has had his warning.\" Her voice is low and measured, each word clear. She waits for the officer to move. Paper and a sleeve brushing oak in the still council chamber; no music.",
         "camera": "Slow push from the council table to a steady medium close-up of Margaret.",
         "anchor_prompt": "",
         "use_anchor": false,
@@ -560,7 +560,7 @@
         "title": "02b albrecht keys",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "At his oak desk, Albrecht flattens an opened letter and looks toward the messenger: \"Who has the keys?\" The messenger replies, \"His executors.\" Albrecht reaches toward two iron keys, stops, then asks more quietly, \"Where will he be buried?\" He waits with his hand on the paper. A controlled low king's voice and a respectful mid-register reply; paper, cloth and wind at the window, no music.",
+        "text": "At his oak desk, Albrecht listens as an off-screen clerk says, \"Sire. The Swedish garrisons are taking orders from his executors.\" Albrecht presses the opened letter flat and replies quietly, \"Then send them mine.\" His hand stays on the parchment as the clerk withdraws. Respectful conversational speech and a restrained low reply; paper, cloth and wind at the window, no music.",
         "sources": [
           "reviewed-prompts.json#/shots/file-25"
         ],
@@ -645,7 +645,7 @@
         "title": "Margaret - Swedish claim and Stockholm resolve",
         "category": "Selected video prompts",
         "kind": "Video",
-        "text": "Margaret plants her palm on the declaration and faces the lords across the oak table. In a mature, low voice with quiet authority she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" The room falls still under her gaze. Cloth, a bench creak and room air beneath her speech; no music.",
+        "text": "Margaret looks up from the sealed declaration and tells an officer just beyond the frame, \"Tell Denmark's captains to make ready. Albrecht has had his warning.\" Her voice is low and measured, each word clear. She waits for the officer to move. Paper and a sleeve brushing oak in the still council chamber; no music.",
         "sources": [
           "reviewed-prompts.json#/shots/file-9"
         ],
@@ -904,7 +904,7 @@
         "id": "60731af2-cdc1-5991-89ee-4d2f3a34d696",
         "kind": "Video",
         "title": "02b albrecht keys",
-        "prompt": "At his oak desk, Albrecht flattens an opened letter and looks toward the messenger: \"Who has the keys?\" The messenger replies, \"His executors.\" Albrecht reaches toward two iron keys, stops, then asks more quietly, \"Where will he be buried?\" He waits with his hand on the paper. A controlled low king's voice and a respectful mid-register reply; paper, cloth and wind at the window, no music.",
+        "prompt": "At his oak desk, Albrecht listens as an off-screen clerk says, \"Sire. The Swedish garrisons are taking orders from his executors.\" Albrecht presses the opened letter flat and replies quietly, \"Then send them mine.\" His hand stays on the parchment as the clerk withdraws. Respectful conversational speech and a restrained low reply; paper, cloth and wind at the window, no music.",
         "shot_id": "139949fa-e219-5567-8451-c9c22cbc917f",
         "asset": null,
         "x": 280,
@@ -954,7 +954,7 @@
         "id": "199d3bbb-69b7-5d68-8837-883e0606c45c",
         "kind": "Video",
         "title": "Margaret - Swedish claim and Stockholm resolve",
-        "prompt": "Margaret plants her palm on the declaration and faces the lords across the oak table. In a mature, low voice with quiet authority she says, \"Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary.\" The room falls still under her gaze. Cloth, a bench creak and room air beneath her speech; no music.",
+        "prompt": "Margaret looks up from the sealed declaration and tells an officer just beyond the frame, \"Tell Denmark's captains to make ready. Albrecht has had his warning.\" Her voice is low and measured, each word clear. She waits for the officer to move. Paper and a sleeve brushing oak in the still council chamber; no music.",
         "shot_id": "b9970fbf-d725-5542-88c8-c5f9131a6228",
         "asset": null,
         "x": 280,

@@ -22,6 +22,10 @@ For boat shots and ship-reference selection, also read
 - Keep the scene's date and necessary period-location/prop references when
   shortening prompts. A character image does not establish a medieval set.
   Keep photographic style references separate from set and costume content.
+- Reuse the exact selected master for recurring hero props. Attach it directly
+  to prop-focused videos as well as their anchors; a context variant does not
+  become a new master automatically. Check the four-litre stein's scale, handle,
+  rim and surface, the cask's hoops and merchant mark, and the tableware's forms.
 - Attach each visible named character's exact selected sheet directly. Inspect
   Storycraft's frozen reference IDs, roles and selected variants before
   submission. Record full original hashes when available; missing downloads
