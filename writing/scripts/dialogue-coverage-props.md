@@ -36,10 +36,10 @@ selected references remain present. Source/receipt/review details live in the
 Generated geometry and material choices are design proposals; a commodity's
 historical record does not approve every container, mark, weight or packing.
 
-Keep the prior pilot rename intact: the production pilot is Maren. PR14's
-separate Hanne/pilot and Maren/deck-lead roles still need reconciliation before
-those later crew scenes are cast. Neither new dialogue scene resolves that
-identity question by reusing a face.
+Keep the confirmed pilot name: **Maren**. She has one identity; the former
+additional deck-lead profile does not establish a second crew member. Anna is
+the Wismar merchant. Historical source aliases and receipts remain evidence,
+and new casting images are separate candidates until selected.
 
 The main board now uses all 100 available cards. It links to the episode
 workflow/backlog board for further development; do not delete original cards

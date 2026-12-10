@@ -41,6 +41,19 @@ is an untested draft until its result has been watched and heard.
 
 ## References carry identity; prose assigns roles
 
+For new character references, use one person in one view. Additional angles
+are separate images, not extra figures on the same reference. The pilot is
+Maren (`person.maren`), distinct from Anna the merchant; two casting options
+are alternatives for the same person. Historical media handles are retained
+for lookup, not used as current character names.
+
+Keep the actual story year and necessary period location/prop inputs while
+shortening a prompt. A modern place name and a character portrait do not
+establish a fourteenth-century shop. Show hand-worked casks, wooden vessels,
+pottery, timber and period clothing through reviewed references. Separate
+photographic finish from scene content: a vintage-film style should not
+introduce modern fittings, contemporary clothing or fluorescent practicals.
+
 Attach the exact selected character sheets for every named visible character,
 alongside the necessary ship, scene, prop and audio inputs. Inspect actual IDs,
 media kinds, roles and selected variants in Storycraft's frozen call. Record original

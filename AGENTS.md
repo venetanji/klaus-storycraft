@@ -9,6 +9,19 @@ For boat shots and ship-reference selection, also read
 
 - Describe the shot's visible action and sound. Keep production checklists,
   source recovery, acceptance criteria and API instructions outside the prompt.
+- If retained, the pilot is Maren (`person.maren`); Anna is the Wismar merchant.
+  Do not reintroduce the pilot's former name or a second deck-lead identity.
+  Historical media handles and frozen receipts remain unchanged.
+- A compact-crew trailer option assigns route decisions to Klaus, the helm to
+  Hinrik, sail work to Gese and apprentice work to Cord, without a separate
+  pilot. Maren's casting studies stay optional; this test does not delete her
+  from episode canon or accepted media.
+- New character reference images show one person in one view. Keep other
+  angles in separate assets. Distinguish faces, silhouettes, wardrobe colours
+  and signature items; use the exact selected image in production.
+- Keep the scene's date and necessary period-location/prop references when
+  shortening prompts. A character image does not establish a medieval set.
+  Keep photographic style references separate from set and costume content.
 - Attach each visible named character's exact selected sheet directly. Inspect
   Storycraft's frozen reference IDs, roles and selected variants before
   submission. Record full original hashes when available; missing downloads
