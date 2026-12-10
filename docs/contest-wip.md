@@ -1,19 +1,30 @@
-# Klaus Störtebeker
+# Klaus · Preview and review cuts
 
-In the fourteenth-century Baltic, Klaus Störtebeker earns a name in a Wismar tavern for draining a tankard in one pull, and a duke’s attention for getting grain through to Stockholm. When the duke offers him protection to raid Queen Margaret’s ships, Klaus must decide whether to give the order that could make pirates of his crew.
+## Illustrated trailer preview
 
-## Work in progress
+Start with the [ten-still illustrated sequence](https://drive.google.com/file/d/1ifccW9i1ffBEJ2T3KZyM1jUjYRkUNgV2/view). It follows the earlier contest cut from Albrecht’s capture to a Wismar tavern, Anna’s cargo crossing and the offer that could turn Klaus’s crew into privateers.
 
-Ten stills from the selected FilmCraft source shots follow the opening encounter, Albrecht’s capture, Margaret’s claim, the Wismar tavern, Anna’s cargo, the crossing, Stockholm, Johan’s offer and the burning contract. The restored Johan scene uses the original line “Margaret’s ships”. [View the illustrated sequence](https://drive.google.com/file/d/1ifccW9i1ffBEJ2T3KZyM1jUjYRkUNgV2/view)
+The [character and look board](https://drive.google.com/file/d/10DxABOcg9oY81E_fWt2ZepngBSKdg_Cm/view) puts four production sheets beside the on-screen versions of Klaus, Margaret, Anna and Johan.
 
-## Characters and look
+These boards show stills from the earlier cut. They are not video links for the newer cuts below.
 
-The four original production sheets pair Klaus, Margaret, Anna and Johan with their on-screen appearances. [View the character and look board](https://drive.google.com/file/d/10DxABOcg9oY81E_fWt2ZepngBSKdg_Cm/view)
+## Latest review cuts
 
-Both links have anonymous, read-only access. The submission uses these links directly.
+The [December production delivery](../production/2026-12-08/DELIVERY.md) records four UHD work-in-progress cuts:
 
-## Workflow and source
+| Cut | Runtime | What it follows |
+| --- | ---: | --- |
+| **The Price of a Promise** | 2:00 | Anna’s delivery, the crew’s share and the cost of taking Johan’s offer. |
+| **The Two Ledgers** | 2:00 | The missing keys at court and the competing claims on a sack of grain in Stockholm. |
+| **Hold Fast** | 2:00 | Maren leads a rescue at sea, and the crew’s response shows what they owe each other. |
+| **Episode 1 · Who Holds the Keys?** | 10:50 | A beer bargain in Wismar runs alongside Albrecht’s attempt to gain control of Bo Jonsson Grip’s holdings. The cut follows the complete [D03 screenplay](../writing/scripts/s01e01.fountain). |
 
-[Open the selected cut and reproduce its shots](../selected-cut/README.md). The handoff includes a Storycraft project with the 21 moving-shot prompts, the matching FilmCraft timeline and the typed generation inputs for each shot. The older nine-scene v2 assembly remains available separately.
+The delivery record links to edit and sound records, not downloadable films. The movies are held separately for creative review. The Episode 1 cut is shorter than the season treatment’s 40-minute planning target.
 
-[Browse the project repository](https://github.com/venetanji/klaus-storycraft) · [Explore the Storycraft application](https://github.com/venetanji/storycraft) · [Studio MCP handoff](https://github.com/venetanji/storycraft/blob/main/docs/STUDIO-MCP.md)
+## Keep exploring
+
+- [Season One](../writing/season-one.md) follows the wider story over eight planned episodes.
+- [Storyworld](../storyworld/README.md) identifies what is documented, inferred or invented.
+- [Production guide](production-guide.md) explains the tools, the editable sound workflow and what you can open from this repo.
+
+[Back to Klaus](../README.md) · [Rights and source credits](../RIGHTS.md)
