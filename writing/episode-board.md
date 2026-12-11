@@ -12,6 +12,8 @@ The two trailer proposals below are provisional and do not revise the completed 
 4. **Johan asks for more.** Only after the delivery has proved Klaus can get a cargo through does Johan ask him to take another crew's cargo. “I carry cargo. I don't fight for kings.” “Then carry theirs.” This is his first raid, not his first voyage. Keep the Danish merchant encounter separate from Anna's shipment. Hold the wide as the ships meet; cut before we know whether Klaus goes through with it. The Visby vote comes later, after the crew has seen him work.
 5. **Keep the other images.** Preserve the aerial descent into Visby and a separate, full-scale Stockholm siege aerial. Young Klaus's tavern joke is a later flashback, not the same tavern as adult Wismar. Keep Albrecht's letter, Margaret at Oluf's bedside and Anna's bargain available as intercuts. If the cut ends on the Danish ship, cut to title before the outcome. Don't imply the siege and the fictional raid are the same engagement.
 
+A later-season [trailer beat about Klaus’s choice to keep raiding](trailer-after-the-truce.md) can stand alone or replace a proposed clash ending in a new edit. It does not revise any existing cut.
+
 Anna and Elin aren't rivals for Klaus. Anna trusts him with her grain; Elin won't let him use it to buy affection. Elin has her own people to answer to. When Klaus tells her he is feeding Stockholm, she can ask, “With whose grain?”
 
 ## Alternate trailer: Gotland, before the fight
