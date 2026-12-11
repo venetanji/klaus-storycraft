@@ -30,12 +30,12 @@ performance cues, shot/reverse-shot workflow and provisional scene 109 plan.
 
 ## Continuity to settle before the later crew episodes
 
-- **Pilot identity:** PR14 separates `person.hanne` (pilot) from `person.maren`
-  (deck lead). Gio previously renamed the production pilot Maren, and current
-  accepted voice/sheet references use that name. Keep those accepted bindings.
-  Resolve the additional role's name and identity before adapting Episode 3;
-  do not create a second person by reusing the pilot's face. Neither role is
-  needed in this opening draft.
+- **Pilot identity:** Gio confirmed the production name **Maren** on 10 December.
+  Use one `person.maren` identity for the pilot; the older separate deck-lead
+  profile is merged into her responsibilities. Anna remains the Wismar
+  merchant. Preserve accepted voice/sheet bindings and historical receipts;
+  choose new casting variants explicitly. Maren is not needed in this opening
+  draft.
 - **Court keys:** Episode 1 ends with Bo's castle keys still absent. The older
   Albrecht desk picture includes keys. Its design can inform the room, but
   that particular prop arrangement cannot silently establish that he has them.

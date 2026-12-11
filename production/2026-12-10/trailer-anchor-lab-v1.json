@@ -1,0 +1,627 @@
+{
+  "schema": "klaus.canvas-anchor-lab.v1",
+  "status": "authored-baseline-not-a-rendered-cut",
+  "canvas_id": "91acacbb-3e9b-4e0c-84d1-d69cc74eb86a",
+  "agent_saved_revision": 85,
+  "native_project_id": "95f3f49a-4bc9-4101-b878-f1187347a7d5",
+  "notes": [
+    "User may edit the live canvas after this baseline.",
+    "Pilot name is Maren if retained. Compact-crew alternative is proposed; no permanent episode deletion.",
+    "Original 11 cards were not edited.",
+    "Character references use one person per image; group ship images are geometry references.",
+    "No anchor or video generation was submitted when building the lab."
+  ],
+  "counts": {
+    "scene_groups": 20,
+    "trailer_beats": 23,
+    "image_drafts": 28,
+    "prompt_text_boxes": 28,
+    "reference_cards": 29,
+    "total_canvas_cards": 98
+  },
+  "image_settings": {
+    "model": "flux-3-1-image",
+    "aspect": "16:9",
+    "resolution": "4k",
+    "quality": "quality"
+  },
+  "shared_look": "Live-action late-medieval adventure photographed on soft 35mm colour negative. Gentle grain and halation, low microcontrast, lifted shadows, warm peach skin and creamy highlights. Strong pastel colour remains clearly visible in the wool and linen. Natural daylight or flame light, tactile wood, stone and hand-worked objects.",
+  "shared_look_text_node": "06e88a7a-99dd-4680-89da-6b0de8c69b5b",
+  "references": [
+    {
+      "alias": "klaus",
+      "name": "Klaus | short red cote",
+      "canvas_node_id": "65f5b950-5535-478e-94ab-1cf3d87c8709",
+      "library_asset_id": "c4e07979-c6f5-4cfe-885d-5bf3cf4a126d",
+      "sha256": "a1e3133d5ad355ad98b10a91c6245048403e8359a185bf21254af1c26514978f",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "anna",
+      "name": "Anna | merchant | blue and keys",
+      "canvas_node_id": "6214676f-fe4c-477a-b069-39bfeb8ad151",
+      "library_asset_id": "5151c13e-79ea-4dda-af58-ae341cf8fa74",
+      "sha256": "462830f0cc5023d186b2b9ee17ae03e8f195124660f30578ca8b61f4badfb829",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "maren",
+      "name": "Maren | pilot | option A",
+      "canvas_node_id": "0d6985f0-5bee-46b3-b105-045e7f2a2a9b",
+      "library_asset_id": "b668a178-502a-4c2b-8a95-14445cfa07c1",
+      "sha256": "34b09d113ec357edf27bf6381223c0867011b3ff5f2c87e53796e95f9bdeeb93",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "gese",
+      "name": "Gese | sail mender | patched shoulder",
+      "canvas_node_id": "866f2971-6a2b-436e-b41b-9f7fd0da66cc",
+      "library_asset_id": "caad9889-4e26-423b-a904-a530fb458502",
+      "sha256": "0b78ef2bc53d27425585efe6821b368cc9736cfce841b96581eb74c18117dd82",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "hinrik",
+      "name": "Hinrik | slate blue",
+      "canvas_node_id": "a78c3175-47b5-4b9e-b415-72e85539b22a",
+      "library_asset_id": "3eb27d9a-2b8c-4eda-ae9b-e0ec835b8eee",
+      "sha256": "b5faa501da6092c350cb2b4ceebb17f2f4e0d8611fda0f7672277ac66a1362f7",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "cord",
+      "name": "Cord | apprentice",
+      "canvas_node_id": "8b89c3c7-00cd-487c-a5dd-9098ac0e3d87",
+      "library_asset_id": "0d67268b-67f9-4fd8-9b38-d9b90dee8a6a",
+      "sha256": "eb95a3f8e7c02dc2928c010bc9206fd4d4583b08f52a540c61a89dccfa66c236",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "margaret",
+      "name": "Margaret | crimson and ivory",
+      "canvas_node_id": "3e313842-098d-4c35-aba6-79ff2f2f61d7",
+      "library_asset_id": "f7a28014-73fd-4cdf-b86a-c604cd926a5b",
+      "sha256": "74d7b398f4e187717acb5b3aa645f50eedec7c642ced6ee5eef7f33ce46242d9",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "oluf",
+      "name": "Oluf | royal son",
+      "canvas_node_id": "9e808986-9c64-4e1c-aa6a-573907a3b4a8",
+      "library_asset_id": "5dfbf186-eb04-4a7a-aaca-0eb705c2824b",
+      "sha256": "b887f5ee521a2ac45ce129d5dbb9819d75c71b00fb48fe8709766074dd6fb2de",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "johan",
+      "name": "Johan | green mantle",
+      "canvas_node_id": "b6b89580-c0bd-4a48-97ce-bd422381467a",
+      "library_asset_id": "1ba1a96b-5636-43ff-a71b-ad6b76e011a5",
+      "sha256": "7036d702f68086c7f3c63727c1c162f8733898371e0c63047287d991a7a48dd4",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "albrecht",
+      "name": "Albrecht | king",
+      "canvas_node_id": "8e1c02d6-42ac-48c2-b9a6-764bd5ae700a",
+      "library_asset_id": "042ad787-be0c-47cd-8125-ce36b6403f93",
+      "sha256": "899382ca63629e8efa2f6aed234377ce1b3572f10b679095f46626fd01cec40a",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "erik",
+      "name": "Erik | adult prince",
+      "canvas_node_id": "30e871ea-44ad-4d15-9bde-02ab5b0317a2",
+      "library_asset_id": "963505be-bdc1-4293-b079-143329250978",
+      "sha256": "e8dd84746a656057f1ac0910b2e402a154f1481e5ba5995367ff7f0f31e49648",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "counting-room",
+      "name": "SET | Anna counting room | period candidate",
+      "canvas_node_id": "d9959577-f9b5-419a-83a7-dc1fe1f03cf5",
+      "library_asset_id": "bf2cd64e-a443-4480-9570-2a9180616b6d",
+      "sha256": "cdbd854144ea416d201567ec04c2ebf52bdae5e0e10f8196759b36f2c02dd1d4",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "quay",
+      "name": "SET | Wismar quay | period candidate",
+      "canvas_node_id": "68006249-2e39-427b-adfb-3fae9ccd2464",
+      "library_asset_id": "38b8093d-df31-42e4-b881-b701fd945cdd",
+      "sha256": "1f7f86a67fe49bde0d3c9d6a40f8eb0ca7fe727f9ac7d41ffa66c2200ad73491",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "tavern",
+      "name": "SET | tavern | glazing review needed",
+      "canvas_node_id": "9e4c9a88-3132-405f-ba7a-e856524b530a",
+      "library_asset_id": "43b19324-2f80-4528-a00d-e997b6ad1290",
+      "sha256": "9364f682dc97b6fd435c8d187784f8cf92ff4b811abd10567db89d8d07662e9c",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "council-room",
+      "name": "SET | northern council room | candidate",
+      "canvas_node_id": "60c6d8fb-067a-415e-831c-44e8431b58a1",
+      "library_asset_id": "417c5ad6-d9f3-4ff1-95c9-988e01810602",
+      "sha256": "2a3aa4667e56d00486474edda46f21709d26ab576834922d846d4ad354e9372b",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "stein",
+      "name": "PROP | four-litre stoneware jug",
+      "canvas_node_id": "2b4e156a-c862-425b-b1c5-3babfada09df",
+      "library_asset_id": "04850e18-66dd-42f0-ac87-079d93cb2490",
+      "sha256": "664095335e5867ed6903592a00ce1981e65dc0c242df30e7349c8e0b08ebd5b2",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "cargo-cask",
+      "name": "PROP | hand-coopered cask",
+      "canvas_node_id": "18b7c35a-0aa3-42fa-9102-8deb48c481ef",
+      "library_asset_id": "bb154b6c-dd8f-4e84-b095-7cbda91cbee3",
+      "sha256": "d1dee230be1b43915273a364006d60636b02e6592b014a2e00ecdd85c619de8a",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "balance",
+      "name": "PROP | balance | construction review needed",
+      "canvas_node_id": "eb21cc0e-2c7b-480c-b738-cce876a7b42e",
+      "library_asset_id": "95b055a3-a4ae-433a-81ba-69683d6ebc1a",
+      "sha256": "e6473394a434dee3f769d674b58e2932e9a3200dd7be78f154f4f6edab12cacc",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "maren-option-b",
+      "name": "ALTERNATE | Maren pilot | option B",
+      "canvas_node_id": "f192d60a-d9b2-49e5-9a70-48ae509c0738",
+      "library_asset_id": "8513452c-1323-4f06-bbba-2f980a39d198",
+      "sha256": "3bdc28fe259089d96a0ccebcf1ac3ec7cf6b745be9838c79b76844c3d8d6e87e",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "elin",
+      "name": "EXTRA CAST | Elin | quay accounts",
+      "canvas_node_id": "caf5d604-f36d-4e3b-b027-8013e0920a7e",
+      "library_asset_id": "f573aa43-31ff-4a35-a42c-9ab6dc28adbd",
+      "sha256": "850a6717829c879085d8998e30ac752d9b8899a2a4540f79260329277c56d449",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "maria",
+      "name": "EXTRA CAST | Maria | separate from Margaret",
+      "canvas_node_id": "92b53b26-bffc-403a-9d00-3cc1a43d71b9",
+      "library_asset_id": "55cbb1b2-ac3c-4a56-92c9-1948e3081a5d",
+      "sha256": "debd7fde091cd39d9a41418bc60b8d8b6798ad9abea6191f86fc16549c50c84f",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "klaus-option-a",
+      "name": "ALTERNATE | Klaus | long cote review",
+      "canvas_node_id": "0a76122d-f2fb-4d52-8881-a4783646cbef",
+      "library_asset_id": "09e538fe-3ba6-4542-b97d-9d7084eed168",
+      "sha256": "66043ca53dc86a48cc71c7036447791160a2f74fc1a6a7a518b9bed7d9241e7f",
+      "status": "casting_or_design_candidate"
+    },
+    {
+      "alias": "boat-exterior",
+      "name": "GEOMETRY | large cog | working square sail",
+      "canvas_node_id": "8826cc42-4b75-4a81-a16f-9623cde34603",
+      "library_asset_id": "59a457f6-fe65-4e1a-8242-0e66de5b3d22",
+      "sha256": "d2edf88d362f2e477b24e68f14a71e56bb7da32a00033944a681c16802cdf21c",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "boat-deck",
+      "name": "GEOMETRY | same cog | deck framing",
+      "canvas_node_id": "7005263b-72b6-44e8-b480-2bb583daddc1",
+      "library_asset_id": "59a457f6-fe65-4e1a-8242-0e66de5b3d22",
+      "sha256": "d2edf88d362f2e477b24e68f14a71e56bb7da32a00033944a681c16802cdf21c",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "danish-cog",
+      "name": "GEOMETRY | Danish merchant ship",
+      "canvas_node_id": "ea24e535-7927-4034-b3f2-f03d22453aac",
+      "library_asset_id": "5d43b7fd-bb5c-4ba5-9550-b37460471ddc",
+      "sha256": "0e99945d8cb59456ee1319b648507f3b5b0d569a00fb2e1e9ca4a3fd857bcdc4",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "boat-storm",
+      "name": "GEOMETRY | same cog | storm state",
+      "canvas_node_id": "26d9539c-5cfa-4aa5-a33f-9b86e5bdc919",
+      "library_asset_id": "a5c3d09e-55cd-4925-980f-90d2868b01f8",
+      "sha256": "1c0154bf83a10e9356f162cbb29ea9cb16c6bb5c2612d1e29eeaeba54a6a7c67",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "stockholm",
+      "name": "PLACE | Stockholm city and harbour",
+      "canvas_node_id": "0a5da10d-2e0e-4989-b868-e2870a277de3",
+      "library_asset_id": "e8b78f35-27b5-4094-b015-fc9307a89b0e",
+      "sha256": "2200d0ce741d15075d2348d34eb32bafe4c64650dc6da3d6f44e00e289249a83",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "battlefield",
+      "name": "PLACE | Asle field | 1389",
+      "canvas_node_id": "d97b93eb-fe50-410c-8cc1-0b812494e3c0",
+      "library_asset_id": "94311047-3406-4eaf-ae8e-dac743fe9049",
+      "sha256": "70d91a9a30187400d5241bebcf92505da60d05848eeb55622ec986d955ce3bd6",
+      "status": "retained_geometry_or_location_reference"
+    },
+    {
+      "alias": "bedchamber",
+      "name": "SET | empty bedside chamber",
+      "canvas_node_id": "7a19e6b6-3d9d-4f46-96fd-79d78a014fa6",
+      "library_asset_id": "1541bdac-f7ca-465c-a574-912d9ec14e3a",
+      "sha256": "c46845f68b1da2d8dd87de1597474c645042d1f834b8617e95f303f060f3795a",
+      "status": "retained_geometry_or_location_reference"
+    }
+  ],
+  "anchors": [
+    {
+      "beat": "F01",
+      "variant": "A",
+      "prompt": "Baltic Sea, around 1391. @klaus watches @danish-cog in the distance from the rail of @boat-exterior. The large square sail draws gently in a light breeze; the crew keeps low and quiet. Pale fog, slow water, concealed weapons. Wide rail-height frame.",
+      "text_node_id": "90df3383-9bca-433b-b31a-6c62323424f7",
+      "image_node_id": "9bdb2e02-2fdd-4500-b7b8-19d8f79e6272",
+      "scene_id": "aebb2a54-5264-4a60-bbb3-170ad5fca4c1",
+      "reference_aliases": [
+        "klaus",
+        "boat-exterior",
+        "danish-cog"
+      ]
+    },
+    {
+      "beat": "F01",
+      "variant": "B",
+      "prompt": "Baltic Sea, around 1391. Close on @klaus at the rail of @boat-exterior, watching @danish-cog through the fog. His hands rest still on the oak rail. A quietly drawing sail and a low wake make the slow approach visible.",
+      "text_node_id": "037c2c70-5e33-4aec-96f3-b0d94af138d4",
+      "image_node_id": "76adecc2-a6fa-4ce8-9d01-dc3493b88100",
+      "scene_id": "aebb2a54-5264-4a60-bbb3-170ad5fca4c1",
+      "reference_aliases": [
+        "klaus",
+        "boat-exterior",
+        "danish-cog"
+      ]
+    },
+    {
+      "beat": "F02",
+      "variant": "A",
+      "prompt": "Aboard @boat-deck in pale Baltic fog, around 1391. @hinrik folds worn canvas over an axe while @cord tucks a short blade beneath it. The men work low beside the rail, their faces visible. Close working two-shot, quiet anticipation.",
+      "text_node_id": "b44c44c7-ca97-41e2-8350-84d19d315479",
+      "image_node_id": "ad8d4e39-1fd1-4752-b0d5-fcd55db41585",
+      "scene_id": "97ea11ad-e664-4890-9b58-caca5754ee83",
+      "reference_aliases": [
+        "hinrik",
+        "cord",
+        "boat-deck"
+      ]
+    },
+    {
+      "beat": "F03-ledger",
+      "variant": "A",
+      "prompt": "Wismar, around 1391. In @counting-room, @anna opens a parchment account beside @klaus. Her finger stops at a buyer's mark. An oak table, a quill and a linen-wrapped cloth bolt fill the near edge. Intimate over-table frame.",
+      "text_node_id": "f4363d7f-d888-4702-bc55-44d79a343da0",
+      "image_node_id": "eb0fcfbb-90d3-4f3d-98b9-da2b97c99ff3",
+      "scene_id": "1db421c4-21b7-4861-ad52-2af6057f64aa",
+      "reference_aliases": [
+        "anna",
+        "klaus",
+        "counting-room"
+      ]
+    },
+    {
+      "beat": "F03",
+      "variant": "A",
+      "prompt": "Wismar, around 1391. @anna and @klaus face each other across the oak table in @counting-room. She holds his gaze with one hand on the account; he considers her terms. Her blue gown and keys remain clear. Eye-level two-shot.",
+      "text_node_id": "b8e2ecfc-9032-4a66-af7e-4717c6b03fb6",
+      "image_node_id": "d0a058c4-121d-4572-8bce-dac053ecbfb2",
+      "scene_id": "1db421c4-21b7-4861-ad52-2af6057f64aa",
+      "reference_aliases": [
+        "anna",
+        "klaus",
+        "counting-room"
+      ]
+    },
+    {
+      "beat": "F03",
+      "variant": "B",
+      "prompt": "Wismar, around 1391. Close on @anna in @counting-room, with @klaus at the near edge of the frame. Her hand rests on the parchment account. Soft window light reveals her dark braid, blue wool and iron keys.",
+      "text_node_id": "bdf33eb1-8f00-413c-8ec9-66b517dfc066",
+      "image_node_id": "7ce314b6-0c64-4a82-afd4-9afe14296743",
+      "scene_id": "1db421c4-21b7-4861-ad52-2af6057f64aa",
+      "reference_aliases": [
+        "anna",
+        "klaus",
+        "counting-room"
+      ]
+    },
+    {
+      "beat": "F04",
+      "variant": "A",
+      "prompt": "Wismar, around 1391. On @quay, @hinrik guides a linen salt sack toward the landing while @klaus checks a scratched wooden tally. Hemp lifting gear takes the weight above them. Medium working frame with red-brick warehouses beyond.",
+      "text_node_id": "0cb177c5-7c86-4ad9-9a95-628e6d1f8cde",
+      "image_node_id": "5e1a8387-604d-4d0a-9afa-d66589fd9711",
+      "scene_id": "5fb68443-e5f3-4ff0-8de1-33f8f2ed6068",
+      "reference_aliases": [
+        "hinrik",
+        "klaus",
+        "quay"
+      ]
+    },
+    {
+      "beat": "F05-weather",
+      "variant": "A",
+      "prompt": "Baltic Sea, around 1391. @maren braces the stern tiller of @boat-storm as a steep wave lifts the heavy hull. Her green wool is dark with rain. Shortened square sail pulls in the strong wind. Wide working-deck frame.",
+      "text_node_id": "ed88f7d5-caa9-4b20-914d-79b3bf46f173",
+      "image_node_id": "e8b6206b-ae85-450a-80b1-68d6c099b624",
+      "scene_id": "3b19a176-ce08-436e-8373-d1c552fa1a01",
+      "reference_aliases": [
+        "maren",
+        "boat-storm"
+      ]
+    },
+    {
+      "beat": "F05-weather",
+      "variant": "B",
+      "prompt": "Baltic Sea, around 1391. Close on @maren holding the tiller of @boat-storm through a gust. Rain lashes her face and the timber rail behind her tilts with the swell. A forceful, concentrated expression, hands firm on the oak.",
+      "text_node_id": "eb7b2adb-6110-4917-8b24-35e01543020e",
+      "image_node_id": "45e7aee9-98b2-4ef0-b624-172303b2a386",
+      "scene_id": "3b19a176-ce08-436e-8373-d1c552fa1a01",
+      "reference_aliases": [
+        "maren",
+        "boat-storm"
+      ]
+    },
+    {
+      "beat": "F05",
+      "variant": "A",
+      "prompt": "Aboard @boat-storm in a Baltic squall, around 1391. @gese confronts @klaus beside the working sail. Rain beads on her ochre wool and red shoulder patch. They lean close enough to hear each other over the sea. Tight eye-level two-shot.",
+      "text_node_id": "003e7264-9f2d-4cae-99a3-e33fb90875df",
+      "image_node_id": "b895f1da-ee16-4f9b-b75e-dac719605edc",
+      "scene_id": "3b19a176-ce08-436e-8373-d1c552fa1a01",
+      "reference_aliases": [
+        "gese",
+        "klaus",
+        "boat-storm"
+      ]
+    },
+    {
+      "beat": "F06",
+      "variant": "A",
+      "prompt": "Baltic storm, around 1391. On @boat-storm, @cord has slipped toward the rail. @klaus catches his wrist while @hinrik braces Klaus from behind. The tilted oak deck and rain show the weight pulling against them. One legible rescue composition.",
+      "text_node_id": "02cbc9fb-38d6-4392-a181-ac4be3af3abc",
+      "image_node_id": "5a422d36-9c16-41ba-b97d-84ff08b4101f",
+      "scene_id": "95ce7920-cd0f-49de-8c7f-ad245ba0b3d1",
+      "reference_aliases": [
+        "cord",
+        "klaus",
+        "hinrik",
+        "boat-storm"
+      ]
+    },
+    {
+      "beat": "F07",
+      "variant": "A",
+      "prompt": "Stockholm harbour, around 1391. @cord checks the final linen salt sack on a timber landing beneath @stockholm. A scratched tally and an empty lifting sling sit beside him. Wide enough to see the water, quay and completed cargo.",
+      "text_node_id": "3d09489e-0f1e-4cdd-8088-2c71c5937ac8",
+      "image_node_id": "d4027d5b-519f-469d-b12c-87bdeeaa0c74",
+      "scene_id": "aeee5464-a4b8-4de1-af10-af452e29bed9",
+      "reference_aliases": [
+        "cord",
+        "stockholm"
+      ]
+    },
+    {
+      "beat": "F08",
+      "variant": "A",
+      "prompt": "A northern court chamber around 1391, with the oak and limewashed stone of @council-room. @johan pushes a folded parchment toward @klaus. Johan watches him quietly; Klaus has not yet touched it. A restrained two-shot across the table.",
+      "text_node_id": "2547f1a8-6e47-4f7c-b877-f4416d3dea1f",
+      "image_node_id": "cbce3c81-32a8-47d2-8e64-c2b64835a58a",
+      "scene_id": "d812530d-84c9-421f-9073-bef578ee7f23",
+      "reference_aliases": [
+        "johan",
+        "klaus",
+        "council-room"
+      ]
+    },
+    {
+      "beat": "F09",
+      "variant": "A",
+      "prompt": "Baltic Sea around 1391. @boat-exterior draws close alongside @danish-cog under working square sails. Both large hulls rise on the same heavy swell. A thrown hemp line arcs across the narrowing water. Wide view of the two distinct ships, the clash still ahead.",
+      "text_node_id": "ecd7903e-199b-491c-ba7a-b91881efe9e5",
+      "image_node_id": "916b6771-d6d1-438c-b74f-8d58cb34be6f",
+      "scene_id": "6918061c-11dd-4c9d-95e0-b0518309d9a8",
+      "reference_aliases": [
+        "boat-exterior",
+        "danish-cog"
+      ]
+    },
+    {
+      "beat": "F10",
+      "variant": "A",
+      "prompt": "Inside the oak-ribbed hold of @danish-cog around 1391, an unnamed sailor lifts the wooden lid of @cargo-cask to show salted herring. Linen-wrapped Flemish cloth lies beside the cask. Narrow hatchlight falls across the hand-worked cargo. A close material-rich frame.",
+      "text_node_id": "76258eed-2aa4-472f-af2d-c5ab54100e3e",
+      "image_node_id": "b23c3349-955f-4294-b0a4-dcd78365e87e",
+      "scene_id": "a2a78596-745e-4adf-b303-a8f74d6311ee",
+      "reference_aliases": [
+        "danish-cog",
+        "cargo-cask"
+      ]
+    },
+    {
+      "beat": "F11",
+      "variant": "A",
+      "prompt": "A private Danish chamber in 1387. In @bedchamber, @margaret sits on the oak bed and holds @oluf beneath a blue wool coverlet. Her plain ivory veil frames her face; the crown rests beside the bed. Limewashed walls and soft window light surround the intimate mother-and-son frame.",
+      "text_node_id": "178f079f-b00b-453c-8999-2df5ecc7275c",
+      "image_node_id": "a4e83c73-f26e-4764-a0bc-cb946a38e3e5",
+      "scene_id": "070f41c8-9bb8-46a0-9b2b-5c1a6d2c5b38",
+      "reference_aliases": [
+        "margaret",
+        "oluf",
+        "bedchamber"
+      ]
+    },
+    {
+      "beat": "F12",
+      "variant": "A",
+      "prompt": "Lund, late 1380s. @margaret stands at the oak table in @council-room, one palm on a folded declaration. Her crimson gown, ivory mantle and crown form a clear regal silhouette. Silent councillors remain soft at the edge of the frame.",
+      "text_node_id": "8cebd172-5593-472a-85c6-7e42a58613ec",
+      "image_node_id": "93e8f727-df13-465a-8382-59bfc42e9fcf",
+      "scene_id": "da1777ad-53a5-4c95-8739-95823efb2379",
+      "reference_aliases": [
+        "margaret",
+        "council-room"
+      ]
+    },
+    {
+      "beat": "F13",
+      "variant": "A",
+      "prompt": "\u00c5sle, 1389. Across @battlefield, cavalry drives through a gap in a muddy shield line. A lowered lance meets a raised wooden shield while the leading horse is still moving forward. Wet earth, wool and mail, a sustained wide battlefield composition.",
+      "text_node_id": "c1dfefcd-668b-4731-961d-7d773f1b77d7",
+      "image_node_id": "7c185960-81f2-490c-b808-eefafb4315f5",
+      "scene_id": "43ab5ded-5c0d-439f-a9ac-172dc6bb596f",
+      "reference_aliases": [
+        "battlefield"
+      ]
+    },
+    {
+      "beat": "F13",
+      "variant": "B",
+      "prompt": "\u00c5sle, 1389. A low side view across @battlefield catches the leading horse and rider already passing the broken shield line. Mud flies from the hooves and a shield turns under the lance. A single clear moment of forward momentum.",
+      "text_node_id": "d2b27511-ec46-4f2c-b50b-11cb53f79f64",
+      "image_node_id": "ef05de00-fa94-4b4d-9a62-c162aea50be6",
+      "scene_id": "43ab5ded-5c0d-439f-a9ac-172dc6bb596f",
+      "reference_aliases": [
+        "battlefield"
+      ]
+    },
+    {
+      "beat": "F14",
+      "variant": "A",
+      "prompt": "After \u00c5sle, 1389. @albrecht and his adult son @erik stand bareheaded under guard on @battlefield, their wool and fine cloth wet with mud. Albrecht turns toward a distant voice while Erik watches his father. A still, close two-shot after the violence.",
+      "text_node_id": "3075dbf9-837a-4a38-b4f9-f682b85c6902",
+      "image_node_id": "509fc7a6-1a66-4b80-b706-0ae219706d96",
+      "scene_id": "8df7f407-30ea-4019-b83c-37e175362043",
+      "reference_aliases": [
+        "albrecht",
+        "erik",
+        "battlefield"
+      ]
+    },
+    {
+      "beat": "F15",
+      "variant": "A",
+      "prompt": "Stockholm in the siege winter of 1393\u201394. Small grain boats row beneath @stockholm toward a timber landing. Civilians scramble into shelter as one castle gun fires from the wall. Grey smoke above cold water, a wide readable view of city, boats and castle.",
+      "text_node_id": "ab0afc80-614a-4843-81e6-90ea37f24f8c",
+      "image_node_id": "f69fcf82-3fc8-4557-a3d6-c08d4abf745d",
+      "scene_id": "5f3dc5b2-42c0-4ff3-87b8-6c76f712643c",
+      "reference_aliases": [
+        "stockholm"
+      ]
+    },
+    {
+      "beat": "F16",
+      "variant": "A",
+      "prompt": "A Stockholm timber quay in the winter of 1393\u201394. An unnamed clerk weighs grain with @balance while a household pools its few coins. Wrapped sacks, pottery and rough wool fill the small working space; @stockholm rises beyond. An intimate view of the ordinary cost of the siege.",
+      "text_node_id": "bbe44196-7fb7-4dae-8a2a-848fb91bc104",
+      "image_node_id": "9359dcbe-7d2d-479b-b789-78088d253e5c",
+      "scene_id": "c378e294-e3ad-44ea-a7d3-940aae75d6f1",
+      "reference_aliases": [
+        "stockholm",
+        "balance"
+      ]
+    },
+    {
+      "beat": "F17",
+      "variant": "A",
+      "prompt": "A Baltic tavern around 1391, with the oak benches and hearth of @tavern. @klaus sets @stein on the table. The enormous four-litre stoneware jug dominates the foreground beside an ordinary wooden cup. His crooked nose, dark hair and red wool remain clear.",
+      "text_node_id": "2fef90d0-b458-4b59-bb1d-021dbf1c3585",
+      "image_node_id": "1122707f-66c2-4542-96b5-09cdcb93458a",
+      "scene_id": "ec7169ee-e5f0-4e68-bb82-33d8dbccef5b",
+      "reference_aliases": [
+        "klaus",
+        "stein",
+        "tavern"
+      ]
+    },
+    {
+      "beat": "F18",
+      "variant": "A",
+      "prompt": "A Baltic tavern around 1391. At an oak table in @tavern, @hinrik breaks a plain loaf and passes half to @cord. Both men watch the bread rather than the camera. Warm hearthlight, wooden cups and linen, a relaxed two-shot.",
+      "text_node_id": "ae3944cd-011c-4905-814e-ea54fcbb415c",
+      "image_node_id": "b7dbc036-994a-4405-af1a-3486232cc5f8",
+      "scene_id": "ec7169ee-e5f0-4e68-bb82-33d8dbccef5b",
+      "reference_aliases": [
+        "hinrik",
+        "cord",
+        "tavern"
+      ]
+    },
+    {
+      "beat": "F19",
+      "variant": "A",
+      "prompt": "Wismar around 1391. On @quay at sunset, @anna draws @klaus close and rests her forehead against his. The soft warmth catches her dark braid, blue gown and keys against his red wool. A quiet, intimate two-shot with Baltic water beyond.",
+      "text_node_id": "256f45e8-c9b4-4832-b5cf-85e38f00fe40",
+      "image_node_id": "3ba6ccb1-20bd-475a-afc4-a35ac1263cf7",
+      "scene_id": "588ee56f-fcd2-4491-8c62-1612b41593dc",
+      "reference_aliases": [
+        "anna",
+        "klaus",
+        "quay"
+      ]
+    },
+    {
+      "beat": "F19",
+      "variant": "B",
+      "prompt": "Wismar around 1391. Close on @anna and @klaus kissing at the edge of @quay. Their hands rest naturally at each other's waist; the water behind them glows peach and pale blue. Their faces and different clothing colours remain clear.",
+      "text_node_id": "84388b05-eff8-471e-8949-4ae6c26dab99",
+      "image_node_id": "ff2937ca-b5fa-47f2-b5a3-864397e77e54",
+      "scene_id": "588ee56f-fcd2-4491-8c62-1612b41593dc",
+      "reference_aliases": [
+        "anna",
+        "klaus",
+        "quay"
+      ]
+    },
+    {
+      "beat": "F20",
+      "variant": "A",
+      "prompt": "Baltic Sea around 1391. A dark view of @danish-cog emerges off the bow of @boat-storm. @klaus grips a working line as spray crosses the narrow water between the hulls. A wide frame that holds both ship scale and his response, before impact.",
+      "text_node_id": "39aa099b-7e36-4917-a346-861fd8a5f311",
+      "image_node_id": "006fbb88-40f9-47cb-969a-316a895dbbe0",
+      "scene_id": "0284ab85-e048-4469-b4f0-95fe13edb3ab",
+      "reference_aliases": [
+        "klaus",
+        "boat-storm",
+        "danish-cog"
+      ]
+    },
+    {
+      "beat": "F21",
+      "variant": "A",
+      "prompt": "Dark Baltic water under a final trace of reflected twilight. A thin line of foam crosses the lower edge and fades into deep blue-black. Soft film grain and a large quiet area of water for a later editorial title.",
+      "text_node_id": "221b66c4-4514-4bc4-aed0-a0380a264f9b",
+      "image_node_id": "344ca680-9566-48e5-9ea4-b04a4ad1b48b",
+      "scene_id": "00c4a550-9b9b-4b63-a2bc-b63b953db861",
+      "reference_aliases": []
+    }
+  ],
+  "preserved_original_card_ids": [
+    "37c7370b-3bf6-478e-a7aa-2fc785085af3",
+    "decc908c-6e9d-4f3f-a8e7-5bd23f97a856",
+    "7bcb7854-7a83-4f42-bb27-b1f4bf5c1c9e",
+    "4b0cfd17-bc93-42b2-9808-b3b11b1b2108",
+    "c1da1234-2c14-4776-93f0-8e02d8eb6b5b",
+    "8fca1e14-7a72-42c2-8a0f-b5322943c338",
+    "c33e5d9d-c094-44c2-a5e4-5962c644972a",
+    "5237ed57-d6c1-4254-9e77-4c866b849313",
+    "b42a5098-1356-4935-a8b0-73a429b7147e",
+    "0ca72b7e-337c-4f38-9884-28f12938e83b",
+    "15a22b87-64fe-499c-9758-197f6d8a47f9"
+  ]
+}
