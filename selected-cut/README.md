@@ -1,4 +1,6 @@
-# The contest cut
+# The earlier contest cut
+
+This guide covers the original 1080p contest edit. It does not describe the later UHD trailer treatments or Episode 1; see the [latest review cuts and delivery record](../docs/contest-wip.md#latest-review-cuts) for those.
 
 The FilmCraft project is the editorial master for this trailer. Its selected work area runs 3,091 frames at 24 fps (2:08.79), at 1920 × 1080 with stereo 48 kHz sound. Johan’s original quay performance, the Visby cutaway, the character cards and the burning parchment are all in the project.
 
