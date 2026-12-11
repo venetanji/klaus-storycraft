@@ -18,29 +18,27 @@ Companion to the [eight episode treatments](../writing/season-one.md), [existing
 
 **Work and complication:** Hinrik can settle a load and tell which tired hand is about to lose grip. He's generous with knowledge and stingy about promising labor. He refuses priority in the grain queue partly out of pride, even though asking might help his sister. In Episode 5, being paid by the injury reserve makes the crew's rule real to him. In Episode 7 he votes to stop and goes back to people who need him alive. Gese hears this as desertion at first; let her decide later how much she has in common with him. Slate blue and the nicked ear are existing continuity, not new designs.
 
-### person.hanne | Hanne · Pilot
+### person.maren | Maren · Pilot
 
-**Before Klaus:** She learned coastal approaches on short runs with an older relative. When she knew more than the skipper, merchants still wanted his name on the agreement. She left the arrangement because she wanted the right to decide when a ship shouldn't leave, not the credit afterward for getting it through.
+**Before Klaus:** She learned coastal approaches on short runs with an older relative. When she knew more than the skipper, merchants still wanted his name on the agreement. On a small coasting crew, she also saw an employer count the trip as successful whenever the cargo arrived, even if a hand came home unable to work. She left with a reputation for making the slowest hand's condition everybody's business. She wanted the right to decide when a ship shouldn't leave, not the credit afterward for getting it through.
 
-**Work and complication:** She decides whether a passage can be made and says what has to wait. She and Klaus share pleasure in the clean execution of a job, not necessarily a bed. Maren handles getting the people through the work once Hanne makes the passage decision; they can disagree in front of each other without losing authority. Hanne outvotes Klaus when he is useful and popular, and does it again when it costs her the crew. Later she can sit beside him without changing her vote. Keep the existing navigator likeness rather than giving her Maren's deck-lead identity.
+**Work and complication:** She decides whether a passage can be made and whether the watch is fit to make it. She and Klaus share pleasure in the clean execution of a job, alongside the attraction in the production story. She coordinates deck work and hears who did not answer. In Episode 4 she gets the injured hand to the quay; in Episode 5 she insists on voting rights for the people doing the work and votes against Klaus when necessary. In Episode 7 she will not change her judgment about disbanding just because she still cares what happens to him. Later she can sit beside him without changing her vote.
+
+**Production identity:** Maren is the pilot's production name, chosen to distinguish her from Anna the merchant. There is one character and one `person.maren` identity. The former additional deck-lead profile describes responsibilities and concerns of this same Maren; it does not establish a second person. Keep historical media IDs and receipts intact. New casting candidates require an explicit selected variant before production use.
+
+**Current trailer audition:** Gio is considering removing the separate pilot to reduce the number of people viewers must follow. A compact-crew option assigns the route to Klaus, the helm to Hinrik, the sails to Gese and apprentice work to Cord. Maren's portraits remain optional casting studies. This is a trailer experiment, not a permanent deletion from episode scripts.
 
 ### person.gese | Gese · Sail mender, private trader and raider
 
 **Before Klaus:** She repaired canvas ashore and watched customers sail before paying. She wants to own part of a working boat, not merely have a berth whenever a man likes her work. In the fictional Episode 3 bargain, her roll of linen occupies a portion she negotiated for private cargo. When Klaus reaches for it to patch a sail, she names the terms and cuts it herself if she agrees. No one gives her permission to own it.
 
-**Work and complication:** She makes things last and sometimes takes a risky job because waiting can be as costly as sailing. She believes in the equal-share rule because it makes the accounts predictable, not because she hates money. She votes for the first raid and later learns who else lost a season's income on it. In Episode 7 she demands that the patron's cut and Klaus's pledge be read as two different claims. In Episode 8 she chooses paid work whose terms she can check. She and Hanne are allies who don't have to vote together. [Period context for merchants' crews carrying their own goods](https://www.spaetmittelalter.uni-hamburg.de/spaetmittelalter/Lehre/Ergebnisse/Hamburg/themen/SeeUndSchiffrecht.html); the fictional deal is not a fixed legal entitlement or a promise of wages plus cargo space.
-
-### person.maren | Maren · Working deck lead
-
-**Before Klaus:** She came out of a small coasting crew where an employer kept counting the journey as successful so long as the cargo arrived, even if somebody came home unable to work. She left with a reputation for making the slowest hand's condition everybody's business. She wants a ship where nobody has to buy a replacement for their own labor while hurt.
-
-**Work and complication:** She coordinates deck work and hears who didn't answer. Hanne decides whether they can make a passage; Maren can tell her the watch isn't fit to make it. In Episode 4 she gets the injured hand to the quay; in Episode 5 she insists on voting rights for the people who do the work, not merely the people who put up cash. In Episode 7 she won't change her judgment about the decision to disband just because she still cares what happens to Klaus. Preserve any approved Maren reference and voice take; her biography here is not a casting change.
+**Work and complication:** She makes things last and sometimes takes a risky job because waiting can be as costly as sailing. She believes in the equal-share rule because it makes the accounts predictable, not because she hates money. She votes for the first raid and later learns who else lost a season's income on it. In Episode 7 she demands that the patron's cut and Klaus's pledge be read as two different claims. In Episode 8 she chooses paid work whose terms she can check. She and Maren are allies who don't have to vote together. [Period context for merchants' crews carrying their own goods](https://www.spaetmittelalter.uni-hamburg.de/spaetmittelalter/Lehre/Ergebnisse/Hamburg/themen/SeeUndSchiffrecht.html); the fictional deal is not a fixed legal entitlement or a promise of wages plus cargo space.
 
 ### person.cord | Cord · Apprentice, later tally keeper
 
 **Before Klaus:** He learned to disappear into crowds by carrying something that looked urgent. He wants work the adults would notice if he didn't do. Gese teaches him canvas repair, Hinrik trusts him with a count, and Klaus gives him a promise without realizing Cord will keep it word for word. Neither the lessons nor the broken promise makes Cord entirely loyal or entirely bitter.
 
-**Work and complication:** He can repeat a tally in the dark but has to learn to write it so someone else can verify it. In Episode 5 he is allowed to read the crew's agreement back. In Episode 7 Hanne asks him to read Klaus's later pledge, and he names what was written without supplying a motive for it. In Episode 8 Elin lets him weigh and read out the household list. He turns it around when asked. Do not merge him with the separate young dock-thief identity.
+**Work and complication:** He can repeat a tally in the dark but has to learn to write it so someone else can verify it. In Episode 5 he is allowed to read the crew's agreement back. In Episode 7 Maren asks him to read Klaus's later pledge, and he names what was written without supplying a motive for it. In Episode 8 Elin lets him weigh and read out the household list. He turns it around when asked. Do not merge him with the separate young dock-thief identity.
 
 ## Shore and trade
 
@@ -89,7 +87,7 @@ His family keeps its rent paid by making other people's goods available on the d
 | --- | --- | --- |
 | Klaus → Anna | Trust in a trade, then affection without exclusivity | Secures a berth in 1; she refuses disputed goods in 6. |
 | Klaus → Elin | A promise can be checked by the person it binds | Double promise in 3; public weighing in 4; its survival in 8. |
-| Hanne ↔ Maren | Passage authority and the condition of the people doing the work | First sailing call in 3; equal vote in 5; last vote in 7. |
+| Maren ↔ Klaus | Passage authority, the watch's condition and a vote independent of affection | First sailing call in 3; equal vote in 5; last vote in 7. |
 | Gese ↔ Cord | Learn to mend, then learn to make an agreement legible | The linen in 3; read the rules in 5 and pledge in 7. |
 | Hinrik → Ragna | Wages owed at sea become someone else's debt ashore | Grain queue in 4; he goes home in 7 instead of financing another run. |
 | Gese ↔ Niels | The same prize paid one person and cost the other a livelihood | Seeing both sides of the cargo in 4. |

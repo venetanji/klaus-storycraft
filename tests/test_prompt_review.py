@@ -80,12 +80,12 @@ class PromptReviewTests(unittest.TestCase):
     def test_selected_cut_preserves_complete_approved_dialogue(self):
         approved = {
             "file-5": ["Send for Johan. Stockholm must hold.", "Ask him for ships."],
-            "file-9": ["Sweden's lords have chosen me to rule. I will take Stockholm by force, if necessary."],
+            "file-9": ["Tell Denmark's captains to make ready. Albrecht has had his warning."],
             "file-14": ["Stockholm needs this grain. Can you get it through?", "I can.", "Then bring me the tally."],
             "file-16": ["You promised Anna her grain. What did you promise us?", "A share!", "Then keep us alive to spend it!"],
             "file-19": ["The deep channel is watched! We take the shoals!", "With Anna's grain?", "I know this water! You promised to deliver. Let me get us there!"],
             "file-22": ["I can give you work. But it's not exactly what you think. You'll be raiding Margaret's ships, under my protection. Are you in?"],
-            "file-25": ["Who has the keys?", "His executors.", "Where will he be buried?"],
+            "file-25": ["Sire. The Swedish garrisons are taking orders from his executors.", "Then send them mine."],
         }
         for key, lines in approved.items():
             self.assertEqual(re.findall(r'"([^"]+)"', REPLAY.recipes()["shots"][key]["input"]["prompt"]), lines)

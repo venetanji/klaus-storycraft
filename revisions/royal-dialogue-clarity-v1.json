@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "status": "current-authoring-draft; selected footage and historical receipts retain their original dialogue",
+  "purpose": "Identify the Danish queen and Swedish king through an officer order and a courier report; reduce dependence on repeated character cards.",
+  "chronology": {
+    "albrecht_letter": "Sweden, 1386, after Bo Jonsson died",
+    "margaret_council": "Denmark, 1388, before the 1389 capture",
+    "capture": "Asle, 1389; not Stockholm"
+  },
+  "shots": {
+    "file-9": {
+      "prompt": "Margaret looks up from the sealed declaration and tells an officer just beyond the frame, \"Tell Denmark's captains to make ready. Albrecht has had his warning.\" Her voice is low and measured, each word clear. She waits for the officer to move. Paper and a sleeve brushing oak in the still council chamber; no music.",
+      "camera": "Slow push from the council table to a steady medium close-up of Margaret."
+    },
+    "file-25": {
+      "prompt": "At his oak desk, Albrecht listens as an off-screen clerk says, \"Sire. The Swedish garrisons are taking orders from his executors.\" Albrecht presses the opened letter flat and replies quietly, \"Then send them mine.\" His hand stays on the parchment as the clerk withdraws. Respectful conversational speech and a restrained low reply; paper, cloth and wind at the window, no music.",
+      "camera": "Slow push across the desk toward Albrecht's face."
+    }
+  },
+  "queen_spoken_lines": [
+    "Tell Denmark's captains to make ready. Albrecht has had his warning."
+  ],
+  "king_spoken_lines": [
+    "Sire. The Swedish garrisons are taking orders from his executors.",
+    "Then send them mine."
+  ],
+  "card_policy": "Use the dialogue and visible court authority as the primary introduction. Keep any first-use location/date card brief; repeat a country label only when a time or place change actually needs it. Existing card assets remain available.",
+  "new_canvas_id": "85d92411-8af1-4702-93e8-a1aecfdecaf3",
+  "working_queen_node": "26692e87-4190-432e-ae5e-912e7c38e87c",
+  "king_letter_node": "de388c74-8c1e-4eac-adcf-ec23b6ad95eb",
+  "capture_scene_changed": false
+}

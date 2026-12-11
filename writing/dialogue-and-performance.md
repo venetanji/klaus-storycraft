@@ -8,7 +8,7 @@ Use with the [season treatments](season-one.md), [cast](../storyworld/season-one
 2. **Performance cue:** What the speaker wants from this listener, what they won't say, and where that changes. Pick an action such as *win her over*, *corner him into naming a price*, *ask without admitting you need help*. That is more useful than “sad/angry.” Give the actor something to do with a cup, tally or seal instead of writing a speech about their feelings. Record which line must finish before the cut.
 3. **Voice input:** Only the spoken words and the occasional short ElevenLabs audio tag. Omit screenplay action, narration about the actor, speaker labels that the tool does not consume, shot instructions and timecodes. Keep the voice input next to the screenplay and give it a take ID; do not silently replace the authored line with a pronunciation or pacing variant.
 
-Short exchanges should move quickly because each reply answers the previous one. Leave a silence only where a choice changes: the room deciding whether young Klaus's joke is funny, Margaret staying at the bedside, Hanne waiting for Klaus to accept the vote. A full silence with a fixed length belongs in the edit, not in a pile of ellipses.
+Short exchanges should move quickly because each reply answers the previous one. Leave a silence only where a choice changes: the room deciding whether young Klaus's joke is funny, Margaret staying at the bedside, Maren waiting for Klaus to accept the vote. A full silence with a fixed length belongs in the edit, not in a pile of ellipses.
 
 ## Sound like people who share a world, not one voice in costume
 
@@ -16,7 +16,7 @@ Short exchanges should move quickly because each reply answers the previous one.
 | --- | --- | --- |
 | Klaus | Fast enough to find the joke, then plain when he runs out of room. Stop using charm once he accepts a consequence. | “The beer's sound. It's the buyer who's gone sour.” |
 | Anna | Concrete nouns, quantities, deadlines. Warmth becomes audible when she no longer has to protect a deal. | “I can sell the beer. I can't sell your ‘perhaps.’” |
-| Hanne | Short calls with an object or a decision. In a room she can be dry, but on deck someone must understand her the first time. | “Tell that to the tide.” |
+| Maren | Short calls with an object or a decision. In a room she can be dry, but on deck someone must understand her the first time. | “Tell that to the tide.” |
 | Gese | Points to the actual cost or the person whose work got left out. Anger makes her more exact, not necessarily louder. | “Count the hands before you count the shares.” |
 | Maren | Starts the next piece of work before the others finish arguing. Projects across wind without shouting every word at a person a foot away. | “Let her finish. Then tell me what you can lift.” |
 | Hinrik | Brings a bargain back to the person who will pay when it fails. Dislikes borrowing sympathy he can't repay. | “My sister can't boil a promise.” |
@@ -40,7 +40,7 @@ Short exchanges should move quickly because each reply answers the previous one.
 | 2 · Lund | At the bedside Margaret speaks to one person. In the hall she starts with a question, then has the room's attention and uses fewer words. | Hold after Oluf closes his eyes. No generated crying or narrator over the silence. |
 | 3 · Capture / first commercial voyage | Father and son have no useful answer at Åsle. On deck Gese is matter-of-fact when Klaus reaches for her linen. | One short stop after “That's my cargo”; he asks terms without another speech. |
 | 4 · Port under siege | Elin stays audible and exact over a busy quay; the official expects quick compliance. Their pace differs without needing one to shout. | Pause only to hear the two lots acknowledged. Keep market noise on a separate track. |
-| 5 · The release | A courteous formal greeting gives way to binding conditions. Among the crew, Hanne disagrees at an ordinary speaking volume. | Let Klaus accept the vote in real time rather than filling the gap with a quip. |
+| 5 · The release | A courteous formal greeting gives way to binding conditions. Among the crew, Maren disagrees at an ordinary speaking volume. | Let Klaus accept the vote in real time rather than filling the gap with a quip. |
 | 6 · The two Eriks | Sofia makes the offer while keeping grief private. Anna's refusal is direct and warm enough that it doesn't read as a breakup. | Give Sofia a held reaction outside the negotiating line, not a tremor in every word. |
 | 7 · The last vote | Evert keeps the same civil delivery while the meaning of “good faith” changes. Cord reads rather than prosecutes. | Hold once after the signature is recognized. Leave time for Klaus to answer it. |
 | 8 · The names | Klaus stops making appeals. Cord and Elin speak at working volume to people they expect to answer. | Leave space for the next person to challenge the tally. Keep the last name audible. |
@@ -55,7 +55,7 @@ Use **Eleven v4** (`eleven_v4`) for production takes. Use **Text to Dialogue** w
 | Quay ownership | Klaus starts to offer the lot away; Elin makes him answer a precise question. | Klaus: `I told them they'd have it.` Elin: `Which lot did they pay for?` |
 | Storm | Maren calls across space; Klaus answers close to her. Wind and rigging are a separate cue. | Maren: `[shouts] You promised to deliver! Let me get us there!` |
 | The vote | Cord doesn't accuse him. He waits for Klaus to hear what his name meant. Start untagged. | Cord: `That's your hand. Do you want me to read the rest?` |
-| Private aside | Hanne wants the person beside her to hear, not the merchant taking terms across the room. | Hanne: `[whispers] Ask him who'll pay the hands.` |
+| Private aside | Maren wants the person beside her to hear, not the merchant taking terms across the room. | Maren: `[whispers] Ask him who'll pay the hands.` |
 
 - Start from an **untagged** read. Add one short bracketed tag at the point where delivery must change; direct the exception more than the whole scene. The provider documents examples such as `[curious]`, `[mischievously]`, `[whispers]`, `[shouts]`, `[laughs]` and `[sighs]`. Natural-language tags can be auditioned, not ruled in as deterministic switches. Do not stack whisper, pace, mood and reaction tags on the same phrase. Avoid audible laughing/crying whenever a reaction in picture will do the work.
 - For fast exchanges, shorten written replies and split long speeches on actual shifts. Avoid ellipses between ordinary turns. **Eleven v4 does not use SSML break tags.** For a repeatable exact pause or overlap, edit separate takes at the required frame; a tag cannot guarantee exact duration. Eleven v4 also documents slash-wrapped IPA; use only on the speech copy after verifying the pronunciation, and audition it on the actual voice and surrounding line. Never bake phonetics into captions.

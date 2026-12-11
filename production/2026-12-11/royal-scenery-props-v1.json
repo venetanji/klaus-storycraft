@@ -1,0 +1,528 @@
+{
+  "schema": "klaus.royal-scenery-props.v1",
+  "status": "authored-drafts-and-master-bindings; render-state-recorded-separately",
+  "canvas_id": "85d92411-8af1-4702-93e8-a1aecfdecaf3",
+  "native_project_id": "95f3f49a-4bc9-4101-b878-f1187347a7d5",
+  "authored_revision": 5,
+  "counts": {
+    "cards": 50,
+    "scenes": 13,
+    "royal_pairs": 2,
+    "scenery_pairs": 8,
+    "prop_pairs": 3
+  },
+  "image_settings": {
+    "model": "flux-3-1-image",
+    "resolution": "4k",
+    "quality": "quality",
+    "aspect": "16:9"
+  },
+  "video_settings": {
+    "model": "flux-3-omni",
+    "resolution": "uhd",
+    "speed": "quality",
+    "mode": "references",
+    "sound": true,
+    "aspect": "16:9"
+  },
+  "shared_style": "Live-action late-medieval adventure photographed on soft 35mm colour negative. Gentle grain and halation, low microcontrast, lifted shadows, warm skin and creamy highlights. Rich pastel wool colours, natural daylight or flame light, tactile wood, stone and hand-worked objects.",
+  "shared_style_node_id": "3a4ff238-d6f8-4672-8b72-226fef584bd8",
+  "references": [
+    {
+      "alias": "albrecht",
+      "node_id": "14db5b8a-192a-4220-b3c8-5d516bec6aa7",
+      "library_asset_id": "042ad787-be0c-47cd-8125-ce36b6403f93",
+      "sha256": "899382ca63629e8efa2f6aed234377ce1b3572f10b679095f46626fd01cec40a"
+    },
+    {
+      "alias": "margaret",
+      "node_id": "46749aaa-9b80-4f60-93d5-bee01b287c4c",
+      "library_asset_id": "f7a28014-73fd-4cdf-b86a-c604cd926a5b",
+      "sha256": "74d7b398f4e187717acb5b3aa645f50eedec7c642ced6ee5eef7f33ce46242d9"
+    },
+    {
+      "alias": "council-room",
+      "node_id": "8ab59431-022f-42bc-af0e-0985c0ecf902",
+      "library_asset_id": "417c5ad6-d9f3-4ff1-95c9-988e01810602",
+      "sha256": "2a3aa4667e56d00486474edda46f21709d26ab576834922d846d4ad354e9372b"
+    },
+    {
+      "alias": "quay",
+      "node_id": "ef9bae3b-2912-4da0-ac84-de821eff8dc3",
+      "library_asset_id": "38b8093d-df31-42e4-b881-b701fd945cdd",
+      "sha256": "1f7f86a67fe49bde0d3c9d6a40f8eb0ca7fe727f9ac7d41ffa66c2200ad73491"
+    },
+    {
+      "alias": "cog",
+      "node_id": "be8d526c-afaf-4e05-b04a-7d51984c169b",
+      "library_asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
+      "sha256": "be60b0b3e94833e11f693e35bcf08791a16c7388db82fd589161b803434de1ce"
+    },
+    {
+      "alias": "stockholm",
+      "node_id": "e1de6f5c-ab4d-45b0-a5e5-8eecb3b77b01",
+      "library_asset_id": "e8b78f35-27b5-4094-b015-fc9307a89b0e",
+      "sha256": "2200d0ce741d15075d2348d34eb32bafe4c64650dc6da3d6f44e00e289249a83"
+    },
+    {
+      "alias": "stein",
+      "node_id": "b87f8824-071c-4733-8515-7299e8a041f1",
+      "library_asset_id": "04850e18-66dd-42f0-ac87-079d93cb2490",
+      "sha256": "664095335e5867ed6903592a00ce1981e65dc0c242df30e7349c8e0b08ebd5b2"
+    },
+    {
+      "alias": "cask",
+      "node_id": "397b2294-9c95-45f1-8a4a-fbc3172fa749",
+      "library_asset_id": "bb154b6c-dd8f-4e84-b095-7cbda91cbee3",
+      "sha256": "d1dee230be1b43915273a364006d60636b02e6592b014a2e00ecdd85c619de8a"
+    },
+    {
+      "alias": "tableware",
+      "node_id": "fb691673-d8f7-4ae1-8485-81d8b897d3b3",
+      "library_asset_id": "70826b37-a322-4252-9868-2b7ca5fc0b28",
+      "sha256": "16fa799357fae6ab44ed5e45b24182fa0500c06b0a703a2d554e7604e2f2ced2"
+    }
+  ],
+  "cases": [
+    {
+      "id": "royal-king",
+      "title": "Albrecht | Sweden through a courier's report",
+      "kind": "royal",
+      "category": "locations",
+      "cast": [
+        "albrecht"
+      ],
+      "refs": [
+        "albrecht",
+        "council-room"
+      ],
+      "seconds": 12,
+      "anchor": "Sweden, 1386. @albrecht stands at an oak desk in @council-room, reading an opened letter. His crown and fine wool are visible in cold window light. A royal seal and two iron keys lie beside the parchment. Medium view of the king and desk.",
+      "video": "At the desk in @{anchor}, @albrecht listens as an off-screen clerk says, \"Sire. The Swedish garrisons are taking orders from his executors.\" He presses the letter flat and replies quietly, \"Then send them mine.\" Paper, cloth and a quiet room; no music.",
+      "camera": "Slow move across the desk toward Albrecht's face.",
+      "concept_id": "d7f4d2d1-b3ba-4fdc-bf22-65a198ad98d5",
+      "scene_id": "b86cafaf-37a3-42cf-917a-65b249974822",
+      "text_id": "d06b453d-f42b-4154-801e-353b8524046e",
+      "image_id": "2624261f-7f4b-4da4-bbeb-e23213ef1f9b",
+      "video_id": "de388c74-8c1e-4eac-adcf-ec23b6ad95eb",
+      "anchor_alias": "royal-king-anchor",
+      "video_alias": "royal-king-video",
+      "image_inputs": [
+        "14db5b8a-192a-4220-b3c8-5d516bec6aa7",
+        "8ab59431-022f-42bc-af0e-0985c0ecf902",
+        "d06b453d-f42b-4154-801e-353b8524046e",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "2624261f-7f4b-4da4-bbeb-e23213ef1f9b",
+        "14db5b8a-192a-4220-b3c8-5d516bec6aa7",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At the desk in @royal-king-anchor, @albrecht listens as an off-screen clerk says, \"Sire. The Swedish garrisons are taking orders from his executors.\" He presses the letter flat and replies quietly, \"Then send them mine.\" Paper, cloth and a quiet room; no music.",
+      "cast_reference_ids": [
+        "14db5b8a-192a-4220-b3c8-5d516bec6aa7"
+      ]
+    },
+    {
+      "id": "royal-queen",
+      "title": "Margaret | Denmark through her orders",
+      "kind": "royal",
+      "category": "locations",
+      "cast": [
+        "margaret"
+      ],
+      "refs": [
+        "margaret",
+        "council-room"
+      ],
+      "seconds": 10,
+      "anchor": "Denmark, 1388. @margaret stands at the oak table in @council-room with her palm beside a sealed declaration. Her crimson gown, ivory veil and royal brooch are clear. She looks toward officers just outside the frame. Cool window light and a small candle flame.",
+      "video": "In @{anchor}, @margaret looks up from the declaration and says with quiet command, \"Tell Denmark's captains to make ready. Albrecht has had his warning.\" She holds the officer's gaze beyond the frame. Paper and a soft sleeve movement in the still chamber; no music.",
+      "camera": "Restrained push toward Margaret, ending in a steady medium close-up.",
+      "concept_id": "54b54ebf-4b43-4d76-8b72-731246fad374",
+      "scene_id": "278ca19f-b6ae-4df3-96bd-6da09dc278f0",
+      "text_id": "4fa2f231-5dd9-49e8-af34-4fb9cfd31872",
+      "image_id": "a5dc28be-22a0-4b40-97a9-ec110c77e9ae",
+      "video_id": "919ecf92-b376-4ad9-bff2-f0ee5dead8ee",
+      "anchor_alias": "royal-queen-anchor",
+      "video_alias": "royal-queen-video",
+      "image_inputs": [
+        "46749aaa-9b80-4f60-93d5-bee01b287c4c",
+        "8ab59431-022f-42bc-af0e-0985c0ecf902",
+        "4fa2f231-5dd9-49e8-af34-4fb9cfd31872",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "a5dc28be-22a0-4b40-97a9-ec110c77e9ae",
+        "46749aaa-9b80-4f60-93d5-bee01b287c4c",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "In @royal-queen-anchor, @margaret looks up from the declaration and says with quiet command, \"Tell Denmark's captains to make ready. Albrecht has had his warning.\" She holds the officer's gaze beyond the frame. Paper and a soft sleeve movement in the still chamber; no music.",
+      "cast_reference_ids": [
+        "46749aaa-9b80-4f60-93d5-bee01b287c4c"
+      ]
+    },
+    {
+      "id": "wismar-winter-dawn",
+      "title": "Wismar | winter sunrise",
+      "kind": "scenery",
+      "category": "locations",
+      "cast": [],
+      "refs": [
+        "quay"
+      ],
+      "seconds": 8,
+      "anchor": "Wismar, winter around 1391. The timber landing and red-brick Gothic warehouses of @quay at sunrise. Frost whitens the ropes and oak posts; thin ice gathers along the sheltered water. Pale gold light reaches the stepped gables through low mist. Wide harbour view.",
+      "video": "At @{anchor}, pale sunlight spreads across the frost on the timber quay. A moored wooden boat rocks gently in the open water beside the ice. Low mist drifts between the oak posts. Soft water, a rope creak and distant gulls; no speech or music.",
+      "camera": "Slow lateral move along the landing, keeping the harbour buildings in view.",
+      "concept_id": "b6329128-a3ee-47d8-b33f-9c6376e207af",
+      "scene_id": "74672e7c-588b-4d6e-97d6-044e32030ee1",
+      "text_id": "798e2f50-15cb-4429-9081-c549fe6a4b0e",
+      "image_id": "180faac0-596f-494b-bb4e-5bf116c4f40e",
+      "video_id": "fb886ec9-eb7a-41ba-87a4-de414d7142a6",
+      "anchor_alias": "wismar-winter-dawn-anchor",
+      "video_alias": "wismar-winter-dawn-video",
+      "image_inputs": [
+        "ef9bae3b-2912-4da0-ac84-de821eff8dc3",
+        "798e2f50-15cb-4429-9081-c549fe6a4b0e",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "180faac0-596f-494b-bb4e-5bf116c4f40e",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At @wismar-winter-dawn-anchor, pale sunlight spreads across the frost on the timber quay. A moored wooden boat rocks gently in the open water beside the ice. Low mist drifts between the oak posts. Soft water, a rope creak and distant gulls; no speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "wismar-summer-dawn",
+      "title": "Wismar | summer sunrise",
+      "kind": "scenery",
+      "category": "locations",
+      "cast": [],
+      "refs": [
+        "quay"
+      ],
+      "seconds": 8,
+      "anchor": "Wismar, summer around 1391. The timber landing and red-brick Gothic warehouses of @quay at sunrise. Long warm light crosses bare oak planks, linen cargo covers and hand-coopered casks. The harbour is quiet, with soft ripples beneath the stepped gables. Wide view.",
+      "video": "At @{anchor}, early sunlight catches a loose linen cargo cover as a light breeze lifts its corner. A moored boat rises gently against its hemp line. Quiet harbour water, cloth and a few distant gulls; no speech or music.",
+      "camera": "Slow forward move from the landing toward the sunlit water.",
+      "concept_id": "5b578e90-a1b6-4d70-baa1-72fe0661b56a",
+      "scene_id": "d3571e3a-5dc1-4755-b2dd-4efe793ed877",
+      "text_id": "9c1708f3-6fa7-431d-ae0a-870bafcad005",
+      "image_id": "62111e84-81b7-46b7-abdb-b9ff8b633a06",
+      "video_id": "ac5bf327-0646-44b7-abe2-27c5d9df1567",
+      "anchor_alias": "wismar-summer-dawn-anchor",
+      "video_alias": "wismar-summer-dawn-video",
+      "image_inputs": [
+        "ef9bae3b-2912-4da0-ac84-de821eff8dc3",
+        "9c1708f3-6fa7-431d-ae0a-870bafcad005",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "62111e84-81b7-46b7-abdb-b9ff8b633a06",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At @wismar-summer-dawn-anchor, early sunlight catches a loose linen cargo cover as a light breeze lifts its corner. A moored boat rises gently against its hemp line. Quiet harbour water, cloth and a few distant gulls; no speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "wismar-winter-sunset",
+      "title": "Wismar | winter sunset",
+      "kind": "scenery",
+      "category": "locations",
+      "cast": [],
+      "refs": [
+        "quay"
+      ],
+      "seconds": 8,
+      "anchor": "Wismar, winter around 1391. The timber quay and stepped brick gables of @quay at sunset. Snow lies against warehouse walls, amber light catches icy oak posts and blue shadows stretch across the landing. Still harbour water reflects the last strip of sky.",
+      "video": "At @{anchor}, the last sunlight glows on the snowy quay while a thin patch of harbour ice drifts past an oak post. A moored boat pulls gently against its rope. Cold wind, soft water and one wooden creak; no speech or music.",
+      "camera": "Quiet elevated drift across the harbour edge.",
+      "concept_id": "68f2aa53-5b20-4414-8a1d-1312779ab278",
+      "scene_id": "caa76a12-8fb1-403c-ab8b-559698c5b2f1",
+      "text_id": "4f2a78fb-6494-490b-828f-c9cdb3c20671",
+      "image_id": "a880dbe7-b285-4d3f-8437-2d6451f50740",
+      "video_id": "73e7ec14-2e9f-4270-853f-bc6744595239",
+      "anchor_alias": "wismar-winter-sunset-anchor",
+      "video_alias": "wismar-winter-sunset-video",
+      "image_inputs": [
+        "ef9bae3b-2912-4da0-ac84-de821eff8dc3",
+        "4f2a78fb-6494-490b-828f-c9cdb3c20671",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "a880dbe7-b285-4d3f-8437-2d6451f50740",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At @wismar-winter-sunset-anchor, the last sunlight glows on the snowy quay while a thin patch of harbour ice drifts past an oak post. A moored boat pulls gently against its rope. Cold wind, soft water and one wooden creak; no speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "wismar-summer-sunset",
+      "title": "Wismar | summer sunset",
+      "kind": "scenery",
+      "category": "locations",
+      "cast": [],
+      "refs": [
+        "quay"
+      ],
+      "seconds": 8,
+      "anchor": "Wismar, summer around 1391. @quay in low sunset light, with warm red-brick gables, timber jetties and a few wooden harbour boats. Linen covers and oak casks catch a peach glow. Broad golden reflections lie across the gently rippled water.",
+      "video": "At @{anchor}, a small wooden boat drifts a little against its mooring as sunset reflections break across the harbour. A linen cover stirs in the warm breeze. Water, rope and distant harbour work; no intelligible speech or music.",
+      "camera": "Slow wide retreat over the harbour water.",
+      "concept_id": "63d0507b-6c6c-4e8a-936b-156c36ef9d6b",
+      "scene_id": "fb2eb1ec-6914-4687-aca9-6611b14407f1",
+      "text_id": "7c8c0063-2bbb-4ea3-80a6-b8485137745b",
+      "image_id": "171705c0-86f0-4911-9253-4b4afb9b5a4a",
+      "video_id": "4f0960a8-3bfd-492e-8063-8fafd19003e0",
+      "anchor_alias": "wismar-summer-sunset-anchor",
+      "video_alias": "wismar-summer-sunset-video",
+      "image_inputs": [
+        "ef9bae3b-2912-4da0-ac84-de821eff8dc3",
+        "7c8c0063-2bbb-4ea3-80a6-b8485137745b",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "171705c0-86f0-4911-9253-4b4afb9b5a4a",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At @wismar-summer-sunset-anchor, a small wooden boat drifts a little against its mooring as sunset reflections break across the harbour. A linen cover stirs in the warm breeze. Water, rope and distant harbour work; no intelligible speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "baltic-winter-dawn",
+      "title": "Baltic cog | winter sunrise",
+      "kind": "scenery",
+      "category": "locations",
+      "cast": [],
+      "refs": [
+        "cog"
+      ],
+      "seconds": 9,
+      "anchor": "Baltic Sea, winter around 1391. The large high-sided merchant cog from @cog under a full square sail softly drawing in a light following breeze. Small crew figures occupy the working deck. Pale sunrise shines beneath a cold cloud bank; a low swell and faint wake show slow headway. Wide distant view.",
+      "video": "In @{anchor}, a low swell lifts the cog's bow, passes beneath its heavy hull and raises the stern. The square sail draws softly and a faint wake trails behind. Small crew figures adjust their balance. Cold wind, canvas and water; no speech or music.",
+      "camera": "Slow parallel track at a distance, preserving the ship's full silhouette.",
+      "concept_id": "0da1790b-9fde-4542-85dd-5d97d34f2202",
+      "scene_id": "b51f8997-c0b1-4ee0-94ce-d004066f904d",
+      "text_id": "858f3f35-13bd-4abd-b138-411f8fec9947",
+      "image_id": "72b163d1-cb2b-4623-9b31-eab01c92e8b7",
+      "video_id": "7fc4ae97-d9b3-46b2-afb9-247a148847eb",
+      "anchor_alias": "baltic-winter-dawn-anchor",
+      "video_alias": "baltic-winter-dawn-video",
+      "image_inputs": [
+        "be8d526c-afaf-4e05-b04a-7d51984c169b",
+        "858f3f35-13bd-4abd-b138-411f8fec9947",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "72b163d1-cb2b-4623-9b31-eab01c92e8b7",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "In @baltic-winter-dawn-anchor, a low swell lifts the cog's bow, passes beneath its heavy hull and raises the stern. The square sail draws softly and a faint wake trails behind. Small crew figures adjust their balance. Cold wind, canvas and water; no speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "baltic-summer-sunset",
+      "title": "Baltic cog | summer sunset",
+      "kind": "scenery",
+      "category": "locations",
+      "cast": [],
+      "refs": [
+        "cog"
+      ],
+      "seconds": 9,
+      "anchor": "Baltic Sea, summer around 1391. The large merchant cog from @cog crosses a broad path of sunset light under its gently drawing square sail. Small crew figures stand along the long working deck. Warm haze, a low following swell and a modest trailing wake. Very wide view.",
+      "video": "In @{anchor}, the heavy cog sails slowly across the sunset reflection. The full square sail holds the light breeze while the hull rises and settles on the low swell. Crew silhouettes move slightly with the deck. Soft water, canvas and rigging; no speech or music.",
+      "camera": "Gradual high wide retreat, keeping ship scale and the open sea visible.",
+      "concept_id": "f245cf57-c5e0-48ea-a244-86beb4c8efdb",
+      "scene_id": "fcb75287-9101-4258-81df-b58886e7b501",
+      "text_id": "bd708d08-0b48-45e3-8400-8614de4f0976",
+      "image_id": "2a6712fb-5b26-464b-ab38-9098c360d407",
+      "video_id": "abd3531b-3903-4036-b97d-76e472652136",
+      "anchor_alias": "baltic-summer-sunset-anchor",
+      "video_alias": "baltic-summer-sunset-video",
+      "image_inputs": [
+        "be8d526c-afaf-4e05-b04a-7d51984c169b",
+        "bd708d08-0b48-45e3-8400-8614de4f0976",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "2a6712fb-5b26-464b-ab38-9098c360d407",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "In @baltic-summer-sunset-anchor, the heavy cog sails slowly across the sunset reflection. The full square sail holds the light breeze while the hull rises and settles on the low swell. Crew silhouettes move slightly with the deck. Soft water, canvas and rigging; no speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "stockholm-winter-dawn",
+      "title": "Stockholm | winter sunrise",
+      "kind": "scenery",
+      "category": "locations",
+      "cast": [],
+      "refs": [
+        "stockholm"
+      ],
+      "seconds": 9,
+      "anchor": "Stockholm, winter around 1391. The walled city and harbour of @stockholm beneath a pale sunrise. Frost and snow settle on timber landings and steep roofs. Wooden boats lie in dark open channels between thin harbour ice. Cold mist drifts below the castle walls. Wide elevated view.",
+      "video": "At @{anchor}, winter mist drifts across the harbour beneath the city wall. A small wooden boat moves slowly through an open strip of water as the first sun catches the roofs. Distant oars, water and cold wind; no speech, battle or music.",
+      "camera": "Slow aerial approach keeping the city wall, castle and harbour together.",
+      "concept_id": "c9153855-2659-4c4d-bbe8-ceb2f233f3f1",
+      "scene_id": "cf78e8bc-5a5c-41ce-91ec-a9d87e70eb31",
+      "text_id": "a386e38c-b3f7-4346-a543-9a5e5e37dd91",
+      "image_id": "360d2428-1bf1-47b0-b30b-72a9f05e4ed3",
+      "video_id": "ad3cc131-49ae-4be7-a20e-5e84ac49e0f6",
+      "anchor_alias": "stockholm-winter-dawn-anchor",
+      "video_alias": "stockholm-winter-dawn-video",
+      "image_inputs": [
+        "e1de6f5c-ab4d-45b0-a5e5-8eecb3b77b01",
+        "a386e38c-b3f7-4346-a543-9a5e5e37dd91",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "360d2428-1bf1-47b0-b30b-72a9f05e4ed3",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At @stockholm-winter-dawn-anchor, winter mist drifts across the harbour beneath the city wall. A small wooden boat moves slowly through an open strip of water as the first sun catches the roofs. Distant oars, water and cold wind; no speech, battle or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "stockholm-summer-sunset",
+      "title": "Stockholm | summer sunset",
+      "kind": "scenery",
+      "category": "locations",
+      "cast": [],
+      "refs": [
+        "stockholm"
+      ],
+      "seconds": 9,
+      "anchor": "Stockholm, summer around 1391. The walled city and harbour of @stockholm in long sunset light. Warm brick and timber rise above small wooden landing stages; moored sailing boats rest on gently rippled water. A low gold sun outlines the castle and roofs. Wide elevated view.",
+      "video": "At @{anchor}, sunset light stretches across the harbour as small moored boats turn gently against their lines. A distant sail shifts in the breeze below the city wall. Soft water, rigging and faint harbour activity; no speech or music.",
+      "camera": "Slow lateral aerial drift with a steady view of the city silhouette.",
+      "concept_id": "6c631d0e-eb32-45d3-b359-fc553e6af163",
+      "scene_id": "694642a6-2df8-41da-811e-8b22e977a7bd",
+      "text_id": "f9340083-0688-4dbd-aa8a-02b9f26ba8bd",
+      "image_id": "ba11d355-2035-46c0-864c-9fc36111f203",
+      "video_id": "7f2f2930-7bc7-4255-b0b8-9c8273f91afb",
+      "anchor_alias": "stockholm-summer-sunset-anchor",
+      "video_alias": "stockholm-summer-sunset-video",
+      "image_inputs": [
+        "e1de6f5c-ab4d-45b0-a5e5-8eecb3b77b01",
+        "f9340083-0688-4dbd-aa8a-02b9f26ba8bd",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "ba11d355-2035-46c0-864c-9fc36111f203",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At @stockholm-summer-sunset-anchor, sunset light stretches across the harbour as small moored boats turn gently against their lines. A distant sail shifts in the breeze below the city wall. Soft water, rigging and faint harbour activity; no speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "prop-stein",
+      "title": "PROP continuity | four-litre stein",
+      "kind": "prop",
+      "category": "props",
+      "cast": [],
+      "refs": [
+        "stein"
+      ],
+      "seconds": 6,
+      "anchor": "Wismar, around 1391. The enormous four-litre stoneware jug from @stein stands on a rough oak table beside one small wooden drinking cup. Its broad loop handle, open rim and worn surface are clear in warm window light. Close oblique view showing the whole jug and the scale contrast.",
+      "video": "At the table in @{anchor}, two wool-sleeved hands turn @stein slightly by its broad handle and steady its heavy base. The small wooden cup stays beside it. A low stoneware scrape on oak and quiet room air; no speech or music.",
+      "camera": "Small steady arc revealing the jug's rim, handle and full volume.",
+      "concept_id": "4dbbd240-7dcf-466b-91ef-fb3057dfa828",
+      "scene_id": "909a997e-2090-4148-bf15-0da4d01a2598",
+      "text_id": "637072b2-4202-40ba-a68d-aa35bf074ccf",
+      "image_id": "7a50070d-34a1-4ac8-99f7-db7a386ec163",
+      "video_id": "d44862a6-8075-4e68-9334-b1f4085eda70",
+      "anchor_alias": "prop-stein-anchor",
+      "video_alias": "prop-stein-video",
+      "image_inputs": [
+        "b87f8824-071c-4733-8515-7299e8a041f1",
+        "637072b2-4202-40ba-a68d-aa35bf074ccf",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "7a50070d-34a1-4ac8-99f7-db7a386ec163",
+        "b87f8824-071c-4733-8515-7299e8a041f1",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At the table in @prop-stein-anchor, two wool-sleeved hands turn @stein slightly by its broad handle and steady its heavy base. The small wooden cup stays beside it. A low stoneware scrape on oak and quiet room air; no speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "prop-cask",
+      "title": "PROP continuity | marked oak cask",
+      "kind": "prop",
+      "category": "props",
+      "cast": [],
+      "refs": [
+        "cask"
+      ],
+      "seconds": 6,
+      "anchor": "Wismar, around 1391. The hand-coopered oak cask from @cask rests on a low wooden skid. Bentwood hoops, a wooden bung and the forked merchant mark cut into its head are visible. Raking natural light across the worn staves; close working view.",
+      "video": "In @{anchor}, a wool-sleeved hand rolls @cask through a small part of a turn and braces it against an oak chock. The carved merchant mark comes into the sidelight. Heavy wood rubbing on wood, then a dull stop; no speech or music.",
+      "camera": "Low close view following the cask's small rotation.",
+      "concept_id": "7e346b77-aebe-4c03-b5d9-00d2dccada2f",
+      "scene_id": "d976fca4-157f-46b4-a244-792f31122cec",
+      "text_id": "5358eb25-016d-4690-ab65-160ff0e257a0",
+      "image_id": "6cc8c2c8-742d-4088-94bc-08f35bc4707c",
+      "video_id": "ab8cd6eb-c06f-4126-87ac-a7c84d932813",
+      "anchor_alias": "prop-cask-anchor",
+      "video_alias": "prop-cask-video",
+      "image_inputs": [
+        "397b2294-9c95-45f1-8a4a-fbc3172fa749",
+        "5358eb25-016d-4690-ab65-160ff0e257a0",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "6cc8c2c8-742d-4088-94bc-08f35bc4707c",
+        "397b2294-9c95-45f1-8a4a-fbc3172fa749",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "In @prop-cask-anchor, a wool-sleeved hand rolls @cask through a small part of a turn and braces it against an oak chock. The carved merchant mark comes into the sidelight. Heavy wood rubbing on wood, then a dull stop; no speech or music.",
+      "cast_reference_ids": []
+    },
+    {
+      "id": "prop-tableware",
+      "title": "PROP continuity | clay and wooden vessels",
+      "kind": "prop",
+      "category": "props",
+      "cast": [],
+      "refs": [
+        "tableware"
+      ],
+      "seconds": 6,
+      "anchor": "Wismar, around 1391. The earthenware jug, turned wooden bowl and simple stoneware cup from @tableware stand together on a rough oak table with folded flax linen. Soft window light reveals their hand-worked surfaces. Close oblique view of the three vessels.",
+      "video": "At the table in @{anchor}, a linen-sleeved hand pours a little water from the earthenware jug in @tableware into the wooden bowl, then sets the jug back beside the stoneware cup. A short pour and a dull pottery contact; no speech or music.",
+      "camera": "Quiet tabletop close-up keeping all three vessels visible.",
+      "concept_id": "765f0ce6-ac26-4ed4-a18b-953052f002c3",
+      "scene_id": "b46ad4ae-986f-4362-9200-f338af287e1b",
+      "text_id": "48ee6314-fe53-4610-8a30-b26a1c5161a2",
+      "image_id": "88098011-64b5-4f34-aa23-5a1a4817b6e5",
+      "video_id": "372710ce-167a-4e5a-950f-dc602913bcac",
+      "anchor_alias": "prop-tableware-anchor",
+      "video_alias": "prop-tableware-video",
+      "image_inputs": [
+        "fb691673-d8f7-4ae1-8485-81d8b897d3b3",
+        "48ee6314-fe53-4610-8a30-b26a1c5161a2",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_inputs": [
+        "88098011-64b5-4f34-aa23-5a1a4817b6e5",
+        "fb691673-d8f7-4ae1-8485-81d8b897d3b3",
+        "3a4ff238-d6f8-4672-8b72-226fef584bd8"
+      ],
+      "video_prompt": "At the table in @prop-tableware-anchor, a linen-sleeved hand pours a little water from the earthenware jug in @tableware into the wooden bowl, then sets the jug back beside the stoneware cup. A short pour and a dull pottery contact; no speech or music.",
+      "cast_reference_ids": []
+    }
+  ],
+  "limits": [
+    "Requested eras, seasons, prop size and sailing behavior require review of actual outputs.",
+    "The established native FLUX audio audition is retained; these requests do not contain external audio guides.",
+    "Reference hashes describe the original masters, not future context variants.",
+    "No title card is baked into a generation. Narrator and character speech must remain separate in the edit.",
+    "The Danish and Swedish court lines are fictional dialogue; the king scene belongs to 1386, the queen council to 1388, and the capture remains at Asle in 1389."
+  ]
+}
