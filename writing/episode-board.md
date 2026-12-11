@@ -14,6 +14,8 @@ The two trailer proposals below are provisional and do not revise the completed 
 
 A later-season [trailer beat about Klaus’s choice to keep raiding](trailer-after-the-truce.md) adds coverage for a new edit. Keep the clash ending and the existing selected takes available.
 
+For the existing *Price of a Promise* cut, see the separate [native-dialogue auditions](../production/2026-12-08/TRAILER-A-NATIVE-DIALOGUE.md). They test Gese’s equal-share exchange, Johan’s shorter offer, a decision ending, and Margaret’s bedside coverage without an audio reference.
+
 Anna and Elin aren't rivals for Klaus. Anna trusts him with her grain; Elin won't let him use it to buy affection. Elin has her own people to answer to. When Klaus tells her he is feeding Stockholm, she can ask, “With whose grain?”
 
 ## Alternate trailer: Gotland, before the fight
