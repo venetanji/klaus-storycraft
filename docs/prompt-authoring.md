@@ -105,8 +105,10 @@ narration explicitly and schedule it outside character speech. Brief "no music"
 or "no speech" directions can be useful; long exclusion lists are not a default.
 Reference acceptance alone proves neither voice fidelity nor lip sync.
 
-Follow the [sound-guide and editable-mix workflow](audio-workflow.md). Before
-every new video generation, mix the external dialogue and intended scene effects,
+For the [Trailer A native dialogue audition pack](../production/2026-12-08/TRAILER-A-NATIVE-DIALOGUE.md), enable native sound, put complete spoken lines in the video prompt, and attach **no audio reference**. That exception applies to the new audition drafts only; it does not rewrite historical takes or their receipts.
+
+For external sound-guide work, follow the [sound-guide and editable-mix workflow](audio-workflow.md). Before
+each guide-based video generation, mix the external dialogue and intended scene effects,
 put the real audio guide in that scene's Canvas, connect it directly to the
 video node and reference its actual audio alias in the effective prompt.
 Speech-free shots require their ambience/Foley guide too. Keep dry layers and cue timings, review

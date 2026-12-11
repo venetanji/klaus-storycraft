@@ -1,0 +1,189 @@
+{
+  "schema": "klaus.trailer-native-dialogue-auditions.v1",
+  "title": "The Price of a Promise",
+  "cut": "A",
+  "status": "authored-auditions-not-submitted",
+  "reviewed_commit": "75e23e2f15316b6c9b6ad620b5da7f9dfcd4e666",
+  "source": {
+    "sound_edit": "production/2026-12-08/recipes/trailer-a-sound-edl-r3.json",
+    "selected_picture": "production/2026-12-08/recipes/trailer-selected-source-receipts-r4.json",
+    "fps": 24
+  },
+  "settings": {
+    "mode": "references",
+    "sound": true,
+    "audio_references": [],
+    "narration": "separate_edit_track",
+    "production_submission": false
+  },
+  "versions": [
+    {
+      "id": "f05-b-native-pickup",
+      "slot": "F05",
+      "intent": "Try only the captain’s new answer over a cutaway.",
+      "suggested_source_seconds": 6,
+      "visual_references": [
+        {
+          "alias": "cog-storm",
+          "kind": "image",
+          "bind": "Selected storm-deck geometry and the rail from the existing F05 setup."
+        },
+        {
+          "alias": "gese",
+          "kind": "image",
+          "bind": "Selected Gese reference, including the sleeve visible in the insert."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Klaus",
+          "line": "One share. Same as yours.",
+          "placement": "off_screen"
+        }
+      ],
+      "video_prompt": "Beside the hatch of @cog-storm, @gese holds the wet rail. Rain runs under her knuckles as the deck settles. Off screen, Klaus says, “One share. Same as yours.” He answers plainly over the wind. Rain on timber and a short creak of rigging, no score.",
+      "camera": "Fixed tight insert on Gese’s hand and sleeve. Match the rail and screen direction in the current F05 shot; no faces in frame.",
+      "editorial": "Cover the entire reply with the insert, then cut back to Gese. Compare against the full native F05-A exchange so a voice mismatch does not masquerade as a writing problem. For the original Gese wording, use F05-A’s first-line alternate to generate native bookends; do not reuse the ElevenLabs record as the audition’s voice."
+    },
+    {
+      "id": "f05-a-native-two-shot",
+      "slot": "F05",
+      "intent": "Audition an entire storm exchange with a clear equal-share promise.",
+      "suggested_source_seconds": 10,
+      "visual_references": [
+        {
+          "alias": "cog-storm",
+          "kind": "image",
+          "bind": "Selected storm deck from the current F05 setup, matched to the hatch and rail."
+        },
+        {
+          "alias": "gese",
+          "kind": "image",
+          "bind": "Selected Gese character sheet."
+        },
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "bind": "Selected Klaus character sheet."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Gese",
+          "line": "Anna gets her cargo. And us?",
+          "placement": "on_screen"
+        },
+        {
+          "speaker": "Klaus",
+          "line": "One share each. Same for me.",
+          "placement": "on_screen"
+        },
+        {
+          "speaker": "Gese",
+          "line": "Then keep us alive to spend it.",
+          "placement": "on_screen"
+        }
+      ],
+      "video_prompt": "@gese braces at the hatch of @cog-storm and catches @klaus’s eye. Gese asks, “Anna gets her cargo. And us?” Klaus answers at once, “One share each. Same for me.” Gese checks the deck before saying, “Then keep us alive to spend it.” She is checking a promise, not making a joke. They pitch their voices over the rain and give each other room to finish. Wet canvas and rain against oak, no score.",
+      "camera": "Held deck-height medium two-shot on the sheltered side of the hatch. Keep their eyeline and hold on Gese after the reply.",
+      "editorial": "Aim for about seven seconds of speech within the 8.75-second picture window. Keep a beat after Gese’s line, then cut to Cord’s rescue. This is Klaus’s promise aboard, not the later Visby vote.",
+      "first_line_alternate": {
+        "replace": "Anna gets her cargo. And us?",
+        "with": "You promised Anna her cargo. What did you promise us?"
+      }
+    },
+    {
+      "id": "f08-native-short-offer",
+      "slot": "F08",
+      "intent": "Make the job and the promise of protection legible without the preamble.",
+      "suggested_source_seconds": 9,
+      "visual_references": [
+        {
+          "alias": "johan",
+          "kind": "image",
+          "bind": "Selected Johan character sheet."
+        },
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "bind": "Selected Klaus character sheet."
+        },
+        {
+          "alias": "wismar-room",
+          "kind": "image",
+          "bind": "Frame from the selected F08 take for table, window light, costume and staging."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Johan",
+          "line": "Go after Margaret’s ships. You’ll have my protection. Do we have a deal?",
+          "placement": "on_screen"
+        }
+      ],
+      "video_prompt": "In @wismar-room, @johan rests a hand on the folded commission across from @klaus. He says, “Go after Margaret’s ships. You’ll have my protection. Do we have a deal?” He speaks briskly, with a short beat after “protection,” then slides the paper across. Klaus looks down at it but leaves it on the table. Paper on oak and low room tone, no score.",
+      "camera": "Steady eye-level medium close-up past Klaus toward Johan. Stay with Johan through the question.",
+      "editorial": "Keep the two terms together: Margaret’s ships and Johan’s protection. If moving the question to the ending, use this exact performance only once; cover any visible unsynced mouth in the earlier section with the parchment or a Klaus reaction."
+    },
+    {
+      "id": "f20-silent-choice-reverse",
+      "slot": "F20",
+      "intent": "Try a quiet decision hook in place of the final at-sea setup.",
+      "suggested_source_seconds": 6,
+      "visual_references": [
+        {
+          "alias": "klaus",
+          "kind": "image",
+          "bind": "Selected Klaus character sheet, with matching Wismar costume."
+        },
+        {
+          "alias": "wismar-room",
+          "kind": "image",
+          "bind": "Selected F08 setup; maintain the eyeline, side of table and folded commission."
+        }
+      ],
+      "dialogue": [],
+      "video_prompt": "At the oak table in @wismar-room, @klaus lowers his eyes to the folded commission. He rests two fingertips on the paper but doesn’t draw it toward him. He looks back up at Johan. Klaus says nothing. Room tone and the dry flick of paper on oak, no score.",
+      "camera": "Close reverse of F08 from Johan’s side of the table, with Johan out of frame. Hold just before Klaus moves the paper.",
+      "editorial": "This is a silent Klaus reaction. In FilmCraft, try moving Johan’s native F08 “Do we have a deal?” across it, then cut to the KLAUS title. If the F09–F10 raid and loot reveal remain, the ending asks what the decision cost him. To leave the decision genuinely open, omit or move the explicit raid and haul reveal.",
+      "off_screen_option": {
+        "dialogue": [
+          {
+            "speaker": "Johan",
+            "line": "Do we have a deal?",
+            "placement": "off_screen"
+          }
+        ],
+        "video_prompt": "At the oak table in @wismar-room, @klaus lowers his eyes to the folded commission and rests two fingertips on its edge. Off screen, Johan asks, “Do we have a deal?” Klaus looks up and stays silent. Quiet room tone and the dry flick of paper, no score.",
+        "editorial": "Try only if the reused F08 question does not sit convincingly in the cut. Compare the new native voice to F08 before selecting it."
+      }
+    },
+    {
+      "id": "f11-bedside-attendants",
+      "slot": "F11",
+      "intent": "Make it unmistakable that Margaret stays with Oluf.",
+      "suggested_source_seconds": 8,
+      "visual_references": [
+        {
+          "alias": "margaret",
+          "kind": "image",
+          "bind": "Selected Margaret sheet and the bedside costume."
+        },
+        {
+          "alias": "oluf",
+          "kind": "image",
+          "bind": "Selected Oluf sheet."
+        },
+        {
+          "alias": "bedside",
+          "kind": "image",
+          "bind": "Selected Falsterbo bedside reference, with the same blue coverlet and window."
+        }
+      ],
+      "dialogue": [],
+      "video_prompt": "In @bedside, @oluf lies still with his eyes closed. @margaret sits with his hand in hers. Two attendants at the bedside look to her. Without taking her eyes off Oluf, she raises her free hand toward the door. The attendants step out of frame; Margaret stays. Linen shifts and footsteps recede. No dialogue or score.",
+      "camera": "Held medium-wide from the foot of the bed. Keep their joined hands and the door in frame.",
+      "editorial": "Keep the gesture small. In the six-second slot, cut once the attendants are leaving and it is clear she will stay. Save the longer hold for the scene rather than slowing the trailer."
+    }
+  ]
+}
