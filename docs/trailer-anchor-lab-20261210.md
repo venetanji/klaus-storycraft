@@ -11,7 +11,11 @@ The [initial image-only recipe](../production/2026-12-10/trailer-anchor-lab-v1.j
 records revision 85. The
 [compact anchor/video recipe](../production/2026-12-10/trailer-anchor-video-lab-v1.json)
 records revision 110, including direct reference IDs, selected original hashes,
-prompts, camera fields and style connections. Neither snapshot is a rendered cut.
+prompts, camera fields and style connections. Both recipes now bind
+`boat-exterior` and `boat-deck` to the selected wheel-free geometry from the
+[steering study](../revisions/opening-steering-v5.json) for new requests. The
+study retains the original wheel-bearing input and its provenance. Neither
+recipe is a rendered cut.
 
 ## Edit and compare
 

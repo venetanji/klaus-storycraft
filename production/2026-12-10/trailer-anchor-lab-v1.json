@@ -208,16 +208,16 @@
       "alias": "boat-exterior",
       "name": "GEOMETRY | large cog | working square sail",
       "canvas_node_id": "8826cc42-4b75-4a81-a16f-9623cde34603",
-      "library_asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
-      "sha256": "be60b0b3e94833e11f693e35bcf08791a16c7388db82fd589161b803434de1ce",
+      "library_asset_id": "59a457f6-fe65-4e1a-8242-0e66de5b3d22",
+      "sha256": "d2edf88d362f2e477b24e68f14a71e56bb7da32a00033944a681c16802cdf21c",
       "status": "retained_geometry_or_location_reference"
     },
     {
       "alias": "boat-deck",
       "name": "GEOMETRY | same cog | deck framing",
       "canvas_node_id": "7005263b-72b6-44e8-b480-2bb583daddc1",
-      "library_asset_id": "5c54c975-2953-48da-8bae-f28222959ea6",
-      "sha256": "be60b0b3e94833e11f693e35bcf08791a16c7388db82fd589161b803434de1ce",
+      "library_asset_id": "59a457f6-fe65-4e1a-8242-0e66de5b3d22",
+      "sha256": "d2edf88d362f2e477b24e68f14a71e56bb7da32a00033944a681c16802cdf21c",
       "status": "retained_geometry_or_location_reference"
     },
     {
